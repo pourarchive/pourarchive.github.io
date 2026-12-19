@@ -11,8 +11,19 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var CACHE_NAME = CACHE_PREFIX + 'v23-2026-12-19';   /* 2026-12-19 초보자 가로 균형 · 레시피북 5칸 필터 · 화면 스킨 3종 */
-var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json'];
+var CACHE_NAME = CACHE_PREFIX + 'v33-2026-12-20';   /* 2026-12-20 11번째 스킨 2027 붉은 양 한지(red-sheep-2027) 추가 — 한지 배경 2종 · 회문 모서리 4종 · 양/구름/매화 장식 7종 프리캐시 */
+var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
+  './assets/skins/paper-grain.svg', './assets/skins/velvet-bg.webp', './assets/skins/velvet-bg-landscape.webp', './assets/skins/neon-bg.webp', './assets/skins/neon-bg-landscape.webp',
+  './assets/skins/xmas-knit-bg.webp', './assets/skins/xmas-knit-bg-landscape.webp',
+  './assets/skins/xmas-snow-tl.webp', './assets/skins/xmas-snow-tr.webp', './assets/skins/xmas-frost-bl.webp', './assets/skins/xmas-frost-br.webp',
+  './assets/skins/xmas-sheet-tl.webp', './assets/skins/xmas-sheet-tr.webp',
+  './assets/skins/xmas-snowman.webp', './assets/skins/xmas-bean-snowman.webp', './assets/skins/xmas-holly.webp',
+  './assets/skins/xmas-snowflake.svg', './assets/skins/xmas-star.svg',
+  './assets/skins/amber-bg.webp', './assets/skins/amber-bg-landscape.webp', './assets/skins/doto-latin.woff2',
+  './assets/skins/paper-white-bg.webp', './assets/skins/paper-white-bg-landscape.webp',
+  './assets/skins/hanji-bg.webp', './assets/skins/hanji-bg-landscape.webp',
+  './assets/skins/sheep-corner-tl.webp', './assets/skins/sheep-corner-tr.webp', './assets/skins/sheep-corner-bl.webp', './assets/skins/sheep-corner-br.webp',
+  './assets/skins/sheep-lamb.webp', './assets/skins/sheep-cluster.webp', './assets/skins/sheep-brew.webp', './assets/skins/sheep-splash.webp', './assets/skins/sheep-meihua.webp', './assets/skins/sheep-cloud-gold.webp', './assets/skins/sheep-cloud-red.webp', './assets/skins/sheep-flower.webp'];
 
 self.addEventListener('install', function (event) {
   self.skipWaiting();

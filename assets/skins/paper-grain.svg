@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<!-- 코튼 레터프레스 종이 질감: 은은한 섬유 결(저주파) + 고운 종이 알갱이(고주파) -->
+<filter id="f" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency=".012 .018" numOctaves="3" seed="11" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 0.42  0 0 0 0 0.36  0 0 0 0 0.27  0 0 0 0.30 -0.10"/>
+</filter>
+<filter id="g" x="0" y="0" width="100%" height="100%">
+<feTurbulence type="fractalNoise" baseFrequency=".86" numOctaves="2" seed="7" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 0.34  0 0 0 0 0.28  0 0 0 0 0.20  0 0 0 0.70 -0.24"/>
+</filter>
+<rect width="240" height="240" filter="url(#f)" opacity=".55"/>
+<rect width="240" height="240" filter="url(#g)" opacity=".42"/>
+</svg>
