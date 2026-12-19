@@ -1170,7 +1170,7 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .rb-actions{display:flex;align-items:center;gap:5px;margin-top:8px}
 .rb-actions .spacer{flex:1}
 .rb-empty{padding:14px 8px}
-/* 레시피북 3분류 탭 (스페셜 / 스탠다드 / 내 브루잉) */
+/* 레시피북 3분류 탭 (스페셜 / 스탠다드 / 내 레시피) */
 .seg.rb-tabs{grid-template-columns:repeat(3,1fr);margin:0 0 6px;padding:4px}
 .seg.rb-tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:5px 2px;line-height:1.2;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .seg.rb-tabs .rb-tab-sub{font-size:9.5px;font-weight:600;opacity:.72;letter-spacing:-.01em;white-space:nowrap}
@@ -6007,6 +6007,164 @@ html[data-theme="red-sheep-2027"] body:has(#view-espresso.active) #expertDash .e
 html[data-theme="red-sheep-2027"] body:has(#view-espresso.active) #expertDash .ed-btn.done{background:#FAF4E9;border-color:#A61C1C;color:#8E1B1B;box-shadow:none}
 html[data-theme="red-sheep-2027"] body:has(#view-espresso.active) #expertDash .ed-flow b{color:#C83228}
 
+/* =====================================================================
+   P0 신규 요소 — 11종 전 스킨 공통 + 스킨별 스타일 (2026-12-20)
+   1) 앱 내 확인 모달(#confirmModal) — 삭제 확인 · 추출 이탈 경고
+   2) 추출 대기 취소 / 추출 종료(#btnBrewCancel) · 에스프레소 샷 정지(#espBtnStop)
+   3) 저울 미연결 시작 차단 안내(.scale-guard)
+   4) "측정 데이터 부족" 표시(.ana-chip.insufficient · .esp-diag.insufficient · .ana-line.insufficient · .meta-cell .v.insufficient)
+   기본값은 레이싱 그린(1번)이고, 아래 html[data-theme] 규칙이 10종 스킨을 각각 덮는다.
+   ===================================================================== */
+/* 0) 레시피북 — 에스프레소 필터에서는 드리퍼 형태 필터를 숨김 */
+.rb-shape-nav[hidden]{display:none}
+/* 1) 앱 내 확인 모달 */
+#confirmModal{z-index:95}
+#confirmModal .confirm-sheet{max-width:420px;padding:18px 16px 16px}
+#confirmModal .confirm-body{padding:2px 2px 0}
+#confirmModal .confirm-msg{font-size:14px;font-weight:700;line-height:1.55;color:var(--txt-strong);word-break:keep-all}
+#confirmModal .confirm-sub{margin-top:8px;font-size:12px;line-height:1.5;color:var(--muted)}
+#confirmModal .confirm-foot{margin-top:16px}
+#confirmModal .btn.confirm-ok{font-weight:800}
+.btn.danger-solid{background:#DC2626;border-color:#B91C1C;color:#FFFFFF;font-weight:800}
+.btn.danger-solid:active{background:#B91C1C}
+/* 2) 추출 대기 취소 / 추출 종료 / 샷 정지 */
+.brew-cancel-row{display:flex;justify-content:center;margin:8px auto 0}
+.brew-cancel{min-width:128px;border-color:rgba(248,113,113,.5);color:#FCA5A5;background:var(--red-soft);font-weight:800}
+.brew-cancel.armed{border-color:rgba(245,158,11,.55);color:#FCD34D;background:rgba(245,158,11,.12)}
+.esp-glass-stop{position:absolute;left:50%;top:58%;transform:translate(-50%,-50%);z-index:5;min-height:36px;width:auto;height:auto;border-radius:999px;padding:0 13px;border:1px solid rgba(248,113,113,.65);background:rgba(127,29,29,.90);color:#FFFFFF;white-space:nowrap;max-width:92%;font-size:clamp(12.5px,3.3vw,14.5px);font-weight:900;letter-spacing:-.01em;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.55)}
+.esp-glass-stop:active{transform:translate(-50%,-50%) scale(.96);background:#991B1B}
+/* 3) 저울 미연결 시작 차단 안내 */
+.scale-guard{display:block;width:max-content;max-width:100%;margin:6px auto 0;padding:5px 12px;border-radius:10px;background:rgba(245,158,11,.14);border:1px solid rgba(245,158,11,.55);color:#FCD34D;font-size:12px;font-weight:700;line-height:1.45;text-align:center;word-break:keep-all}
+/* 4) 측정 데이터 부족 */
+.ana-chip.insufficient{color:#FCD34D;background:rgba(245,158,11,.12);border-color:rgba(245,158,11,.42)}
+.esp-diag.insufficient{background:rgba(245,158,11,.12);color:#FCD34D;border-color:rgba(245,158,11,.42)}
+.ana-line.insufficient{color:#FCD34D;font-weight:700}
+.ana-row b.insufficient{color:#FCD34D}
+.meta-cell .v.insufficient{color:#FCD34D;font-weight:700;white-space:normal;overflow:visible;text-overflow:clip;font-size:11.5px;line-height:1.28;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+/* ---- 2 / 11 mono-black ---- */
+html[data-theme="mono-black"] .btn.danger-solid{background:#DC2626;border-color:#F87171;color:#FFFFFF}
+html[data-theme="mono-black"] .brew-cancel{background:rgba(248,113,113,.10);border-color:rgba(248,113,113,.55);color:#FCA5A5}
+html[data-theme="mono-black"] .brew-cancel.armed{background:rgba(244,244,245,.08);border-color:rgba(244,244,245,.45);color:#F4F4F5}
+html[data-theme="mono-black"] .esp-glass-stop{background:#7F1D1D;border-color:#F87171;color:#FFFFFF}
+html[data-theme="mono-black"] .scale-guard{background:rgba(244,244,245,.08);border-color:rgba(244,244,245,.45);color:#F4F4F5}
+html[data-theme="mono-black"] .ana-chip.insufficient{color:#F4F4F5;background:rgba(244,244,245,.08);border-color:rgba(244,244,245,.4)}
+html[data-theme="mono-black"] .esp-diag.insufficient{color:#F4F4F5;background:rgba(244,244,245,.08);border-color:rgba(244,244,245,.4)}
+html[data-theme="mono-black"] .ana-line.insufficient,html[data-theme="mono-black"] .ana-row b.insufficient,html[data-theme="mono-black"] .meta-cell .v.insufficient{color:#F4F4F5}
+html[data-theme="mono-black"] #confirmModal .confirm-msg{color:#F4F4F5}
+html[data-theme="mono-black"] #confirmModal .confirm-sub{color:#A1A1AA}
+
+/* ---- 3 / 11 mono-white ---- */
+html[data-theme="mono-white"] .btn.danger-solid{background:#B91C1C;border-color:#991B1B;color:#FFFFFF}
+html[data-theme="mono-white"] .brew-cancel{background:#FDFCF9;border-color:#B91C1C;color:#991B1B}
+html[data-theme="mono-white"] .brew-cancel.armed{background:#FDF1DC;border-color:#B45309;color:#8A4A08}
+html[data-theme="mono-white"] .esp-glass-stop{background:#991B1B;border-color:#7F1D1D;color:#FFFFFF}
+html[data-theme="mono-white"] .scale-guard{background:#FDF1DC;border-color:#B45309;color:#8A4A08}
+html[data-theme="mono-white"] .ana-chip.insufficient{color:#8A4A08;background:#FDF1DC;border-color:#E07B1F}
+html[data-theme="mono-white"] .esp-diag.insufficient{color:#8A4A08;background:#FDF1DC;border-color:#E07B1F}
+html[data-theme="mono-white"] .ana-line.insufficient,html[data-theme="mono-white"] .ana-row b.insufficient,html[data-theme="mono-white"] .meta-cell .v.insufficient{color:#8A4A08}
+html[data-theme="mono-white"] #confirmModal .confirm-msg{color:#111110}
+html[data-theme="mono-white"] #confirmModal .confirm-sub{color:#55554F}
+
+/* ---- 4 / 11 ivory-letterpress ---- */
+html[data-theme="ivory-letterpress"] .btn.danger-solid{background:linear-gradient(180deg,#A12828,#7F1D1D);border-color:#4C0F0F;color:#FBF3E4}
+html[data-theme="ivory-letterpress"] .brew-cancel{background:linear-gradient(180deg,#F7F2E9,#EEE6D8);border-color:#9B1C1C;color:#8E1A1A}
+html[data-theme="ivory-letterpress"] .brew-cancel.armed{background:linear-gradient(180deg,#F7F2E9,#EEE6D8);border-color:#B45309;color:#7C3A06}
+html[data-theme="ivory-letterpress"] .esp-glass-stop{background:linear-gradient(180deg,#8E1A1A,#6B1212);border-color:#4C0F0F;color:#F7F1E5}
+html[data-theme="ivory-letterpress"] .scale-guard{background:#FBEBCB;border-color:#B45309;color:#6B3406}
+html[data-theme="ivory-letterpress"] .ana-chip.insufficient{color:#6B3406;background:#FBEBCB;border-color:#B45309}
+html[data-theme="ivory-letterpress"] .esp-diag.insufficient{color:#6B3406;background:#FBEBCB;border-color:#B45309}
+html[data-theme="ivory-letterpress"] .ana-line.insufficient,html[data-theme="ivory-letterpress"] .ana-row b.insufficient,html[data-theme="ivory-letterpress"] .meta-cell .v.insufficient{color:#6B3406}
+html[data-theme="ivory-letterpress"] #confirmModal .confirm-msg{color:#231F1A}
+html[data-theme="ivory-letterpress"] #confirmModal .confirm-sub{color:#5A5044}
+
+/* ---- 5 / 11 midnight-velvet ---- */
+html[data-theme="midnight-velvet"] .btn.danger-solid{background:linear-gradient(180deg,#D94848,#A81F1F);border-color:#7F1D1D;color:#FFFFFF}
+html[data-theme="midnight-velvet"] .brew-cancel{background:rgba(127,29,29,.38);border-color:rgba(248,113,113,.65);color:#FCA5A5}
+html[data-theme="midnight-velvet"] .brew-cancel.armed{background:rgba(201,169,110,.16);border-color:#C9A96E;color:#F0D9A8}
+html[data-theme="midnight-velvet"] .esp-glass-stop{background:linear-gradient(135deg,#8E1A1A,#5C1010);border-color:#C9A96E;color:#F7F2E6}
+html[data-theme="midnight-velvet"] .scale-guard{background:rgba(245,158,11,.16);border-color:rgba(245,158,11,.6);color:#FCD34D}
+html[data-theme="midnight-velvet"] .ana-chip.insufficient{color:#FCD34D;background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.45)}
+html[data-theme="midnight-velvet"] .esp-diag.insufficient{color:#FCD34D;background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.45)}
+html[data-theme="midnight-velvet"] .ana-line.insufficient,html[data-theme="midnight-velvet"] .ana-row b.insufficient,html[data-theme="midnight-velvet"] .meta-cell .v.insufficient{color:#FCD34D}
+html[data-theme="midnight-velvet"] #confirmModal .confirm-msg{color:#F7F2E6}
+
+/* ---- 6 / 11 neon-tokyo ---- */
+html[data-theme="neon-tokyo"] .btn.danger-solid{background:linear-gradient(180deg,#E0247F,#8E0F4A);border-color:#FF9AD3;color:#FFFFFF;box-shadow:0 0 16px rgba(255,46,147,.45),inset 0 1px 0 rgba(255,255,255,.25)}
+html[data-theme="neon-tokyo"] .brew-cancel{background:rgba(255,46,147,.12);border-color:rgba(255,46,147,.7);color:#FF9AD3}
+html[data-theme="neon-tokyo"] .brew-cancel.armed{background:rgba(168,85,247,.14);border-color:rgba(168,85,247,.75);color:#E2D7FF}
+html[data-theme="neon-tokyo"] .esp-glass-stop{background:linear-gradient(180deg,#C4165F,#6E0C33);border:1.5px solid #FF7AC4;color:#FFFFFF;box-shadow:0 0 16px rgba(255,46,147,.45)}
+html[data-theme="neon-tokyo"] .scale-guard{background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.65);color:#FCD34D}
+html[data-theme="neon-tokyo"] .ana-chip.insufficient{color:#FCD34D;background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.5)}
+html[data-theme="neon-tokyo"] .esp-diag.insufficient{color:#FCD34D;background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.5)}
+html[data-theme="neon-tokyo"] .ana-line.insufficient,html[data-theme="neon-tokyo"] .ana-row b.insufficient,html[data-theme="neon-tokyo"] .meta-cell .v.insufficient{color:#FCD34D}
+html[data-theme="neon-tokyo"] #confirmModal .confirm-msg{color:#F1EBFF}
+html[data-theme="neon-tokyo"] #confirmModal .confirm-sub{color:#D8CCFF}
+html[data-theme="neon-tokyo"] #confirmModal .confirm-sheet{border:1.5px solid #A855F7;background:linear-gradient(180deg,rgba(19,12,36,.98),rgba(11,7,24,.98));box-shadow:-6px 0 28px -8px rgba(255,46,147,.45),6px 0 28px -8px rgba(0,240,255,.40),0 -12px 44px rgba(0,0,0,.78),inset 0 1px 0 rgba(255,255,255,.10)}
+html[data-theme="neon-tokyo"] #confirmModal .confirm-ok.primary{background:linear-gradient(180deg,#3DDC6E,#16A34A);border-color:#4ADE80;color:#04200D;text-shadow:none;box-shadow:0 0 16px rgba(34,197,94,.5),inset 0 1px 0 rgba(255,255,255,.30);font-weight:800}
+html[data-theme="neon-tokyo"] .ana-chip.insufficient{color:#FCD34D;background:#1C1230;border-color:rgba(245,158,11,.6)}
+html[data-theme="neon-tokyo"] .esp-diag.insufficient{color:#FCD34D;background:#1C1230;border-color:rgba(245,158,11,.6)}
+
+/* ---- 7 / 11 christmas ---- */
+html[data-theme="christmas"] .btn.danger-solid{background:linear-gradient(135deg,#C0392B,#8E1818);border-color:#F3D999;color:#FFF8EC}
+html[data-theme="christmas"] .brew-cancel{background:rgba(90,16,22,.72);border-color:#E07A6A;color:#FFB4A8}
+html[data-theme="christmas"] .brew-cancel.armed{background:rgba(44,9,15,.8);border-color:#D4AF63;color:#F0D08A}
+html[data-theme="christmas"] .esp-glass-stop{background:linear-gradient(135deg,#B3261E,#7E1414);border-color:#F3D999;color:#FFF8EC}
+html[data-theme="christmas"] .scale-guard{background:rgba(212,175,99,.16);border-color:#D4AF63;color:#FDE68A}
+html[data-theme="christmas"] .ana-chip.insufficient{color:#FDE68A;background:rgba(212,175,99,.16);border-color:#D4AF63}
+html[data-theme="christmas"] .esp-diag.insufficient{color:#FDE68A;background:rgba(212,175,99,.16);border-color:#D4AF63}
+html[data-theme="christmas"] .ana-line.insufficient,html[data-theme="christmas"] .ana-row b.insufficient,html[data-theme="christmas"] .meta-cell .v.insufficient{color:#FDE68A}
+html[data-theme="christmas"] #confirmModal .confirm-msg{color:#F5E6C8}
+html[data-theme="christmas"] #confirmModal .confirm-sub{color:#DECAAC}
+
+/* ---- 8 / 11 amber-terminal ---- */
+html[data-theme="amber-terminal"] .btn.danger-solid{background:linear-gradient(180deg,#E03A2E,#9E1F18);border-color:#FF8C1A;color:#FFFFFF}
+html[data-theme="amber-terminal"] .brew-cancel{background:rgba(255,59,48,.12);border-color:#FF3B30;color:#FF8B82}
+html[data-theme="amber-terminal"] .brew-cancel.armed{background:rgba(255,140,26,.12);border-color:#FF8C1A;color:#FFB366}
+html[data-theme="amber-terminal"] .esp-glass-stop{background:linear-gradient(180deg,#D93A2E,#8E1712);border-color:#FF8C1A;color:#FFFFFF}
+html[data-theme="amber-terminal"] .scale-guard{background:rgba(255,140,26,.12);border-color:#FF8C1A;color:#FFD2A0}
+html[data-theme="amber-terminal"] .ana-chip.insufficient{color:#FFD2A0;background:rgba(255,140,26,.12);border-color:#FF8C1A}
+html[data-theme="amber-terminal"] .esp-diag.insufficient{color:#FFD2A0;background:rgba(255,140,26,.12);border-color:#FF8C1A}
+html[data-theme="amber-terminal"] .ana-line.insufficient,html[data-theme="amber-terminal"] .ana-row b.insufficient,html[data-theme="amber-terminal"] .meta-cell .v.insufficient{color:#FFD2A0}
+html[data-theme="amber-terminal"] #confirmModal .confirm-msg{color:#FFB366}
+html[data-theme="amber-terminal"] #confirmModal .confirm-sub{color:#C97A2E}
+
+/* ---- 9 / 11 white-paper ---- */
+html[data-theme="white-paper"] .btn.danger-solid{background:#C62828;border-color:#101010;color:#FFFFFF;box-shadow:0 2px 0 #101010}
+html[data-theme="white-paper"] .brew-cancel{background:#FDFCF9;border-color:#C62828;color:#B91C1C;box-shadow:0 2px 0 rgba(16,16,16,.85)}
+html[data-theme="white-paper"] .brew-cancel.armed{background:#FDF1DC;border-color:#B45309;color:#8A4A08}
+html[data-theme="white-paper"] .esp-glass-stop{background:#B91C1C;border:1.5px solid #101010;color:#FFFFFF;box-shadow:0 3px 0 rgba(16,16,16,.6)}
+html[data-theme="white-paper"] .scale-guard{background:#FDF1DC;border:1.5px solid #E07B1F;color:#8A4A08}
+html[data-theme="white-paper"] .ana-chip.insufficient{color:#8A4A08;background:#FDF1DC;border-color:#E07B1F}
+html[data-theme="white-paper"] .esp-diag.insufficient{color:#8A4A08;background:#FDF1DC;border-color:#E07B1F}
+html[data-theme="white-paper"] .ana-line.insufficient,html[data-theme="white-paper"] .ana-row b.insufficient,html[data-theme="white-paper"] .meta-cell .v.insufficient{color:#8A4A08}
+html[data-theme="white-paper"] #confirmModal .confirm-msg{color:#101010}
+html[data-theme="white-paper"] #confirmModal .confirm-sub{color:#524E46}
+
+/* ---- 10 / 11 aurora-glass ---- */
+html[data-theme="aurora-glass"] .btn.danger-solid{background:linear-gradient(180deg,#E54848,#991B1B);border-color:rgba(255,255,255,.40);color:#FFFFFF;box-shadow:0 0 18px rgba(239,68,68,.36),inset 0 1px 0 rgba(255,255,255,.30)}
+html[data-theme="aurora-glass"] .brew-cancel{background:rgba(239,68,68,.16);border-color:rgba(248,113,113,.65);color:#FCA5A5;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+html[data-theme="aurora-glass"] .brew-cancel.armed{background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.6);color:#FCD34D}
+html[data-theme="aurora-glass"] .esp-glass-stop{background:linear-gradient(180deg,#DC3E3E,#8E1717);border:1px solid rgba(255,255,255,.6);color:#FFFFFF;box-shadow:0 0 18px rgba(239,68,68,.35)}
+html[data-theme="aurora-glass"] .scale-guard{background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.55);color:#FCD34D;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+html[data-theme="aurora-glass"] .ana-chip.insufficient{color:#FCD34D;background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.5)}
+html[data-theme="aurora-glass"] .esp-diag.insufficient{color:#FCD34D;background:rgba(245,158,11,.14);border-color:rgba(245,158,11,.5)}
+html[data-theme="aurora-glass"] .ana-line.insufficient,html[data-theme="aurora-glass"] .ana-row b.insufficient,html[data-theme="aurora-glass"] .meta-cell .v.insufficient{color:#FCD34D}
+html[data-theme="aurora-glass"] #confirmModal .confirm-msg{color:#F3F7FF}
+html[data-theme="aurora-glass"] #confirmModal .confirm-sub{color:rgba(214,226,246,.86)}
+
+/* ---- 11 / 11 red-sheep-2027 ---- */
+html[data-theme="red-sheep-2027"] .btn.danger-solid{background:linear-gradient(180deg,#B3261E,#8E1818);border-color:#7C1212;color:#FFFFFF;box-shadow:0 2px 0 #6A0E0E}
+html[data-theme="red-sheep-2027"] .brew-cancel{background:#FAF4E9;border-color:#A61C1C;color:#8E1B1B}
+html[data-theme="red-sheep-2027"] .brew-cancel.armed{background:#FAF4E9;border-color:#B8965A;color:#7C5E18}
+html[data-theme="red-sheep-2027"] .esp-glass-stop{background:linear-gradient(180deg,#A82424,#8E1818);border:1.5px solid #C9A24B;color:#FFFFFF}
+html[data-theme="red-sheep-2027"] .scale-guard{background:#F8E9CC;border:1.5px solid #B8965A;color:#6B3A08}
+html[data-theme="red-sheep-2027"] .ana-chip.insufficient{color:#6B3A08;background:#F8E9CC;border-color:#B8965A}
+html[data-theme="red-sheep-2027"] .esp-diag.insufficient{color:#6B3A08;background:#F8E9CC;border-color:#B8965A}
+html[data-theme="red-sheep-2027"] .ana-line.insufficient,html[data-theme="red-sheep-2027"] .ana-row b.insufficient,html[data-theme="red-sheep-2027"] .meta-cell .v.insufficient{color:#6B3A08}
+html[data-theme="red-sheep-2027"] #confirmModal .confirm-msg{color:#1C1612}
+html[data-theme="red-sheep-2027"] #confirmModal .confirm-sub{color:#5A4A40}
+
 </style>
 
     <!-- ================= BREWING EXTRACTION ================= -->
@@ -6113,6 +6271,10 @@ html[data-theme="red-sheep-2027"] body:has(#view-espresso.active) #expertDash .e
           <div class="shortage-msg hidden" id="pourShortageMsg" aria-live="polite"></div>
           <div class="target-signal-msg hidden" id="pourSignalMsg" data-target-signal-msg aria-live="polite"></div>
           <div class="arm-hint hidden" id="pourArmHint" aria-live="polite"></div>
+          <div class="scale-guard hidden" id="pourScaleGuard" role="alert"></div>
+          <div class="brew-cancel-row">
+            <button id="btnBrewCancel" class="btn small brew-cancel hidden" type="button" aria-label="추출 대기 취소 또는 추출 종료">추출 종료</button>
+          </div>
         </div>
 
         <div class="brew-info">
@@ -6201,6 +6363,7 @@ html[data-theme="red-sheep-2027"] body:has(#view-espresso.active) #expertDash .e
                   <div class="esp-glass-stream hidden" id="espGlassStream" aria-hidden="true"></div>
                   <img class="esp-glass-img" id="espGlassImg" alt="" width="275" height="320" draggable="false" src="data:image/webp;base64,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">
                   <button id="espBtnStart" class="esp-glass-start" type="button">▶ 샷 시작</button>
+                  <button id="espBtnStop" class="esp-glass-stop hidden" type="button" aria-label="샷 정지">■ 샷 정지</button>
                   <div class="esp-cut-sign hidden" id="espCutSign" aria-live="assertive">
                     <b>CUT!</b><span id="espCutSub">목표 도달</span>
                   </div>
@@ -6230,6 +6393,7 @@ html[data-theme="red-sheep-2027"] body:has(#view-espresso.active) #expertDash .e
 
             <div class="target-signal-msg hidden" id="espSignalMsg" data-target-signal-msg aria-live="polite"></div>
             <div class="esp-auto-status hidden" id="espAutoStatus" aria-live="polite"></div>
+            <div class="scale-guard hidden" id="espScaleGuard" role="alert"></div>
 
             <div class="step-banner idle esp-step-banner" id="espStepBanner">
               <span class="step-tag">대기</span>
@@ -6384,7 +6548,7 @@ html[data-theme="red-sheep-2027"] body:has(#view-espresso.active) #expertDash .e
         <div class="seg rb-tabs" id="recipeBookTabs" role="tablist" aria-label="레시피북 분류">
           <button type="button" role="tab" data-rbtab="special" aria-selected="false">스페셜<span class="rb-tab-sub">*챔피언 · 인플루언서</span></button>
           <button type="button" role="tab" data-rbtab="standard" aria-selected="false">스탠다드<span class="rb-tab-sub">드리퍼별 공식</span></button>
-          <button type="button" role="tab" data-rbtab="user" class="on" aria-selected="true">내 브루잉<span class="rb-tab-sub">내가 저장한 레시피</span></button>
+          <button type="button" role="tab" data-rbtab="user" class="on" aria-selected="true">내 레시피<span class="rb-tab-sub">내가 저장한 레시피</span></button>
         </div>
         <div class="rb-tab-note" id="recipeBookTabsNote"></div>
         <div class="rb-shape-nav" id="recipeShapeNav" role="tablist" aria-label="드리퍼 형태로 거르기">
@@ -7245,6 +7409,24 @@ html[data-theme="red-sheep-2027"] body:has(#view-espresso.active) #expertDash .e
           <input type="file" id="importFileSettings" accept="application/json,.json" class="hidden">
         </div>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= APP CONFIRM MODAL (브라우저 confirm 대체 · P0) ================= -->
+<div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+  <div class="sheet confirm-sheet">
+    <div class="sheet-head">
+      <h2 id="confirmTitle">삭제 확인</h2>
+      <button class="btn iconbtn ghost" id="confirmClose" type="button" aria-label="닫기">✕</button>
+    </div>
+    <div class="confirm-body">
+      <div class="confirm-msg" id="confirmMsg"></div>
+      <div class="confirm-sub" id="confirmSub"></div>
+    </div>
+    <div class="sheet-foot confirm-foot">
+      <button class="btn ghost" id="confirmCancel" type="button">취소</button>
+      <button class="btn confirm-ok danger-solid" id="confirmOk" type="button">삭제</button>
     </div>
   </div>
 </div>
@@ -9220,6 +9402,82 @@ function openModal(id){
 }
 function closeModal(id){ const m = $('#' + id); if (m) m.classList.remove('open'); }
 
+/* ---------------- 앱 내 확인 모달 (브라우저 confirm 대체 · P0) ----------------
+   레시피·장비·기록·원두·물·블렌딩 삭제와 추출 이탈 경고를 모두 한 모달로 한다.
+   kind: 'danger' = 삭제 확인(빨간 확인 버튼) · 'warn' = 이탈 경고(초록 계속/나가기 버튼) */
+const appConfirm = { open: false, onOk: null, onCancel: null, kind: 'danger' };
+function openConfirmModal(opts){
+  opts = opts || {};
+  const m = $('#confirmModal');
+  if (!m) return false;
+  const kind = (opts.kind === 'warn') ? 'warn' : 'danger';
+  appConfirm.open = true;
+  appConfirm.kind = kind;
+  appConfirm.onOk = typeof opts.onOk === 'function' ? opts.onOk : null;
+  appConfirm.onCancel = typeof opts.onCancel === 'function' ? opts.onCancel : null;
+  const title = $('#confirmTitle'), msg = $('#confirmMsg'), sub = $('#confirmSub');
+  const ok = $('#confirmOk'), cancel = $('#confirmCancel');
+  if (title) title.textContent = opts.title || (kind === 'warn' ? '확인' : '삭제 확인');
+  if (msg) msg.textContent = opts.message || '';
+  if (sub){ sub.textContent = opts.sub || ''; sub.classList.toggle('hidden', !opts.sub); }
+  if (ok){
+    ok.textContent = opts.okText || (kind === 'warn' ? '나가기' : '삭제');
+    ok.className = 'btn confirm-ok ' + (kind === 'warn' ? 'primary' : 'danger-solid');
+    ok.setAttribute('data-confirm-kind', kind);
+  }
+  if (cancel) cancel.textContent = opts.cancelText || '취소';
+  m.classList.toggle('warn', kind === 'warn');
+  m.classList.toggle('danger', kind !== 'warn');
+  m.setAttribute('data-kind', kind);
+  openModal('confirmModal');
+  try { if (ok && ok.focus) ok.focus(); } catch (e) {}
+  return true;
+}
+function closeConfirmModal(trigger){
+  const m = $('#confirmModal');
+  if (m) closeModal('confirmModal');
+  const o = appConfirm;
+  appConfirm.open = false;
+  appConfirm.onOk = null;
+  appConfirm.onCancel = null;
+  if (trigger === 'cancel' && typeof o.onCancel === 'function'){
+    try { o.onCancel(); } catch (e) {}
+  }
+}
+function confirmDelete(message, onOk, opts){
+  opts = opts || {};
+  return openConfirmModal(Object.assign({ kind: 'danger', title: '삭제 확인', okText: '삭제', cancelText: '취소' }, opts, { message: message, onOk: onOk }));
+}
+function confirmDialog(opts){
+  return openConfirmModal(opts || {});
+}
+
+/* ---------------- 저울 미연결 시작 차단 안내 (P0) ----------------
+   이 앱은 블루투스 저울이 있어야 추출 데이터가 쌓인다. 저울이 없으면 시작을 막고
+   화면 안에 왜 안 되는지(저울 연결) 안내를 띄운다. */
+let scaleGuardTimer = null;
+function showScaleGuardNotice(msg){
+  const text = msg || '📡 저울을 연결해야 추출을 시작할 수 있어요 — 화면의 [저울 연결]을 누르세요.';
+  const els = ['#pourScaleGuard', '#espScaleGuard'];
+  els.forEach(function(sel){
+    const el = $(sel);
+    if (!el) return;
+    el.textContent = text;
+    el.classList.remove('hidden');
+  });
+  if (scaleGuardTimer) clearTimeout(scaleGuardTimer);
+  scaleGuardTimer = setTimeout(function(){ hideScaleGuardNotice(); }, 4500);
+  toast('저울을 연결해야 시작할 수 있습니다 — [저울 연결]을 누르세요', 3000);
+  vibrate(20);
+}
+function hideScaleGuardNotice(){
+  ['#pourScaleGuard', '#espScaleGuard'].forEach(function(sel){
+    const el = $(sel);
+    if (el){ el.classList.add('hidden'); el.textContent = ''; }
+  });
+  if (scaleGuardTimer){ clearTimeout(scaleGuardTimer); scaleGuardTimer = null; }
+}
+
 function vibrate(pattern){
   try { if (navigator.vibrate) navigator.vibrate(pattern); } catch (e) {}
 }
@@ -9392,6 +9650,11 @@ function evaluateTargetSignal(o){
 function openView(name, opts){
   opts = opts || {};
   if (!document.getElementById('view-' + name)) return;
+  /* 추출 대기·진행 중 다른 화면으로 나가면 이탈 경고 모달 (P0) */
+  if (name !== currentView && extractionInProgress()){
+    guardExtractionLeave(function(){ openView(name, opts); });
+    return;
+  }
   if (name !== currentView){
     if (opts.push !== false) viewStack.push(currentView);
     currentView = name;
@@ -9423,19 +9686,33 @@ function openView(name, opts){
     renderWaterForm();
   }
   updateAutoTareIndicator();
+  if (typeof updateCancelButtons === 'function') updateCancelButtons();
   if (typeof syncExpertDash === 'function') syncExpertDash();
   try { window.scrollTo(0, 0); } catch (e){}
 }
 function goHome(){
+  if (extractionInProgress()){
+    guardExtractionLeave(function(){ goHome(); });
+    return;
+  }
   viewStack = [];
   currentView = 'home';
   $$('.view').forEach(function(v){ v.classList.toggle('active', v.id === 'view-home'); });
   const back = $('#btnBack'); if (back) back.classList.add('hidden');
   updateAutoTareIndicator();
+  if (typeof updateCancelButtons === 'function') updateCancelButtons();
   if (typeof syncExpertDash === 'function') syncExpertDash();
   try { window.scrollTo(0, 0); } catch (e){}
 }
 function goBack(){
+  if (currentView === 'home') return;
+  if (extractionInProgress()){
+    guardExtractionLeave(function(){ goBackRaw(); });
+    return;
+  }
+  goBackRaw();
+}
+function goBackRaw(){
   if (currentView === 'home') return;
   let prev = 'home';
   while (viewStack.length){
@@ -9715,6 +9992,8 @@ function updateSettingsUI(){
   applyTheme();
 }
 function updateConnUI(){
+  /* 저울이 연결되면 '저울을 연결해야 시작할 수 있어요' 안내를 즉시 닫는다 (P0) */
+  if (BLE.connected && typeof hideScaleGuardNotice === 'function') hideScaleGuardNotice();
   /* 칩 문구는 scaleStatusText 한 곳에서 — 저울 연결 / 저울을 켜세요 / 연결 중입니다 / 설정에서 연결 */
   const status = scaleStatusText();
   const settingStatus = BLE.connected
@@ -10118,7 +10397,7 @@ function renderExpertDash(){
 
   const running = !!brew.running;
   const startBtn = $('#edStart'), pauseBtn = $('#edPause'), cutBtn = $('#edCut'), doneBtn = $('#edDone');
-  if (startBtn){ startBtn.disabled = running || !!brew.armed; startBtn.textContent = brew.armed ? '첫 물 대기' : '시작'; }
+  if (startBtn){ startBtn.disabled = running; startBtn.textContent = brew.armed ? '대기 취소' : '시작'; }
   if (pauseBtn){ pauseBtn.disabled = !running; pauseBtn.textContent = brew.paused ? '계속' : '일시정지'; pauseBtn.classList.toggle('on', !!brew.paused); }
   if (cutBtn) cutBtn.disabled = !running;
   if (doneBtn) doneBtn.disabled = false;
@@ -10449,7 +10728,7 @@ function renderPourRecipeInfo(){
   const water = recipeTarget(r);
   if (sumWater) sumWater.textContent = water ? water + 'g' : '';
   const dur = recipeDuration(r);
-  if (sumTime) sumTime.textContent = dur ? fmtClock(dur) + '초' : '';
+  if (sumTime) sumTime.textContent = dur ? fmtClock(dur) : '';
   if (sumTempEl) sumTempEl.textContent = (r.temp != null ? r.temp + '°C' : '—');
 }
 function renderRecipeMetaAll(){
@@ -11525,7 +11804,7 @@ function resetSessionKeepRecipe(){
   autoTareState.lastW = null;
   autoTareState.waiting = false;
 }
-function resetBrew(){
+function resetBrew(silent){
   resetSessionKeepRecipe();
   if (BLE.connected){
     brew.rawWeight = (BLE.latest.w == null ? 0 : BLE.latest.w);
@@ -11549,7 +11828,7 @@ function resetBrew(){
   }
   updateReadouts();
   updateAutoTareIndicator();
-  toast('초기화');
+  if (silent !== true) toast('초기화');
 }
 
 async function doTare(){
@@ -11705,11 +11984,19 @@ function autoTareTick(now, weight){
   return false;
 }
 
-/* 시작 버튼: BLE 연결 시 무게가 0이 아니면 먼저 Tare (자동 영점 설정과 무관하게 항상) */
+/* 시작 버튼: BLE 연결 시 무게가 0이 아니면 먼저 Tare (자동 영점 설정과 무관하게 항상)
+   P0 — 이 앱은 블루투스 저울이 있어야 추출 데이터가 쌓인다. 저울이 연결돼 있지 않으면
+   브루잉·에스프레소 모두 시작을 막고 왜 안 되는지(저울 연결) 화면 안내를 띄운다.
+   또 대기(armed) 중 [대기 취소](계기판 #edStart 는 토글)를 누르면 시작 전 화면으로 돌아간다. */
 async function onStartButton(){
-  if (brew.running || brew.armed) return;
+  if (brew.running) return;
+  if (brew.armed){ cancelArmedBrew(); return; }
+  if (!BLE.connected){
+    showScaleGuardNotice();
+    return;
+  }
   unlockAudio();
-  if (BLE.connected && Math.abs(dispWeight()) >= AUTO_TARE_MIN_G){
+  if (Math.abs(dispWeight()) >= AUTO_TARE_MIN_G){
     await performAutoTare('start');
   }
   /* 브루잉: [시작]은 첫 물 대기(armed) — 실제 시간은 첫 물 0.5g 이상 감지되면 시작 (#7819 · #7824) */
@@ -11722,6 +12009,88 @@ async function onStartButton(){
   renderEspressoAll(); drawEspChart();
 }
 
+/* ---------------- 추출 대기·진행 중 취소/종료 (P0) ----------------
+   · 브루잉 대기(armed) [대기 취소] → 시작 전 화면(State B)으로 복귀
+   · 브루잉 진행 중 [추출 종료] → 수동 컷(finishPourCut) 그대로, 기록이 너무 짧으면 세션 취소
+   · 에스프레소 진행 중 [샷 정지] → 샷을 멈추고 '완료' 단계로 — [추출 완료]로 노트 기록(초기화와 다른 길) */
+function cancelArmedBrew(){
+  if (!brew.armed || brew.running) return false;
+  resetBrew(true);   /* armed 해제 · 레시피 유지한 채 시작 전 State B 로 복귀 */
+  hideScaleGuardNotice();
+  toast('첫 물 대기를 취소했습니다');
+  return true;
+}
+function stopEspressoShot(){
+  if (brewMode !== 'espresso' || !brew.running) return false;
+  const yNow = espShotYield();
+  stopBrew();
+  espState.phase = 'done';
+  if (espState.endYield == null) espState.endYield = round(yNow, 1);
+  const sub = $('#espCutSub'); if (sub) sub.textContent = '사용자 정지';
+  updateReadouts();
+  chartDirty = true;
+  toast('샷을 정지했습니다 — [추출 완료]를 누르면 노트로 기록합니다');
+  return true;
+}
+function stopBrewFromButton(){
+  if (brewMode === 'pour'){
+    if (brew.armed && !brew.running){ cancelArmedBrew(); return; }
+    if (brew.running){
+      const lastPtT = brew.points.length ? brew.points[brew.points.length - 1].t : 0;
+      const dur = Math.max(brew.elapsed, lastPtT);
+      if (!brew.points.length || dur < 1){ resetBrew(true); toast('추출을 취소했습니다'); return; }
+      finishPourCut('manual');
+      return;
+    }
+    return;
+  }
+  if (brew.running) stopEspressoShot();
+}
+function updateCancelButtons(){
+  const b = $('#btnBrewCancel');
+  if (b){
+    const active = (brewMode === 'pour') && (brew.running || brew.armed) && currentView === 'brew';
+    b.classList.toggle('hidden', !active);
+    b.disabled = !active;
+    const armedOnly = !brew.running && !!brew.armed;
+    b.textContent = armedOnly ? '대기 취소' : '추출 종료';
+    b.classList.toggle('armed', armedOnly);
+    b.setAttribute('aria-label', armedOnly ? '첫 물 대기 취소' : '추출 종료');
+  }
+  const es = $('#espBtnStop');
+  if (es){
+    const active = (brewMode === 'espresso') && brew.running && currentView === 'espresso';
+    es.classList.toggle('hidden', !active);
+    es.disabled = !active;
+  }
+}
+/* 이탈 경고 — 진행·대기 중 화면을 나가려 하면 앱 내 모달로 한 번 더 묻는다 (P0) */
+function extractionInProgress(){
+  return !!(brew.running || brew.armed) && (currentView === 'brew' || currentView === 'espresso');
+}
+function stopExtractionForLeave(){
+  if (!brew.running && !brew.armed) return;
+  resetBrew(true);   /* 브루잉·에스프레소 모두 세션을 풀고(기록 저장 없이) 시작 전 상태로 */
+  hideScaleGuardNotice();
+}
+function guardExtractionLeave(onLeave){
+  if (!extractionInProgress()){ onLeave(); return true; }
+  const what = (brewMode === 'espresso') ? '샷' : '추출';
+  confirmDialog({
+    kind: 'warn',
+    title: '추출 이탈 경고',
+    message: (brew.running ? (what + '이 진행 중입니다.') : '첫 물 대기 중입니다.') + ' 화면을 나가시겠어요?',
+    sub: '나가면 진행 중인 ' + what + '은 종료되고 기록되지 않습니다.',
+    okText: '나가기',
+    cancelText: '계속 ' + what,
+    onOk: function(){
+      stopExtractionForLeave();
+      onLeave();
+    }
+  });
+  return false;
+}
+
 function updateReadouts(){
   if (brewMode === 'espresso'){
     updateEspressoReadouts();
@@ -11730,6 +12099,7 @@ function updateReadouts(){
     else renderPourUI();
   }
   updatePourButtonState();
+  updateCancelButtons();
   if (expertDashVisible()) renderExpertDash();
 }
 
@@ -12815,10 +13185,14 @@ function noteMetaCells(d){
   if (isEsp){
     const target = num(d.targetTotal, 0) || num(d.water, 0);
     const actual = espLogYield(d);
-    const y = (actual != null && actual > 0) ? actual : (target > 0 ? target : null);
-    /* 목표와 실제가 같으면 한 숫자만 — 다를 때만 '실제 / 목표' 로 둘 다 보여 준다 */
-    const same = actual != null && target > 0 && Math.abs(actual - target) < 0.05;
-    const yieldTxt = y == null ? '—' : (same || !(target > 0) ? anaR(y, 1) + 'g' : anaR(y, 1) + 'g / ' + anaR(target, 1) + 'g');
+    const actualOk = actual != null && actual > 0;
+    const y = actualOk ? actual : null;
+    /* 목표와 실제가 같으면 한 숫자만 — 다를 때만 '실제 / 목표' 로 둘 다 보여 준다.
+       실제 추출량(측정값)이 없으면 목표로 대신 채우지 않고 '—' 또는 0g 으로 둔다 (P0) */
+    const same = actualOk && target > 0 && Math.abs(actual - target) < 0.05;
+    const yTxt = actualOk ? anaR(actual, 1) + 'g' : (actual === 0 ? '0g' : '—');
+    const yieldTxt = !actualOk ? (yTxt + (target > 0 ? ' / ' + anaR(target, 1) + 'g' : ''))
+      : (same || !(target > 0) ? yTxt : yTxt + ' / ' + anaR(target, 1) + 'g');
     const est = espLogEstimate(d);
     const ev = espShotEval(d);
     cells = [
@@ -12830,7 +13204,7 @@ function noteMetaCells(d){
       ['비율', ratioStr(d.dose, y)],
       ['시간', d.duration ? fmtDurExact(d.duration) : '—'],
       ['예상 TDS', est ? est.tds.toFixed(1) + '% ' + est.judge : '—'],
-      ['샷 퀄리티', ev ? ev.score.toFixed(1) + '점 · ' + ev.grade : '—']
+      ['샷 퀄리티', ev ? (ev.insufficient ? '측정 데이터 부족' : ev.score.toFixed(1) + '점 · ' + ev.grade) : '—']
     ];
   } else {
     const actualPour = (d.finalWeight != null && isFinite(num(d.finalWeight, NaN))) ? num(d.finalWeight, 0) : null;
@@ -12847,7 +13221,9 @@ function noteMetaCells(d){
     ];
   }
   return cells.map(function(c){
-    return '<div class="meta-cell"><div class="k">' + c[0] + '</div><div class="v">' + escapeHtml(String(c[1])) + '</div></div>';
+    const val = String(c[1]);
+    const cls = val === '측정 데이터 부족' ? ' insufficient' : '';
+    return '<div class="meta-cell"><div class="k">' + c[0] + '</div><div class="v' + cls + '">' + escapeHtml(val) + '</div></div>';
   }).join('');
 }
 function draftPlan(d){
@@ -13209,6 +13585,30 @@ function espLogYield(l){
   }
   return null;
 }
+/* ---------------- 미완성 기록 판정 — 필수 측정값 점검 (P0, 2026-12-20) ----------------
+   추출량·비율 등 필수 측정값이 없는 미완성 기록(예: 0g, 추출량 없음)에는 점수·좋음·만점 진단을 내리지 않고
+   '측정 데이터 부족'과 부족한 항목을 보여 준다.
+   · 에스프레소: 도징 + 실제 추출량(espLogYield > 0). 목표 추출량(targetTotal/water)은 측정값이 아니므로 대신 쓰지 않는다.
+   · 푸어: 도징 + 총수량(water) — anaEstimate 입력과 같은 기준. */
+function logEvalMissing(l){
+  if (!l) return ['기록'];
+  const missing = [];
+  const dose = num(l.dose, 0);
+  const isEsp = l.kind === 'espresso';
+  let yieldG = null;
+  if (isEsp){
+    const ay = espLogYield(l);
+    if (ay != null && ay > 0) yieldG = ay;
+  } else {
+    const w = num(l.water, 0);
+    if (w > 0) yieldG = w;
+  }
+  if (!(dose > 0)) missing.push('도징');
+  if (yieldG == null) missing.push('추출량');
+  if (!(dose > 0 && yieldG != null && yieldG > 0)) missing.push('비율');
+  return missing;
+}
+function logEvalInsufficient(l){ return logEvalMissing(l).length > 0; }
 function espLogFlowStats(l){
   const pts = anaPoints(l);
   const fs = [];
@@ -13233,8 +13633,9 @@ function espLogFlowStats(l){
 function espLogEstimate(l){
   if (!l) return null;
   const y = espLogYield(l);
-  const target = num(l.targetTotal, 0) || num(l.water, 0);
-  const useY = (y != null && y > 0) ? y : target;
+  /* 실제 추출량(측정값)이 없으면 목표로 대신 계산하지 않는다 — 미완성 기록은 '측정 데이터 부족' (P0) */
+  if (y == null || !(y > 0)) return null;
+  const useY = y;
   if (!(num(l.dose, 0) > 0) || !(useY > 0)) return null;
   const src = { kind:'espresso', dose:l.dose, water:useY, ice:0, temp:l.temp, duration:l.duration,
     grind:l.grind, grindUm:l.grindUm, grinder:l.grinder, recipeId:l.recipeId, beanId:l.beanId, beanName:l.beanName, roast:l.roast };
@@ -13252,6 +13653,13 @@ function espShotEval(l){
   const plan = draftPlan(l);
   const planDur = plan.length ? num(plan[0].tEnd, 0) : 0;
   const flow = espLogFlowStats(l);
+  /* 필수 측정값이 없으면 점수·진단을 내리지 않는다 (P0) */
+  const missing = logEvalMissing(l);
+  if (missing.length){
+    const actualRatio = (dose > 0 && actual != null && actual > 0) ? (actual / dose) : 0;
+    return { insufficient:true, missing:missing, score:null, tone:'insufficient', grade:'측정 데이터 부족',
+      issues:[], tips:[], ratio:anaR(actualRatio, 2), actual:actual, target:target, planDur:planDur, timeDelta:null, flow:flow };
+  }
   const issues = [];
   const tips = [];
   let score = 10;
@@ -13320,6 +13728,11 @@ function espShotEval(l){
 function espShotDiagHtml(l){
   const ev = espShotEval(l);
   if (!ev) return '';
+  if (ev.insufficient){
+    const miss = (ev.missing && ev.missing.length) ? ev.missing.join(', ') : '측정값';
+    return '<div class="esp-diag insufficient" data-insufficient="1">측정 데이터 부족 — 부족 항목: ' + escapeHtml(miss) +
+      '<span class="adv">도징·실제 추출량이 기록되면 샷 퀄리티를 평가합니다</span></div>';
+  }
   const main = ev.issues.length ? ev.issues.join(' · ') : '목표 시간·비율·유량 모두 안정 — 지금 레시피 그대로 좋습니다';
   const adv = ev.tips.length ? '<span class="adv">다음 샷: ' + escapeHtml(ev.tips.join(' · ')) + '</span>' : '';
   return '<div class="esp-diag ' + (ev.tone === 'good' ? '' : ev.tone) + '" data-espscore="' + ev.score + '">' +
@@ -13337,6 +13750,11 @@ function espShotEvalRowsHtml(l){
     (ev.planDur > 0 ? '<span style="color:var(--dim);font-weight:600"> · 목표 ' + fmtDurExact(ev.planDur) + ' (' + timeTxt + ')</span>' : '') + '</b></div>');
   out.push('<div class="ana-row"><span class="k">비율 (실제)</span><b>' + (ev.ratio > 0 ? '1:' + anaR(ev.ratio, 1) : '—') +
     (ev.target > 0 && ev.actual != null ? '<span style="color:var(--dim);font-weight:600"> · 실제 ' + anaR(ev.actual, 1) + 'g / 목표 ' + anaR(ev.target, 1) + 'g</span>' : '') + '</b></div>');
+  if (ev.insufficient){
+    out.push('<div class="ana-row"><span class="k">샷 퀄리티</span><b class="insufficient">측정 데이터 부족</b></div>');
+    out.push(espShotDiagHtml(l));
+    return out.join('');
+  }
   if (ev.flow){
     out.push('<div class="ana-row"><span class="k">유량</span><b class="' + (ev.flow.cv >= ESP_EVAL_FLOW_CV_WARN ? 'warn' : 'good') + '">평균 ' + ev.flow.mean.toFixed(1) + 'g/s · 최대 ' + ev.flow.peak.toFixed(1) + ' · 편차 ' + ev.flow.cv + '%</b></div>');
   }
@@ -13454,6 +13872,17 @@ function anaTimeHtml(d){
   return out.join('');
 }
 function anaEstimateHtml(d){
+  /* 미완성 기록(필수 측정값 없음)은 점수 대신 '측정 데이터 부족'과 부족 항목을 보여 준다 (P0) */
+  const missing = logEvalMissing(d);
+  if (missing.length){
+    const label = (d && d.kind === 'espresso') ? '추출량' : '총수량';
+    const need = [];
+    if (missing.indexOf('도징') >= 0) need.push('도징(g)');
+    if (missing.indexOf('추출량') >= 0) need.push(label + '(g)');
+    const hint = need.length ? (need.join('과 ') + '을 입력하면 예상 TDS·EY·농도 점수를 계산합니다.') : '예상 TDS·EY·농도 점수를 계산할 수 없습니다.';
+    return '<div class="ana-line insufficient" data-insufficient="1">측정 데이터 부족 — 부족 항목: ' + escapeHtml(missing.join(', ')) +
+      '. ' + escapeHtml(hint) + '</div>';
+  }
   /* 에스프레소는 목표가 아니라 실제 추출량으로 농도를 계산한다 (저장값·그래프에서 복원) */
   let src = d;
   if (d && d.kind === 'espresso'){
@@ -13463,7 +13892,7 @@ function anaEstimateHtml(d){
   const est = anaEstimate(src);
   if (!est){
     const label = (d && d.kind === 'espresso') ? '추출량' : '총수량';
-    return '<div class="ana-line">도징(g)과 ' + label + '(g)을 입력하면 예상 TDS·EY·농도 점수를 계산합니다.</div>';
+    return '<div class="ana-line insufficient" data-insufficient="1">측정 데이터 부족 — 부족 항목: 도징, 비율. 도징(g)과 ' + label + '(g)을 입력하면 예상 TDS·EY·농도 점수를 계산합니다.</div>';
   }
   const out = [];
   out.push('<div class="ana-pts">' +
@@ -14231,9 +14660,9 @@ function logBodyHtml(l){
   return out.join('');
 }
 /* =====================================================================
-   레시피북 3분류 — 스페셜(*챔피언·인플루언서 · 참조용) / 스탠다드(드리퍼별 공식) / 내 브루잉
+   레시피북 3분류 — 스페셜(*챔피언·인플루언서 · 참조용) / 스탠다드(드리퍼별 공식) / 내 레시피
    · 라이브러리 레시피는 DB.recipes(localStorage)에 절대 넣지 않는다.
-     `바로 추출`은 메모리에서만 올리고, `내 브루잉에 복사`를 누를 때만 사용자 레시피로 복제한다.
+     `바로 추출`은 메모리에서만 올리고, `내 레시피에 복사`를 누를 때만 사용자 레시피로 복제한다.
    · steps = [시작초, 종료초, 누적 목표 g, 핸들링, (라벨)] — 원문이 붓기 방식을 적지 않은
      스탠다드 단계는 앱 기본값 써클 푸어(원두까지)로 두었다.
    ===================================================================== */
@@ -14743,7 +15172,7 @@ function recipeBookItemHtml(r){
     '</div>' +
   '</div>';
 }
-/* 레시피북 3분류 탭 — 스페셜 / 스탠다드 / 내 브루잉 */
+/* 레시피북 3분류 탭 — 스페셜 / 스탠다드 / 내 레시피 */
 function renderRecipeBookTabs(){
   $$('#recipeBookTabs button').forEach(function(b){
     const on = b.getAttribute('data-rbtab') === recipeBookTab;
@@ -14756,9 +15185,13 @@ function renderRecipeBookTabs(){
   const note = $('#recipeBookTabsNote');
   if (note){
     if (recipeBookTab === 'special'){
-      note.innerHTML = '* 표시는 <b>참조</b>입니다 — 월드 브루어스 챔피언과 유명 유튜버의 공개 레시피를 그대로 옮겼습니다. 침출·하이브리드 검증 DB(스페셜 14종)를 함께 실었고, `내 브루잉에 복사`로 내 장비·취향에 맞게 고쳐 쓰세요.';
+      const spAll = RECIPE_LIBRARY.filter(function(e){ return e && e.tab === 'special'; });
+      const spDb = spAll.filter(function(e){ return e.fromDb; }).length;
+      note.innerHTML = '* 표시는 <b>참조</b>입니다 — 월드 브루어스 챔피언과 유명 유튜버의 공개 레시피를 그대로 옮겼습니다. 침출·하이브리드 검증 DB(' + spDb + '종)를 포함해 스페셜 <b>' + spAll.length + '종</b>을 실었고, `내 레시피에 복사`로 내 장비·취향에 맞게 고쳐 쓰세요.';
     } else if (recipeBookTab === 'standard'){
-      note.innerHTML = '드리퍼·제조사 <b>공식</b>·스탠다드 기준입니다(침출·하이브리드 검증 DB 6종 포함). 원문이 붓기 방식을 적지 않은 단계는 앱 기본 <b>써클 푸어(원두까지)</b>로 두었습니다.';
+      const stAll = RECIPE_LIBRARY.filter(function(e){ return e && e.tab === 'standard'; });
+      const stDb = stAll.filter(function(e){ return e.fromDb; }).length;
+      note.innerHTML = '드리퍼·제조사 <b>공식</b>·스탠다드 기준입니다(침출·하이브리드 검증 DB ' + stDb + '종 포함 · 스탠다드 ' + stAll.length + '종). 원문이 붓기 방식을 적지 않은 단계는 앱 기본 <b>써클 푸어(원두까지)</b>로 두었습니다.';
     } else {
       note.innerHTML = '';
     }
@@ -14785,7 +15218,7 @@ function libraryCardHtml(entry){
     (entry.memo ? '<div class="rb-memo">' + escapeHtml(entry.memo) + '</div>' : '') +
     '<div class="rb-actions">' +
       '<button class="btn small primary" type="button" data-lib-brew="' + entry.id + '">바로 추출</button>' +
-      '<button class="btn small" type="button" data-lib-copy="' + entry.id + '">내 브루잉에 복사</button>' +
+      '<button class="btn small" type="button" data-lib-copy="' + entry.id + '">내 레시피에 복사</button>' +
     '</div>' +
   '</div>';
 }
@@ -14817,7 +15250,7 @@ function setRecipeBookTab(tab){
   recipeBookTab = (tab === 'special' || tab === 'standard') ? tab : 'user';
   renderRecipeBook();
 }
-/* 5칸 네비게이션 개수 — 지금 보고 있는 탭(스페셜·스탠다드·내 브루잉)의 레시피를 형태별로 센다 */
+/* 5칸 네비게이션 개수 — 지금 보고 있는 탭(스페셜·스탠다드·내 레시피)의 레시피를 형태별로 센다 */
 function recipeShapeCounts(){
   const c = { all:0, cone:0, flat:0, immersion:0, zero:0 };
   if (recipeBookTab === 'user'){
@@ -14842,6 +15275,10 @@ function recipeShapeCounts(){
 function renderRecipeShapeNav(){
   const nav = $('#recipeShapeNav');
   if (!nav) return;
+  /* 에스프레소 필터는 드리퍼 형태(원추·플랫…)가 없으므로 형태 5칸 필터를 숨긴다 */
+  const hideShape = (recipeBookTab === 'user' && recipeBookFilter === 'espresso');
+  nav.hidden = hideShape;
+  nav.setAttribute('aria-hidden', hideShape ? 'true' : 'false');
   const c = recipeShapeCounts();
   $$('#recipeShapeNav button').forEach(function(b){
     const k = b.getAttribute('data-rshape');
@@ -14884,7 +15321,7 @@ function brewLibraryRecipe(id){
   openView('brew');
   toast('바로 추출 · ' + entry.name);
 }
-/* '내 브루잉에 복사' — 사용자 레시피로 복제 (이름 중복 시 (복사) 를 붙인다) */
+/* '내 레시피에 복사' — 사용자 레시피로 복제 (이름 중복 시 (복사) 를 붙인다) */
 function copyLibraryToUserRecipe(id){
   const entry = libraryById(id);
   if (!entry) return null;
@@ -14915,7 +15352,7 @@ function copyLibraryToUserRecipe(id){
   renderAllRecipeSelects();
   renderRecipeMetaAll();
   renderHistory();
-  toast('내 브루잉에 복사 · ' + name + ' — 고쳐서 쓰세요');
+  toast('내 레시피에 복사 · ' + name + ' — 고쳐서 쓰세요');
   return copy;
 }
 function renderUserRecipeBook(){
@@ -14925,15 +15362,15 @@ function renderUserRecipeBook(){
   });
   if (!box) return;
   if (!DB.recipes.length){
-    box.innerHTML = '<div class="empty rb-empty">아직 내 레시피가 없습니다.<br>위의 <b>+ 새 레시피 작성</b>이나 브루잉/에스프레소 화면에서 레시피를 저장하면 여기에 바로 등록됩니다.<br><b>스페셜·스탠다드</b> 탭에서 `내 브루잉에 복사`를 눌러도 여기에 담깁니다.</div>';
+    box.innerHTML = '<div class="empty rb-empty">아직 내 레시피가 없습니다.<br>위의 <b>+ 새 레시피 작성</b>이나 브루잉/에스프레소 화면에서 레시피를 저장하면 여기에 바로 등록됩니다.<br><b>스페셜·스탠다드</b> 탭에서 `내 레시피에 복사`를 눌러도 여기에 담깁니다.</div>';
     return;
   }
   const kinds = recipeBookFilter === 'all' ? ['pour', 'espresso'] : [recipeBookFilter];
-  const titles = { pour: '내 브루잉 레시피', espresso: '내 에스프레소 레시피' };
+  const titles = { pour: '내 레시피', espresso: '내 에스프레소 레시피' };
   let html = '';
   kinds.forEach(function(k){
-    /* 드리퍼 형태 필터는 브루잉(푸어) 레시피에만 적용 — 에스프레소는 형태가 없으므로 '전체'에서만 보인다 */
-    if (k === 'espresso' && recipeBookShape !== 'all') return;
+    /* 드리퍼 형태 필터는 브루잉(푸어) 레시피에만 적용 — 에스프레소는 형태가 없으므로 '전체' 또는 에스프레소 필터에서 보인다 */
+    if (k === 'espresso' && recipeBookShape !== 'all' && recipeBookFilter !== 'espresso') return;
     let list = DB.recipes.filter(function(r){ return recipeKind(r) === k; });
     if (k === 'pour' && recipeBookShape !== 'all'){
       list = list.filter(function(r){ return recipeShapeOf(r) === recipeBookShape; });
@@ -14972,6 +15409,12 @@ function renderHistory(){
    돌려 보여 준다. 에스프레소는 실제 추출량(espLogYield), 푸어는 실제 최종 무게(finalWeight)를 우선 쓴다. */
 function anaLogSummary(l){
   if (!l) return null;
+  /* 미완성 기록(필수 측정값 없음) — 점수·좋음 대신 '측정 데이터 부족' + 부족 항목 (P0) */
+  const missing = logEvalMissing(l);
+  if (missing.length){
+    return { insufficient:true, missing:missing, score:null, tone:'insufficient', grade:'측정 데이터 부족',
+      ey:null, tds:null, judge:'', judgeTone:'', tips:[], win:(l.kind === 'espresso' ? ANA_ESP_WIN : ANA_GOLDEN) };
+  }
   /* 본문 분석(anaEstimateHtml)과 같은 입력을 쓴다 — 에스프레소는 실제 추출량, 푸어는 저장된 총수량.
      푸어에 실제 최종 무게를 물량으로 넣으면 베드 잔류를 두 번 빼서 수율이 틀어진다. */
   let src = l;
@@ -14988,6 +15431,12 @@ function anaLogSummary(l){
 function anaLogChipHtml(l){
   const s = anaLogSummary(l);
   if (!s) return '';
+  if (s.insufficient){
+    const miss = (s.missing || []).join(', ');
+    const title = '측정 데이터 부족 — 부족 항목: ' + miss;
+    return '<span class="ana-chip insufficient" data-insufficient="1" title="' + escapeHtml(title) + '">측정 데이터 부족' +
+      (miss ? ' · ' + escapeHtml(miss) : '') + '</span>';
+  }
   const title = '예상 TDS ' + num(s.tds, 0).toFixed(2) + '% · 평가 ' + num(s.score, 0).toFixed(1) + '/10 (' + s.grade + ')'
     + ' · 예상 수율 ' + num(s.ey, 0).toFixed(1) + '% (기준 ' + s.win.ey[0] + '~' + s.win.ey[1] + '%)';
   return '<span class="ana-chip ' + s.tone + '" title="' + escapeHtml(title) + '">' +
@@ -15022,9 +15471,10 @@ function renderLogs(){
     if (l.scores && l.scores.sweet != null) tags.push('<span class="tag score">단 ' + l.scores.sweet + ' · 산 ' + l.scores.acid + ' · 바 ' + l.scores.body + '</span>');
     const espYield = (l.kind === 'espresso') ? espLogYield(l) : null;
     const espTarget = num(l.targetTotal, 0) || num(l.water, 0);
-    if (l.kind === 'espresso') tags.unshift('<span class="tag score">비율 ' + ratioStr(l.dose, (espYield != null && espYield > 0) ? espYield : l.water) + '</span>');
+    /* 미완성 기록(실제 추출량 없음)은 목표 물량으로 비율을 지어내지 않고 '비율 —' 로 둔다 (P0) */
+    if (l.kind === 'espresso') tags.unshift('<span class="tag score">비율 ' + ratioStr(l.dose, (espYield != null && espYield > 0) ? espYield : null) + '</span>');
     const shownWater = (l.kind === 'espresso')
-      ? ((espYield != null && espYield > 0) ? espYield : l.water)
+      ? ((espYield != null && espYield > 0) ? espYield : (espYield === 0 ? 0 : null))
       : ((l.finalWeight != null) ? l.finalWeight : l.water);
     /* 원두명과 레시피명이 같으면 한 번만 — 다를 때만 '원두 · 레시피' 로 띄어 분명하게 */
     const beanTxt = String(l.beanName || '').trim() || '원두 미지정';
@@ -19253,7 +19703,7 @@ function setRecipeDrinkModeButtons(mode){
       : '아이스 — 총액량을 온수 60% + 얼음 40%로 나눠 붓습니다')
     : '핫 — 얼음 0g으로 저장됩니다';
   const wl = $('#rWaterLabel');
-  if (wl) wl.textContent = (mode === 'ice' && isEspSheet() && espChillingBallOn()) ? '추출량 g' : '총수량 g (물)';
+  if (wl) wl.textContent = isEspSheet() ? ((mode === 'ice' && espChillingBallOn()) ? '추출량 g' : '목표 추출량') : '총수량 g (물)';
 }
 /* 핫 → 얼음 칸을 잠그고 0으로. 아이스 → 다시 열고 값 복원/기본 60:40.
    에스프레소는 아이스에서 칠링볼 ON · 얼음 0g — 추출량은 핫과 같은 값 그대로 (볼은 희석하지 않는다) */
@@ -19377,11 +19827,12 @@ function openRecipeSheet(mode, kindOpt, recipeIdOpt, opts){
     name: '', beanName: '', machine: '아이카프 알카이드 i9', basket: 'IMS 빅뱅 18~20g', grinder: '말코닉 X64 SD', grind: '', grindUm: null,
     temp: recEspressoTemp('미디엄'), dose: 18.5, water: 36, ice: 0, duration: 30, flow: 1.4, memo: '', steps: []
   } : {
-    name: '', beanName: '', dripper: '오리가미 드리퍼 M', grinder: ((mainGrinder() || {}).name || '타임모어 휘리 01S'), grind: '', grindUm: null, temp: 92, dose: 20, water: 120, ice: 0,
+    /* 새 브루잉 기본값 — 도징 20g / 총수량 300g (1:15 · 뜸 60 + 1차 120 + 2차 120, 3:30) */
+    name: '', beanName: '', dripper: '오리가미 드리퍼 M', grinder: ((mainGrinder() || {}).name || '타임모어 휘리 01S'), grind: '', grindUm: null, temp: 92, dose: 20, water: 300, ice: 0,
     steps: [
-      { label:'뜸들이기', handling:'뜸들이기', kettleHeight:'4~5cm', add:40, pour:10, wait:25, flow:4.0 },
-      { label:'1차 푸어', handling:'써클 푸어 (원두까지)', kettleHeight:'4~5cm', add:40, pour:10, wait:20, flow:4.0 },
-      { label:'2차 푸어', handling:'센터 푸어', kettleHeight:'3~4cm', add:40, pour:10, wait:20, flow:4.0 },
+      { label:'뜸들이기', handling:'뜸들이기', kettleHeight:'4~5cm', add:60, pour:15, wait:20, flow:4.0 },
+      { label:'1차 푸어', handling:'써클 푸어 (원두까지)', kettleHeight:'4~5cm', add:120, pour:30, wait:20, flow:4.0 },
+      { label:'2차 푸어', handling:'센터 푸어', kettleHeight:'3~4cm', add:120, pour:30, wait:20, flow:4.0 },
       { label:'드로다운', handling:'드로다운', kettleHeight:'—', add:0, pour:0, wait:75, flow:0 }
     ]
   });
@@ -19590,7 +20041,7 @@ function saveRecipeForm(){
   renderAllRecipeSelects();
   if (brewMode !== (isEsp ? 'espresso' : 'pour')) setMode(isEsp ? 'espresso' : 'pour', true);
   applyRecipe(editingRecipeId, true);
-  recipeBookTab = 'user';   /* 방금 저장한 레시피가 바로 보이도록 내 브루잉 탭으로 */
+  recipeBookTab = 'user';   /* 방금 저장한 레시피가 바로 보이도록 내 레시피 탭으로 */
   renderHistory();   /* 레시피북 '내 레시피' 즉시 갱신 (푸어/에스프레소 분리) */
   closeModal('recipeModal');
   toast(recipeSheetRecommend ? '레시피를 저장하고 바로 적용했습니다' : '레시피를 저장했습니다');
@@ -19628,10 +20079,11 @@ function deleteCurrentRecipe(){
   if (!editingRecipeId) return;
   const r = recipeById(editingRecipeId);
   if (!r) return;
-  if (!confirm('레시피 "' + r.name + '"를 삭제할까요?')) return;
-  deleteRecipeById(editingRecipeId);
-  closeModal('recipeModal');
-  toast('레시피를 삭제했습니다');
+  confirmDelete('레시피 "' + r.name + '"를 삭제할까요?', function(){
+    deleteRecipeById(editingRecipeId);
+    closeModal('recipeModal');
+    toast('레시피를 삭제했습니다');
+  });
 }
 
 /* ---------------- 내보내기 / 가져오기 ---------------- */
@@ -21671,7 +22123,7 @@ function bindEvents(){
       $('#rSteps').innerHTML = stepRowsFromSnapshot(keep.stepRows);
       syncStepTempsFromTop();
     }
-    /* 푸어로 돌아오면 총수량은 단계의 마지막 목표와 맞춰 둔다 (기본값 120g과 단계 합계가 엇갈리지 않게) */
+    /* 푸어로 돌아오면 총수량은 단계의 마지막 목표와 맞춰 둔다 (기본값 300g과 단계 합계가 엇갈리지 않게) */
     if (kind !== 'espresso' && keep.stepRows && keep.stepRows.length){
       const totalG = keep.stepRows.reduce(function(m, r){ return Math.max(m, num(r.targetG, 0)); }, 0);
       if (totalG > 0) set('#rWater', totalG);
@@ -21705,6 +22157,33 @@ function bindEvents(){
 
   /* 시작 · 컷 (추출 중에는 원형 링을 누르면 수동 컷) */
   $('#btnStart').addEventListener('click', onStartButton);
+  /* 추출 대기 취소 / 추출 종료 / 샷 정지 (P0) */
+  const bCancel = $('#btnBrewCancel');
+  if (bCancel) bCancel.addEventListener('click', stopBrewFromButton);
+  const espStop = $('#espBtnStop');
+  if (espStop) espStop.addEventListener('click', stopEspressoShot);
+  /* 앱 내 확인 모달 — 삭제 확인·이탈 경고 (P0) */
+  const cOk = $('#confirmOk');
+  if (cOk) cOk.addEventListener('click', function(){
+    const fn = appConfirm.onOk;
+    closeConfirmModal('ok');
+    if (typeof fn === 'function'){ try { fn(); } catch (e) { if (typeof console !== 'undefined') console.error(e); } }
+  });
+  const cCancel = $('#confirmCancel');
+  if (cCancel) cCancel.addEventListener('click', function(){ closeConfirmModal('cancel'); });
+  const cClose = $('#confirmClose');
+  if (cClose) cClose.addEventListener('click', function(){ closeConfirmModal('cancel'); });
+  const cModal = $('#confirmModal');
+  if (cModal) cModal.addEventListener('click', function(e){ if (e.target === this) closeConfirmModal('cancel'); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && appConfirm.open) closeConfirmModal('cancel'); });
+  /* 진행 중 탭 닫기·새로고침도 브라우저 이탈 경고 */
+  window.addEventListener('beforeunload', function(e){
+    if (brew.running || brew.armed){
+      e.preventDefault();
+      e.returnValue = '';
+      return '';
+    }
+  });
   $('#ringWrap').addEventListener('click', function(e){
     if (e.target && e.target.closest && e.target.closest('#btnStart')) return;
     if (!brew.running && !brew.armed){
@@ -21956,12 +22435,13 @@ function bindEvents(){
     const del = e.target.closest('[data-dellog]');
     if (del){
       const id = del.getAttribute('data-dellog');
-      if (!confirm('이 기록을 삭제할까요?')) return;
-      DB.logs = DB.logs.filter(function(l){ return l.id !== id; });
-      delete openLogs[id];
-      saveDB();
-      renderHistory();
-      toast('기록을 삭제했습니다');
+      confirmDelete('이 기록을 삭제할까요?', function(){
+        DB.logs = DB.logs.filter(function(l){ return l.id !== id; });
+        delete openLogs[id];
+        saveDB();
+        renderHistory();
+        toast('기록을 삭제했습니다');
+      });
     }
   });
 
@@ -21990,6 +22470,8 @@ function bindEvents(){
     const b = e.target.closest('button[data-rfilter]');
     if (!b) return;
     recipeBookFilter = b.getAttribute('data-rfilter') || 'all';
+    /* 에스프레소는 드리퍼 형태 필터와 무관 — 형태 선택을 풀어 에스프레소가 확실히 보이게 */
+    if (recipeBookFilter === 'espresso') recipeBookShape = 'all';
     renderRecipeBook();
   });
   const logFilterEl = $('#logFilter');
@@ -22023,9 +22505,10 @@ function bindEvents(){
       const rid = del.getAttribute('data-rdel');
       const rr = recipeById(rid);
       if (!rr) return;
-      if (!confirm('레시피 "' + rr.name + '"를 삭제할까요?')) return;
-      deleteRecipeById(rid);
-      toast('레시피를 삭제했습니다');
+      confirmDelete('레시피 "' + rr.name + '"를 삭제할까요?', function(){
+        deleteRecipeById(rid);
+        toast('레시피를 삭제했습니다');
+      });
     }
   });
 
@@ -22077,14 +22560,15 @@ function bindEvents(){
     const id = blendSheet.editId;
     const b = id ? beanById(id) : null;
     if (!b) return;
-    if (!confirm('블렌딩 "' + b.name + '"를 목록에서 삭제할까요? (기록은 그대로 남습니다)')) return;
-    DB.beans = DB.beans.filter(function(x){ return x.id !== id; });
-    saveDB();
-    blendSheet.editId = null;
-    closeModal('blendModal');
-    renderBeans();
-    renderAllBeanSelects();
-    toast('블렌딩을 삭제했습니다');
+    confirmDelete('블렌딩 "' + b.name + '"를 목록에서 삭제할까요? (기록은 그대로 남습니다)', function(){
+      DB.beans = DB.beans.filter(function(x){ return x.id !== id; });
+      saveDB();
+      blendSheet.editId = null;
+      closeModal('blendModal');
+      renderBeans();
+      renderAllBeanSelects();
+      toast('블렌딩을 삭제했습니다');
+    });
   });
   if ($('#btnBlendAddPart')) $('#btnBlendAddPart').addEventListener('click', addBlendPart);
   if ($('#blendPartRows')) $('#blendPartRows').addEventListener('click', function(e){
@@ -22307,14 +22791,15 @@ function bindEvents(){
       const id = del.getAttribute('data-delbean');
       const b = beanById(id);
       if (!b) return;
-      if (!confirm('원두 "' + b.name + '"를 목록에서 삭제할까요? (기록은 그대로 남습니다)')) return;
-      DB.beans = DB.beans.filter(function(x){ return x.id !== id; });
-      if (selectedBeanId === id) selectedBeanId = DB.beans.length ? DB.beans[0].id : null;
-      saveDB();
-      renderBeans();
-      renderAllBeanSelects();
-      renderPourRecipeInfo();
-      toast('원두를 삭제했습니다');
+      confirmDelete('원두 "' + b.name + '"를 목록에서 삭제할까요? (기록은 그대로 남습니다)', function(){
+        DB.beans = DB.beans.filter(function(x){ return x.id !== id; });
+        if (selectedBeanId === id) selectedBeanId = DB.beans.length ? DB.beans[0].id : null;
+        saveDB();
+        renderBeans();
+        renderAllBeanSelects();
+        renderPourRecipeInfo();
+        toast('원두를 삭제했습니다');
+      });
       return;
     }
     const alarmBtn = e.target.closest('[data-alarmbean]');
@@ -22337,13 +22822,14 @@ function bindEvents(){
       const id = delWater.getAttribute('data-delwater');
       const w = waterById(id);
       if (!w) return;
-      if (!confirm('물 "' + w.name + '"를 목록에서 삭제할까요?')) return;
-      DB.waters = DB.waters.filter(function(x){ return x.id !== id; });
-      if (ensureWaterInUse()) saveDB();
-      saveDB();
-      syncWaterPrefs();
-      renderBeans();
-      toast('물을 삭제했습니다');
+      confirmDelete('물 "' + w.name + '"를 목록에서 삭제할까요?', function(){
+        DB.waters = DB.waters.filter(function(x){ return x.id !== id; });
+        if (ensureWaterInUse()) saveDB();
+        saveDB();
+        syncWaterPrefs();
+        renderBeans();
+        toast('물을 삭제했습니다');
+      });
       return;
     }
     const beanCard = e.target.closest('[data-beanid]');
@@ -22373,11 +22859,12 @@ function bindEvents(){
       const id = del.getAttribute('data-delgear');
       const g = DB.gear.filter(function(x){ return x.id === id; })[0];
       if (!g) return;
-      if (!confirm('장비 "' + g.name + '"를 삭제할까요?')) return;
-      DB.gear = DB.gear.filter(function(x){ return x.id !== id; });
-      saveDB();
-      renderGear();
-      toast('장비를 삭제했습니다');
+      confirmDelete('장비 "' + g.name + '"를 삭제할까요?', function(){
+        DB.gear = DB.gear.filter(function(x){ return x.id !== id; });
+        saveDB();
+        renderGear();
+        toast('장비를 삭제했습니다');
+      });
       return;
     }
     /* 내 장비 카드를 누르면 카탈로그와 같은 상세 시트 — 내 데이터 수정·수정 이력 (2026-12-18) */
