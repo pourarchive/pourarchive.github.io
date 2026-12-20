@@ -953,6 +953,9 @@ html[data-layout="tablet"] .legacy-wrap{max-width:820px}
 .esp-recipe-meta .pill{flex:none;font-size:10.5px;padding:2px 7px}
 /* 프리스타일(레시피 없음) 에스프레소 도징 입력 칩 — 기존 메타 알약 줄에 나란히 */
 .esp-recipe-meta .pill.esp-free-dose{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;border-color:rgba(34,197,94,.4);background:rgba(34,197,94,.08);color:var(--ok-text-2)}
+.esp-recipe-meta .pill.esp-pi-pill{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;cursor:pointer;border-color:rgba(34,197,94,.45);background:rgba(34,197,94,.08);color:var(--ok-text-2)}
+.esp-recipe-meta .pill.esp-pi-pill input{width:13px;height:13px;margin:0;accent-color:var(--green)}
+.esp-recipe-meta .pill.esp-pi-pill.off{opacity:.62;border-color:var(--line);background:var(--surface2);color:var(--muted)}
 .esp-free-dose .esp-free-dose-in{
   width:46px;min-height:20px;padding:1px 4px;text-align:right;font-weight:800;font-size:11px;
   border-radius:6px;border:1px solid var(--line);background:var(--sheet-bg);color:var(--text);
@@ -7369,6 +7372,10 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
           <div>
             <label class="field">프리인퓨전 PI (초) <span class="hint">선택</span></label>
             <input class="input" id="rPiSec" type="number" inputmode="decimal" step="0.1" placeholder="예: 8.5">
+            <label class="chk-line" id="rPiIncludeWrap" for="rPiInclude" style="margin-top:6px">
+              <input type="checkbox" id="rPiInclude" checked>
+              <span>프리인퓨전 초를 총 추출시간에 포함 <span class="hint">체크 해제하면 PI 초를 빼고 추출시간·수율을 판정합니다</span></span>
+            </label>
           </div>
         </div>
       </div>
@@ -13757,6 +13764,8 @@ function triggerEspressoAutoStart(reason, now){
     espState.piSec = 0;
     espState.flowSince = 0;
     espState.cutShown = false;
+    /* 자동 시작은 이미 첫 방울이 흐른 뒤 — 1.5초 고정 대기를 다시 빼지 않는다 (백데이트 시간 그대로가 타이머) */
+    espState.holdSkipped = true;
   }
   if (backSec > 0.05){
     /* 타이머·기록을 유량이 기준을 처음 넘은 순간으로 되돌린다 */
@@ -13814,14 +13823,17 @@ function espressoAutoStartTick(now, flow, weight){
 }
 
 /* ---------------- 에스프레소 샷잔 · 프리인퓨전 → 추출 → CUT (#8227) ----------------
-   pi(프리인퓨전): 샷 시작 직후 첫 방울 전. 시간만 샷잔 위에서 카운트하고 추출량·유량은 흐름 판단에 쓰지 않는다.
-   extracting: 첫 방울(0.5g 이상, 또는 유량 0.8g/s 0.35초 지속 + 0.1g 증가)이 떨어지면 전환, espState.piSec 기록.
-   총 시간 = 프리인퓨전 + 추출 — brew.elapsed 가 시작 버튼 순간부터 계속 흐르므로 그 자체가 총 시간이다.
+   마스터 확정 타이머 규칙 (2026-12-20 · 통합 지시서 4장-①):
+   · 시작 버튼 뒤 1.5초는 고정(픽스) — 펌프(수동은 손)가 물을 밀어내는 시간. 체크·무게와 무관하게 타이머는 0:00.
+   · 1.5초 뒤부터는 프리인퓨전 체크 여부·추출량(무게 증가)과 상관없이 타이머가 흐른다 (0.5g 첫 방울 트리거 제거).
+   · 1.5초 뒤 레시피의 PI 초(planPiSec) 동안 '프리인퓨전 중입니다' + 남은 초 차감 표시 → 그 뒤 본추출(extracting).
+   · 판정 총시간: 체크 ON = 1.5초 뒤부터 잰 총 추출시간 그대로(PI 포함) · 체크 OFF = 총 추출시간 − PI 초.
    표시 추출량은 저울 무게가 아니라 프리인퓨전 바닥(baseW) 대비 증가분 → 0.0g 부터 올라간다. */
-var ESP_PI_DROP_G = 0.5;            /* 첫 방울 판정 — 이만큼 늘면 프리인퓨전 종료 */
-var ESP_PI_FLOW_GPS = 0.8;          /* 또는 이 유량이 */
-var ESP_PI_FLOW_HOLD_MS = 350;      /* 이만큼 이어지고 */
-var ESP_PI_FLOW_MIN_GAIN_G = 0.1;   /* 무게도 이만큼 늘었을 때 (저울 흔들림 방어) */
+var ESP_PI_HOLD_SEC = 1.5;          /* 시작 뒤 고정 대기(초) — 펌프/손이 물을 밀어내는 시간 */
+var ESP_PI_DROP_G = 0.5;            /* (참고) 첫 방울 0.5g — 예전 무게 트리거 기준. 지금은 타이머 판정에 쓰지 않는다 */
+var ESP_PI_FLOW_GPS = 0.8;          /* (참고) 예전 흐름 보조 트리거 */
+var ESP_PI_FLOW_HOLD_MS = 350;
+var ESP_PI_FLOW_MIN_GAIN_G = 0.1;
 /* 샷잔 안쪽 컵(이중벽 안쪽) 윤곽 — tools/build-esp-shot-glass.py 가 원본 픽셀에서 계측한 값 (%)
    왼쪽 벽 위→아래 · 바닥 타원 · 오른쪽 벽 아래→위 순서. objectBoundingBox 클립에 그대로 쓴다. */
 var ESP_GLASS_CAVITY = [
@@ -13840,6 +13852,10 @@ const espState = {
   phase: 'idle',      /* 'idle' | 'pi' | 'extracting' | 'done' */
   piStartAt: 0,
   piSec: 0,
+  planPiSec: 0,       /* 이 샷의 프리인퓨전 초 — 시작 순간 레시피 piSec 으로 고정 (타이머 판정 기준) */
+  holdDone: false,    /* 시작 뒤 1.5초 고정 대기가 끝났는지 */
+  holdSkipped: false, /* 자동 시작(첫 방울 감지)은 이미 물이 흐른 뒤라 1.5초 고정 대기를 빼지 않는다 */
+  extStartAt: 0,      /* 타이머 시작 시각 = piStartAt + 1.5초 */
   baseW: 0,           /* 프리인퓨전 바닥 무게 — 표시 추출량의 0점 */
   flowSince: 0,
   cutShown: false,
@@ -13870,10 +13886,24 @@ function espClearPrevShot(){
   espState.cutShown = false;
   espShowCutSign(false);
 }
+function espPlanPiSec(){
+  const r = currentRecipe();
+  return (r && recipeKind(r) === 'espresso' && r.piSec != null) ? Math.max(0, num(r.piSec, 0)) : 0;
+}
+/* 타이머 총 추출시간 — 시작~지금 중 앞 1.5초 고정 대기를 뺀 시간. 1.5초 뒤부터 체크·무게와 무관하게 흐른다 */
+function espTimerTotal(){
+  if (espState.phase === 'idle') return 0;
+  const raw = Math.max(0, num(brew.elapsed, 0));
+  return espState.holdSkipped ? raw : Math.max(0, raw - ESP_PI_HOLD_SEC);
+}
 function espStartShot(){
   espState.phase = 'pi';
   espState.piStartAt = Date.now();
   espState.piSec = 0;
+  espState.planPiSec = espPlanPiSec();   /* 이 샷의 프리인퓨전 초 — 시작 순간 레시피에서 고정 */
+  espState.holdDone = false;
+  espState.holdSkipped = false;
+  espState.extStartAt = espState.piStartAt + ESP_PI_HOLD_SEC * 1000;
   espState.baseW = dispWeight();
   espState.flowSince = 0;
   espState.cutShown = false;
@@ -13887,6 +13917,10 @@ function resetEspShotState(){
   espState.phase = 'idle';
   espState.piStartAt = 0;
   espState.piSec = 0;
+  espState.planPiSec = 0;
+  espState.holdDone = false;
+  espState.holdSkipped = false;
+  espState.extStartAt = 0;
   espState.baseW = 0;
   espState.flowSince = 0;
   espState.cutShown = false;
@@ -13910,27 +13944,24 @@ function espShotYield(){
   }
   return Math.max(0, dispWeight());
 }
+/* 마스터 확정 (2026-12-20): 무게(0.5g) 트리거 제거 —
+   시작 뒤 1.5초 고정(픽스) → 그 뒤부터 체크·추출량과 무관하게 타이머 진행 → 레시피 PI 초가 끝나면 본추출 전환. */
 function espPhaseTick(now){
   if (brewMode !== 'espresso' || espState.phase !== 'pi') return false;
   now = (now == null) ? Date.now() : now;
-  const gained = dispWeight() - num(espState.baseW, 0);
-  const f = num(brew.flow, 0);
-  if (f >= ESP_PI_FLOW_GPS){
-    if (!espState.flowSince) espState.flowSince = now;
-  } else {
-    espState.flowSince = 0;
-  }
-  const flowHeld = espState.flowSince > 0 && (now - espState.flowSince) >= ESP_PI_FLOW_HOLD_MS;
-  if (gained >= ESP_PI_DROP_G || (flowHeld && gained >= ESP_PI_FLOW_MIN_GAIN_G)){
-    return espBeginExtraction(now);
-  }
+  const since = Math.max(0, (now - num(espState.piStartAt, now)) / 1000);
+  espState.holdDone = since >= ESP_PI_HOLD_SEC;
+  if (!espState.holdDone) return false;
+  const planPi = Math.max(0, num(espState.planPiSec, 0));
+  if (since >= ESP_PI_HOLD_SEC + planPi) return espBeginExtraction(now);
   return false;
 }
 function espBeginExtraction(now){
   if (espState.phase !== 'pi') return false;
   now = (now == null) ? Date.now() : now;
   espState.phase = 'extracting';
-  espState.piSec = Math.max(0, (now - espState.piStartAt) / 1000);
+  espState.piSec = Math.max(0, num(espState.planPiSec, 0));     /* 판정·표시의 프리인퓨전 초 (레시피 값) */
+  espState.extStartAt = num(espState.piStartAt, now) + ESP_PI_HOLD_SEC * 1000;
   espState.flowSince = 0;
   beep(880, 0.05, 0.04);
   vibrate(15);
@@ -14039,8 +14070,8 @@ function updateEspGlass(yieldG){
   const yb = $('#espGlassYield');
   if (yb) yb.classList.toggle('cut', !!espState.cutShown);
 }
-/* 샷잔 위 시계 — 프리인퓨전 동안은 PI 경과(0:01, 0:02…)를 그대로 보여주고
-   첫 방울 뒤에는 같은 카운터가 총 시간(프리인퓨전 포함)으로 이어진다 → 숫자가 튀지 않는다. */
+/* 샷잔 위 시계 — 시작 뒤 1.5초 고정 대기 동안은 0:00, 그 뒤부터는 체크·무게와 무관하게 총 추출시간이 흐른다.
+   프리인퓨전(PI) 구간에는 '프리인퓨전 중입니다' + 남은 PI 초 차감을 보여 준다. */
 function updateEspClock(total, piSec){
   const clock = $('#espGlassClock');
   if (!clock) return;
@@ -14051,17 +14082,27 @@ function updateEspClock(total, piSec){
   if (phase === 'pi'){
     badge.textContent = '프리인퓨전';
     if (tm) tm.textContent = fmtClock(total);
-    if (sub) sub.textContent = '첫 방울 대기';
+    const raw = Math.max(0, num(brew.elapsed, 0));
+    const planPi = Math.max(0, num(espState.planPiSec, 0));
+    if (sub){
+      if (raw < ESP_PI_HOLD_SEC){
+        sub.textContent = '프리인퓨전 중입니다 · 고정 대기 ' + fmtDurExact(ESP_PI_HOLD_SEC - raw) + '초 남음';
+      } else if (planPi > 0){
+        sub.textContent = '프리인퓨전 중입니다 · PI ' + fmtClock(Math.max(0, planPi - total)) + ' 남음 (' + fmtClock(Math.min(total, planPi)) + '/' + fmtClock(planPi) + ' 차감 중)';
+      } else {
+        sub.textContent = '프리인퓨전 중입니다';
+      }
+    }
   } else if (phase === 'extracting'){
     badge.classList.add('extract');
     badge.textContent = '추출';
     if (tm) tm.textContent = fmtClock(total);
-    if (sub) sub.textContent = '총 ' + fmtDurExact(total) + (piSec > 0 ? ' · PI ' + fmtClock(piSec) : '');
+    if (sub) sub.textContent = '총 ' + fmtDurExact(total) + (piSec > 0 ? ' · PI ' + fmtClock(piSec) + (espPiToggleState() ? ' 포함' : ' 제외') : '');
   } else if (phase === 'done'){
     badge.classList.add('done');
     badge.textContent = '완료';
     if (tm) tm.textContent = fmtClock(total);
-    if (sub) sub.textContent = '총 ' + fmtDurExact(total) + (piSec > 0 ? ' · PI ' + fmtClock(piSec) : '');
+    if (sub) sub.textContent = '총 ' + fmtDurExact(total) + (piSec > 0 ? ' · PI ' + fmtClock(piSec) + (espPiToggleState() ? ' 포함' : ' 제외') : '');
   } else {
     badge.textContent = '대기';
     if (tm) tm.textContent = '0:00';
@@ -14085,6 +14126,35 @@ function setEspFreeDose(v, silent){
   if (!silent) saveDB();
   return val;
 }
+/* ---------------- 프리인퓨전 체크박스 (2026-12-20) ----------------
+   레시피의 piInclude(체크박스)와 같은 값을 쓴다. 프리스타일(레시피 없음)은 espFreePiInclude.
+   켜짐 + PI 초가 적혀 있으면 그 초를 무조건 총 추출시간·수율 판정에 포함, 꺼짐이면 총 시간에서 뺀다. */
+var espFreePiInclude = true;
+function espPiToggleState(){
+  const r = currentRecipe();
+  if (r && recipeKind(r) === 'espresso') return r.piInclude !== false;
+  return espFreePiInclude !== false;
+}
+function setEspPiInclude(on){
+  on = !!on;
+  const r = currentRecipe();
+  if (r && recipeKind(r) === 'espresso'){ r.piInclude = on; saveDB(); }
+  else espFreePiInclude = on;
+  renderEspressoMeta();
+  updateEspressoBanner();
+  toast('프리인퓨전 PI ' + (on ? '포함 — PI 초를 총 추출시간에 더해 판정' : '제외 — 총 추출시간에서 PI 초를 빼고 판정'));
+  return on;
+}
+function espPiToggleHtml(r){
+  const hasRec = !!(r && recipeKind(r) === 'espresso');
+  const pi = hasRec && r.piSec != null ? Math.max(0, num(r.piSec, 0)) : 0;
+  const on = espPiToggleState();
+  const label = pi > 0
+    ? ('PI <b>' + fmtTargetWeight(pi) + '초</b> ' + (on ? '포함' : '제외'))
+    : ('프리인퓨전 ' + (on ? '포함' : '제외'));
+  return '<label class="pill esp-pi-pill' + (on ? '' : ' off') + '" for="espPiInclude" title="프리인퓨전 체크박스 — 켜면 레시피의 PI 초를 총 추출시간에 포함, 끄면 빼고 판정합니다">' +
+    '<input type="checkbox" id="espPiInclude"' + (on ? ' checked' : '') + '><span>' + label + '</span></label>';
+}
 function renderEspressoMeta(){
   const box = $('#espRecipeMeta');
   if (!box) return;
@@ -14094,7 +14164,7 @@ function renderEspressoMeta(){
     box.innerHTML = (brewMode === 'espresso')
       ? '<label class="pill esp-free-dose" for="espFreeDose">프리스타일 도징 ' +
         '<input id="espFreeDose" class="esp-free-dose-in mono" type="number" inputmode="decimal" min="1" max="100" step="0.5" value="' + espFreeDoseValue() + '" aria-label="프리스타일 도징(g)">' +
-        '<span class="esp-free-dose-u">g</span></label>'
+        '<span class="esp-free-dose-u">g</span></label>' + espPiToggleHtml(null)
       : '';
     const h0 = $('#espSub'); if (h0) h0.innerHTML = '';
     return;
@@ -14111,7 +14181,7 @@ function renderEspressoMeta(){
   ];
   box.innerHTML = items.map(function(it){
     return '<span class="pill">' + it[0] + ' <b>' + escapeHtml(String(it[1])) + '</b></span>';
-  }).join('');
+  }).join('') + espPiToggleHtml(r);
   const hint = $('#espSub');
   if (hint){
     hint.innerHTML = '<span>' + escapeHtml(r.machine || '머신 미지정') + '</span><span class="sep">·</span><span>' +
@@ -14164,7 +14234,7 @@ function updateEspressoBanner(){
     box.classList.add('done');
     if (tag) tag.textContent = '샷';
     const dose = currentRecipe() && currentRecipe().dose;
-    if (main) main.textContent = '목표 ' + Math.round(brew.targetTotal) + 'g 달성 · ' + fmtTimer(brew.elapsed) +
+    if (main) main.textContent = '목표 ' + Math.round(brew.targetTotal) + 'g 달성 · ' + fmtTimer(espTimerTotal()) +
       (dose ? ' · ' + ratioStr(dose, w) : '');
     if (sub) sub.textContent = espState.autoCut ? '자동 컷 — 아래 [추출 완료]로 기록하세요' : '샷이 끝나면 아래 [추출 완료]를 누르세요';
     shortLabel((plan[plan.length - 1] && plan[plan.length - 1].label) || '샷', '완료');
@@ -14173,9 +14243,17 @@ function updateEspressoBanner(){
   const s = plan[done];
   /* 프리인퓨전 — 유량·추출량으로 단계를 판단하지 않고 시간만 센다 (#8227) */
   if (espState.phase === 'pi'){
+    const planPi = Math.max(0, num(espState.planPiSec, 0));
+    const raw = Math.max(0, num(brew.elapsed, 0));
+    const total = espTimerTotal();
     if (tag) tag.textContent = '프리인퓨전';
-    if (main) main.textContent = '프리인퓨전 · 첫 방울 대기';
-    if (sub) sub.textContent = '목표 ' + targetTxt + ' · 눈금은 첫 방울부터 · ' + fmtClock(s.tEnd) + ' 계획';
+    if (raw < ESP_PI_HOLD_SEC){
+      if (main) main.textContent = '프리인퓨전 중입니다 · 고정 대기';
+      if (sub) sub.textContent = '목표 ' + targetTxt + ' · 1.5초 고정 뒤 타이머 시작 (' + fmtDurExact(Math.max(0, ESP_PI_HOLD_SEC - raw)) + '초 남음)';
+    } else {
+      if (main) main.textContent = planPi > 0 ? ('프리인퓨전 중입니다 · PI ' + fmtClock(Math.max(0, planPi - total)) + ' 남음') : '프리인퓨전 중입니다';
+      if (sub) sub.textContent = '목표 ' + targetTxt + (planPi > 0 ? ' · PI ' + fmtTargetWeight(planPi) + '초 ' + (espPiToggleState() ? '포함' : '제외') : '') + ' · 타이머 진행 중 · ' + fmtClock(s.tEnd) + ' 계획';
+    }
     shortLabel(s.label || '샷', '프리인퓨전');
     return;
   }
@@ -14257,9 +14335,9 @@ function updateEspressoProgress(w){
 function updateEspressoReadouts(){
   const t = $('#espTimer'), w = $('#espWeight'), f = $('#espFlow');
   const y = espShotYield();
-  const total = Math.max(0, num(brew.elapsed, 0));
+  const total = espTimerTotal();     /* 1.5초 고정 대기 뒤부터 흐르는 총 추출시간 */
   const piSec = num(espState.piSec, 0);
-  /* 11시 코너 = 추출 시간 (첫 방울에서 시작) · 샷잔 위 시계 = 총 시간 (프리인퓨전 포함) */
+  /* 11시 코너 = 추출 시간(본추출 = 총 − PI) · 샷잔 위 시계 = 총 추출시간(1.5초 고정 뒤부터 흐름) */
   const shotSec = (espState.phase === 'pi' || espState.phase === 'idle') ? 0 : Math.max(0, total - piSec);
   if (t) t.textContent = fmtTimer(shotSec);
   if (w) w.innerHTML = y.toFixed(1) + '<span class="u">g</span>';
@@ -14289,7 +14367,9 @@ function renderEspressoAll(){
 }
 function finishEspresso(){
   const lastPtT = brew.points.length ? brew.points[brew.points.length - 1].t : 0;
-  const duration = Math.max(brew.elapsed, lastPtT);
+  /* 총 추출시간 = 시작~종료 − 앞 1.5초 고정 대기 (마스터 확정 타이머 규칙 · 자동 시작은 이미 흐른 뒤라 빼지 않음) */
+  const holdSec = espState.holdSkipped ? 0 : ESP_PI_HOLD_SEC;
+  const duration = Math.max(0, Math.max(brew.elapsed, lastPtT) - holdSec);
   if (!brew.points.length || duration < 1){
     toast('추출 기록이 없습니다 — 먼저 샷을 추출하세요');
     return;
@@ -14323,6 +14403,13 @@ function finishEspresso(){
     ice: r ? (r.ice || 0) : 0,
     duration: round(duration, 1),
     piSec: (espState.phase === 'extracting' || espState.phase === 'done') ? round(num(espState.piSec, 0), 1) : 0,
+    piPlanSec: (r && r.piSec != null) ? num(r.piSec, 0) : null,
+    piInclude: espPiToggleState(),
+    preinfusionSec: null,             /* 아래에서 채운다 — 판정에 쓴 PI 초 스냅숏 */
+    preinfusionIncluded: null,        /* 판정에 쓴 체크 상태 스냅숏 */
+    timerElapsedSec: null,            /* 종료 − (시작 + 1.5) 스냅숏 */
+    judgmentSec: null,                /* 판정용 총 추출시간 스냅숏 */
+    judgedTotalSec: null,             /* 예전 이름 (같은 값) */
     targetTotal: brew.targetTotal,
     actualYield: shotYield > 0 ? shotYield : null,
     points: pts,
@@ -14336,6 +14423,13 @@ function finishEspresso(){
     weightStallAt: brew.weightStall ? (brew.weightStallAt || null) : null,
     weightStallCount: brew.weightStallCount || 0
   };
+  /* 통합 지시서 1장-4 — 기록에 판정 기준을 스냅숏으로 남긴다 (나중에 레시피를 바꿔도 판정이 흔들리지 않게) */
+  const piSnap = espPiInfo(draft);
+  draft.preinfusionSec = piSnap.hasPi ? piSnap.piSec : 0;
+  draft.preinfusionIncluded = !!piSnap.include;
+  draft.timerElapsedSec = draft.duration;          /* 종료 − (시작 + 1.5) */
+  draft.judgmentSec = piSnap.judgeDur;             /* ON: timerElapsedSec · OFF: max(0, timerElapsedSec − preinfusionSec) */
+  draft.judgedTotalSec = piSnap.judgeDur;
   renderNote();
   openView('note');
   toast('추출 데이터를 노트로 옮겼습니다');
@@ -14423,6 +14517,13 @@ function newDraft(){
     ice: r ? (r.ice || 0) : 0,
     duration: isEsp && r ? num(r.duration, 0) : 0,
     piSec: 0,
+    piPlanSec: (r && r.piSec != null) ? num(r.piSec, 0) : null,
+    piInclude: (r && recipeKind(r) === 'espresso') ? (r.piInclude !== false) : espPiToggleState(),
+    preinfusionSec: null,
+    preinfusionIncluded: null,
+    timerElapsedSec: null,
+    judgmentSec: null,
+    judgedTotalSec: null,
     targetTotal: r ? recipeTarget(r) : 0,
     points: [],
     plan: [],
@@ -14742,13 +14843,62 @@ function anaRoastKey(d){
   const txt = (d && d.roast) || (r && r.roast) || (bean && bean.roast) || '';
   return recRoastSpec(txt).key;
 }
+/* ---------------- 에스프레소 프리인퓨전(PI) 판정 규칙 (2026-12-20 지시서) ----------------
+   · 레시피에 프리인퓨전이 정해져 있으면(추천·스마트 레시피 포함) 유량이 늘든 안 늘든 그 시간을
+     총 추출시간에 포함해 판정한다 — '프리인퓨전 초 포함' 체크박스가 켜져 있고 초가 적혀 있으면
+     그 초만큼 무조건 포함.
+   · 체크박스가 꺼져 있으면 총 추출시간에서 프리인퓨전 초를 제외하고 수율 판정한다.
+   · 기록 스냅숏: duration = 시작~종료 총 시간(측정 PI 포함), piSec = 첫 방울까지 측정 PI,
+     piPlanSec = 레시피에 적힌 PI(기록 당시), piInclude = 그때 체크박스 상태.
+     스냅숏이 없던 예전 기록은 레시피 값 → 없으면 측정 PI로 계산하고, 기본은 '포함'이다. */
+function espPiInfo(l){
+  l = l || {};
+  const r = l.recipeId ? recipeById(l.recipeId) : null;
+  const measured = Math.max(0, num(l.piSec, 0));
+  /* 기록 스냅숏(통합 지시서 1장-4): preinfusionSec · preinfusionIncluded · judgedTotalSec
+     (이전 이름 piPlanSec · piInclude 도 계속 읽는다) */
+  let written = 0;
+  if (l.preinfusionSec != null) written = Math.max(0, num(l.preinfusionSec, 0));
+  else if (l.piPlanSec != null) written = Math.max(0, num(l.piPlanSec, 0));
+  else if (r && r.piSec != null) written = Math.max(0, num(r.piSec, 0));
+  let include;
+  if (typeof l.preinfusionIncluded === 'boolean') include = l.preinfusionIncluded;
+  else if (typeof l.piInclude === 'boolean') include = l.piInclude;
+  else if (r && typeof r.piInclude === 'boolean') include = r.piInclude;
+  else include = true;                                  /* 필드가 없는 예전 레시피·기록 — PI가 정해져 있으면 포함 */
+  const hasPi = (written > 0) || (measured > 0);
+  if (!hasPi) include = false;
+  const piSec = written > 0 ? written : measured;        /* 판정에 쓰는 프리인퓨전 초 */
+  const rawTotal = Math.max(0, num(l.duration, 0));
+  /* 마스터 확정 타이머 (2026-12-20): duration 은 1.5초 고정 뒤부터 흐른 '총 추출시간' — PI 구간도 타이머가 흘러
+     이미 포함돼 있다. 체크 ON = 그 시간 그대로(PI 포함 · 유량이 늘든 안 늘든) / 체크 OFF = 총 시간 − PI 초. */
+  const extractionSec = hasPi ? Math.max(0, anaR(rawTotal - piSec, 1)) : rawTotal;
+  let judgeDur = rawTotal;
+  if (hasPi && !include) judgeDur = anaR(Math.max(0, rawTotal - Math.min(rawTotal, piSec)), 1);
+  /* 기록 스냅숏(정리본 1장-4·5): preinfusionSec · preinfusionIncluded · timerElapsedSec · judgmentSec
+     (이전 이름 piPlanSec · piInclude · judgedTotalSec 도 계속 읽는다). 판정용 총시간 스냅숏이 있으면 그것이 최종 —
+     레시피를 나중에 고쳐도 흔들리지 않는다.
+     고정 판정식: timerElapsedSec = 종료 − (시작 + 1.5) / ON: judgmentSec = timerElapsedSec (중복 가산 금지) /
+                  OFF: judgmentSec = max(0, timerElapsedSec − preinfusionSec) */
+  const snapJudge = num(l.judgmentSec, 0) > 0 ? num(l.judgmentSec, 0) : num(l.judgedTotalSec, 0);
+  if (snapJudge > 0 && hasPi) judgeDur = anaR(snapJudge, 1);
+  return { hasPi: hasPi, include: hasPi ? include : false, written: written, measured: measured,
+    piSec: piSec, rawTotal: rawTotal, extractionSec: extractionSec, judgeDur: judgeDur,
+    timerElapsedSec: rawTotal, judgmentSec: judgeDur, judgedTotalSec: judgeDur,
+    source: written > 0 ? 'recipe' : (measured > 0 ? 'measured' : 'none') };
+}
+function espJudgeDuration(l){
+  const info = espPiInfo(l);
+  return info.rawTotal > 0 ? info.judgeDur : 0;
+}
 /* 예상 TDS·EY·농도 점수 — 추정 모델 */
 function anaEstimate(d){
   const isEsp = d && d.kind === 'espresso';
   const dose = num(d && d.dose, 0), water = num(d && d.water, 0);
   const ice = Math.max(0, num(d && d.ice, 0));
   if (!(dose > 0) || !(water > 0)) return null;
-  const dur = num(d && d.duration, 0);
+  /* 에스프레소 판정 샷 시간 — PI 포함/제외 규칙을 적용한 espJudgeDuration */
+  const dur = isEsp ? num(espJudgeDuration(d), 0) : num(d && d.duration, 0);
   const temp = num(d && d.temp, 0) || (isEsp ? 89 : 92);
   const um = anaGrindUm(d);
   const ratio = water / dose;
@@ -14792,23 +14942,33 @@ function anaEstimate(d){
   if (judge === '균형') judgeText += '안에 들어갔습니다';
   else if (judge === '연함') judgeText += '보다 묽습니다';
   else judgeText += '보다 진합니다';
-  if (ey < win.ey[0] - 0.4) judgeText += ' · 수율 ' + anaR(ey, 1) + '%는 ' + win.ey[0] + '~' + win.ey[1] + '%보다 낮아 덜 추출됐습니다';
-  else if (ey > win.ey[1] + 0.4) judgeText += ' · 수율 ' + anaR(ey, 1) + '%는 ' + win.ey[0] + '~' + win.ey[1] + '%보다 높아 과추출 쪽입니다';
+  const eyLowTxt = ey < win.ey[0] - 0.4;
+  const eyHighTxt = ey > win.ey[1] + 0.4;
+  if (eyLowTxt) judgeText += ' · 수율 ' + anaR(ey, 1) + '%는 ' + win.ey[0] + '~' + win.ey[1] + '%보다 낮아 덜 추출됐습니다';
+  else if (eyHighTxt) judgeText += ' · 수율 ' + anaR(ey, 1) + '%는 ' + win.ey[0] + '~' + win.ey[1] + '%보다 높아 과추출 쪽입니다';
   else judgeText += ' · 수율 ' + anaR(ey, 1) + '%도 ' + win.ey[0] + '~' + win.ey[1] + '% 범위입니다';
+  /* 에스프레소 — 진하기(TDS)와 추출량(EY) 방향이 엇갈릴 때 모순돼 읽히지 않게 이유를 붙인다 */
+  if (isEsp && judge === '연함' && eyHighTxt) judgeText += ' (비율이 높아 TDS는 낮지만 추출량은 많은 편 — 비율을 줄이면 균형)';
+  else if (isEsp && judge === '진함' && eyLowTxt) judgeText += ' (비율이 낮아 진하지만 추출량은 적은 편 — 분쇄를 곱게 하거나 추출량을 조금 늘리기)';
   const tips = [];
-  if (ey < win.ey[0] - 0.4){
-    tips.push('분쇄를 한 단계 곱게(−20μm 안팎)');
+  if (eyLowTxt){
+    tips.push(isEsp ? '분쇄를 한 단계 곱게(−15~20μm)' : '분쇄를 한 단계 곱게(−20μm 안팎)');
     if (temp < 96) tips.push('물온도 +1℃');
-  } else if (ey > win.ey[1] + 0.4){
-    tips.push('분쇄를 한 단계 굵게(+20μm 안팎)');
+  } else if (eyHighTxt){
+    tips.push(isEsp ? '분쇄를 한 단계 굵게(+15~20μm)' : '분쇄를 한 단계 굵게(+20μm 안팎)');
     if (temp > 80) tips.push('물온도 −1℃');
   }
   if (tds < win.tds[0] - 0.03 && ey >= win.ey[0]){
-    tips.push(ice > 0 ? '얼음을 줄여 덜 묽게' : '물 비율을 줄이기(총액량 −20g)');
+    if (ice > 0) tips.push('얼음을 줄여 덜 묽게');
+    else if (isEsp) tips.push(eyHighTxt ? '비율이 높아 묽음 — 도징을 늘려 1:2에 가깝게' : '추출량을 줄여 더 진하게(비율 ↓)');
+    else tips.push('물 비율을 줄이기(총액량 −20g)');
   } else if (tds > win.tds[1] + 0.03){
-    tips.push(ice > 0 ? '얼음을 조금 늘려 희석' : '물 비율을 늘리기(총액량 +20g)');
+    if (ice > 0) tips.push('얼음을 조금 늘려 희석');
+    else if (isEsp) tips.push(eyLowTxt ? '비율이 낮아 진함 — 도징을 줄여 1:2에 가깝게' : '추출량을 늘려 더 연하게(비율 ↑)');
+    else tips.push('물 비율을 늘리기(총액량 +20g)');
   }
-  if (!tips.length) tips.push('지금 비율·분쇄·시간을 그대로 유지');
+  /* 에스프레소의 '다음 샷 제안·그대로 유지'는 통합 진단(espCoherentTips) 한 곳에서만 만든다 — 여기서는 만들지 않는다 */
+  if (!tips.length && !isEsp) tips.push('지금 비율·분쇄·시간을 그대로 유지');
   return { isEsp:isEsp, dose:dose, water:water, ice:ice, ratio:ratio, retention:anaR(retention, 0),
     bev:anaR(bev, 0), ey:anaR(ey, 1), tds:anaR(tds, 2), score:score, tone:tone,
     judge:judge, judgeTone:judgeTone, judgeText:judgeText, win:win, tips:tips };
@@ -14821,10 +14981,11 @@ function anaEstimate(d){
    · 예상 TDS: 필터와 같은 추정 모델(anaEstimate)을 실제 추출량 기준으로 계산한다.
    · 샷 퀄리티: 목표 대비 시간·비율·추출량 도달·유량 안정(채널링)을 0~10점으로 감점 합산.
    ====================================================================== */
-const ESP_EVAL_RATIO_WIN = [1.5, 2.6];      /* 도징 대비 추출량 — 1:1.5 ~ 1:2.6 안정 구간 */
-const ESP_EVAL_TIME_TOL_SEC = 4;            /* 목표 샷 시간 ±4초까지 허용 */
-const ESP_EVAL_FLOW_CV_WARN = 22;           /* 유량 변동계수(%) — 이 이상이면 흔들림 */
-const ESP_EVAL_SPIKE_GPS = 6;               /* 순간 유량 상한(g/s) — 넘으면 채널링 의심 */
+/* 2026-12-20 — 에스프레소는 오차가 작아 브루잉(±5초·골든컵)보다 좁게 판정한다 */
+const ESP_EVAL_RATIO_WIN = [1.7, 2.4];      /* 도징 대비 추출량 — 1:1.7 ~ 1:2.4 안정 구간 */
+const ESP_EVAL_TIME_TOL_SEC = 2;            /* 목표 샷 시간 ±2초까지 허용 */
+const ESP_EVAL_FLOW_CV_WARN = 15;           /* 유량 변동계수(%) — 피크 60% 이상 구간 기준, 이 이상이면 흔들림 (2026-12-20 재캘리브레이션) */
+const ESP_EVAL_SPIKE_GPS = 6;               /* 순간 유량 상한(g/s) — 넘으면 채널링 의심 (정상 에스프레소 1.5~2.5 g/s의 2.5배 이상) */
 const ESP_EVAL_SPIKE_MERGE_SEC = 1.2;       /* 같은 분출로 묶는 시간 간격 */
 function espLogYield(l){
   if (!l) return null;
@@ -14865,25 +15026,35 @@ function logEvalMissing(l){
   return missing;
 }
 function logEvalInsufficient(l){ return logEvalMissing(l).length > 0; }
+/* 유량 통계 — 2026-12-20 마스터 위임 확정(통합 지시서 4장-③):
+   램프업·말단을 빼고 '피크의 60% 이상' 구간만으로 CV를 낸다 (점이 4개 미만이면 흐름 있는 점의 중반 20~80%).
+   정상 프로파일(램프업 2~4초·말단 3~4초 포함)이 CV 6~9%로 나와, 기준값 15%에서 WDT 경고를 받지 않는다.
+   채널링 스파이크는 구간과 무관하게 순간 유량 6 g/s 이상을 1.2초 안쪽끼리 한 번으로 센다. */
 function espLogFlowStats(l){
   const pts = anaPoints(l);
-  const fs = [];
-  pts.forEach(function(p){ if (p.f > 0.05) fs.push(p.f); });
-  if (fs.length < 4) return null;
-  let sum = 0, peak = 0;
-  fs.forEach(function(f){ sum += f; if (f > peak) peak = f; });
-  const mean = sum / fs.length;
+  const flowPts = pts.filter(function(p){ return p.f > 0.05; });
+  if (flowPts.length < 4) return null;
+  let peak = 0;
+  flowPts.forEach(function(p){ if (p.f > peak) peak = p.f; });
+  let win = flowPts.filter(function(p){ return p.f >= peak * 0.6; });
+  if (win.length < 4){
+    const i0 = Math.floor(flowPts.length * 0.2), i1 = Math.max(i0 + 1, Math.ceil(flowPts.length * 0.8));
+    win = flowPts.slice(i0, i1);
+  }
+  let sum = 0;
+  win.forEach(function(p){ sum += p.f; });
+  const mean = sum / win.length;
   let vari = 0;
-  fs.forEach(function(f){ vari += (f - mean) * (f - mean); });
-  const cv = mean > 0 ? anaR(Math.sqrt(vari / fs.length) / mean * 100, 0) : 0;
+  win.forEach(function(p){ vari += (p.f - mean) * (p.f - mean); });
+  const cv = mean > 0 ? anaR(Math.sqrt(vari / win.length) / mean * 100, 0) : 0;
   /* 채널링·분출 횟수 — 같은 분출은 1.2초 안쪽으로 묶어 한 번으로 센다 */
-  const spikeAt = Math.max(ESP_EVAL_SPIKE_GPS, mean * 2.2);
   let spikes = 0, lastT = null;
   pts.forEach(function(p){
-    if (p.f < spikeAt) return;
+    if (p.f < ESP_EVAL_SPIKE_GPS) return;
     if (lastT == null || (p.t - lastT) > ESP_EVAL_SPIKE_MERGE_SEC){ spikes++; lastT = p.t; }
   });
-  return { mean:anaR(mean, 2), peak:anaR(peak, 2), cv:cv, spikes:spikes };
+  return { mean:anaR(mean, 2), peak:anaR(peak, 2), cv:cv, spikes:spikes,
+    winFrom:anaR(win[0].t, 1), winTo:anaR(win[win.length - 1].t, 1), winN:win.length };
 }
 /* 예상 TDS·농도 — 실제 추출량 기준(없으면 목표) */
 function espLogEstimate(l){
@@ -14894,18 +15065,99 @@ function espLogEstimate(l){
   const useY = y;
   if (!(num(l.dose, 0) > 0) || !(useY > 0)) return null;
   const src = { kind:'espresso', dose:l.dose, water:useY, ice:0, temp:l.temp, duration:l.duration,
-    grind:l.grind, grindUm:l.grindUm, grinder:l.grinder, recipeId:l.recipeId, beanId:l.beanId, beanName:l.beanName, roast:l.roast };
+    grind:l.grind, grindUm:l.grindUm, grinder:l.grinder, recipeId:l.recipeId, beanId:l.beanId, beanName:l.beanName, roast:l.roast,
+    piSec:l.piSec, piPlanSec:l.piPlanSec, piInclude:l.piInclude };
   return anaEstimate(src);
 }
-/* 샷 퀄리티 0~10점 + 진단 — 목표 시간·비율·추출량 도달·유량 안정 */
+/* =====================================================================
+   에스프레소 통합 진단 — 단일 소스 (2026-12-20 통합 지시서 2장)
+   · espShotEval(l) 이 돌려주는 객체 하나 {score, grade, tone, issues[], tips[], ...} 를
+     배지(anaLogSummary→espBadgeOf) · 표(espShotEvalRowsHtml) · 경고 박스(espShotDiagHtml) ·
+     다음 제안이 전부 여기서만 읽는다. 농도·수율(est)도 이 객체의 est 에 들어 있다.
+   · '지금 그대로 유지' 는 전 축 무결점(allClean)일 때만 — 판정 총시간 Δ ±2초(브루잉 ±5초보다 좁게)
+     + 유량 CV 기준 안 + EY 18~22% · TDS 8~12% 범위 안 + 비율·목표 도달 이슈 없음.
+   · 팁 충돌 규칙 — 같은 변수에 반대 지시가 나오면 시간·유량(실행 축) 지시를 우선하고
+     농도 축 지시는 억제한다.
+   · 마스터 확정 (2026-12-20):
+       ① 타이머 = 시작 뒤 1.5초 고정 → 그 뒤 체크·무게 무관하게 흐름 (espPhaseTick · ESP_PI_HOLD_SEC)
+       ② 배지 '평가' 총평 = 통합 샷 퀄리티 점수로 통일 (espBadgeOf — 농도 점수는 '농도'로만 표기, 등급 8/6 통일)
+       ③ 유량 CV = 피크 60% 이상 구간(램프업·말단 제외) · 경고 15% · 스파이크 6 g/s 절대 기준
+   ===================================================================== */
+function espCoherentTips(l, st){
+  const tips = [];
+  const add = function(t){ if (t && tips.indexOf(t) < 0) tips.push(t); };
+  const est = st.est || espLogEstimate(l);
+  const timeDir = (st.timeDelta != null && Math.abs(st.timeDelta) > ESP_EVAL_TIME_TOL_SEC) ? (st.timeDelta < 0 ? -1 : 1) : 0; /* -1 빠름 · +1 늦음 */
+  const win = (est && est.win) || ANA_ESP_WIN;
+  const ey = est ? est.ey : null;
+  const eyLow = ey != null && ey < win.ey[0] - 0.4;
+  const eyHigh = ey != null && ey > win.ey[1] + 0.4;
+  const lo = ESP_EVAL_RATIO_WIN[0], hi = ESP_EVAL_RATIO_WIN[1];
+  const ratioLow = st.ratio > 0 && st.ratio < lo;
+  const ratioHigh = st.ratio > 0 && st.ratio > hi;
+  const tMiss = st.target > 0 && st.actual != null && st.actual < st.target - 0.5;
+  const tOver = st.target > 0 && st.actual != null && st.actual > st.target + Math.max(1, st.target * 0.1);
+  /* ① 분쇄 — 시간(실행 축) 우선, 시간이 안정일 때만 수율(농도 축) 방향 */
+  if (timeDir < 0) add('분쇄를 한 단계 곱게(−15~20μm)');
+  else if (timeDir > 0) add('분쇄를 한 단계 굵게(+15~20μm)');
+  else if (eyLow) add('분쇄를 한 단계 곱게(−15~20μm)');
+  else if (eyHigh) add('분쇄를 한 단계 굵게(+15~20μm)');
+  /* ② 추출량(비율) — 목표 도달과 비율 창을 함께 보고 하나만 고른다 */
+  let yieldTip = '';
+  if (ratioHigh && tMiss) yieldTip = '비율 1:' + anaR(st.ratio, 1) + '이 높아 목표를 채워도 묽습니다 — 도징을 늘리거나 레시피 목표 추출량을 다시 잡기';
+  else if (ratioLow && tOver) yieldTip = '비율 1:' + anaR(st.ratio, 1) + '이 낮아 목표를 넘겨도 진합니다 — 레시피 목표 추출량을 다시 잡기';
+  else if (tMiss) yieldTip = '목표 ' + fmtTargetWeight(st.target) + 'g까지 추출량을 늘리기';
+  else if (tOver) yieldTip = '목표 ' + fmtTargetWeight(st.target) + 'g에서 컷되는지 확인';
+  else if (ratioHigh) yieldTip = '추출량을 줄이기(비율 ↓)';
+  else if (ratioLow) yieldTip = '추출량을 늘리기(비율 ↑)';
+  else if (est && est.judge === '연함') yieldTip = (eyLow || timeDir !== 0) ? '' : '추출량을 줄여 더 진하게(비율 ↓)';
+  else if (est && est.judge === '진함') yieldTip = (eyHigh || timeDir !== 0) ? '' : '추출량을 늘려 더 연하게(비율 ↑)';
+  if (eyLow && /줄이기|줄여/.test(yieldTip)){
+    yieldTip = ratioHigh ? ('비율 1:' + anaR(st.ratio, 1) + '이 높고 덜 추출 — 도징을 늘려 1:2에 가깝게 + 분쇄는 곱게') : '';
+  } else if (eyHigh && /늘리기|늘려/.test(yieldTip)){
+    yieldTip = ratioLow ? ('비율 1:' + anaR(st.ratio, 1) + '이 낮고 과추출 — 도징을 줄여 1:2에 가깝게 + 분쇄는 굵게') : '';
+  }
+  add(yieldTip);
+  /* ③ 물온도 — 시간·수율 방향과 충돌하지 않을 때만 */
+  if (est){
+    const temp = num(l && l.temp, 0) || 89;
+    if (eyLow && timeDir <= 0 && temp < 96) add('물온도 +1℃');
+    else if (eyHigh && timeDir >= 0 && temp > 80) add('물온도 −1℃');
+  }
+  /* ④ 유량 */
+  if (st.flow){
+    if (st.flow.cv >= ESP_EVAL_FLOW_CV_WARN) add('도징 레벨링(WDT)');
+    if (st.flow.spikes > 0) add('채널링 잡기(WDT·탬핑)');
+  }
+  /* ⑤ '그대로 유지' 는 전 축 무결점일 때만 (2장-3) */
+  if (st.allClean){
+    return ['지금 비율·분쇄·시간을 그대로 유지'];
+  }
+  if (!tips.length){
+    if (!(st.planDur > 0)) add('레시피 목표 시간을 연결하면 빠름·늦음까지 진단합니다');
+    else if (est && (ey < win.ey[0] || ey > win.ey[1] || est.judge !== '균형' || (ey == null))) add('다음 샷에서 수율·농도 미세 조정(수율 ' + (ey == null ? '—' : ey + '%') + ')');
+    else add('기준 밖 항목을 먼저 조정');
+  }
+  return tips;
+}
+/* 샷 퀄리티 0~10점 + 진단 — 통합 진단 단일 소스.
+   프리인퓨전 판정(1장): 판정 총 추출시간은 espJudgeDuration —
+   체크 ON + 시간 적힘 → 그 초를 무조건 포함(유량이 늘든 안 늘든), 체크 OFF → 총 시간에서 제외.
+   에스프레소 허용 범위는 브루잉보다 좁다 (시간 ±2초 · 비율 1:1.7~2.4). */
 function espShotEval(l){
+  const ev = espDiagnose(l);
+  return ev;
+}
+function espDiagnose(l){
   if (!l) return null;
   const target = num(l.targetTotal, 0) || num(l.water, 0);
   const dose = num(l.dose, 0);
   const actual = espLogYield(l);
   const y = (actual != null && actual > 0) ? actual : target;
   const ratio = (dose > 0 && y > 0) ? y / dose : 0;
-  const dur = num(l.duration, 0);
+  const pi = espPiInfo(l);
+  const dur = espJudgeDuration(l);       /* PI 포함/제외 규칙을 적용한 판정 총 추출시간 */
+  const rawDur = num(l.duration, 0);
   const plan = draftPlan(l);
   const planDur = plan.length ? num(plan[0].tEnd, 0) : 0;
   const flow = espLogFlowStats(l);
@@ -14914,37 +15166,32 @@ function espShotEval(l){
   if (missing.length){
     const actualRatio = (dose > 0 && actual != null && actual > 0) ? (actual / dose) : 0;
     return { insufficient:true, missing:missing, score:null, tone:'insufficient', grade:'측정 데이터 부족',
-      issues:[], tips:[], ratio:anaR(actualRatio, 2), actual:actual, target:target, planDur:planDur, timeDelta:null, flow:flow };
+      issues:[], tips:[], ratio:anaR(actualRatio, 2), actual:actual, target:target, planDur:planDur, timeDelta:null, flow:flow,
+      pi:pi, judgeDur:dur, rawDuration:rawDur, est:null, allClean:false };
   }
   const issues = [];
-  const tips = [];
   let score = 10;
   let timeDelta = null;
-  /* ① 시간 — 목표 샷 시간 ±4초 */
+  /* ① 시간 — 목표 샷 시간 ±2초 (브루잉 ±5초보다 좁게) */
   if (planDur > 0 && dur > 0){
     timeDelta = anaR(dur - planDur, 1);
     if (Math.abs(timeDelta) > ESP_EVAL_TIME_TOL_SEC){
-      score -= Math.min(3, (Math.abs(timeDelta) - ESP_EVAL_TIME_TOL_SEC) / 4);
-      if (timeDelta < 0){
-        issues.push('빠름 ' + Math.round(Math.abs(timeDelta)) + '초 (목표 ' + fmtDurExact(planDur) + ')');
-        tips.push('분쇄를 한 단계 곱게');
-      } else {
-        issues.push('늦음 ' + Math.round(timeDelta) + '초 (목표 ' + fmtDurExact(planDur) + ')');
-        tips.push('분쇄를 한 단계 굵게');
-      }
+      score -= Math.min(3, (Math.abs(timeDelta) - ESP_EVAL_TIME_TOL_SEC) / 2.5);
+      const piTag = pi.hasPi
+        ? (' · PI ' + fmtTargetWeight(pi.piSec) + '초 ' + (pi.include ? '포함' : '제외') + ' 판정 ' + fmtDurExact(dur))
+        : '';
+      issues.push((timeDelta < 0 ? '빠름 ' : '늦음 ') + fmtTargetWeight(Math.abs(timeDelta)) + '초 (목표 ' + fmtDurExact(planDur) + piTag + ')');
     }
   }
-  /* ② 비율 — 1:1.5 ~ 1:2.6 */
+  /* ② 비율 — 1:1.7 ~ 1:2.4 */
   if (ratio > 0){
     const lo = ESP_EVAL_RATIO_WIN[0], hi = ESP_EVAL_RATIO_WIN[1];
     if (ratio < lo){
       score -= Math.min(3, (lo - ratio) * 4);
       issues.push('진한 샷 1:' + anaR(ratio, 1) + (dose > 0 && y > 0 ? ' (도징 ' + dose + 'g 대비 ' + anaR(y, 1) + 'g)' : ''));
-      tips.push('추출량을 늘리기(비율 ↑)');
     } else if (ratio > hi){
       score -= Math.min(3, (ratio - hi) * 3);
       issues.push('묽은 샷 1:' + anaR(ratio, 1) + (dose > 0 && y > 0 ? ' (도징 ' + dose + 'g 대비 ' + anaR(y, 1) + 'g)' : ''));
-      tips.push('추출량을 줄이기(비율 ↓)');
     }
   }
   /* ③ 목표 추출량 도달 */
@@ -14952,33 +15199,48 @@ function espShotEval(l){
     if (actual < target - 0.5){
       score -= 1.5;
       issues.push('목표 미달 ' + anaR(actual, 1) + 'g / ' + anaR(target, 1) + 'g');
-      tips.push('분쇄·도징을 점검');
     } else if (actual > target + Math.max(1, target * 0.1)){
       score -= 1.5;
       issues.push('목표 초과 ' + anaR(actual, 1) + 'g / ' + anaR(target, 1) + 'g');
-      tips.push('목표에서 컷되는지 확인');
     }
   }
-  /* ④ 유량 — 흔들림·채널링 */
+  /* ④ 유량 — 흔들림·채널링 (CV 산출 구간·기준값은 4장-③ 미확정이라 현행 그대로) */
   if (flow){
     if (flow.cv >= ESP_EVAL_FLOW_CV_WARN){
       score -= 1.5;
       issues.push('유량 흔들림 편차 ' + flow.cv + '%');
-      tips.push('도징 레벨링(WDT)');
     }
     if (flow.spikes > 0){
       score -= 1.5;
       issues.push('채널링 의심 — 순간 유량 ' + flow.peak.toFixed(1) + 'g/s ×' + flow.spikes);
-      tips.push('채널링 잡기(WDT·탬핑)');
     }
   }
   score = clamp(anaR(score, 1), 0, 10);
   const tone = score >= 8 ? 'good' : (score >= 6 ? 'warn' : 'bad');
   const grade = tone === 'good' ? '좋음' : (tone === 'warn' ? '보통' : '아쉬움');
-  const uniqTips = [];
-  tips.forEach(function(t){ if (uniqTips.indexOf(t) < 0) uniqTips.push(t); });
-  return { score:score, tone:tone, grade:grade, issues:issues, tips:uniqTips, ratio:anaR(ratio, 2),
-    actual:actual, target:target, planDur:planDur, timeDelta:timeDelta, flow:flow };
+  /* 농도·수율 추정 — 같은 기록 입력으로 한 번만 계산해 ev.est 에 담는다 */
+  const est = espLogEstimate(l);
+  const win = ANA_ESP_WIN;
+  const flowOk = !flow || (flow.cv < ESP_EVAL_FLOW_CV_WARN && flow.spikes === 0);
+  const estOk = !!(est && est.judge === '균형' && est.ey >= win.ey[0] && est.ey <= win.ey[1] && est.tds >= win.tds[0] && est.tds <= win.tds[1]);
+  const allClean = issues.length === 0 && flowOk && estOk && planDur > 0 && timeDelta != null && Math.abs(timeDelta) <= ESP_EVAL_TIME_TOL_SEC;
+  const tips = espCoherentTips(l, { ratio:ratio, target:target, actual:actual, timeDelta:timeDelta, flow:flow, est:est,
+    planDur:planDur, allClean:allClean });
+  return { score:score, tone:tone, grade:grade, issues:issues, tips:tips, ratio:anaR(ratio, 2),
+    actual:actual, target:target, planDur:planDur, timeDelta:timeDelta, flow:flow,
+    pi:pi, judgeDur:dur, rawDuration:rawDur, est:est,
+    ey:(est ? est.ey : null), tds:(est ? est.tds : null), judge:(est ? est.judge : null),
+    flowOk:flowOk, estOk:estOk, allClean:allClean,
+    concentration:(est ? { score:est.score, tone:est.tone, ey:est.ey, tds:est.tds, judge:est.judge, judgeTone:est.judgeTone, judgeText:est.judgeText, win:est.win } : null) };
+}
+/* 배지 '평가' 총평 — 마스터 야간 위임 확정 (2026-12-20):
+   통합 샷 퀄리티 점수(espDiagnose.score · 등급 8/6)로 통일한다. 농도·수율 추정은 '농도'로만 표기하고 배지에 재활용하지 않는다. */
+function espBadgeOf(l){
+  const ev = espDiagnose(l);
+  if (!ev) return null;
+  if (ev.insufficient) return { insufficient:true, missing:ev.missing, score:null, tone:'insufficient', grade:'측정 데이터 부족', source:'insufficient' };
+  return { score:ev.score, tone:ev.tone, grade:ev.grade, source:'shot',
+    concentration:(ev.est ? { score:ev.est.score, ey:ev.est.ey, tds:ev.est.tds, judge:ev.est.judge } : null) };
 }
 /* 기록 카드·노트 그리드 아래 진단 배너 */
 function espShotDiagHtml(l){
@@ -14989,9 +15251,20 @@ function espShotDiagHtml(l){
     return '<div class="esp-diag insufficient" data-insufficient="1">측정 데이터 부족 — 부족 항목: ' + escapeHtml(miss) +
       '<span class="adv">도징·실제 추출량이 기록되면 샷 퀄리티를 평가합니다</span></div>';
   }
-  const main = ev.issues.length ? ev.issues.join(' · ') : '목표 시간·비율·유량 모두 안정 — 지금 레시피 그대로 좋습니다';
+  /* '지금 그대로 좋다/유지' 는 전 축 무결점(allClean)일 때만 — 하나라도 벗어나면 다른 문구 (2장-3) */
+  let main;
+  if (ev.issues.length){
+    main = ev.issues.join(' · ');
+  } else if (ev.allClean){
+    main = '판정 샷 시간·비율·유량·농도(EY/TDS) 모두 기준 안 — 지금 레시피 그대로 좋습니다';
+  } else if (ev.ey != null && (ev.ey < ANA_ESP_WIN.ey[0] || ev.ey > ANA_ESP_WIN.ey[1] || (ev.judge && ev.judge !== '균형') || (ev.tds != null && (ev.tds < ANA_ESP_WIN.tds[0] || ev.tds > ANA_ESP_WIN.tds[1])))){
+    main = '목표 시간·비율·유량은 안정 — 다만 추정 ' + (ev.judge || '농도') + ' · 수율 ' + ev.ey + '%' +
+      (ev.tds != null ? ' · TDS ' + ev.tds + '%' : '') + '로 기준 밖';
+  } else {
+    main = '비율·유량·농도는 기준 안 — 레시피 목표 시간을 연결하면 시간까지 진단합니다';
+  }
   const adv = ev.tips.length ? '<span class="adv">다음 샷: ' + escapeHtml(ev.tips.join(' · ')) + '</span>' : '';
-  return '<div class="esp-diag ' + (ev.tone === 'good' ? '' : ev.tone) + '" data-espscore="' + ev.score + '">' +
+  return '<div class="esp-diag ' + (ev.tone === 'good' ? '' : ev.tone) + '" data-espscore="' + ev.score + '" data-allclean="' + (ev.allClean ? '1' : '0') + '">' +
     escapeHtml(main) + adv + '</div>';
 }
 /* 노트 분석 ① — 에스프레소도 샷 시간·비율·유량을 같은 줄 모양으로 보여 준다 */
@@ -15000,9 +15273,13 @@ function espShotEvalRowsHtml(l){
   if (!ev) return '<div class="ana-line">도징·추출량이 없어 샷 평가를 계산하지 못했습니다.</div>';
   const out = [];
   const timeTxt = ev.timeDelta == null ? '목표 시간 없음'
-    : (Math.abs(ev.timeDelta) <= ESP_EVAL_TIME_TOL_SEC ? '목표 안' : (ev.timeDelta < 0 ? '빠름 ' : '늦음 ') + Math.round(Math.abs(ev.timeDelta)) + '초');
+    : (Math.abs(ev.timeDelta) <= ESP_EVAL_TIME_TOL_SEC ? '목표 안' : (ev.timeDelta < 0 ? '빠름 ' : '늦음 ') + fmtTargetWeight(Math.abs(ev.timeDelta)) + '초');
   const timeTone = ev.timeDelta == null ? '' : (Math.abs(ev.timeDelta) <= ESP_EVAL_TIME_TOL_SEC ? 'good' : 'warn');
-  out.push('<div class="ana-row"><span class="k">샷 시간</span><b class="' + timeTone + '">' + fmtDurExact(num(l.duration, 0)) +
+  const pi = ev.pi || espPiInfo(l);
+  const piSpan = pi.hasPi
+    ? '<span style="color:var(--dim);font-weight:600"> · PI ' + fmtTargetWeight(pi.piSec) + '초 ' + (pi.include ? '포함' : '제외') + ' → 판정 ' + fmtDurExact(ev.judgeDur) + '</span>'
+    : '';
+  out.push('<div class="ana-row"><span class="k">샷 시간</span><b class="' + timeTone + '">' + fmtDurExact(num(l.duration, 0)) + piSpan +
     (ev.planDur > 0 ? '<span style="color:var(--dim);font-weight:600"> · 목표 ' + fmtDurExact(ev.planDur) + ' (' + timeTxt + ')</span>' : '') + '</b></div>');
   out.push('<div class="ana-row"><span class="k">비율 (실제)</span><b>' + (ev.ratio > 0 ? '1:' + anaR(ev.ratio, 1) : '—') +
     (ev.target > 0 && ev.actual != null ? '<span style="color:var(--dim);font-weight:600"> · 실제 ' + anaR(ev.actual, 1) + 'g / 목표 ' + anaR(ev.target, 1) + 'g</span>' : '') + '</b></div>');
@@ -15076,9 +15353,27 @@ function anaTimeHtml(d){
   if (!t) return '<div class="ana-line">추출 시간이 기록되지 않았습니다.</div>';
   const out = [];
   if (t.isEsp){
+    const pi = espPiInfo(d);
+    const jd = espJudgeDuration(d);
     out.push('<div class="ana-row"><span class="k">실제 샷 시간</span><b>' + anaR(t.dur, 1) + '초' +
-      (num(d.piSec, 0) > 0 ? '<span style="color:var(--dim);font-weight:600"> · PI ' + anaR(d.piSec, 1) + '초</span>' : '') + '</b></div>');
-    out.push('<div class="ana-line">에스프레소는 샷 시간 하나로 봅니다 — 목표 대비 진단은 푸어오버 기록에서 계산합니다.</div>');
+      (pi.hasPi ? ' · PI ' + anaR(pi.piSec, 1) + '초 ' + (pi.include ? '포함' : '제외') : '') + '</b></div>');
+    if (pi.hasPi){
+      const calc = pi.include
+        ? ('타이머 총 ' + anaR(pi.rawTotal, 1) + '초에 PI ' + anaR(pi.piSec, 1) + '초 포함 = ' + anaR(jd, 1) + '초 (본 추출 ' + anaR(pi.extractionSec, 1) + '초 + PI ' + anaR(pi.piSec, 1) + '초)')
+        : ('타이머 총 ' + anaR(pi.rawTotal, 1) + '초 − PI ' + anaR(pi.piSec, 1) + '초 = ' + anaR(jd, 1) + '초');
+      out.push('<div class="ana-line">판정 샷 시간 <b>' + anaR(jd, 1) + '초</b> — ' + calc +
+        ' (프리인퓨전 체크 ' + (pi.include ? '켜짐 · 포함' : '꺼짐 · 제외') + ')</div>');
+    }
+    const plan = draftPlan(d);
+    const planDur = plan.length ? num(plan[0].tEnd, 0) : 0;
+    if (planDur > 0 && jd > 0){
+      const delta = anaR(jd - planDur, 1);
+      const inTol = Math.abs(delta) <= ESP_EVAL_TIME_TOL_SEC;
+      out.push('<div class="ana-row"><span class="k">목표 샷 시간</span><b class="' + (inTol ? 'good' : 'warn') + '">' + fmtDurExact(planDur) + ' → ' +
+        (inTol ? '목표 안 (±' + ESP_EVAL_TIME_TOL_SEC + '초)' : (delta < 0 ? '빠름 ' : '늦음 ') + fmtTargetWeight(Math.abs(delta)) + '초') + '</b></div>');
+    } else {
+      out.push('<div class="ana-line">목표 시간이 있는 레시피를 연결하면 빠름·늦음을 ±' + ESP_EVAL_TIME_TOL_SEC + '초 기준으로 진단합니다.</div>');
+    }
     return out.join('');
   }
   if (t.target > 0){
@@ -15145,7 +15440,9 @@ function anaEstimateHtml(d){
     const ay = espLogYield(d);
     if (ay != null && ay > 0) src = Object.assign({}, d, { water:ay });
   }
-  const est = anaEstimate(src);
+  /* 에스프레소는 통합 진단 단일 소스(espDiagnose)의 ev.est · ev.tips 를 그대로 읽는다 (2장-1) */
+  const evEsp = (d && d.kind === 'espresso') ? espDiagnose(d) : null;
+  const est = (evEsp && !evEsp.insufficient && evEsp.est) ? evEsp.est : anaEstimate(src);
   if (!est){
     const label = (d && d.kind === 'espresso') ? '추출량' : '총수량';
     return '<div class="ana-line insufficient" data-insufficient="1">측정 데이터 부족 — 부족 항목: 도징, 비율. 도징(g)과 ' + label + '(g)을 입력하면 예상 TDS·EY·농도 점수를 계산합니다.</div>';
@@ -15164,8 +15461,19 @@ function anaEstimateHtml(d){
   out.push('<div class="ana-line">' + bevLine + '</div>');
   out.push('<div class="ana-line">도징 ' + fmtTargetWeight(est.dose) + 'g · 비율 <b>1:' + anaR(est.ratio, 1) + '</b>' +
     (est.ice > 0 ? ' (온수 기준)' : '') + '</div>');
+  if (est.isEsp){
+    const piE = espPiInfo(d);
+    const jdE = espJudgeDuration(d);
+    if (jdE > 0) out.push('<div class="ana-line" style="color:var(--dim)">수율 판정 샷 시간 <b>' + fmtDurExact(jdE) + '</b>' +
+      (piE.hasPi ? ' · PI ' + fmtTargetWeight(piE.piSec) + '초 ' + (piE.include ? '포함' : '제외') : '') + '</div>');
+  }
   out.push('<div class="ana-line" style="color:var(--dim)">기준 ' + est.win.label + ' — TDS ' + est.win.tds[0] + '~' + est.win.tds[1] + '% · EY ' + est.win.ey[0] + '~' + est.win.ey[1] + '%</div>');
-  out.push('<div class="ana-advice">다음 추출 제안: <b>' + escapeHtml(est.tips.join(' · ')) + '</b></div>');
+  if (est.isEsp && evEsp && !evEsp.insufficient){
+    /* 에스프레소 '다음 샷 제안'은 ① 샷 진단 배너 한 곳에만 — 같은 문구를 두 번 쓰지 않는다 (분쇄 지시는 한 곳에서만, 3장 D) */
+    out.push('<div class="ana-line" style="color:var(--dim)">다음 샷 제안은 위 ① 샷 진단의 <b>통합 진단</b>에서 한 번만 표시합니다 — 같은 단일 소스(통합 진단)를 씁니다.</div>');
+  } else {
+    out.push('<div class="ana-advice">다음 추출 제안: <b>' + escapeHtml(est.tips.join(' · ')) + '</b></div>');
+  }
   out.push('<div class="ana-note">추정 모델 — 실측 TDS(굴절계) 없이 도징·물량·얼음·시간·유량·분쇄·물온도·배전도로 계산한 참고값입니다. 굴절계 TDS가 있으면 그 값이 우선입니다.</div>');
   return out.join('');
 }
@@ -16728,14 +17036,24 @@ function anaLogSummary(l){
     return { insufficient:true, missing:missing, score:null, tone:'insufficient', grade:'측정 데이터 부족',
       ey:null, tds:null, judge:'', judgeTone:'', tips:[], win:(l.kind === 'espresso' ? ANA_ESP_WIN : ANA_GOLDEN) };
   }
-  /* 본문 분석(anaEstimateHtml)과 같은 입력을 쓴다 — 에스프레소는 실제 추출량, 푸어는 저장된 총수량.
-     푸어에 실제 최종 무게를 물량으로 넣으면 베드 잔류를 두 번 빼서 수율이 틀어진다. */
-  let src = l;
+  /* 에스프레소 — 통합 진단 단일 소스(espDiagnose)의 ev.est · ev.tips 를 읽는다.
+     배지 총평 기준은 espBadgeOf() 한 곳에서만 결정한다(4장-② 미확정 — 현행: 농도 점수). */
   if (l.kind === 'espresso'){
-    const ay = espLogYield(l);
-    if (ay != null && ay > 0) src = Object.assign({}, l, { water:ay });
+    const ev = espDiagnose(l);
+    if (!ev) return null;
+    if (ev.insufficient){
+      return { insufficient:true, missing:ev.missing, score:null, tone:'insufficient', grade:'측정 데이터 부족',
+        ey:null, tds:null, judge:'', judgeTone:'', tips:[], win:ANA_ESP_WIN };
+    }
+    const b = espBadgeOf(l);
+    const est = ev.est || {};
+    return { score:b.score, tone:b.tone, grade:b.grade, ey:est.ey, tds:est.tds,
+      judge:est.judge, judgeTone:est.judgeTone, tips:ev.tips, win:est.win || ANA_ESP_WIN,
+      shotScore:ev.score, shotGrade:ev.grade, badgeSource:b.source };
   }
-  const est = anaEstimate(src);
+  /* 본문 분석(anaEstimateHtml)과 같은 입력을 쓴다 — 푸어는 저장된 총수량.
+     푸어에 실제 최종 무게를 물량으로 넣으면 베드 잔류를 두 번 빼서 수율이 틀어진다. */
+  const est = anaEstimate(l);
   if (!est) return null;
   const grade = est.score >= 8.5 ? '좋음' : (est.score >= 6.5 ? '보통' : '아쉬움');
   return { score:est.score, tone:est.tone, grade:grade, ey:est.ey, tds:est.tds,
@@ -21178,7 +21496,7 @@ function openRecipeSheet(mode, kindOpt, recipeIdOpt, opts){
     : (kindOpt ? kindOpt === 'espresso' : (brewMode === 'espresso'));
   let r = isEdit ? editRecipe : (isEsp ? {
     name: '', beanName: '', machine: '아이카프 알카이드 i9', basket: 'IMS 빅뱅 18~20g', grinder: '말코닉 X64 SD', grind: '', grindUm: null,
-    temp: recEspressoTemp('미디엄'), dose: 18.5, water: 36, ice: 0, duration: 30, flow: 1.4, memo: '', steps: []
+    temp: recEspressoTemp('미디엄'), dose: 18.5, water: 36, ice: 0, duration: 30, piSec: null, piInclude: true, flow: 1.4, memo: '', steps: []
   } : {
     /* 새 브루잉 기본값 — 도징 20g / 총수량 300g (1:15 · 뜸 60 + 1차 120 + 2차 120, 3:30) */
     name: '', beanName: '', dripper: '오리가미 드리퍼 M', grinder: ((mainGrinder() || {}).name || '타임모어 휘리 01S'), grind: '', grindUm: null, temp: 92, dose: 20, water: 300, ice: 0,
@@ -21258,6 +21576,8 @@ function openRecipeSheet(mode, kindOpt, recipeIdOpt, opts){
   initRecipeDrinkMode(r.ice != null ? r.ice : 0, { chillingBall: !!r.chillingBall });
   setv('#rDuration', r.duration != null ? r.duration : '');
   setv('#rPiSec', r.piSec != null ? r.piSec : '');
+  if ($('#rPiInclude')) $('#rPiInclude').checked = (r.piInclude !== false);
+  if ($('#rPiIncludeWrap')) $('#rPiIncludeWrap').classList.toggle('on', r.piInclude !== false && r.piSec != null && r.piSec !== '');
   setv('#rMemo', r.memo || '');
   /* 레시피에 기록된 물 — 추천으로 채웠거나 저장해 둔 물 이름·수질·이유를 다시 보여 준다 */
   setv('#rWaterName', r.waterName || '');
@@ -21329,6 +21649,7 @@ function readRecipeForm(){
     filterType: isEspSheet() ? null : recipeSheetFilterType,
     duration: ($('#rDuration') && $('#rDuration').value !== '') ? num($('#rDuration').value, null) : null,
     piSec: (isEspSheet() && $('#rPiSec') && $('#rPiSec').value !== '') ? num($('#rPiSec').value, null) : null,
+    piInclude: isEspSheet() ? !!(($('#rPiInclude') || {}).checked) : null,
     memo: ($('#rMemo') ? ($('#rMemo').value || '').trim() : ''),
     waterName: ($('#rWaterName') ? ($('#rWaterName').value || '').trim() : ''),
     waterWhy: ($('#rWaterWhy') ? ($('#rWaterWhy').value || '').trim() : ''),
@@ -21343,7 +21664,9 @@ function updateRecipeSummary(){
   if (isEsp){
     const r = readRecipeForm();
     out.innerHTML = '추출량 <b>' + (r.water != null ? r.water : '—') + 'g</b> · 비율 ' + ratioStr(r.dose, r.water) +
-      ' · 목표 ' + (r.duration ? fmtClock(r.duration) : '—') + (r.piSec ? ' · PI ' + r.piSec + '초' : '') + recipeDrinkSummary();
+      ' · 목표 ' + (r.duration ? fmtClock(r.duration) : '—') + (r.piSec ? (' · PI ' + r.piSec + '초 ' + (r.piInclude ? '포함' : '제외')) : '') + recipeDrinkSummary();
+    const wrapPi = $('#rPiIncludeWrap');
+    if (wrapPi) wrapPi.classList.toggle('on', !!r.piInclude && r.piSec != null && r.piSec !== '');
     return;
   }
   const col = collectStepRows();
@@ -21379,7 +21702,7 @@ function saveRecipeForm(){
     if (col.errors.length){ toast(col.errors[0]); return; }
     if (!data.steps.length){ toast('푸어 단계를 하나 이상 넣어 주세요'); return; }
   }
-  if (isEsp){ data.steps = []; data.duration = data.duration || 30; data.filterType = null; } else { data.piSec = null; }
+  if (isEsp){ data.steps = []; data.duration = data.duration || 30; data.filterType = null; data.piInclude = data.piInclude !== false; } else { data.piSec = null; data.piInclude = null; }
   /* 2026-12-20 — 라이브러리(스페셜·스탠다드) 참조 레시피는 DB.recipes가 아닌 LIB_RUNTIME에만 있다.
      · 참조를 편집해 저장하면 내 레시피로 새로 저장한다.
      · 참조·복사본에 붙어 있던 '원두 없음(noBean: true)' 표시는 원두를 고르거나 이름을 넣으면 해제한다
@@ -21604,6 +21927,154 @@ function recEspressoTemp(v){
   const key = (typeof v === 'object' && v) ? v.key : recRoastSpec(v).key;
   const t = REC_ESPRESSO_TEMPS[key];
   return t == null ? 89 : t;
+}
+
+/* ---------------- 에스프레소 추천 정교화 (2026-12-20 지시서 + 마스터 추가 지시) ----------------
+   · 도징 g 기준 분쇄(μm): 배전도(Agtron 8단계가 있으면 그 값) · 가공 · 도징 · 디게싱 상태 보정
+   · 그라인더 DB 분쇄도표의 에스프레소 구간(180~380μm)으로 다이얼·클릭 변환
+   · 배전도 → 온도(기존 밴드)·목표 시간·프리인퓨전 기본값, 원두 상태(디게싱 경과/권장일) → 분쇄·온도 미세 보정
+   · 머신이 추천 샷 프로파일 DB와 맞으면 그 공식값(중간값·배전도별 온도)을 우선한다.
+   근거(크로스체크):
+     - Clive Coffee 「How to Dial In Espresso With a New Bag of Beans」: 다크는 더 부서지기 쉽고
+       가용 성분이 빨리 나와 조금 더 굵게·짧게, 라이트는 밀도가 높아 더 곱게·길게·뜨겁게.
+     - Barista Hustle 「Why Do Espresso Shots Run Faster?」(SCA Freshness Handbook 인용):
+       아주 신선한 원두는 같은 샷 시간을 내려면 오히려 조금 더 곱게, 그 뒤로 오래될수록 더 곱게.
+     - Dial Your Shot 「Espresso Grind Size」: 로스팅 3~21일이 안정 구간, 4주 이상 산화하면
+       CO2가 줄어 물이 더 잘 통과해 빨라지므로 더 곱게. */
+const REC_ESP_GRIND_UM = { '라이트':220, '시티':238, '미디엄':250, '풀시티':265, '다크':280 };
+const REC_ESP_TIME_SEC = { '라이트':32, '시티':30, '미디엄':29, '풀시티':27, '다크':25 };
+const REC_ESP_PI_SEC   = { '라이트':6,  '시티':5,  '미디엄':5,  '풀시티':4,  '다크':3  };
+const REC_ESP_DOSE_REF_G = 18;
+const REC_ESP_DEGAS_ADJ = {
+  fresh: { um:-12, temp:-1, why:'방금 로스팅 — CO2가 많아 흐름이 불안정, 조금 더 곱게' },
+  wait:  { um:-8,  temp:-1, why:'디게싱 중 — CO2가 남아 있어 조금 더 곱게' },
+  stale: { um:-8,  temp:0,  why:'적기 지남(산화) — 흐름이 빨라져 조금 더 곱게' },
+  done:  { um:0,   temp:0,  why:'디게싱 적기 — 보정 없음' },
+  none:  { um:0,   temp:0,  why:'원두 정보 없음 — 배전도 기준' }
+};
+/* 숫자 또는 '25~30' 같은 범위의 가운데 값. '미확인 …' 처럼 숫자로 시작하지 않으면 null */
+function recProfileNumberMid(v){
+  const t = String(v == null ? '' : v).trim();
+  if (!t) return null;
+  const m = t.match(/^(\d+(?:\.\d+)?)(?:\s*(?:[~\-–]|to)\s*(\d+(?:\.\d+)?))?/);
+  if (!m) return null;
+  const a = Number(m[1]), b = (m[2] != null ? Number(m[2]) : a);
+  if (!isFinite(a) || !isFinite(b)) return null;
+  return Math.round(((a + b) / 2) * 10) / 10;
+}
+/* 샷 프로파일 온도 문장 — 숫자로 시작하면 그 값, '예열 LOW 85℃(다크)·MEDIUM 90℃(미디엄)·HIGH 95℃(라이트)'면 배전도에 맞는 값 */
+function recProfileTempForRoast(v, roastKey){
+  const t = String(v == null ? '' : v).trim();
+  if (!t) return null;
+  const direct = recProfileNumberMid(t);
+  if (direct != null) return direct;
+  const pick = (roastKey === '라이트') ? /HIGH\s*(\d+(?:\.\d+)?)/i
+    : ((roastKey === '다크' || roastKey === '풀시티') ? /LOW\s*(\d+(?:\.\d+)?)/i : /MEDIUM\s*(\d+(?:\.\d+)?)/i);
+  const m = t.match(pick);
+  if (m) return Number(m[1]);
+  const any = t.match(/(\d+(?:\.\d+)?)\s*℃/);
+  return any ? Number(any[1]) : null;
+}
+/* 원두 상태 — 디게싱 권장일(beanDegasDays) · 로스팅 경과일(dayDiff) */
+function recEspressoDegasState(bean){
+  if (!bean) return { state:'none', d:null, days:null, label:'원두 미선택 · 배전도 기준' };
+  const days = beanDegasDays(bean);
+  const d = bean.roastDate ? dayDiff(String(bean.roastDate).slice(0, 10)) : null;
+  if (d === null) return { state:'none', d:null, days:days, label:'로스팅일 없음 · 권장 디게싱 ' + days + '일' };
+  if (d <= 0) return { state:'fresh', d:d, days:days, label:'방금 로스팅(0일) · 권장 디게싱 ' + days + '일' };
+  if (d < days) return { state:'wait', d:d, days:days, label:'디게싱 중 ' + d + '/' + days + '일 (D-' + (days - d) + ')' };
+  if (d > days + 21) return { state:'stale', d:d, days:days, label:'로스팅 ' + d + '일 경과 · 적기(' + days + '일) 지남' };
+  return { state:'done', d:d, days:days, label:'디게싱 완료 ' + d + '/' + days + '일' };
+}
+/* 도징 g · 배전도 · 가공 · 디게싱 → 목표 분쇄 μm (에스프레소 180~380μm 구간) */
+function recEspressoGrindUm(o){
+  o = o || {};
+  const roastKey = recRoastSpec(o.roast).key;
+  const proc = recProcessSpec(o.process);
+  const bean = o.bean || null;
+  const dose = num(o.dose, REC_ESP_DOSE_REF_G) > 0 ? num(o.dose, REC_ESP_DOSE_REF_G) : REC_ESP_DOSE_REF_G;
+  const degas = o.degas || recEspressoDegasState(bean);
+  let base = REC_ESP_GRIND_UM[roastKey];
+  let fromAgtron = false;
+  const ag = bean ? parseInt(bean.agtron, 10) : NaN;
+  if (isFinite(ag) && ag >= 15 && ag <= 105){ base = 250 + (55 - ag) * 1.3; fromAgtron = true; }
+  const processAdj = Math.round((proc.umAdj || 0) * 0.6);          /* 내추럴 +6 · 허니 +3 · 디카페인 −12 */
+  const doseAdj = Math.round(clamp((dose - REC_ESP_DOSE_REF_G) * 4, -20, 20)); /* 같은 바스켓에 더 많이 담으면 굵게 */
+  const degasAdj = (REC_ESP_DEGAS_ADJ[degas.state] || REC_ESP_DEGAS_ADJ.none).um;
+  const raw = base + processAdj + doseAdj + degasAdj;
+  const um = Math.round(clamp(raw, 180, 380) / 5) * 5;
+  return { um: um, base: Math.round(base), fromAgtron: fromAgtron, roastKey: roastKey,
+    processAdj: processAdj, doseAdj: doseAdj, degasAdj: degasAdj, degas: degas };
+}
+/* 에스프레소 그라인더 눈금 — DB 분쇄도표의 에스프레소 구간(180~380μm)만 쓴다.
+   (내장 REC_GRINDER_DB 폴백은 브루잉 기준이라 에스프레소에 쓰면 음수·0 클릭 같은 엉뚱한 값이 나온다) */
+function recEspressoGrindRef(grinderName, um){
+  const chart = recGrindChart(grinderName);
+  if (chart && chart.methods && chart.methods.espresso){
+    const conv = recGrindFromChart(chart, 'espresso', um);
+    if (conv) return conv;
+  }
+  return { known:false, fromChart:false, text:'그라인더 에스프레소 분쇄도표 없음 — 목표 ' + um + 'μm에 맞춰 조정',
+    recipeText:'', short:'μm 기준', um: um };
+}
+/* 에스프레소 스마트 추천 — 도징·추출량·온도·목표 시간·PI·분쇄(μm·그라인더 눈금)·디게싱 근거 */
+function recEspressoAdvice(input){
+  input = input || {};
+  const roast = recRoastSpec(input.roast);
+  const roastKey = roast.key;
+  const proc = recProcessSpec(input.process);
+  const bean = input.bean || null;
+  const degas = recEspressoDegasState(bean);
+  const doseRaw = num(input.dose, 0);
+  const doseIn = doseRaw > 0 ? doseRaw : 18.5;
+  const shotP = recMatchEspressoShot(input.machine || '');
+  let dose = Math.round(clamp(doseIn, 8, 40) * 10) / 10;
+  let water, temp, piSec, duration;
+  if (shotP){
+    const pd = num(shotP.dose_g, 0), py = num(shotP.yield_g, 0);
+    if (pd > 0) dose = pd;
+    water = (pd > 0 && py > 0) ? Math.round(dose * (py / pd) * 10) / 10 : Math.round(dose * 2 * 10) / 10;
+    const pTemp = recProfileTempForRoast(shotP.temp_c, roastKey);
+    temp = pTemp != null ? Math.round(pTemp) : recEspressoTemp(roastKey);
+    const pPi = recProfileNumberMid(shotP.pre_infusion_sec);
+    piSec = pPi != null ? Math.round(pPi * 10) / 10 : REC_ESP_PI_SEC[roastKey];
+    const pTotal = recProfileNumberMid(shotP.total_sec);
+    duration = pTotal != null ? Math.round(pTotal * 10) / 10 : REC_ESP_TIME_SEC[roastKey];
+  } else {
+    water = Math.round(dose * 2 * 10) / 10;
+    temp = recEspressoTemp(roastKey);
+    piSec = REC_ESP_PI_SEC[roastKey];
+    duration = REC_ESP_TIME_SEC[roastKey];
+  }
+  const dAdj = REC_ESP_DEGAS_ADJ[degas.state] || REC_ESP_DEGAS_ADJ.none;
+  if (dAdj.temp) temp = clamp(temp + dAdj.temp, 80, 97);
+  const grind = recEspressoGrindUm({ roast: roastKey, process: proc.key, bean: bean, degas: degas, dose: dose });
+  const grindRef = recEspressoGrindRef(input.grinder || '', grind.um);
+  return {
+    roast: roast, process: proc, bean: bean, degas: degas, degasAdj: dAdj, shotProfile: shotP,
+    dose: dose, water: water, ratio: water / dose, temp: temp, piSec: piSec, piInclude: true,
+    duration: duration, um: grind.um, grind: grind, grinder: grindRef, grinderName: input.grinder || '',
+    mode: input.mode === 'ice' ? 'ice' : 'hot'
+  };
+}
+function recEspressoAdviceHtml(ea){
+  if (!ea) return '';
+  const esc = escapeHtml;
+  const sign = function(n){ return (n > 0 ? '+' : '') + n; };
+  const out = [];
+  out.push('<div class="rda-sub" style="margin-top:8px">☕ 에스프레소 추천 정교화 — 도징·배전도·디게싱</div>');
+  out.push('<div class="rda-line">분쇄 <b>' + ea.um + 'μm</b>' +
+    (ea.grinder && ea.grinder.known ? ' · ' + esc(ea.grinder.text || ea.grinder.recipeText) : ' · 등록 그라인더 눈금 정보 없음') + '</div>');
+  out.push('<div class="rda-line">배전도 ' + esc(ea.roast.label) + ' 기준 ' + ea.grind.base + 'μm' +
+    (ea.grind.fromAgtron ? ' (Agtron 반영)' : '') +
+    ' · 가공 ' + esc(ea.process.key) + ' ' + sign(ea.grind.processAdj) + 'μm' +
+    ' · 도징 ' + ea.dose + 'g ' + sign(ea.grind.doseAdj) + 'μm' +
+    (ea.grind.degasAdj ? ' · 디게싱 ' + sign(ea.grind.degasAdj) + 'μm' : '') + '</div>');
+  out.push('<div class="rda-line">원두 상태: <b>' + esc(ea.degas.label) + '</b>' + (ea.degasAdj.why ? ' — ' + esc(ea.degasAdj.why) : '') + '</div>');
+  out.push('<div class="rda-line">물온도 <b>' + ea.temp + '℃</b> · 도징 ' + ea.dose + 'g → 추출량 ' + ea.water + 'g (1:' + (Math.round(ea.ratio * 10) / 10) + ')' +
+    ' · 목표 <b>' + ea.duration + '초</b> · 프리인퓨전 <b>' + ea.piSec + '초 포함</b>(체크 켜짐)</div>');
+  out.push('<div class="rda-line">에스프레소 판정은 브루잉보다 좁게 — 샷 시간 ±2초 · 비율 1:1.7~2.4 · PI 체크 상태에 따라 총 추출시간을 포함/제외합니다.</div>');
+  return out.join('');
 }
 function recRoastSpec(v){
   const s = String(v == null ? '' : v).trim().toLowerCase();
@@ -23164,33 +23635,25 @@ function fillRecipeSheetFromRecommendation(dbReady, profReady){
   }
   if (!roastTxt) setv('#rRoast', rec.roast.key);
   if (isEsp){
-    /* 에스프레소는 푸어 단계 모델이 없으므로 온도·비율만 앱 기준으로 채우고
-       분쇄·샷 시간은 지금 값을 그대로 둔다 (기기마다 다름).
-       머신이 추천 프로파일 DB(db/recommended_profiles.json)의 machine_ids·machine_names 와 맞으면
-       그 공식·검증 샷 프로파일의 도징·수율·온도·PI·목표 시간을 기준으로 채운다. */
+    /* 에스프레소 스마트 추천 — 머신 공식 샷 프로파일이 있으면 그 값을 우선하고,
+       없으면 배전도·가공·도징 g·원두 상태(디게싱)로 온도·목표 시간·PI·분쇄(μm·그라인더 눈금)를 계산한다.
+       추천 레시피는 PI 체크박스를 켜고(PI 포함) 채운다. */
     const machineName = ($('#rMachine') ? String($('#rMachine').value || '').trim() : '');
-    const shotP = recMatchEspressoShot(machineName);
-    rec.shotProfile = shotP;
-    let temp = recEspressoTemp(rec.roast.key);
-    let dose = (isFinite(doseNow) && doseNow > 0) ? doseNow : 18.5;
-    let water = Math.round(dose * 2 * 10) / 10;
-    if (shotP){
-      const pd = num(shotP.dose_g, 0);
-      const py = num(shotP.yield_g, 0);
-      if (pd > 0) dose = pd;
-      water = (pd > 0 && py > 0) ? Math.round(dose * (py / pd) * 10) / 10 : Math.round(dose * 2 * 10) / 10;
-      const pTemp = recProfileSingleNumber(shotP.temp_c);
-      if (pTemp != null) temp = Math.round(pTemp);
-      const pPi = recProfileSingleNumber(shotP.pre_infusion_sec);
-      if (pPi != null) setv('#rPiSec', pPi);
-      const pTotal = recProfileSingleNumber(shotP.total_sec);
-      if (pTotal != null) setv('#rDuration', pTotal);
-    }
+    const ea = recEspressoAdvice({
+      bean: bean, roast: roastTxt || rec.roast.key, process: processKey,
+      machine: machineName, grinder: grinder, dose: (isFinite(doseNow) && doseNow > 0) ? doseNow : null, mode: mode
+    });
+    rec.shotProfile = ea.shotProfile;
     const iceEsp = (mode === 'ice');
     /* 아이스(에스프레소)는 얼음을 넣지 않고 🧊 칠링볼로 식힌다 — 희석이 없으므로 추출량은 1:2 그대로 */
-    setv('#rTemp', temp);
-    setv('#rDose', dose);
-    setv('#rWater', water);
+    setv('#rTemp', ea.temp);
+    setv('#rDose', ea.dose);
+    setv('#rWater', ea.water);
+    setv('#rDuration', ea.duration);
+    setv('#rPiSec', ea.piSec);
+    const piChk = $('#rPiInclude'); if (piChk) piChk.checked = true;
+    setv('#rGrindUm', ea.um);
+    if (ea.grinder && ea.grinder.known && ea.grinder.recipeText) setv('#rGrind', ea.grinder.recipeText);
     if (iceEsp){
       const cb = $('#rEspChillingBall'); if (cb) cb.checked = true;
       const ie = $('#rIce'); if (ie){ ie.value = '0'; ie.disabled = true; }
@@ -23201,18 +23664,22 @@ function fillRecipeSheetFromRecommendation(dbReady, profReady){
       const cb = $('#rEspChillingBall'); if (cb) cb.checked = false;
       renderEspChillingBall();
     }
-    const ratioTxt = '1:' + (Math.round((water / dose) * 10) / 10);
-    setv('#rMemo', '추천 · ' + rec.roast.label + ' → ' + temp + '℃ · ' + ratioTxt + ' (' + dose + 'g → ' + water + 'g)'
-      + (shotP ? ' · 근거 프로파일 ' + recProfileBadgeOf(shotP) : '')
+    const ratioTxt = '1:' + (Math.round((ea.water / ea.dose) * 10) / 10);
+    setv('#rMemo', '추천 · ' + rec.roast.label + ' → ' + ea.temp + '℃ · ' + ratioTxt + ' (' + ea.dose + 'g → ' + ea.water + 'g)'
+      + ' · ' + ea.um + 'μm' + (ea.grinder && ea.grinder.known ? ' (' + ea.grinder.recipeText + ')' : '')
+      + ' · PI ' + ea.piSec + '초 포함 · 목표 ' + ea.duration + '초'
+      + ' · ' + ea.degas.label
+      + (ea.shotProfile ? ' · 근거 프로파일 ' + recProfileBadgeOf(ea.shotProfile) : '')
       + (iceEsp ? ' · 🧊 칠링볼(얼음 0g, 추출량 유지)' : '')
       + (bean ? ' · ' + bean.name : ' · 원두 미선택 — 배전도 기준')
       + (wPickRec ? ' · 물 ' + wPickRec.name : ''));
     if (explain){
-      explain.innerHTML = recProfileBasisHtml(shotP, 'espresso');
+      explain.innerHTML = recProfileBasisHtml(ea.shotProfile, 'espresso') + recEspressoAdviceHtml(ea);
       explain.classList.toggle('hidden', !explain.innerHTML);
     }
     updateRecipeSummary();
-    toast('추천 값 채움 · ' + temp + '℃ · ' + dose + 'g → ' + water + 'g' + (shotP ? ' · ' + recProfileBadgeOf(shotP) : '') + (iceEsp ? ' · 🧊 칠링볼' : ''));
+    toast('추천 값 채움 · ' + ea.temp + '℃ · ' + ea.dose + 'g → ' + ea.water + 'g · ' + ea.um + 'μm · PI ' + ea.piSec + '초 포함' +
+      (ea.shotProfile ? ' · ' + recProfileBadgeOf(ea.shotProfile) : '') + (iceEsp ? ' · 🧊 칠링볼' : ''));
     return;
   }
   setv('#rTemp', rec.temp);
@@ -23435,6 +23902,7 @@ function bindEvents(){
       if (isFinite(n) && n > 0) setEspFreeDose(n);
     });
     espMetaBox.addEventListener('change', function(e){
+      if (e.target && e.target.id === 'espPiInclude'){ setEspPiInclude(e.target.checked); return; }
       if (!e.target || e.target.id !== 'espFreeDose') return;
       e.target.value = String(setEspFreeDose(e.target.value));
     });
@@ -23616,8 +24084,11 @@ function bindEvents(){
       updateRecipeSummary();
     }
   });
-  ['#rName', '#rBeanName', '#rDripper', '#rGrinder', '#rGrind', '#rGrindUm', '#rTemp', '#rDose', '#rWater', '#rIce', '#rDuration', '#rMemo'].forEach(function(sel){
+  ['#rName', '#rBeanName', '#rDripper', '#rGrinder', '#rGrind', '#rGrindUm', '#rTemp', '#rDose', '#rWater', '#rIce', '#rDuration', '#rPiSec', '#rMemo'].forEach(function(sel){
     const el = $(sel); if (el) el.addEventListener('input', updateRecipeSummary);
+  });
+  ['#rPiInclude'].forEach(function(sel){
+    const el = $(sel); if (el) el.addEventListener('change', updateRecipeSummary);
   });
   /* 사용 필터 칸 — 누르면 그 형태로 덮어쓰고 저장한다 (드리퍼를 다시 바꾸면 자동 선택으로 돌아간다) */
   const rFilterTypeEl = $('#rFilterType');
