@@ -11,8 +11,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var CACHE_NAME = CACHE_PREFIX + 'v37-2026-12-20';   /* 2026-12-20 v37 — 검증 잔여분 4건(제로바이패스 배지·복사본 온도 스테이징·기존 복사본 마이그레이션·1초 겹침 정리) + 저울 무게 먹통 진단 로그·워치독 (v36 스킨 화살표·v35 변경 유지) */
-var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
+var CACHE_NAME = CACHE_PREFIX + 'v38-2026-12-20';   /* 2026-12-20 v38 — 홈 브루잉(Brewing) 카드 아이콘을 브루잉 스탠드 일러스트(assets/home/brewing-icon.png)로 교체 (v37 검증 잔여분 4건·저울 진단 유지) */
+var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './assets/home/brewing-icon.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
   './assets/skins/paper-grain.svg', './assets/skins/velvet-bg.webp', './assets/skins/velvet-bg-landscape.webp', './assets/skins/neon-bg.webp', './assets/skins/neon-bg-landscape.webp',
   './assets/skins/xmas-knit-bg.webp', './assets/skins/xmas-knit-bg-landscape.webp',
   './assets/skins/xmas-snow-tl.webp', './assets/skins/xmas-snow-tr.webp', './assets/skins/xmas-frost-bl.webp', './assets/skins/xmas-frost-br.webp',
