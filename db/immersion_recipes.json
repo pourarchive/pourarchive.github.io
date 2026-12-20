@@ -650,7 +650,7 @@
           "endTimeSec": 20,
           "targetCumulativeG": 250,
           "add": 250,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "closed",
           "tempNum": 93
         },
@@ -905,7 +905,7 @@
           "endTimeSec": 65,
           "targetCumulativeG": 240,
           "add": 190,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "closed",
           "tempNum": 92
         },
@@ -1015,7 +1015,7 @@
           "endTimeSec": 70,
           "targetCumulativeG": 200,
           "add": 150,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "open",
           "tempNum": 93
         },
@@ -1126,7 +1126,7 @@
           "endTimeSec": 70,
           "targetCumulativeG": 200,
           "add": 150,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "closed",
           "tempNum": 92
         },
@@ -1236,7 +1236,7 @@
           "endTimeSec": 70,
           "targetCumulativeG": 100,
           "add": 60,
-          "handlingKind": "대기",
+          "handlingKind": "써클 푸어 (원두까지)",
           "valve": "open",
           "tempNum": 92
         },
@@ -1253,7 +1253,7 @@
           "endTimeSec": 110,
           "targetCumulativeG": 200,
           "add": 100,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "closed",
           "tempNum": 75
         },
@@ -1345,7 +1345,7 @@
           "endTimeSec": 65,
           "targetCumulativeG": 150,
           "add": 100,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "open",
           "tempNum": 96
         },
@@ -1362,7 +1362,7 @@
           "endTimeSec": 105,
           "targetCumulativeG": 240,
           "add": 90,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "closed",
           "tempNum": 96
         },
@@ -1455,7 +1455,7 @@
           "endTimeSec": 65,
           "targetCumulativeG": 320,
           "add": 160,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "closed",
           "tempNum": 92
         },
@@ -1820,7 +1820,7 @@
           "endTimeSec": 200,
           "targetCumulativeG": 340,
           "add": 280,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "open",
           "tempNum": null
         },
@@ -2388,7 +2388,7 @@
           "endTimeSec": 15,
           "targetCumulativeG": 200,
           "add": 200,
-          "handlingKind": "대기",
+          "handlingKind": "센터 푸어",
           "valve": "closed",
           "tempNum": 100
         },

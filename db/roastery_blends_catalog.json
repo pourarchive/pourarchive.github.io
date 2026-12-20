@@ -13,11 +13,12 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 43,
+      "total": 44,
       "by_major": {
         "나무사이로 (Namusairo)": 4,
         "모모스커피 (Momos Coffee)": 4,
         "앤트러사이트 (Anthracite Coffee)": 4,
+        "프릳츠 (Fritz Coffee Company)": 4,
         "180커피로스터스 (180 Coffee Roasters)": 3,
         "502커피로스터스 (502 Coffee Roasters)": 3,
         "블랙업커피 (BLACKUP COFFEE)": 3,
@@ -25,7 +26,6 @@
         "센터커피 (Center Coffee)": 3,
         "커피몽타주 (Coffee Montage)": 3,
         "테라로사 (TERAROSA)": 3,
-        "프릳츠 (Fritz Coffee Company)": 3,
         "로우키 (Lowkey Coffee)": 2,
         "커피리브레 (Coffee Libre)": 2,
         "펠트커피 (FELT Coffee)": 2,
@@ -37,9 +37,9 @@
         "미디엄": 10,
         "미디엄다크": 9,
         "다크": 8,
-        "미확인": 10
+        "미확인": 11
       },
-      "composition_disclosed": 33
+      "composition_disclosed": 34
     },
     "fields": {
       "roast_level": "로스터리 표기 원문(예: '미디엄 다크 (Difluid 색도 61)') — 정규화 값은 medium(roast_group)",
@@ -164,6 +164,52 @@
             {
               "minor": "공기와 꿈 (L'air et les songes)",
               "id": "anthracite-air-dreams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "프릳츠 (Fritz Coffee Company)",
+      "count": 4,
+      "mediums": [
+        {
+          "medium": "라이트",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "서울 시네마 (Seoul Cinema)",
+              "id": "fritz-seoul-cinema"
+            }
+          ]
+        },
+        {
+          "medium": "미디엄",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "잘 되어 가시나 (Everything Good)",
+              "id": "fritz-everything-good"
+            }
+          ]
+        },
+        {
+          "medium": "미디엄다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "올드독 (Old Dog)",
+              "id": "fritz-old-dog"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "크리스마스 블렌드 2026 (Christmas Blend)",
+              "id": "fritz-christmas-blend-2026"
             }
           ]
         }
@@ -392,42 +438,6 @@
             {
               "minor": "올데이 블렌드 (All Day Blend)",
               "id": "terarosa-all-day"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "프릳츠 (Fritz Coffee Company)",
-      "count": 3,
-      "mediums": [
-        {
-          "medium": "라이트",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "서울 시네마 (Seoul Cinema)",
-              "id": "fritz-seoul-cinema"
-            }
-          ]
-        },
-        {
-          "medium": "미디엄",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "잘 되어 가시나 (Everything Good)",
-              "id": "fritz-everything-good"
-            }
-          ]
-        },
-        {
-          "medium": "미디엄다크",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "올드독 (Old Dog)",
-              "id": "fritz-old-dog"
             }
           ]
         }
@@ -1253,6 +1263,23 @@
       "official_url": "https://m.lussolab.co.kr/goods/goods_view.php?goodsNo=1000000004",
       "notes": "공식몰 PC(lussolab.co.kr)은 403, 모바일(m.lussolab.co.kr)에서 확인. 200g/500g 24,000원. 공식 에스프레소 가이드(2샷 기준): 원두 18g(±1) · 추출 시간 25s(±3) · 추출량 35g(±3) · 아메리카노 물 250mL. 로스팅 1개월 이내 발송. 같은 루소의 클래식·밸런스·아로마는 공식 상세 텍스트 미확보로 보류(코케비즈 데이터만 확인).",
       "search_text": "커피루소 (coffee lusso) 미디엄 에스프레션 (espression) 미디엄 (코케비즈 판매 페이지 표기 — 공식 상세 표기 미확인) 콜롬비아 30% · 인도네시아 30% · 에티오피아 20% · 브라질 bsca 20% true 바스마티쌀, 맥아, 조청, 밀크초콜릿 에스프레소·밀크 베이스 (공식 '우유와 잘 어울리는 풍부한 바디감'·'모든 레시피에 어울리는 블렌드') 밀크초콜릿 단맛과 곡물의 고소함 조화(공식) · 코케비즈 5점 척도 바디 4·산미 2·단맛 4·쓴맛 3 공식몰 pc(lussolab.co.kr)은 403, 모바일(m.lussolab.co.kr)에서 확인. 200g/500g 24,000원. 공식 에스프레소 가이드(2샷 기준): 원두 18g(±1) · 추출 시간 25s(±3) · 추출량 35g(±3) · 아메리카노 물 250ml. 로스팅 1개월 이내 발송. 같은 루소의 클래식·밸런스·아로마는 공식 상세 텍스트 미확보로 보류(코케비즈 데이터만 확인)."
+    },
+    {
+      "id": "fritz-christmas-blend-2026",
+      "major": "프릳츠 (Fritz Coffee Company)",
+      "medium": "미확인",
+      "minor": "크리스마스 블렌드 2026 (Christmas Blend)",
+      "roastery": "프릳츠 (Fritz Coffee Company)",
+      "blend_name": "크리스마스 블렌드 2026 (Christmas Blend)",
+      "roast_level": "미확인 (공식 로스팅 포인트 미표기)",
+      "composition": "에티오피아 게데브 랄레사 블랙 허니 30% · 에티오피아 리무 게라 가토 내추럴 30% · 코스타리카 비스타 알 바예 빌라 사르치 옐로 허니 30% · 콜롬비아 엘 디비소 시드라 내추럴 10% (에티오피아 60·코스타리카 30·콜롬비아 10)",
+      "composition_disclosed": true,
+      "tasting_notes": "베리, 초콜릿, 패션프루츠 잼, 로즈힙의 긴 여운",
+      "recommended_use": "미확인 (필터·에스프레소 공통 표기)",
+      "body_acidity_balance": "베리 산미 · 초콜릿 단맛 · 패션프루츠 잼의 화사함 · 로즈힙의 긴 여운 (프릳츠 공식 표현)",
+      "official_url": "https://www.kurly.com/goods/1002674008",
+      "notes": "2026-11-23 프릳츠 시즌 한정(도화·원서·양재·성산·장충 매장·홈페이지 동시). 원두 200g 22,000원, 드립백 12g×6 13,000원. 공식 홈페이지 상품 페이지 직접 확인 안 됨(fritz.co.kr) — 컬리·every.coffee·specialitycoffee.ca 교차 확인. 컬리: 2026-12-10 이후 제조분 발송 / specialitycoffee.ca: 로스팅일 2026-12-14 표기.",
+      "search_text": "프릳츠 (fritz coffee company) 미확인 크리스마스 블렌드 2026 (christmas blend) 미확인 (공식 로스팅 포인트 미표기) 에티오피아 게데브 랄레사 블랙 허니 30% · 에티오피아 리무 게라 가토 내추럴 30% · 코스타리카 비스타 알 바예 빌라 사르치 옐로 허니 30% · 콜롬비아 엘 디비소 시드라 내추럴 10% (에티오피아 60·코스타리카 30·콜롬비아 10) true 베리, 초콜릿, 패션프루츠 잼, 로즈힙의 긴 여운 미확인 (필터·에스프레소 공통 표기) 베리 산미 · 초콜릿 단맛 · 패션프루츠 잼의 화사함 · 로즈힙의 긴 여운 (프릳츠 공식 표현) 2026-11-23 프릳츠 시즌 한정(도화·원서·양재·성산·장충 매장·홈페이지 동시). 원두 200g 22,000원, 드립백 12g×6 13,000원. 공식 홈페이지 상품 페이지 직접 확인 안 됨(fritz.co.kr) — 컬리·every.coffee·specialitycoffee.ca 교차 확인. 컬리: 2026-12-10 이후 제조분 발송 / specialitycoffee.ca: 로스팅일 2026-12-14 표기."
     }
   ]
 }

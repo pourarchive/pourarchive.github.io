@@ -577,7 +577,8 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .meta-item{display:flex;flex-direction:column;gap:1px;min-width:0;text-align:center}
 .meta-item span{font-size:10px;color:var(--dim);letter-spacing:.02em}
 .meta-item b{font-size:11px;color:var(--txt-2);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.meta-item b.dash{color:#52525B;font-weight:500}
+.meta-item b.dash{color:#9494A0;font-weight:500}   /* 2026-12-20 — 어두운 스킨(레이싱 그린·모노 블랙)에서 #52525B 대비 2.72:1 → #9494A0(약 6.5:1)로 읽기 좋게 보강 */
+html[data-theme="mono-white"] .meta-item b.dash{color:#52525B}
 
 /* profile chart */
 .profile-card{margin-top:4px}
@@ -604,6 +605,25 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .profile-summary b:empty::after{content:""}
 #profileChart{height:clamp(140px,18dvh,190px)}
 canvas{display:block;width:100%;border-radius:8px;background:var(--canvas-bg);touch-action:pan-y}
+/* 추출 화면 전체 단계 목록(밸브 상태·온도 스테이징) — 2026-12-20 P1-4 */
+.pour-steps-card{margin-top:8px}
+.pst-temp{font-size:11px;font-weight:800;color:var(--teal);white-space:nowrap}
+.pst-list{display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.pst-row{display:flex;align-items:baseline;gap:5px 6px;flex-wrap:wrap;font-size:11px;line-height:1.35;color:var(--muted);padding:3px 6px;border-radius:7px;background:var(--el-bg);border:1px solid var(--line-soft)}
+.pst-row.now{border-color:rgba(45,212,191,.6);background:rgba(45,212,191,.08)}
+.pst-row.gap{opacity:.92}
+.pst-row .t{font-family:ui-monospace,Menlo,monospace;font-size:10.5px;color:var(--dim);white-space:nowrap}
+.pst-main{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:3px 4px;min-width:0}
+.pst-row b{color:var(--txt-2);font-weight:700}
+.pst-row .rb-hnd{color:var(--teal);font-weight:700}
+.pst-row .g{color:var(--txt-2);font-weight:700}
+.pst-row .f{color:var(--dim);font-size:10.5px}
+.pst-temp-chip{font-size:10px;font-weight:800;color:var(--teal);white-space:nowrap}
+.pst-temp-chip.changed{color:#FCD34D}
+html[data-theme="mono-white"] .pst-temp-chip.changed{color:#8A4A08}
+html[data-theme="white-paper"] .pst-temp-chip.changed{color:#8A4A08}
+html[data-theme="ivory-letterpress"] .pst-temp-chip.changed{color:#8A4A08}
+html[data-theme="red-sheep-2027"] .pst-temp-chip.changed{color:#8A1C1C}
 
 /* virtual pour button */
 .pour-btn{
@@ -1160,8 +1180,9 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .rb-name{font-size:13.5px;font-weight:800;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rb-badge{flex:none;font-size:10px;color:var(--green);border:1px solid rgba(34,197,94,.3);border-radius:999px;padding:1px 6px}
 .rb-meta{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}
-.rb-steps{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
-.rb-step{font-size:10px;color:var(--dim);background:var(--el-bg);border:1px solid var(--line-soft);border-radius:7px;padding:2px 6px;white-space:nowrap}
+.rb-steps{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;min-width:0;max-width:100%}
+.rb-step{font-size:10px;color:var(--dim);background:var(--el-bg);border:1px solid var(--line-soft);border-radius:7px;padding:2px 6px;white-space:normal;max-width:100%;min-width:0;overflow-wrap:anywhere;line-height:1.4}
+.rb-step.gap{border-style:dashed}
 .rb-step b{color:var(--muted);font-weight:700}
 .rb-valve{font-size:9.5px;font-weight:800;border-radius:6px;padding:1px 5px;letter-spacing:-.01em}
 .rb-valve.closed{color:#FCD34D;background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.45)}
@@ -1731,6 +1752,9 @@ body.expert-dash #expertDash{display:flex}
   background:var(--dash-bg);color:var(--dash-text);overflow:hidden;user-select:none;-webkit-user-select:none;
 }
 .ed-top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:calc(var(--edh) * 0.075)}
+.ed-topleft{flex:1;min-width:0;display:flex;align-items:center;gap:8px}
+/* 2026-12-20 — 가로 계기판(전문가·초보자 공통) 단계 물온도 알약. 오버레이(.ed-bigtop 안)에 가려지지 않는 상단줄에 둔다 */
+.ed-temp{flex:none;font-size:clamp(10px,calc(var(--edh) * 0.027),15px);padding:2px 9px;border-radius:999px;line-height:1.25}
 .ed-topnote{min-width:0;font-size:clamp(10px,calc(var(--edh) * 0.028),16px);font-weight:800;color:var(--dash-muted);letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ed-topnote b{color:var(--dash-text2);font-weight:900}
 .ed-topright{flex:none;display:flex;align-items:center;gap:6px}
@@ -4039,11 +4063,9 @@ html[data-theme="amber-terminal"] body{background:transparent;font-family:var(--
 html[data-theme="amber-terminal"] .splash{background:#0A0705 url("assets/skins/amber-bg.webp") center / cover no-repeat}
 html[data-theme="amber-terminal"] .splash::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 64% 48% at 50% 48%,rgba(255,140,26,.08) 0%,rgba(255,140,26,0) 62%),linear-gradient(90deg,rgba(255,140,26,.12),transparent 16%,transparent 84%,rgba(255,140,26,.12))}
 html[data-theme="amber-terminal"] .splash-glass{filter:drop-shadow(0 0 12px rgba(255,140,26,.62)) drop-shadow(0 0 38px rgba(255,140,26,.32))}
-/* 37301 — 잔 아래 왼쪽의 주황 세리프 'P' 하나만 켜지는 로딩 */
-html[data-theme="amber-terminal"] .splash-title{position:fixed;left:15%;top:62%;display:block;font-family:"Playfair Display",Georgia,serif;font-style:normal;font-weight:800;font-size:34px;letter-spacing:0;color:#FF8C1A;line-height:1;text-shadow:0 0 14px rgba(255,140,26,.72),0 0 30px rgba(255,140,26,.38)}
-html[data-theme="amber-terminal"] .splash-title .sp,html[data-theme="amber-terminal"] .splash-title .sl:not(:first-child){display:none}
-html[data-theme="amber-terminal"] .splash-title .sl:first-child{opacity:1 !important;transform:none !important;color:#FF8C1A !important;text-shadow:0 0 14px rgba(255,140,26,.72),0 0 30px rgba(255,140,26,.38);animation:amberP 1.5s ease-in-out infinite}
-@keyframes amberP{0%,100%{opacity:1}50%{opacity:.62}}
+/* 2026-12-20 — 기본 스킨처럼 잔 아래 중앙에서 POUR ARCHIVE 11글자가 한 글자씩 켜진다 (주황 세리프 + 글로우 유지 · 'P' 한 글자 고정 해제) */
+html[data-theme="amber-terminal"] .splash-title{font-family:"Playfair Display",Georgia,serif;font-style:normal;font-weight:800;font-size:clamp(19px,6vw,30px);letter-spacing:.07em;color:#FF8C1A;line-height:1.1;text-shadow:0 0 14px rgba(255,140,26,.72),0 0 30px rgba(255,140,26,.38)}
+html[data-theme="amber-terminal"] .splash-title .sl{color:#FF8C1A;text-shadow:0 0 14px rgba(255,140,26,.72),0 0 30px rgba(255,140,26,.38)}
 html[data-theme="amber-terminal"] .topbar{
   background:linear-gradient(180deg,rgba(12,8,6,.96),rgba(10,7,5,.76));
   border-bottom:1px solid #FF8C1A;box-shadow:0 0 14px rgba(255,140,26,.26),0 4px 16px rgba(0,0,0,.55);
@@ -4498,10 +4520,9 @@ html[data-theme="white-paper"] .splash{background:#EFECE6 url("assets/skins/pape
 html[data-theme="white-paper"] .splash::before{content:"";position:absolute;top:0;right:0;width:44px;height:11px;background:#F4C21C;pointer-events:none}
 html[data-theme="white-paper"] .splash .steam{display:none}
 html[data-theme="white-paper"] .splash-glass{filter:drop-shadow(0 12px 26px rgba(20,16,10,.16))}
-/* 37243 — 잔 아래 왼쪽의 검정 산세리프 'P' 하나만 남기는 로딩 */
-html[data-theme="white-paper"] .splash-title{position:fixed;left:16%;top:62%;display:block;font-family:var(--font-sans);font-style:normal;font-weight:900;font-size:32px;letter-spacing:0;color:#101010;line-height:1;text-shadow:none}
-html[data-theme="white-paper"] .splash-title .sp,html[data-theme="white-paper"] .splash-title .sl:not(:first-child){display:none}
-html[data-theme="white-paper"] .splash-title .sl:first-child{opacity:1 !important;transform:none !important;color:#101010 !important;text-shadow:none}
+/* 2026-12-20 — 기본 스킨처럼 잔 아래 중앙에서 POUR ARCHIVE 11글자가 한 글자씩 켜진다 (검정 산세리프 유지 · 'P' 한 글자 고정 해제) */
+html[data-theme="white-paper"] .splash-title{font-family:var(--font-sans);font-style:normal;font-weight:900;font-size:clamp(19px,6vw,30px);letter-spacing:.06em;color:#101010;line-height:1.1;text-shadow:none}
+html[data-theme="white-paper"] .splash-title .sl{color:#101010;text-shadow:none}
 html[data-theme="white-paper"] .topbar{
   background:linear-gradient(180deg,rgba(245,242,236,.96),rgba(242,239,232,.88));
   border-bottom:1.5px solid #101010;box-shadow:0 1px 0 rgba(255,255,255,.6) inset;
@@ -5048,10 +5069,9 @@ html[data-theme="aurora-glass"] body{background:transparent;font-family:var(--fo
 html[data-theme="aurora-glass"] .splash{background:transparent}
 html[data-theme="aurora-glass"] body:has(#splashOverlay:not(.hidden):not(.out)) .app{visibility:hidden}
 html[data-theme="aurora-glass"] .splash-glass{filter:drop-shadow(0 16px 38px rgba(45,212,191,.30)) drop-shadow(0 0 30px rgba(139,92,246,.30))}
-html[data-theme="aurora-glass"] .splash-title{position:fixed;left:15%;top:62%;display:block;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:800;font-size:34px;letter-spacing:0;color:#2EE66B;line-height:1;text-shadow:0 0 14px rgba(46,230,107,.66),0 0 30px rgba(46,230,107,.34)}
-html[data-theme="aurora-glass"] .splash-title .sp,html[data-theme="aurora-glass"] .splash-title .sl:not(:first-child){display:none}
-html[data-theme="aurora-glass"] .splash-title .sl:first-child{opacity:1 !important;transform:none !important;color:#2EE66B !important;text-shadow:0 0 14px rgba(46,230,107,.66),0 0 30px rgba(46,230,107,.34);animation:auroraP 1.6s ease-in-out infinite}
-@keyframes auroraP{0%,100%{opacity:1}50%{opacity:.6}}
+/* 2026-12-20 — 기본 스킨처럼 잔 아래 중앙에서 POUR ARCHIVE 11글자가 한 글자씩 켜진다 (그린 이탤릭 세리프 + 글로우 유지 · 'P' 한 글자 고정 해제) */
+html[data-theme="aurora-glass"] .splash-title{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:800;font-size:clamp(18px,5.7vw,29px);letter-spacing:.06em;color:#2EE66B;line-height:1.1;text-shadow:0 0 14px rgba(46,230,107,.66),0 0 30px rgba(46,230,107,.34)}
+html[data-theme="aurora-glass"] .splash-title .sl{color:#2EE66B;text-shadow:0 0 14px rgba(46,230,107,.66),0 0 30px rgba(46,230,107,.34)}
 html[data-theme="aurora-glass"] .topbar{
   background:linear-gradient(180deg,rgba(8,14,32,.86),rgba(6,11,26,.56));
   border-bottom:1px solid rgba(255,255,255,.14);box-shadow:0 6px 24px rgba(2,6,20,.32);
@@ -5558,10 +5578,14 @@ html[data-theme="red-sheep-2027"] .splash::before{
 }
 html[data-theme="red-sheep-2027"] .splash .steam{display:none}
 html[data-theme="red-sheep-2027"] .splash-glass{filter:drop-shadow(0 14px 26px rgba(90,55,24,.30))}
-/* 37339 — 잔 아래 왼쪽의 짙은 녹색 세리프 'P' 하나만 남기는 로딩 */
-html[data-theme="red-sheep-2027"] .splash-title{position:fixed;left:18%;top:64%;display:block;font-family:var(--font-display);font-style:normal;font-weight:900;font-size:36px;letter-spacing:0;color:#0B5E2C;line-height:1;text-shadow:none}
-html[data-theme="red-sheep-2027"] .splash-title .sp,html[data-theme="red-sheep-2027"] .splash-title .sl:not(:first-child){display:none}
-html[data-theme="red-sheep-2027"] .splash-title .sl:first-child{opacity:1 !important;transform:none !important;color:#0B5E2C !important;text-shadow:none}
+/* 2026-12-20 — 기본 스킨처럼 잔 아래 중앙에서 POUR ARCHIVE 11글자가 한 글자씩 켜진다 (짙은 녹색 세리프 유지 · 'P' 한 글자 고정 해제) */
+html[data-theme="red-sheep-2027"] .splash-title{font-family:var(--font-display);font-style:normal;font-weight:900;font-size:clamp(19px,6vw,30px);letter-spacing:.06em;color:#0B5E2C;line-height:1.1;text-shadow:none}
+html[data-theme="red-sheep-2027"] .splash-title .sl{color:#0B5E2C;text-shadow:none}
+/* 가로로 돌린 낮은 화면 — 하단 양 장식이 커피잔·POUR ARCHIVE 로고와 겹치지 않게 양을 줄이고 안쪽 아래 여백으로 위로 올린다 */
+@media (max-height:560px){
+  html[data-theme="red-sheep-2027"] .splash{background:url("assets/skins/sheep-meihua.webp") left 60% / 84px 68px no-repeat,url("assets/skins/sheep-cloud-gold.webp") right 15% / 92px 43px no-repeat,url("assets/skins/sheep-splash.webp") center bottom 6px / 150px 56px no-repeat,#F2E9D8 url("assets/skins/hanji-bg.webp") center / cover no-repeat}
+  html[data-theme="red-sheep-2027"] .splash-inner{padding-bottom:80px}
+}
 
 html[data-theme="red-sheep-2027"] .topbar{
   background:linear-gradient(180deg,rgba(245,238,226,.96),rgba(242,233,216,.90));
@@ -6165,6 +6189,408 @@ html[data-theme="red-sheep-2027"] .ana-line.insufficient,html[data-theme="red-sh
 html[data-theme="red-sheep-2027"] #confirmModal .confirm-msg{color:#1C1612}
 html[data-theme="red-sheep-2027"] #confirmModal .confirm-sub{color:#5A4A40}
 
+
+/* ============================================================================
+   2026-12-20 두 번째 지시서 — 스킨 11종 버그 수정 (P0-1~3 · P1-4/5 · P2-6~9,11~12)
+   · 10번 POUR 로고 레이싱 그린 고정 유지 · 13번 스킨 선택기 좌우 화살표 순환 유지
+   ============================================================================ */
+
+/* ---------- P1-4/5 상태 색 토큰 — 스킨 토큰과 분리해 11종 공통 고정 ---------- */
+html[data-theme]{
+  --st-warn:#F59E0B; --st-warn-ink:#FCD34D; --st-warn-bg:rgba(245,158,11,.16); --st-warn-line:rgba(245,158,11,.62);
+  --st-wait:#FCD34D; --st-wait-ink:#FDE68A; --st-wait-bg:rgba(245,158,11,.14); --st-wait-line:rgba(245,158,11,.55);
+  --st-done:#22C55E; --st-done-ink:#86EFAC; --st-done-bg:rgba(34,197,94,.16); --st-done-line:rgba(34,197,94,.55);
+  --st-on:#22C55E; --st-on-bg:rgba(34,197,94,.22); --st-on-line:rgba(34,197,94,.6); --st-on-knob:#22C55E;
+  --st-weight:#16A34A; --st-flow:#EF4444;
+}
+/* 밝은 스킨(3 모노 화이트 · 4 아이보리 · 9 화이트 종이 · 11 붉은 양) — 같은 계열의 짙은 잉크로 대비 확보 */
+html[data-theme="mono-white"],html[data-theme="ivory-letterpress"],html[data-theme="white-paper"],html[data-theme="red-sheep-2027"]{
+  --st-warn:#D97706; --st-warn-ink:#B45309; --st-warn-bg:#FDF1DC; --st-warn-line:#D97706;
+  --st-wait:#B45309; --st-wait-ink:#8A4A08; --st-wait-bg:#FDF1DC; --st-wait-line:#D97706;
+  --st-done:#1F8A4A; --st-done-ink:#15803D; --st-done-bg:#E7F1E8; --st-done-line:#6FAE86;
+  --st-on:#16A34A; --st-on-bg:#16A34A; --st-on-line:#15803D; --st-on-knob:#FFFFFF;
+  --st-weight:#16A34A; --st-flow:#DC2626;
+}
+/* 8 앰버 터미널 — 스킨 주황과 구분되도록 경고만 레드 계열로 분리 */
+html[data-theme="amber-terminal"]{
+  --st-warn:#FF3B30; --st-warn-ink:#FF8A80; --st-warn-bg:rgba(255,59,48,.18); --st-warn-line:#FF3B30;
+}
+
+/* 경고(호박색 고정 · 앰버 스킨은 레드) */
+html[data-theme] .target-signal-msg,
+html[data-theme] .scale-guard,
+html[data-theme] .notice,
+html[data-theme] .ana-chip.warn,
+html[data-theme] .ana-chip.insufficient,
+html[data-theme] .esp-diag.warn,
+html[data-theme] .esp-diag.insufficient{
+  background:var(--st-warn-bg)!important;border-color:var(--st-warn-line)!important;color:var(--st-warn-ink)!important;
+}
+html[data-theme] .notice b,html[data-theme] .notice ol,
+html[data-theme] .ana-row b.warn,html[data-theme] .ana-row b.insufficient,
+html[data-theme] .ana-line.warn b,html[data-theme] .ana-line.insufficient,
+html[data-theme] .ana-pt.warn b,html[data-theme] .ana-judge.warn,
+html[data-theme] .meta-cell .v.insufficient,
+html[data-theme] .temp-pill.changed,html[data-theme] .pst-temp-chip.changed,
+html[data-theme] .stepedit .s-temp.has-own,
+html[data-theme] .bean-bell.on,html[data-theme] .wt-src.multi{
+  color:var(--st-warn-ink)!important;
+}
+html[data-theme] .temp-pill.changed{background:var(--st-warn-bg)!important;border-color:var(--st-warn-line)!important;}
+html[data-theme] .stepedit .s-temp.has-own{border-color:var(--st-warn-line)!important;}
+html[data-theme] .brew-cancel.armed{background:var(--st-warn-bg)!important;border-color:var(--st-warn-line)!important;color:var(--st-warn-ink)!important;}
+
+/* 대기(호박빛 고정) — 원형 안내·가로 오버레이·7시 배지·에스프레소 상태·디게싱 알약 */
+html[data-theme] .ring-status.drawdown .rs-main,
+html[data-theme] .ring-status.immersion .rs-main,
+html[data-theme] .ring-status.free .rs-main,
+html[data-theme] .ring-status.drawdown .rs-sub,
+html[data-theme] .ring-status.immersion .rs-sub,
+html[data-theme] .ring-status.free .rs-sub,
+html[data-theme] .step-badge.imm .hnd,
+html[data-theme] .ed-overlay.count .ed-ov b,
+html[data-theme] .ed-overlay.imm .ed-ov b,
+html[data-theme] .ed-overlay.free .ed-ov b,
+html[data-theme] .step-badge .hnd,
+html[data-theme] .degas-line.wait,
+html[data-theme] .degas-line.wait b,
+html[data-theme] .badge.wait,
+html[data-theme] .rb-valve.closed,
+html[data-theme] .ed-btn.pause:not([disabled]),
+html[data-theme] .stepedit .s-imm-wrap:has(.s-imm:checked){
+  color:var(--st-wait)!important;
+}
+html[data-theme] .ring-status.drawdown .rs-sub,
+html[data-theme] .ring-status.immersion .rs-sub,
+html[data-theme] .ring-status.free .rs-sub,
+html[data-theme] .ed-overlay.count .ed-ov span,
+html[data-theme] .degas-line.wait,
+html[data-theme] .badge.wait,
+html[data-theme] .rb-valve.closed,
+html[data-theme] .stepedit .s-imm-wrap:has(.s-imm:checked){
+  color:var(--st-wait-ink)!important;
+}
+html[data-theme] .degas-line.wait,html[data-theme] .badge.wait,html[data-theme] .rb-valve.closed{
+  background:var(--st-wait-bg)!important;border-color:var(--st-wait-line)!important;
+}
+html[data-theme] .stepedit .s-imm-wrap:has(.s-imm:checked){background:var(--st-wait-bg)!important;border-color:var(--st-wait-line)!important;}
+html[data-theme] .ed-btn.pause:not([disabled]){border-color:var(--st-wait-line)!important;}
+/* 에스프레소 상태 배지·배너 '대기/디게싱/침출' */
+html[data-theme] .esp-clock .gl-badge{
+  background:var(--st-wait-bg)!important;border-color:var(--st-wait-line)!important;color:var(--st-wait-ink)!important;
+}
+html[data-theme] .step-banner.idle .step-tag{
+  background:var(--st-wait-bg)!important;color:var(--st-wait-ink)!important;border:1px solid var(--st-wait-line)!important;
+}
+html[data-theme] .step-banner.idle{background:var(--surface2)!important;border-color:var(--line)!important;}
+
+/* 완료(초록 고정) */
+html[data-theme] .ring-status.valve-open .rs-main,
+html[data-theme] .ring-status.valve-open .rs-sub,
+html[data-theme] .step-badge.valve .hnd,
+html[data-theme] .rb-valve.open,
+html[data-theme] .degas-line.done,
+html[data-theme] .routine-btn.done,
+html[data-theme] .rt-step.done .rt-title,
+html[data-theme] .rt-step.done .rt-num,
+html[data-theme] .rt-step.done .rt-chk,
+html[data-theme] .step.done .tick,
+html[data-theme] .step-banner.done .step-tag,
+html[data-theme] .esp-clock .gl-badge.extract,
+html[data-theme] .auto-tare-status.done,
+html[data-theme] #expertDash .ed-btn.done:not([disabled]){
+  color:var(--st-done-ink)!important;
+}
+html[data-theme] .rb-valve.open,html[data-theme] .degas-line.done{
+  background:var(--st-done-bg)!important;border-color:var(--st-done-line)!important;
+}
+html[data-theme] .routine-btn.done,html[data-theme] .rt-step.done{
+  background:var(--st-done-bg)!important;border-color:var(--st-done-line)!important;
+}
+html[data-theme] .rt-step.done .rt-num,html[data-theme] .rt-step.done .rt-chk,html[data-theme] .step.done .tick,
+html[data-theme] .step-banner.done .step-tag,html[data-theme] .esp-clock .gl-badge.extract{
+  background:var(--st-done-bg)!important;border-color:var(--st-done-line)!important;
+}
+html[data-theme] .step-banner.done{background:var(--st-done-bg)!important;border-color:var(--st-done-line)!important;}
+html[data-theme] .rt-step.done .rt-num,html[data-theme] .step-banner.done .step-tag,html[data-theme] .esp-clock .gl-badge.extract{
+  color:var(--st-done-ink)!important;
+}
+html[data-theme] #expertDash .ed-btn.done:not([disabled]){
+  background:var(--st-done-bg)!important;border-color:var(--st-done-line)!important;
+}
+
+/* 토글 ON(초록 고정) — 2/3/6/11 스킨의 흰·검정·청록·변형 초록을 하나로 */
+html[data-theme] .switch.on,html[data-theme] .switch[aria-checked="true"]{
+  background:var(--st-on-bg)!important;border-color:var(--st-on-line)!important;
+}
+html[data-theme] .switch.on i,html[data-theme] .switch[aria-checked="true"] i{
+  background:var(--st-on-knob)!important;box-shadow:0 0 8px rgba(34,197,94,.45)!important;
+}
+html[data-theme] .scale-pill.on{color:var(--st-done-ink)!important;border-color:var(--st-done-line)!important;}
+html[data-theme] .scale-pill.on .led{background:#22C55E!important;box-shadow:0 0 8px rgba(34,197,94,.8)!important;}
+
+/* 무게(초록 고정) */
+html[data-theme] .weight-big,html[data-theme] .weight-big .u,
+html[data-theme] .esp-yield .vy-now,html[data-theme] .esp-yield .vy-now .u,
+html[data-theme] #expertDash .ed-wline b,html[data-theme] #expertDash .ed-wline i{
+  color:var(--st-weight)!important;-webkit-text-fill-color:var(--st-weight)!important;background:none!important;
+  text-shadow:none!important;
+}
+html[data-theme] .weight-big .u,html[data-theme] .esp-yield .vy-now .u,
+html[data-theme] #expertDash .ed-wline i{opacity:.9!important;}
+html[data-theme] .esp-yield.cut .vy-now,html[data-theme] .esp-yield.cut .vy-now .u,
+html[data-theme] #expertDash .ed-wline.over b,html[data-theme] #expertDash .ed-wline.over i{
+  color:#F87171!important;-webkit-text-fill-color:#F87171!important;
+}
+
+/* 유량 레드(고정) */
+html[data-theme] .dial-corner .v.red,html[data-theme] .ro-val.red,
+html[data-theme] #expertDash .ed-flow b,html[data-theme] #espFlow{
+  color:var(--st-flow)!important;
+}
+
+/* ---------- P0-3 밝은 스킨 에스프레소 컵·60ml 눈금 가시성 ---------- */
+html[data-theme="mono-white"] .esp-glass-wrap{
+  background:radial-gradient(ellipse at 50% 34%,#FFFFFF 0%,#E7E7E2 54%,#D2D2CB 100%);
+  border-radius:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 0 0 1.5px #151514,0 10px 22px rgba(20,20,19,.16);
+}
+html[data-theme="ivory-letterpress"] .esp-glass-wrap{
+  background:radial-gradient(ellipse at 50% 34%,#FBF6EC 0%,#EDE3D2 54%,#DCCFB9 100%);
+  border-radius:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 0 0 1.5px #B7A58B,0 10px 22px rgba(46,36,22,.18);
+}
+html[data-theme="white-paper"] .esp-glass-wrap{
+  background:radial-gradient(ellipse at 50% 34%,#FAF7F0 0%,#EDE8DD 54%,#DCD5C7 100%);
+  border-radius:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 0 0 1.5px #B9B1A3,0 10px 22px rgba(24,21,16,.16);
+}
+html[data-theme="mono-white"] .esp-glass-img{filter:brightness(.36) contrast(2.05) saturate(.8) drop-shadow(0 8px 12px rgba(20,20,19,.26))}
+html[data-theme="ivory-letterpress"] .esp-glass-img{filter:brightness(.36) contrast(2.05) sepia(.14) drop-shadow(0 8px 12px rgba(46,36,22,.24))}
+html[data-theme="white-paper"] .esp-glass-img{filter:brightness(.36) contrast(2.05) drop-shadow(0 8px 12px rgba(24,21,16,.24))}
+/* 밝은 스킨 아이콘(종·톱니) 또렷하게 */
+html[data-theme="mono-white"] .top-btn,html[data-theme="mono-white"] .iconbtn,html[data-theme="mono-white"] .bean-bell:not(.on),html[data-theme="mono-white"] #btnSettings{color:#111110!important}
+html[data-theme="ivory-letterpress"] .top-btn,html[data-theme="ivory-letterpress"] .iconbtn,html[data-theme="ivory-letterpress"] .bean-bell:not(.on),html[data-theme="ivory-letterpress"] #btnSettings{color:#231F1A!important}
+html[data-theme="white-paper"] .top-btn,html[data-theme="white-paper"] .iconbtn,html[data-theme="white-paper"] .bean-bell:not(.on),html[data-theme="white-paper"] #btnSettings{color:#101010!important}
+/* 밝은 스킨 토스트·시트 글자 대비 */
+html[data-theme="mono-white"] #toast{color:#111110}
+
+/* ---------- P0-2 전 스킨 레시피북 단계 칩 넘침 방지 ---------- */
+.rb-steps,.rb-steps *{box-sizing:border-box}
+.rb-steps{display:flex;flex-wrap:wrap;gap:4px 5px;min-width:0;max-width:100%!important}
+.rp-lib,.rb-lib,.rb-item{min-width:0}
+.rp-lib .rb-steps,.rb-lib .rb-steps{max-width:100%!important}
+.rb-step{white-space:normal!important;max-width:100%!important;min-width:0!important;overflow-wrap:anywhere!important;line-height:1.4}
+
+/* ---------- P2-6 저울 연결 칩 최소폭 · 메타 말줄임 해소 ---------- */
+.brew-statusline{gap:6px}
+.brew-statusline > .row{gap:0;overflow:visible!important;flex-wrap:nowrap}
+.scale-pill{flex:0 0 auto!important;min-width:max-content!important;overflow:visible!important;text-overflow:clip!important;justify-content:center}
+.scale-pill .txt{overflow:visible!important;text-overflow:clip!important}
+@media (max-width:400px){
+  .brew-statusline{gap:5px}
+  .brew-statusline .status-actions{gap:4px}
+  .brew-statusline .status-actions .routine-btn{padding:4px 7px;font-size:10.5px}
+  .brew-statusline .status-actions .recommend-btn{padding:4px 8px;font-size:10.5px}
+  .brew-statusline .status-actions .landscape-btn{padding:4px 7px;font-size:10.5px}
+  .scale-pill{padding:3px 8px;font-size:10.5px;gap:4px}
+  .brew-statusline .auto-tare-status{font-size:9.5px;margin-left:4px}
+}
+.meta-row .meta-item b{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.25;word-break:keep-all;overflow-wrap:anywhere}
+#recipeSelect,#espRecipeSelect{text-overflow:ellipsis}
+
+/* ---------- P2-7 디게싱 D-1 알약 자동 확장 ---------- */
+.degas-line{display:inline-flex!important;flex:0 0 auto!important;width:max-content!important;white-space:nowrap!important;overflow:visible!important;line-height:1.35;padding:3px 10px}
+.degas-line > *{flex:none}
+.item .mid .degas-line{max-width:none!important}
+.bean-bell svg{opacity:.9}
+html[data-theme="mono-white"] .bean-bell svg,html[data-theme="ivory-letterpress"] .bean-bell svg,html[data-theme="white-paper"] .bean-bell svg{opacity:1!important}
+
+/* ---------- P2-12 토스트 위치(상단) · 설정 모달 높이/하단 여백 ---------- */
+#toast{top:calc(64px + env(safe-area-inset-top,0px));bottom:auto;transform:translate(-50%,-10px);z-index:96}
+#toast.show{transform:translate(-50%,0)}
+.modal{padding:10px 12px calc(10px + var(--safe-b))}
+.sheet{max-height:calc(100dvh - 28px - var(--safe-b));-webkit-overflow-scrolling:touch;scroll-padding-bottom:24px}
+#settingsModal .sheet{padding-bottom:calc(26px + var(--safe-b))}
+.data-notice{padding-bottom:8px}
+
+/* ---------- P0-1 크리스마스(7) 장식 배경 레이어 + 비겹침 ---------- */
+html[data-theme="christmas"] .app{position:relative;z-index:1}
+html[data-theme="christmas"] #xmasDecor{z-index:0!important}
+html[data-theme="christmas"] body.expert-dash #xmasDecor{z-index:0!important}
+html[data-theme="christmas"] #expertDash{position:relative;z-index:1}
+/* 모달(설정 등)이 열리면 배경 장식은 숨겨 모달 뒤 겹침을 없앤다 */
+html[data-theme="christmas"]:has(.modal.open) #xmasDecor,
+html[data-theme="red-sheep-2027"]:has(.modal.open) #sheepDecor{display:none!important}
+/* 홈 외 화면: topbar 좌우의 뒤로·설정 아이콘과 겹치지 않게 위 홀리 장식은 숨긴다 */
+html[data-theme="christmas"]:not(:has(#view-home.active)) #xmasDecor .xd-tl,
+html[data-theme="christmas"]:not(:has(#view-home.active)) #xmasDecor .xd-tr{display:none!important}
+#xmasDecor .xd-bl{left:0;bottom:0;width:58px;height:56px;background-image:url("assets/skins/xmas-holly.webp"),url("assets/skins/xmas-bean-snowman.webp");background-position:right 2px bottom 14px,left bottom;background-size:18px auto,48px auto}
+#xmasDecor .xd-br{right:0;bottom:0;width:60px;height:58px;background-image:url("assets/skins/xmas-holly.webp"),url("assets/skins/xmas-snowman.webp");background-position:left 0px bottom 12px,right bottom;background-size:18px auto,48px auto}
+#xmasDecor .xd-s3{left:calc(50% - 104px);bottom:4px;width:14px;height:14px;opacity:.85}
+#xmasDecor .xd-s4{right:calc(50% - 104px);bottom:6px;width:16px;height:16px;opacity:.9}
+/* 홈: 위 모서리 장식은 topbar 아이콘·로고와 겹치지 않게 좌상단 커피콩 눈사람만 두고, 우상단은 비운다 */
+html[data-theme="christmas"] body:has(#view-home.active) #xmasDecor .xd-tl{left:0;top:calc(env(safe-area-inset-top,0px) + 4px);width:68px;height:58px;background-position:right 0 bottom 2px,left bottom;background-size:20px auto,48px auto}
+html[data-theme="christmas"] body:has(#view-home.active) #xmasDecor .xd-tr{display:none!important}
+html[data-theme="christmas"] body:has(#view-home.active) #xmasDecor .xd-bl{left:0;bottom:0;width:56px;height:54px;background-size:17px auto,46px auto}
+html[data-theme="christmas"] body:has(#view-home.active) #xmasDecor .xd-br{right:0;bottom:0;width:58px;height:56px;background-size:17px auto,46px auto}
+html[data-theme="christmas"] body:has(#view-home.active) #xmasDecor .xd-s1{left:calc(50% - 98px);top:calc(env(safe-area-inset-top,0px) + 108px)}
+html[data-theme="christmas"] body:has(#view-home.active) #xmasDecor .xd-s3,html[data-theme="christmas"] body:has(#view-home.active) #xmasDecor .xd-s4{bottom:4px;width:12px;height:12px}
+/* 버튼·조작이 많은 화면의 하단 고정 눈사람은 숨겨 컨트롤과 시각적으로 겹치지 않게 */
+html[data-theme="christmas"] body:has(#view-espresso.active) #xmasDecor .xd-bl,
+html[data-theme="christmas"] body:has(#view-espresso.active) #xmasDecor .xd-br,
+html[data-theme="christmas"] body:has(#view-history.active) #xmasDecor .xd-bl,
+html[data-theme="christmas"] body:has(#view-history.active) #xmasDecor .xd-br,
+html[data-theme="christmas"] body:has(#view-brew.active) #xmasDecor .xd-bl,
+html[data-theme="christmas"] body:has(#view-brew.active) #xmasDecor .xd-br,
+html[data-theme="christmas"] body:has(#view-logs.active) #xmasDecor .xd-bl,
+html[data-theme="christmas"] body:has(#view-logs.active) #xmasDecor .xd-br,
+html[data-theme="christmas"] body:has(#view-beans.active) #xmasDecor .xd-bl,
+html[data-theme="christmas"] body:has(#view-beans.active) #xmasDecor .xd-br,
+html[data-theme="christmas"] body:has(#view-tools.active) #xmasDecor .xd-bl,
+html[data-theme="christmas"] body:has(#view-tools.active) #xmasDecor .xd-br{display:none}
+/* 가로 계기판도 배경 레이어 뒤로 */
+html[data-theme="christmas"] body.expert-dash #xmasDecor .xd-br{right:2px;bottom:2px;width:46px;height:42px;background-size:26px auto,22px auto}
+html[data-theme="christmas"] body.expert-dash #xmasDecor .xd-s3,html[data-theme="christmas"] body.expert-dash #xmasDecor .xd-s4{width:12px;height:12px;bottom:4px}
+
+/* ---------- P2-9 크리스마스 니트 이음선 완화 · 설정 세그먼트 서리 침범 방지 ---------- */
+html[data-theme="christmas"] .topbar{
+  background:linear-gradient(90deg,rgba(212,175,99,.1),#D4AF63 22%,#F7E0A3 50%,#D4AF63 78%,rgba(212,175,99,.1)) center bottom / 100% 1px no-repeat,
+             linear-gradient(180deg,rgba(46,9,15,.42) 0%,rgba(46,9,15,.20) 60%,rgba(46,9,15,0) 100%)!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+  box-shadow:none!important;
+}
+html[data-theme="christmas"] .tile-box,html[data-theme="christmas"] .home-recipe-btn,
+html[data-theme="christmas"] .card,html[data-theme="christmas"] .log,
+html[data-theme="christmas"] .rb-item,html[data-theme="christmas"] .cut-card,
+html[data-theme="christmas"] .virtual-panel{
+  background-attachment:scroll,fixed!important;
+}
+html[data-theme="christmas"] .seg::before,html[data-theme="christmas"] .rb-shape-nav::before{
+  left:0!important;right:0!important;top:0!important;bottom:0!important;border-radius:inherit!important;overflow:hidden!important;
+  background-position:left -1px top -5px,right -1px top -5px,left -1px bottom -2px,right -1px bottom -2px!important;
+  background-size:28px 25px,27.5px 25px,27.5px 17px,28.5px 17px!important;
+}
+html[data-theme="christmas"] #settingsModal .seg::before{opacity:.85}
+
+/* ---------- P2-8 붉은 양(11) 장식 정리 · 완료 버튼 테마화 ---------- */
+/* 홈: 하단 카드(중앙) 바깥쪽으로 양·구름·꽃을 옮겨 카드 뒤에서 잘리지 않게 */
+html[data-theme="red-sheep-2027"]:has(#view-home.active) .sd-home-cloud{left:0px;bottom:6px;width:80px;height:52px}
+html[data-theme="red-sheep-2027"]:has(#view-home.active) .sd-home-lamb{right:0px;bottom:4px;width:96px;height:90px}
+html[data-theme="red-sheep-2027"]:has(#view-home.active) .sd-home-flower{left:auto;right:96px;bottom:2px;width:26px;height:25px}
+html[data-theme="red-sheep-2027"]:has(#view-home.active) .sd-home-cloud2{left:auto;right:122px;bottom:2px;width:64px;height:26px}
+/* 브루잉: 링 좌우 여백에 작게 배치(카드·버튼 위에 올리지 않음) */
+html[data-theme="red-sheep-2027"]:has(#view-brew.active) .sd-brew{right:0px;bottom:auto;top:32%;width:70px;height:56px}
+html[data-theme="red-sheep-2027"]:has(#view-brew.active) .sd-brew-cloud{left:2px;bottom:auto;top:34%;width:64px;height:42px}
+/* 에스프레소: 풀카드라 장식이 글자·버튼을 가리므로 숨김 */
+html[data-theme="red-sheep-2027"]:has(#view-espresso.active) .sd-esp,
+html[data-theme="red-sheep-2027"]:has(#view-espresso.active) .sd-esp-flower{display:none!important}
+html[data-theme="red-sheep-2027"] body.expert-dash:has(#view-espresso.active) #sheepDecor .sd-esp{display:none!important}
+/* 레시피북·원두/물: 카드가 화면을 채워 뒤에서 잘리므로 숨김 */
+html[data-theme="red-sheep-2027"]:has(#view-history.active) .sd-history,
+html[data-theme="red-sheep-2027"]:has(#view-beans.active) .sd-beans,
+html[data-theme="red-sheep-2027"]:has(#view-beans.active) .sd-beans-flower{display:none!important}
+/* 장비등록·추출관리: 내용이 짧으면 보이고 길어지면 스크롤 끝 여백에서 온전히 보이게 */
+html[data-theme="red-sheep-2027"] #view-tools{padding-bottom:150px}
+html[data-theme="red-sheep-2027"]:has(#view-tools.active) .sd-tools{top:auto;bottom:24px}
+html[data-theme="red-sheep-2027"] #view-logs{padding-bottom:120px}
+/* 붉은 양 — 초록 완료 버튼을 테마 주홍으로 */
+html[data-theme="red-sheep-2027"] .esp-finish,html[data-theme="red-sheep-2027"] .btn.primary.esp-finish{
+  background:linear-gradient(180deg,#A82424 0%,#8E1818 100%)!important;border:1.5px solid #7C1212!important;color:#FFFFFF!important;box-shadow:0 2px 0 #6A0E0E!important;
+}
+html[data-theme="red-sheep-2027"] .esp-finish:active{background:#7F1515!important}
+
+/* ---------- P2-11 아이보리(4) ARCHIVE 워터마크를 배경 레이어로 ---------- */
+html[data-theme="ivory-letterpress"] .sheet{
+  position:relative;isolation:isolate;background-image:none!important;
+}
+html[data-theme="ivory-letterpress"] .sheet::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;
+  opacity:.28;
+  background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27360%27%20height%3D%27260%27%20viewBox%3D%270%200%20360%20260%27%3E%3Cg%20transform%3D%27rotate%28-22%20180%20130%29%27%20fill%3D%27%233A2F20%27%20fill-opacity%3D%27.045%27%20font-family%3D%27Georgia%2C%20serif%27%3E%3Ctext%20x%3D%27180%27%20y%3D%27128%27%20text-anchor%3D%27middle%27%20font-size%3D%2744%27%20font-style%3D%27italic%27%20font-weight%3D%27700%27%20letter-spacing%3D%276%27%3EPOUR%20ARCHIVE%3C%2Ftext%3E%3Ctext%20x%3D%27180%27%20y%3D%27158%27%20text-anchor%3D%27middle%27%20font-size%3D%2711%27%20letter-spacing%3D%278%27%3ELETTERPRESS%20%C2%B7%20EST.%202026%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+  background-repeat:repeat;background-size:360px 260px;
+}
+
+
+/* ============================================================================
+   2026-12-20 V2 결정 반영 — 12번 POUR 로고 스킨별 색 토큰 · 13번 스킨 11종 목록/그리드 선택
+   ============================================================================ */
+/* ---------- 12번: POUR 로고 스킨별 팔레트 ---------- */
+html[data-theme="racing-green"]{--logo-pour:#22C55E;--logo-glow:0 0 14px rgba(34,197,94,.38)}
+html[data-theme="mono-black"]{--logo-pour:#F4F4F5;--logo-glow:none}
+html[data-theme="mono-white"]{--logo-pour:#151514;--logo-glow:none}
+html[data-theme="ivory-letterpress"]{--logo-pour:#006B35;--logo-glow:none}
+html[data-theme="midnight-velvet"]{--logo-pour:#EAD19E;--logo-glow:0 0 16px rgba(201,169,110,.42)}
+html[data-theme="neon-tokyo"]{--logo-pour:#00F0FF;--logo-glow:0 0 14px rgba(0,240,255,.55),0 0 26px rgba(255,46,147,.35)}
+html[data-theme="christmas"]{--logo-pour:#F3D999;--logo-glow:0 0 14px rgba(212,175,99,.48)}
+html[data-theme="amber-terminal"]{--logo-pour:#FFB357;--logo-glow:0 0 14px rgba(255,140,26,.52)}
+html[data-theme="white-paper"]{--logo-pour:#101010;--logo-glow:0 2px 0 rgba(244,194,28,.95)}
+html[data-theme="aurora-glass"]{--logo-pour:#7CF7D4;--logo-glow:0 0 14px rgba(124,247,212,.55),0 0 28px rgba(45,212,191,.30)}
+html[data-theme="red-sheep-2027"]{--logo-pour:#A61C1C;--logo-glow:0 1px 0 rgba(201,162,75,.35)}
+html[data-theme] .logo .lo-pour{color:var(--logo-pour,#22C55E)!important;text-shadow:var(--logo-glow,none)!important}
+
+/* ---------- 13번: 스킨 11종 목록/그리드 선택 UI ---------- */
+.skin-picker.skin-grid-wrap{display:flex;flex-direction:column;gap:8px}
+.skin-picker.skin-grid-wrap .skin-stage{min-height:0;padding:8px 10px;border-radius:14px;justify-content:flex-start}
+.skin-picker.skin-grid-wrap .skin-info{flex-direction:row;align-items:center;justify-content:flex-start;gap:9px;text-align:left;width:100%}
+.skin-picker.skin-grid-wrap .skin-swatches{flex:none;gap:4px}
+.skin-picker.skin-grid-wrap .skin-swatches i{width:16px;height:16px}
+.skin-cur-text{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}
+.skin-picker.skin-grid-wrap .skin-name{font-size:14px}
+.skin-picker.skin-grid-wrap .skin-desc{font-size:10px;line-height:1.3}
+.skin-picker.skin-grid-wrap .skin-meta{font-size:10px}
+.skin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:2px}
+.skin-card{position:relative;display:flex;align-items:center;gap:8px;width:100%;min-height:56px;padding:6px 7px;text-align:left;
+  border:1px solid var(--line);border-radius:12px;background:var(--surface2);color:var(--txt-strong);font-family:inherit;
+  touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:border-color .12s,box-shadow .12s,transform .08s}
+.skin-card:active{transform:scale(.985)}
+.skin-card:focus-visible{outline:2px solid var(--point);outline-offset:2px}
+.skin-card.on{border-color:var(--point);background:var(--point-soft);box-shadow:0 0 0 1.5px var(--point),inset 0 1px 0 rgba(255,255,255,.14)}
+.skin-prev{position:relative;flex:none;width:38px;height:44px;border-radius:9px;overflow:hidden;display:block;
+  background:linear-gradient(155deg,var(--sp0,#000) 0 58%,var(--sp1,#22C55E) 58% 100%);
+  box-shadow:0 0 0 1px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.22)}
+.skin-prev .sp-bar{position:absolute;left:5px;right:5px;top:7px;height:4px;border-radius:2px;background:var(--sp1,#22C55E);opacity:.95}
+.skin-prev .sp-card{position:absolute;left:5px;right:5px;top:15px;height:14px;border-radius:4px;background:var(--sp2,#fff);opacity:.9}
+.skin-prev .sp-dots{position:absolute;left:5px;bottom:5px;display:flex;gap:3px}
+.skin-prev .sp-dots i{width:6px;height:6px;border-radius:50%;display:block}
+.skin-prev .sp-dot1{background:var(--sp0,#000);box-shadow:0 0 0 1px var(--sp1,#22C55E)}
+.skin-prev .sp-dot2{background:var(--sp2,#fff);box-shadow:0 0 0 1px rgba(0,0,0,.18)}
+/* 스킨별 텍스처 미리보기 — 실제 스킨 배경 래스터를 작은 스와치에 얹는다 */
+.skin-prev[data-prev-theme="ivory-letterpress"]{background:url("assets/skins/paper-grain.svg"),linear-gradient(155deg,#EFE8DC 0 58%,#C6B69D 58%)}
+.skin-prev[data-prev-theme="midnight-velvet"]{background:linear-gradient(155deg,#0E162D 0 58%,#C9A96E 58%),url("assets/skins/velvet-bg.webp") center/cover}
+.skin-prev[data-prev-theme="midnight-velvet"]{background:url("assets/skins/velvet-bg.webp") center/cover}
+.skin-prev[data-prev-theme="midnight-velvet"]::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 0 62%,rgba(201,169,110,.72) 62% 100%)}
+.skin-prev[data-prev-theme="neon-tokyo"]{background:linear-gradient(155deg,#0C0716 0 55%,#FF2E93 55% 78%,#00F0FF 78% 100%)}
+.skin-prev[data-prev-theme="christmas"]{background:url("assets/skins/xmas-knit-bg.webp") center/cover}
+.skin-prev[data-prev-theme="christmas"]::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 0 60%,rgba(212,175,99,.78) 60% 100%)}
+.skin-prev[data-prev-theme="amber-terminal"]{background:url("assets/skins/amber-bg.webp") center/cover}
+.skin-prev[data-prev-theme="amber-terminal"]::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 0 62%,rgba(255,140,26,.78) 62% 100%)}
+.skin-prev[data-prev-theme="white-paper"]{background:url("assets/skins/paper-white-bg.webp") center/cover}
+.skin-prev[data-prev-theme="white-paper"]::after{content:"";position:absolute;right:0;top:0;width:13px;height:6px;background:#F4C21C}
+.skin-prev[data-prev-theme="aurora-glass"]{background:linear-gradient(155deg,#060B1A 0 45%,#2EE66B 45% 68%,#2DD4BF 68% 84%,#8B5CF6 84% 100%)}
+.skin-prev[data-prev-theme="red-sheep-2027"]{background:url("assets/skins/hanji-bg.webp") center/cover}
+.skin-prev[data-prev-theme="red-sheep-2027"]::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 0 60%,rgba(166,28,28,.78) 60% 100%)}
+.skin-card-txt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.skin-card-name{display:block;font-size:11.5px;font-weight:800;line-height:1.22;letter-spacing:-.01em;color:var(--txt-strong);word-break:keep-all;overflow-wrap:anywhere}
+.skin-card-sub{display:block;font-size:9px;font-weight:700;color:var(--muted);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.skin-card-chk{display:none;position:absolute;right:5px;top:5px;width:16px;height:16px;border-radius:50%;align-items:center;justify-content:center;
+  background:var(--point);color:var(--point-ink);font-size:10px;font-weight:900;line-height:1;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.skin-card.on .skin-card-chk{display:inline-flex}
+.skin-card.on .skin-card-name{color:var(--txt-strong)}
+.skin-card.on .skin-prev{box-shadow:0 0 0 1.5px var(--point),0 0 8px var(--point-soft)}
+@media (max-width:340px){.skin-grid{gap:4px}.skin-card{padding:5px 6px;gap:6px}.skin-prev{width:32px;height:40px}.skin-card-name{font-size:10.5px}}
+
+
+/* 12번 보강 — 스킨 토큰을 그대로 쓴 스킨별 직접 규칙(구형 브라우저·jsdom 계산값 호환) */
+html[data-theme="racing-green"] .logo .lo-pour{color:#22C55E!important;text-shadow:0 0 14px rgba(34,197,94,.38)!important}
+html[data-theme="mono-black"] .logo .lo-pour{color:#F4F4F5!important;text-shadow:none!important}
+html[data-theme="mono-white"] .logo .lo-pour{color:#151514!important;text-shadow:none!important}
+html[data-theme="ivory-letterpress"] .logo .lo-pour{color:#006B35!important;text-shadow:none!important}
+html[data-theme="midnight-velvet"] .logo .lo-pour{color:#EAD19E!important;text-shadow:0 0 16px rgba(201,169,110,.42)!important}
+html[data-theme="neon-tokyo"] .logo .lo-pour{color:#00F0FF!important;text-shadow:0 0 14px rgba(0,240,255,.55),0 0 26px rgba(255,46,147,.35)!important}
+html[data-theme="christmas"] .logo .lo-pour{color:#F3D999!important;text-shadow:0 0 14px rgba(212,175,99,.48)!important}
+html[data-theme="amber-terminal"] .logo .lo-pour{color:#FFB357!important;text-shadow:0 0 14px rgba(255,140,26,.52)!important}
+html[data-theme="white-paper"] .logo .lo-pour{color:#101010!important;text-shadow:0 2px 0 rgba(244,194,28,.95)!important}
+html[data-theme="aurora-glass"] .logo .lo-pour{color:#7CF7D4!important;text-shadow:0 0 14px rgba(124,247,212,.55),0 0 28px rgba(45,212,191,.30)!important}
+html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-shadow:0 1px 0 rgba(201,162,75,.35)!important}
+
 </style>
 
     <!-- ================= BREWING EXTRACTION ================= -->
@@ -6304,6 +6730,13 @@ html[data-theme="red-sheep-2027"] #confirmModal .confirm-sub{color:#5A4A40}
               </div>
               <canvas id="profileChart" height="150"></canvas>
             </div>
+          </div>
+          <div class="profile-card pour-steps-card hidden" id="pourStepsCard">
+            <div class="profile-head">
+              <div class="ph-left"><span class="profile-tab">전체 단계</span></div>
+              <span class="pst-temp" id="pourTempStage"></span>
+            </div>
+            <div class="pst-list" id="pourStepList"></div>
           </div>
         </div>
       </div>
@@ -6735,7 +7168,10 @@ html[data-theme="red-sheep-2027"] #confirmModal .confirm-sub{color:#5A4A40}
 <!-- ================= 가로 모드 계기판 (초보자 · 전문가) ================= -->
 <div id="expertDash" data-skin="expert" aria-hidden="true">
   <div class="ed-top">
-    <div class="ed-topnote" id="edTopNote">추출 전</div>
+    <div class="ed-topleft">
+      <div class="ed-topnote" id="edTopNote">추출 전</div>
+      <span class="temp-pill ed-temp hidden" id="edTempPill" aria-live="polite" aria-label="현재 단계 물온도"></span>
+    </div>
     <div class="ed-topright">
       <button class="ed-pill" id="edScale" type="button" aria-label="저울 상태 · 저울 연결"><span class="dot"></span><span id="edScaleTxt">저울 연결</span></button>
       <button class="ed-gear" id="edSettings" type="button" aria-label="설정 열기">⚙</button>
@@ -7328,19 +7764,20 @@ html[data-theme="red-sheep-2027"] #confirmModal .confirm-sub{color:#5A4A40}
 
       <div class="setting-block">
         <div class="setting-label">화면 스킨</div>
-        <div class="skin-picker" id="themeToggle" role="group" aria-label="화면 스킨">
-          <button type="button" class="skin-arrow" id="themePrev" data-skin-step="-1" aria-label="이전 스킨">◀</button>
+        <div class="skin-picker skin-grid-wrap" id="themeToggle" role="group" aria-label="화면 스킨">
           <div class="skin-stage">
             <div class="skin-info" id="themeInfo" aria-live="polite">
               <div class="skin-swatches" id="themeSwatches" aria-hidden="true"><i></i><i></i><i></i></div>
-              <div class="skin-name" id="themeName">레이싱 그린</div>
-              <div class="skin-meta"><span class="skin-count" id="themeCount">1 / 11</span><span class="skin-tag" id="themeTag">기본</span></div>
-              <div class="skin-desc" id="themeDesc">기본 블랙 + 레이저 그린</div>
+              <div class="skin-cur-text">
+                <div class="skin-name" id="themeName">레이싱 그린</div>
+                <div class="skin-meta"><span class="skin-count" id="themeCount">1 / 11</span><span class="skin-tag" id="themeTag">기본</span></div>
+                <div class="skin-desc" id="themeDesc">기본 블랙 + 레이저 그린</div>
+              </div>
             </div>
           </div>
-          <button type="button" class="skin-arrow" id="themeNext" data-skin-step="1" aria-label="다음 스킨">▶</button>
+          <div class="skin-grid" id="themeGrid" role="radiogroup" aria-label="스킨 11종 목록 선택"></div>
         </div>
-        <div class="hint" style="margin-top:6px">◀ ▶ 화살표로 스킨을 넘기며 바로 바꿔 볼 수 있습니다. 저울 연결등·5g 부족 경고·컷/유량 빨간선 같은 상태 색은 스킨과 관계없이 그대로 유지됩니다.</div>
+        <div class="hint" style="margin-top:6px">스킨을 한 번 탭하면 바로 바뀝니다. 저울 연결등·5g 부족 경고·컷/유량 빨간선 같은 상태 색은 스킨과 관계없이 그대로 유지됩니다.</div>
       </div>
 
       <div class="setting-row">
@@ -7887,6 +8324,7 @@ function makePhase(s, i, handling, add, pourSec, waitSec, start, end, target, st
     startG: round(startG, 1),
     kettleHeight: (s && s.kettleHeight) || defaultKettleHeight(handling, i),
     immersion: !!(s && s.immersion),
+    valve: (s && (s.valve === 'open' || s.valve === 'closed')) ? s.valve : ((s && s.immersion) ? 'closed' : 'open'),
     tempC: (s && s.tempC != null && s.tempC !== '') ? num(s.tempC, null) : null,
     isDrawdown: isDraw
   };
@@ -7897,20 +8335,38 @@ function pourPlan(recipe){
   const out = [];
   const hasExplicit = raw.some(function(s){ return s && s.startTimeSec != null && s.endTimeSec != null; });
   if (hasExplicit){
-    let prevTarget = 0;
+    let prevTarget = 0, lastEnd = 0, prevImm = false, prevTemp = null;
     raw.forEach(function(s, i){
       const handling = inferHandling(s, i, raw.length);
       const isDraw = handling === '드로다운';
-      const start = s.startTimeSec != null ? num(s.startTimeSec, 0) : (out.length ? out[out.length-1].endTimeSec : 0);
-      const pourSec = isDraw ? 0 : Math.max(0, num(s.pour, 0));
+      const start = s.startTimeSec != null ? num(s.startTimeSec, 0) : (out.length ? out[out.length-1].endTimeSec : lastEnd);
+      /* 빈 구간 — 이전 단계 종료와 다음 단계 시작 사이가 비면 '침출 대기' 단계를 끼워
+         시간·밸브·프로파일을 빈틈없이 잇는다. 밸브는 직전 단계 상태를 그대로 잉계한다 (2026-12-20 P1-3). */
+      if (start > lastEnd + 0.05){
+        const gapDur = round(start - lastEnd, 1);
+        const gapSrc = { label:'침출 대기', handling:'대기', kettleHeight:'—', flow:0, immersion:prevImm, tempC:prevTemp, isGap:true, valve: prevImm ? 'closed' : 'open' };
+        const gp = makePhase(gapSrc, out.length, '대기', 0, 0, gapDur, lastEnd, start, prevTarget, prevTarget);
+        gp.isGap = true; gp.gapSec = gapDur;
+        out.push(gp);
+      }
+      const pourSecRaw = isDraw ? 0 : Math.max(0, num(s.pour, 0));
       const waitIn = s.wait != null ? Math.max(0, num(s.wait, 0)) : null;
-      let end = s.endTimeSec != null ? num(s.endTimeSec, start + pourSec + (waitIn || 0)) : start + pourSec + (waitIn || 0);
+      const end = s.endTimeSec != null ? num(s.endTimeSec, start + pourSecRaw + (waitIn || 0)) : start + pourSecRaw + (waitIn || 0);
       let target = s.targetCumulativeG != null ? num(s.targetCumulativeG, prevTarget) : (isDraw ? prevTarget : prevTarget + num(s.add, 0));
-      const add = isDraw ? 0 : (s.add != null ? num(s.add, 0) : target - prevTarget);
+      const add = isDraw ? 0 : (s.add != null ? Math.max(0, num(s.add, 0)) : Math.max(0, round(target - prevTarget, 1)));
       if (!isDraw && s.targetCumulativeG == null) target = prevTarget + add;
+      /* 물량이 늘었는데 붓기 시간이 0으로 저장된 예전 '대기' 데이터도 붓기로 계산한다 (P0-2) */
+      const pourSec = (!isDraw && add > 0.001 && !(pourSecRaw > 0)) ? round(Math.max(0, end - start), 1) : pourSecRaw;
       const waitSec = waitIn != null ? waitIn : Math.max(0, end - start - pourSec);
-      out.push(makePhase(s, i, handling, add, pourSec, waitSec, start, end, target, prevTarget));
+      /* 저장된 유속(s.flow)이 양수면 그대로 쓴다(사용자 레시피의 명시 유속 보존).
+         '대기' 핸들링 붓기 단계처럼 유속이 0/누락이면 물량 증가분 ÷ 붓기 시간으로 계산한다 (P0-2). */
+      const flow = isDraw ? 0 : ((add > 0.001 && pourSec > 0) ? (num(s.flow, 0) > 0 ? num(s.flow, 0) : round(add / pourSec, 1)) : Math.max(0, num(s.flow, 0)));
+      const ph = makePhase(Object.assign({}, s, { flow: flow }), i, handling, add, pourSec, waitSec, start, end, target, prevTarget);
+      out.push(ph);
       prevTarget = target;
+      prevImm = !!(ph.immersion) && !ph.isDrawdown;
+      if (ph.tempC != null) prevTemp = ph.tempC;
+      lastEnd = Math.max(lastEnd, end);
     });
   } else {
     let t = 0, cum = 0;
@@ -8106,6 +8562,23 @@ function planField(s, keys, dflt){
  *  data: { points:[{t,w,f}], plan:[{tStart,tPour,tEnd,target,flow}], target, flowBand:[4,6], elapsed }
  *  opts: { height, mini, xMin, showPlan, showBand, live }
  */
+/* 프로파일 그래프 밸브 마커 — 침출(밸브 닫힘)이 시작되는 시각('close')과 다시 여는 시각('open').
+   침출 단계가 없는 레시피는 빈 배열 (2026-12-20 P1-4). */
+function chartValveMarkers(plan){
+  const out = [];
+  const list = Array.isArray(plan) ? plan : [];
+  let prevImm = false;
+  list.forEach(function(s){
+    if (!s) return;
+    const te = planField(s, ['tEnd', 'endTimeSec'], 0);
+    const st = planField(s, ['tStart', 'startTimeSec'], te);
+    const imm = !!s.immersion && !s.isDrawdown && s.handling !== '드로다운';
+    if (imm && !prevImm) out.push({ t: st, kind: 'close' });
+    else if (!imm && prevImm) out.push({ t: st, kind: 'open' });
+    prevImm = imm;
+  });
+  return out;
+}
 function drawChart(canvas, data, opts){
   if (!canvas) return;
   opts = opts || {};
@@ -8266,6 +8739,30 @@ function drawChart(canvas, data, opts){
     ctx.setLineDash([3, 3]);
     ctx.stroke();
     ctx.restore();
+
+    /* 침출(밸브 닫힘) · 개방(밸브 열림) 마커 — 프로파일 위에 세로 점선 + 🔒/🔓 (2026-12-20 P1-4) */
+    if (opts.showValve !== false){
+      const marks = chartValveMarkers(plan);
+      marks.forEach(function(m){
+        const x = X(m.t);
+        ctx.save();
+        ctx.beginPath();
+        ctx.setLineDash([2, 3]);
+        ctx.moveTo(Math.round(x) + 0.5, y0);
+        ctx.lineTo(Math.round(x) + 0.5, y0 + ph);
+        ctx.strokeStyle = m.kind === 'close' ? 'rgba(245,158,11,0.78)' : 'rgba(34,197,94,0.72)';
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+        ctx.restore();
+        ctx.save();
+        ctx.font = (opts.mini ? '8px ' : '10px ') + '-apple-system, system-ui, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'top';
+        ctx.fillStyle = m.kind === 'close' ? '#FCD34D' : '#4ADE80';
+        ctx.fillText(m.kind === 'close' ? '🔒' : '🔓', clamp(x, x0 + 8, x0 + pw - 8), y0 + 1);
+        ctx.restore();
+      });
+    }
   }
 
   // ---- target total line ----
@@ -9337,6 +9834,7 @@ const pourState = {
   stepChangedAt: 0,
   shortage: null,        /* 현재 푸어량 부족 상태 { type:'drawdown'|'rest'|'pour', diff, prevDiff?, needPour?, key } */
   shortWarnKey: '',      /* 부족 경고음을 이미 울린 단계 키 — 같은 단계에서 한 번만 울린다 */
+  tempWarnKey: '',       /* 단계 온도 변경 안내를 이미 울린 단계 키 — 같은 단계에서 한 번만 */
   shortWarnCount: 0      /* 부족 경고음 트리거 횟수 (진단·테스트용) */
 };
 
@@ -9389,6 +9887,11 @@ function toast(msg, ms){
   if (toastTimer) clearTimeout(toastTimer);
   toastTimer = setTimeout(function(){ el.classList.remove('show'); }, ms || 2400);
 }
+function hideToast(){
+  const el = $('#toast');
+  if (el) el.classList.remove('show');
+  if (toastTimer){ clearTimeout(toastTimer); toastTimer = null; }
+}
 function escapeHtml(s){
   return String(s == null ? '' : s)
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -9400,7 +9903,12 @@ function openModal(id){
      2026-12-18 마스터 제보 — 토글이 풀려 보이는 일이 없도록 열기 지점을 한 곳으로 모은다. */
   if (id === 'settingsModal' && typeof updateSettingsUI === 'function') updateSettingsUI();
 }
-function closeModal(id){ const m = $('#' + id); if (m) m.classList.remove('open'); }
+function closeModal(id){
+  const m = $('#' + id); if (m) m.classList.remove('open');
+  /* 편집 시트를 닫으면 그 안에서 띄운 저장 오류 토스트도 함께 걷어 낸다 (2026-12-20 P2-6).
+     저장 성공 경로는 closeModal 뒤에 toast()를 새로 띄우므로 영향 없다. */
+  if (id === 'recipeModal' && typeof hideToast === 'function') hideToast();
+}
 
 /* ---------------- 앱 내 확인 모달 (브라우저 confirm 대체 · P0) ----------------
    레시피·장비·기록·원두·물·블렌딩 삭제와 추출 이탈 경고를 모두 한 모달로 한다.
@@ -9526,6 +10034,15 @@ function warnPourShortage(key){
   pourState.shortWarnCount++;
   beep(330, 0.16, 0.06);
   vibrate([35, 50, 35]);
+  return true;
+}
+/* 단계 온도 변경 안내 (2026-12-20) — 온도가 바뀌는 푸어 단계에 들어갈 때만 한 번 짧은 비프·진동.
+   같은 단계에서 반복 울리지 않고, 소리 OFF면 beep()가 건너뛴다. */
+function announcePhaseTemp(key){
+  if (!key || pourState.tempWarnKey === key) return false;
+  pourState.tempWarnKey = key;
+  beep(784, 0.07, 0.045);
+  vibrate(15);
   return true;
 }
 /* 부족 안내 문구 — 드로다운·대기: 아래 줄 「푸어량이 부족합니다 (+XXg)」 / 다음 푸어: 합산 안내 */
@@ -9736,9 +10253,9 @@ function applyLayout(){
 }
 /* ---------------- 화면 스킨 11종 (2026-12-20) ----------------
    DB.prefs.theme = APP_THEMES 의 id → html[data-theme]. 기본 3종(레이싱 그린·모노 블랙·모노 화이트) + Ivory Letterpress + Midnight Velvet + Neon Tokyo + Christmas Edition + Amber Terminal + 화이트 종이 + Aurora Glass + 2027 붉은 양 한지.
-   설정의 화면 스킨은 좌우 화살표(◀ ▶)로 11종을 하나씩 순환하고, 넘길 때 방향에 맞춰 이름·스와치가 슬라이드·페이드된다.
+   설정의 화면 스킨은 11종 목록/그리드에서 카드를 한 번 탭해 바로 전환하고, 현재 스킨 요약·활성 배지·미리보기 스와치가 함께 보인다.
    색 전환은 CSS 변수와 drawChart(chartPalette)가 맡는다. 상태·알람 색(저울 초록불·5g 부족 경고·컷/유량 빨간선·파란 써클 스월·핑크 목표)은
-   모든 스킨에서 고정이고, 상단 POUR 로고도 레이싱 그린 계열 고정이다. */
+   모든 스킨에서 고정이다. 상단 POUR 로고는 스킨별 --logo-pour 토큰으로 각 팔레트에 맞는 색을 쓴다(2026-12-20 마스터 결정). */
 const APP_THEMES = [
   { id:'racing-green', name:'레이싱 그린', tag:'기본', desc:'기본 블랙 + 레이저 그린', sw:['#000000','#22C55E','#FFFFFF'], color:'#000000', scheme:'dark' },
   { id:'mono-black', name:'모노 블랙', tag:'다크', desc:'차분한 블랙 · 화이트 포인트', sw:['#000000','#F4F4F5','#2C2C30'], color:'#000000', scheme:'dark' },
@@ -9765,12 +10282,37 @@ function themeIndex(t){
   for (let i = 0; i < APP_THEMES.length; i++){ if (APP_THEMES[i].id === t) return i; }
   return 0;
 }
-function stepTheme(dir){
-  const n = APP_THEMES.length;
-  const d = dir < 0 ? -1 : 1;
-  const i = themeIndex(appTheme());
-  const next = APP_THEMES[((i + d) % n + n) % n];
-  DB.prefs.theme = next.id;
+function renderThemeGrid(){
+  const grid = $('#themeGrid');
+  if (!grid) return;
+  if (!grid.children.length){
+    grid.innerHTML = APP_THEMES.map(function(th){
+      const sw = th.sw || ['#000000','#22C55E','#FFFFFF'];
+      return '<button type="button" class="skin-card" data-theme-pick="' + th.id + '" role="radio" aria-checked="false" aria-label="' + escapeHtml(th.name) + ' 스킨 선택">' +
+        '<span class="skin-prev" data-prev-theme="' + th.id + '" aria-hidden="true" style="--sp0:' + sw[0] + ';--sp1:' + sw[1] + ';--sp2:' + sw[2] + '">' +
+          '<span class="sp-bar"></span><span class="sp-card"></span><span class="sp-dots"><i class="sp-dot1"></i><i class="sp-dot2"></i></span>' +
+        '</span>' +
+        '<span class="skin-card-txt"><span class="skin-card-name">' + escapeHtml(th.name) + '</span><span class="skin-card-sub">' + escapeHtml(th.tag || '') + '</span></span>' +
+        '<span class="skin-card-chk" aria-hidden="true">✓</span>' +
+      '</button>';
+    }).join('');
+  }
+  const cur = appTheme();
+  $$('#themeGrid .skin-card').forEach(function(card){
+    const on = card.getAttribute('data-theme-pick') === cur;
+    card.classList.toggle('on', on);
+    card.setAttribute('aria-checked', on ? 'true' : 'false');
+  });
+}
+function selectThemeById(id, dir){
+  let th = null;
+  for (let i = 0; i < APP_THEMES.length; i++){ if (APP_THEMES[i].id === id) th = APP_THEMES[i]; }
+  if (!th) return appTheme();
+  const oldIdx = themeIndex(appTheme());
+  const newIdx = themeIndex(th.id);
+  let d = dir;
+  if (d !== 1 && d !== -1) d = newIdx > oldIdx ? 1 : (newIdx < oldIdx ? -1 : 0);
+  DB.prefs.theme = th.id;
   saveDB();
   applyTheme(d);
   /* 그래프 캔버스는 JS 가 색을 직접 칠하므로 테마가 바뀌면 다시 그린다 */
@@ -9778,8 +10320,15 @@ function stepTheme(dir){
   try { drawOpenLogCharts(); } catch (err) {}
   try { if (draft && $('#noteChart')) drawChart($('#noteChart'), draftChartData(draft), { height: 170 }); } catch (err) {}
   try { if (expertDashVisible()) renderExpertDash(); } catch (err) {}
-  toast('화면 스킨 · ' + next.name);
-  return next.id;
+  toast('화면 스킨 · ' + th.name);
+  return th.id;
+}
+function stepTheme(dir){
+  const n = APP_THEMES.length;
+  const d = dir < 0 ? -1 : 1;
+  const i = themeIndex(appTheme());
+  const next = APP_THEMES[((i + d) % n + n) % n];
+  return selectThemeById(next.id, d);
 }
 function applyTheme(dir){
   const t = appTheme();
@@ -9789,7 +10338,9 @@ function applyTheme(dir){
   try { document.documentElement.style.colorScheme = info.scheme || 'dark'; } catch (e) {}
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute('content', info.color || '#000000');
-  /* 설정 화면 화살표 선택기 — 이름·순번·스와치·설명이 방향에 맞게 슬라이드·페이드로 들어온다 */
+  /* 설정 화면 스킨 선택기 — 현재 스킨 요약 + 11종 목록/그리드(탭 한 번으로 전환) */
+  try { renderThemeGrid(); } catch (err) {}
+  /* 설정 화면 현재 스킨 — 이름·순번·스와치·설명이 방향에 맞게 슬라이드·페이드로 들어온다 */
   const nameEl = $('#themeName'), cntEl = $('#themeCount'), descEl = $('#themeDesc'), tagEl = $('#themeTag'), swEl = $('#themeSwatches'), infoEl = $('#themeInfo');
   if (nameEl) nameEl.textContent = info.name;
   if (cntEl) cntEl.textContent = (idx + 1) + ' / ' + APP_THEMES.length;
@@ -10178,13 +10729,20 @@ function expertDashStep(esp){
   const idx = (pourState.activeIdx >= 0) ? Math.min(pourState.activeIdx, phases.length - 1) : 0;
   const ph = phases.length ? phases[idx] : null;
   const nextPh = phases.length ? phases[idx + 1] : null;
+  const runningOn = !!(brew.running || brew.armed);
+  /* 7시 단계 배지와 같은 공용 판정 — 다중 침출에서도 지금이 침출(밸브 닫힘)인지 직전 침출 뒤 개방인지 맞춘다 */
+  const bs = pourStepBadgeState(phases, idx, pourState.kind, runningOn);
+  const stateTag = bs.imm ? '🔒 밸브 닫기 (침출)' : (bs.valve ? '🔓 밸브 열기' : '');
+  const tg = r ? phaseTempGuide(phases, idx, num(r.temp, null)) : { show:false, temp:null, prev:null };
+  o.temp = (tg.show && tg.temp != null) ? tg.temp : null;
+  o.tempPrev = (tg.show && tg.temp != null) ? tg.prev : null;
   if (!r){
     o.name = brew.running ? '자유 추출' : '레시피 없음';
     o.hnd = brew.running ? (brew.paused ? '일시정지' : '기록 중') : '레시피를 고르면 가이드가 나옵니다';
     o.next = brew.running ? '레시피 없이 기록 중 · 컷하면 자동 저장' : '레시피를 고르면 단계 가이드가 나옵니다';
   } else if (!brew.running && !brew.armed){
     o.name = ph ? ph.label : '대기';
-    o.hnd = '시작 전';
+    o.hnd = '시작 전' + (stateTag ? ' · ' + stateTag : '');
     o.next = ph ? ('첫 단계 · ' + fmtTargetWeight(ph.targetCumulativeG) + 'g까지') : '시작을 누르세요';
   } else if (pourState.kind === 'drawdown'){
     const remain = Math.max(0, Math.ceil(num(brew.targetDuration, 0) - num(brew.elapsed, 0)));
@@ -10192,13 +10750,18 @@ function expertDashStep(esp){
     o.hnd = '배수';
     o.next = '드로다운 ' + fmtClock(remain) + ' · 목표 ' + fmtClock(num(brew.targetDuration, 0));
   } else if (pourState.kind === 'rest'){
+    const restLabel = (nextPh && nextPh.isDrawdown) ? '드로다운까지' : '다음 푸어까지';
+    const nextOpens = !!(ph && ph.immersion && nextPh && !nextPh.immersion && !nextPh.isDrawdown);
+    const nextName = nextPh ? String(nextPh.label || '') : '';
+    const openHint = (nextOpens && !/열기|열림|open/i.test(nextName)) ? '🔓 밸브 열기' : '';
     o.name = ph ? ph.label : '대기';
-    o.hnd = brew.paused ? '일시정지' : '다음 푸어 대기';
-    o.next = '다음 푸어까지 ' + fmtClock(num(pourState.countdownSec, 0)) + (nextPh ? ' · ' + nextPh.label : '');
+    /* 다중 침출 — 침출 단계의 대기는 '밸브 닫기(침출)', 직전 침출 뒤 개방 단계의 대기는 '밸브 열기'를 그대로 표시 */
+    o.hnd = brew.paused ? '일시정지' : (bs.imm ? '🔒 밸브 닫기 (침출)' : (bs.valve ? '🔓 밸브 열기' : '다음 푸어 대기'));
+    o.next = restLabel + ' ' + fmtClock(num(pourState.countdownSec, 0)) +
+      (nextPh ? ' · ' + nextName : '') + (openHint ? ' · ' + openHint : '');
   } else {
     o.name = ph ? ph.label : '추출';
-    o.hnd = ph ? (ph.immersion ? '🔒 밸브 닫기 (침출)' : handlingShort(ph.handling)) : '';
-    if (o.hnd === o.name) o.hnd = '';
+    o.hnd = bs.hnd;   /* 핸들링 짧은 이름 + 🔒 침출 / 🔓 밸브 열기 — 7시 배지와 같음 */
     if (brew.paused) o.hnd = (o.hnd ? o.hnd + ' · ' : '') + '일시정지';
     o.next = ph ? ('목표 ' + fmtTargetWeight(ph.targetCumulativeG) + 'g · ' + (num(ph.flow, 0) > 0 ? num(ph.flow, 0).toFixed(1) : '—') + 'g/s') : '';
   }
@@ -10253,10 +10816,18 @@ function renderDashProfile(force){
     const bi = recipeBeanInfo(r);
     const tool = esp
       ? ([r.machine, r.basket].filter(Boolean).join(' · ') || '—')
-      : ([r.dripper, r.immersionGear].filter(Boolean).join(' + ') || '—');
+      : (recipeToolLabel(r) || '—');
     const um = (r.grindUm != null && String(r.grindUm).trim() !== '')
       ? String(r.grindUm).replace(/\s*μm$/i, '') + 'μm' : '—';
-    const temp = (r.temp != null && String(r.temp).trim() !== '') ? r.temp + '°C' : '—';
+    /* 온도 — 푸어는 지금 단계의 목표 온도(step.tempC 또는 레시피 기본), 에스프레소는 레시피 온도 */
+    let tempNum = null;
+    if (esp) tempNum = (r.temp != null && String(r.temp).trim() !== '') ? num(r.temp, null) : null;
+    else {
+      const phs = pourState.phases || [];
+      const pIdx = (pourState.activeIdx >= 0 && pourState.activeIdx < phs.length) ? pourState.activeIdx : 0;
+      tempNum = phs[pIdx] ? phaseTempValue(phs[pIdx], r.temp) : ((r.temp != null && String(r.temp).trim() !== '') ? num(r.temp, null) : null);
+    }
+    const temp = tempNum != null ? tempNum + '°C' : '—';
     const total = recipeTarget(r);
     const dose = num(r.dose, 0);
     vals = [bi.beanName || '—', tool, um, temp, total ? total + 'g' : '—', (dose && total) ? ratioStr(dose, total) : '—'];
@@ -10362,6 +10933,28 @@ function renderExpertDash(){
       : (brew.armed ? '첫 물 대기' : '시작 전');
     topEl.textContent = (phaseTxt && phaseTxt !== st.name) ? (st.name + ' · ' + phaseTxt) : st.name;
   }
+  /* 🌡️ 단계 물온도 — 세로(#pourTempPill)와 같은 기준(phaseTempGuide). 온도가 바뀌는 푸어 단계에서만
+     상단줄에 표시해 오버레이·초보자 스킨에서도 가리지 않는다. */
+  const tempEl = $('#edTempPill');
+  if (tempEl){
+    if (st.temp != null){
+      const tempTxt = '🌡️ ' + st.temp + '°C';
+      if (tempEl.textContent !== tempTxt || tempEl.classList.contains('hidden')){
+        tempEl.textContent = tempTxt;
+        tempEl.setAttribute('data-step-temp', String(st.temp));
+        if (st.tempPrev != null) tempEl.setAttribute('data-prev-temp', String(st.tempPrev)); else tempEl.removeAttribute('data-prev-temp');
+        tempEl.setAttribute('aria-label', '단계 물온도 ' + st.temp + '°C' + (st.tempPrev != null ? ' — 이전 ' + st.tempPrev + '°C에서 변경' : ''));
+      }
+      tempEl.classList.remove('hidden');
+      tempEl.classList.add('changed');
+    } else {
+      if (!tempEl.classList.contains('hidden')) tempEl.classList.add('hidden');
+      if (tempEl.textContent !== '') tempEl.textContent = '';
+      tempEl.classList.remove('changed');
+      tempEl.removeAttribute('data-step-temp');
+      tempEl.removeAttribute('data-prev-temp');
+    }
+  }
   fitDashWeight();
 
   /* 저울 칩 — 미연결이면 누르는 즉시 재연결을 시도한다 */
@@ -10383,8 +10976,9 @@ function renderExpertDash(){
     ovEl.setAttribute('aria-hidden', ov ? 'false' : 'true');
     if (ov){
       const t = $('#edOvTitle'), s = $('#edOvSub'), sh = $('#edOvShortage');
+      const tempTxt = (st.temp != null) ? ('🌡️ ' + st.temp + '°C') : '';
       if (t) t.textContent = ov.title;
-      if (s) s.textContent = ov.sub;
+      if (s) s.textContent = [ov.sub, tempTxt].filter(Boolean).join(' · ');
       if (sh){ sh.textContent = ov.shortage || ''; sh.classList.toggle('hidden', !ov.shortage); }
     } else {
       const sh = $('#edOvShortage');
@@ -10482,6 +11076,71 @@ function recipeRoast(r){
   }
   if (b && b.roast && String(b.roast).trim()) return String(b.roast).trim();
   return '';
+}
+
+/* ---------------- 단계 온도·침출(밸브) 상태 공용 헬퍼 — 세로(#brewView)·가로(#expertDash) 같은 기준 (2026-12-20) ---------------- */
+/* 단계의 목표 물온도 — step.tempC가 없으면 레시피 기본 온도(r.temp)를 상속한다. */
+function phaseTempValue(ph, baseTemp){
+  const base = (baseTemp != null && String(baseTemp).trim() !== '') ? num(baseTemp, null) : null;
+  if (!ph) return base;
+  if (ph.tempC != null && String(ph.tempC).trim() !== '') return num(ph.tempC, base);
+  return base;
+}
+/* 물을 붓는 단계인가 — 뜸들이기·써클 푸어·센터 푸어. 핸들링이 '대기'여도 실제로 붓는 단계
+   (예: DB의 '밸브 닫기·2차 붓기' — 누적 목표가 늘어나거나 라벨에 붓기/푸어/뜸)는 푸어 단계로 본다. */
+function phaseIsPourStep(ph){
+  if (!ph || ph.isDrawdown) return false;
+  const h = normHandling(ph.handling || '');
+  if (h === '드로다운') return false;
+  /* 물량이 늘지 않는 단계(뜸 대기·침출 대기·밸브·교반·냉각)는 푸어 단계가 아니다 */
+  if (ph.add != null && !(num(ph.add, 0) > 0)) return false;
+  if (h === '대기'){
+    return (num(ph.targetCumulativeG, 0) > num(ph.startG, 0)) || /붓|푸어|뜸|pour/i.test(String(ph.label || ''));
+  }
+  return true;
+}
+/* 단계별 온도 안내 판정.
+   · 레시피 전체 단계의 온도가 모두 같으면(또는 온도 정보가 없으면) 안내하지 않는다(allSame).
+   · 온도가 바뀌는 레시피에서는 직전 푸어 단계(없으면 레시피 기본 온도)와 목표 온도가 다른 '푸어 단계'에서만 보여 준다.
+     → 직전과 온도가 같은 단계에서는 같은 온도를 반복 안내하지 않는다. */
+function phaseTempGuide(phases, idx, baseTemp){
+  const list = Array.isArray(phases) ? phases : [];
+  const none = { show:false, temp:null, prev:null, changed:false, allSame:true };
+  if (!list.length || idx < 0 || idx >= list.length) return none;
+  const temps = list.map(function(p){ return phaseTempValue(p, baseTemp); });
+  const known = temps.filter(function(v){ return v != null; });
+  const allSame = known.length < 2 || known.every(function(v){ return Number(v) === Number(known[0]); });
+  const cur = temps[idx];
+  const ph = list[idx];
+  if (cur == null) return none;
+  if (allSame) return { show:false, temp:cur, prev:null, changed:false, allSame:true };
+  if (!phaseIsPourStep(ph)) return { show:false, temp:cur, prev:null, changed:false, allSame:false };
+  let prev = (baseTemp != null && String(baseTemp).trim() !== '') ? num(baseTemp, null) : null;
+  for (let i = idx - 1; i >= 0; i--){
+    if (phaseIsPourStep(list[i])){ prev = temps[i]; break; }
+  }
+  const changed = (prev == null) ? true : (Number(prev) !== Number(cur));
+  return { show:changed, temp:cur, prev:prev, changed:changed, allSame:false };
+}
+/* 7시 단계 배지와 가로 계기판(#edStepName·#edStepHnd)이 같이 쓰는 단계 상태.
+   침출 단계(밸브 닫힘)와 '직전 침출 뒤 밸브 열기' 상태를 세로·가로 동일하게 낸다. */
+function pourStepBadgeState(phases, idx, kind, active){
+  const list = Array.isArray(phases) ? phases : [];
+  const at = (active && idx >= 0 && idx < list.length) ? idx : 0;
+  const ph = list[at] || null;
+  const prev = at > 0 ? list[at - 1] : null;
+  if (!ph) return { idx:at, ph:null, prev:null, label:'', hnd:'', imm:false, valve:false };
+  let lbl, hnd, imm = false, valve = false;
+  if (active && kind === 'drawdown'){ lbl = '드로다운'; hnd = '드로다운'; }
+  else {
+    lbl = ph.label || '';
+    hnd = handlingShort(ph.handling);
+    imm = !!(ph.immersion && !ph.isDrawdown);
+    valve = !!(prev && prev.immersion && !imm && !ph.isDrawdown);
+  }
+  if (imm) hnd = (hnd && hnd !== lbl ? hnd + ' · ' : '') + '🔒 침출';
+  if (valve) hnd = (hnd && hnd !== lbl ? hnd + ' · ' : '') + '🔓 밸브 열기';
+  return { idx:at, ph:ph, prev:prev, label:lbl, hnd:(hnd && hnd !== lbl) ? hnd : '', imm:imm, valve:valve };
 }
 
 /* ---------------- 모드 / 레시피 / 원두 ---------------- */
@@ -10670,6 +11329,7 @@ function applyRecipe(id, silent){
   renderRecipeMetaAll();
   renderEspressoSteps();
   updateReadouts();
+  if (brewMode === 'espresso') drawEspChart(); else drawProfileChart();
   updatePourButtonState();
   if (!silent) toast(r.name);
 }
@@ -10702,6 +11362,68 @@ function setMetaField(el, txt){
   if (!txt || txt === '—'){ el.textContent = '—'; el.classList.add('dash'); }
   else { el.textContent = txt; el.classList.remove('dash'); }
 }
+/* 추출 화면 전체 단계 목록 — 밸브 상태(🔒 닫힘/🔓 열림)·온도 스테이징·빈 구간('침출 대기') 포함 (2026-12-20 P1-4) */
+function pourTempStageLabel(r){
+  if (!r) return '';
+  const plan = pourPlan(r);
+  const base = num(r.temp, null);
+  const vals = [];
+  plan.forEach(function(p){
+    if (p.isGap) return;
+    const v = phaseTempValue(p, base);
+    if (v == null) return;
+    if (!vals.length || vals[vals.length - 1] !== v) vals.push(v);
+  });
+  if (vals.length > 1) return vals.join('→') + '°C';
+  return base != null ? base + '°C' : '';
+}
+function pourStepsListHtml(r){
+  if (!r) return '';
+  const plan = pourPlan(r);
+  if (!plan.length) return '';
+  const base = num(r.temp, null);
+  const hasValve = plan.some(function(p){ return !!p.immersion; }) || !!(r.steps && r.steps.some(function(s){ return s && s.immersion; }));
+  const temps = plan.map(function(p){ return phaseTempValue(p, base); }).filter(function(v){ return v != null; });
+  const tempVaries = temps.length > 1 && temps.some(function(v){ return Number(v) !== Number(temps[0]); });
+  let prevTemp = null;
+  return plan.map(function(p, idx){
+    const isGap = !!p.isGap;
+    const shortH = handlingShort(p.handling);
+    const showLabel = (p.isDrawdown || isGap) ? true : !!(p.label && p.label !== shortH);
+    const labelCovers = showLabel && !!(p.label && (p.label.indexOf(shortH) >= 0 || p.label.indexOf('→') >= 0 || isGap));
+    const parts = [];
+    if (showLabel) parts.push('<b>' + escapeHtml(p.label) + '</b>');
+    if (!p.isDrawdown && !labelCovers) parts.push('<span class="rb-hnd">' + escapeHtml(shortH) + '</span>');
+    let valve = '';
+    if (hasValve){
+      const closed = !!p.immersion;
+      valve = closed ? '<span class="rb-valve closed">🔒 닫힘</span>' : '<span class="rb-valve open">🔓 열림</span>';
+    }
+    const pt = phaseTempValue(p, base);
+    const showT = tempVaries && pt != null && (prevTemp == null || pt !== prevTemp);
+    const tempBit = showT ? ' <span class="pst-temp-chip' + (prevTemp != null && pt !== prevTemp ? ' changed' : '') + '">🌡️ ' + pt + '°C</span>' : '';
+    const flowNum = p.isDrawdown || !(num(p.flow, 0) > 0) ? 0 : round(num(p.flow, 0), 1);
+    const row = '<div class="pst-row' + (isGap ? ' gap' : '') + '" data-pidx="' + idx + '">' +
+      '<span class="t">' + fmtClock(p.startTimeSec) + '~' + fmtClock(p.endTimeSec) + '</span>' +
+      '<span class="pst-main">' + parts.join(' ') + (valve ? ' ' + valve : '') + '</span>' +
+      '<span class="g">' + fmtTargetWeight(p.targetCumulativeG) + 'g</span><span class="f">' + flowNum + 'g/s</span>' + tempBit + '</div>';
+    if (pt != null) prevTemp = pt;
+    return row;
+  }).join('');
+}
+/* 레시피 도구 이름 — 드리퍼와 침출 장비가 같은 기기(하리오 스위치·GINA·클레버·에어로프레스)면 한 번만 표기 (2026-12-20 P1-4) */
+function recipeToolParts(r){
+  const raw = [r && r.dripper, r && r.immersionGear].map(function(v){ return String(v == null ? '' : v).trim(); }).filter(Boolean);
+  const norm = function(v){ return v.toLowerCase().replace(/\([^)]*\)/g, '').replace(/\s+/g, ''); };
+  const out = [];
+  raw.forEach(function(n){
+    const nn = norm(n);
+    if (out.some(function(p){ const pn = norm(p); return pn && nn && (pn === nn || pn.indexOf(nn) >= 0 || nn.indexOf(pn) >= 0); })) return;
+    out.push(n);
+  });
+  return out;
+}
+function recipeToolLabel(r){ return recipeToolParts(r).join(' + ') || '—'; }
 function renderPourRecipeInfo(){
   const r = currentPourRecipe();
   const metaBean = $('#metaBean'), metaTool = $('#metaTool'), metaGrind = $('#metaGrind');
@@ -10716,13 +11438,19 @@ function renderPourRecipeInfo(){
     if (sumWater) sumWater.textContent = '';
     if (sumTime) sumTime.textContent = '';
     if (sumTempEl) sumTempEl.textContent = '';
+    const psCard0 = $('#pourStepsCard'), psList0 = $('#pourStepList'), psStage0 = $('#pourTempStage');
+    if (psCard0) psCard0.classList.add('hidden');
+    if (psList0){ psList0.innerHTML = ''; psList0.removeAttribute('data-cur'); }
+    if (psStage0) psStage0.textContent = '';
     return;
   }
   const bi = recipeBeanInfo(r);
   setMetaField(metaBean, bi.beanName || '—');
-  setMetaField(metaTool, [r.dripper, r.immersionGear].filter(Boolean).join(' + ') || '—');
-  const um = (r.grindUm != null && String(r.grindUm).trim() !== '') ? String(r.grindUm).replace(/\s*μm$/i, '') + 'μm' : '—';
-  setMetaField(metaGrind, um);
+  setMetaField(metaTool, recipeToolLabel(r));
+  const um = (r.grindUm != null && String(r.grindUm).trim() !== '') ? String(r.grindUm).replace(/\s*μm$/i, '') + 'μm' : '';
+  /* 2026-12-20 — μm 미표기(제조사 미공개) 레시피도 분쇄도 칸이 '—'로 비지 않게 분쇄도 글자를 보여 준다 */
+  const grindTxt = um || r.grindShort || immersionGrindShort(r.grind || '') || (String(r.grind || '').trim()) || '—';
+  setMetaField(metaGrind, grindTxt);
   if (sumDose) sumDose.textContent = (r.dose != null ? r.dose + 'g' : '');
   if (sumRoast) sumRoast.textContent = recipeRoast(r) || '—';
   const water = recipeTarget(r);
@@ -10730,6 +11458,11 @@ function renderPourRecipeInfo(){
   const dur = recipeDuration(r);
   if (sumTime) sumTime.textContent = dur ? fmtClock(dur) : '';
   if (sumTempEl) sumTempEl.textContent = (r.temp != null ? r.temp + '°C' : '—');
+  /* 전체 단계 목록 + 온도 스테이징 (스페셜·스탠다드 바로 추출 포함) */
+  const psCard = $('#pourStepsCard'), psList = $('#pourStepList'), psStage = $('#pourTempStage');
+  if (psCard) psCard.classList.remove('hidden');
+  if (psStage){ const stage = pourTempStageLabel(r); psStage.textContent = (stage && /→/.test(stage)) ? ('🌡️ ' + stage) : ''; }
+  if (psList){ psList.innerHTML = pourStepsListHtml(r); psList.removeAttribute('data-cur'); }
 }
 function renderRecipeMetaAll(){
   renderPourRecipeInfo();
@@ -10752,6 +11485,8 @@ const GEAR_TOP_DIR = 'assets/gear-top/';
 const GEAR_TOP_FALLBACK = 'hario-v60-neo';
 const GEAR_TOP_GEO = {
   'hario-v60-02-ceramic': { name:'하리오 V60', bed:60.9, cx:95.88, cy:100.23, k:1.068 },
+  'hario-switch': { name:'하리오 스위치', bed:57.5, cx:100.17, cy:100.17, k:0.9955 },
+  'clever': { name:'클레버', bed:65.2, cx:100.28, cy:100.09, k:1.2126 },
   'hario-v60-neo': { name:'하리오 V60 네오', bed:55.5, cx:99.9, cy:99.86, k:1.0184 },
   'hario-v60-mugen-ceramic': { name:'하리오 V60 뮤겐', bed:59.9, cx:99.86, cy:99.59, k:1.0234 },
   'hario-suiren-02': { name:'하리오 수이렌', bed:60.1, cx:99.32, cy:100.34, k:1.0318 },
@@ -10778,7 +11513,7 @@ const GEAR_TOP_GROUPS = {
   'hario-v60-02-ceramic': [
       'hario-v60-01-plastic', 'hario-v60-02-plastic', 'hario-v60-03-plastic', 'hario-v60-tritan',
       'hario-v60-01-ceramic', 'hario-v60-02-ceramic', 'hario-v60-02-ceramic-color',
-      'hario-v60-02-switch-match', 'hario-v60-02-ceramic-metallic', 'hario-v60-01-glass', 'hario-v60-02-glass',
+      'hario-v60-02-ceramic-metallic', 'hario-v60-01-glass', 'hario-v60-02-glass',
       'hario-v60-03-glass', 'hario-v60-01-glass-olive', 'hario-v60-02-glass-olive',
       'hario-v60-02-glass-walnut', 'hario-v60-02-metal-stainless', 'hario-v60-02-metal-matteblack',
       'hario-v60-02-copper', 'hario-double-mesh-dripper', 'hario-v60-alpha-01', 'ufo-ceramic-01',
@@ -10792,10 +11527,14 @@ const GEAR_TOP_GROUPS = {
       'shelbru-june-dripper', 'chemex-funnex', 'chemex-classic-10cup', 'zero-japan-bee-house-dripper',
       'bodum-pour-over-mesh', 'stanley-perfect-brew-pour-over', 'beanplus-filterless-dripper',
       'melodrip-colum-mini', 'chemex-classic-3cup', 'chemex-classic-6cup', 'chemex-classic-8cup',
-      'blue-bottle-dripper', 'hario-switch-match-ceramic-03', 'hario-v60-titanium-01', 'hario-v60-titanium-02',
-      'mhw-3bomber-elf', 'mhw-3bomber-elf-glass', 'hario-v60-switch-02-glass', 'hario-v60-switch-02-ceramic',
-      'hario-v60-switch-03-glass', 'goat-story-gina-basic', 'goat-story-gina-smart', 'hario-v60-ran-switch-02',
-      'hario-alpha-switch-ceramic-02', 'rivers-cave-reversible'
+      'blue-bottle-dripper', 'hario-v60-titanium-01', 'hario-v60-titanium-02',
+      'mhw-3bomber-elf', 'mhw-3bomber-elf-glass',
+      'goat-story-gina-basic', 'goat-story-gina-smart', 'rivers-cave-reversible'
+  ],
+  'hario-switch': [
+      'hario-v60-02-switch-match', 'hario-switch-match-ceramic-03', 'hario-v60-switch-02-glass',
+      'hario-v60-switch-02-ceramic', 'hario-v60-switch-03-glass', 'hario-v60-ran-switch-02',
+      'hario-alpha-switch-ceramic-02'
   ],
   'hario-v60-neo': [
       'hario-v60-neo-01', 'hario-v60-neo-02'
@@ -10815,8 +11554,9 @@ const GEAR_TOP_GROUPS = {
       'kalita-101-steel', 'kalita-102-steel', 'melitta-1x2-plastic', 'melitta-1x4-plastic',
       'melitta-1x2-ceramic', 'melitta-1x4-ceramic', 'kalita-cafe-dripper-ft',
       'cafec-arita-trapezoid-g101-g102', 'kalita-103-pc', 'kalita-103-ceramic', 'kalita-104-pc', 'melitta-1x1',
-      'melitta-1x6', 'clever-s', 'clever-l', 'bonavita-bv4000'
+      'melitta-1x6', 'bonavita-bv4000'
   ],
+  'clever': ['clever-s', 'clever-l'],
   'origami-air-s': [
       'origami-dripper-s', 'origami-dripper-m', 'origami-air-s', 'origami-air-m', 'espro-bloom-brewer',
       'aurli-u360-old-rock-mud'
@@ -10891,6 +11631,8 @@ const GEAR_TOP_NAME_RULES = [
   [/V60\s*NEO|V60\s*네오|하리오\s*네오/i, 'hario-v60-neo'],
   [/무겐|mugen|원푸어/i, 'hario-v60-mugen-ceramic'],
   [/수이렌|suiren/i, 'hario-suiren-02'],
+  [/하리오\s*스위치|hario\s*switch/i, 'hario-switch'],
+  [/클레버|clever/i, 'clever'],
   [/W60/i, 'hario-w60-02'],
   [/칼리타\s*웨이브|칼리타\s*(?:155|185)|kalita\s*wave|wave\s*(?:155|185)|츠바메|tsubame/i, 'torch-mountain'],
   [/오리가미\s*핀|origami\s*pinn|\bpinn\b/i, 'origami-pinn'],
@@ -10916,7 +11658,7 @@ const GEAR_TOP_NAME_RULES = [
   [/신로이|sinloy|도넛|donut|MK\s*(?:포셀린|드리퍼|Dripper)/i, 'torch-mountain'],
   [/에스프로|espro|컨투어|contour|오라리|aurli/i, 'origami-air-s'],
   [/킨토\s*OCT|kinto\s*oct|\bOCT\b/i, 'origami-pinn'],
-  [/칼리타|kalita|멜리타|melitta|메리타|아로마|클레버|clever|아리타야키|arita\s*trapezoid|사다리꼴|보나비타|bonavita/i, 'kalita-102-ceramic'],
+  [/칼리타|kalita|멜리타|melitta|메리타|아로마|아리타야키|arita\s*trapezoid|사다리꼴|보나비타|bonavita/i, 'kalita-102-ceramic'],
   [/킨토|kinto|케멕스|chemex|UFO|유에프오|에페이오스|epeios|고트\s*스토리|GINA|셸브루|shelbru|블루보틀|blue\s*bottle|스노우피크|snow\s*peak|키커피|key\s*coffee|드라이버\s*다이아|diamond|야스키요|yasukiyo|제로재팬|zero\s*japan|보덤|bodum|스탠리|stanley|빈플러스|beanplus|멜로드립|melodrip|SOLO|마젤랩|mazelab|39아리타|V60|하리오|hario|엘프|\belf\b/i, 'hario-v60-02-ceramic']
 ];
 /* 장비/레시피 이름과 catalogId → 항공뷰 slug. 매칭이 없으면 hario-v60-neo 로 폴백한다(빈값 없음). */
@@ -11063,28 +11805,42 @@ function renderPourUI(){
   const ph = currentPhaseInfo();
   const active = !!(brew.running || brew.armed);
 
-  /* 🌡️ 현재 단계 물온도 — 단계별 tempC 가 있으면 그 값, 없으면 레시피 기본 온도(상속) */
+  /* 🌡️ 단계 물온도 — 레시피 전체가 같은 온도면 단계별 알약은 숨기고, 직전 푸어 단계와 온도가
+     달라지는 푸어 단계에서만 보여 준다(세로·가로 공용 phaseTempGuide). 요약(#sumTemp)은 현재 단계 온도를 표시. */
   const baseTemp = r ? num(r.temp, null) : null;
-  const tempOf = function(p){
-    if (!p) return baseTemp;
-    return (p.tempC != null && p.tempC !== '') ? num(p.tempC, baseTemp) : baseTemp;
-  };
-  const curTemp = ph ? tempOf(ph) : tempOf(pourState.phases[0]);
-  const prevTemp = (active && ph && pourState.activeIdx > 0) ? tempOf(pourState.phases[pourState.activeIdx - 1]) : null;
+  const tempIdx = (active && ph) ? pourState.activeIdx : 0;
+  const tempGuide = r ? phaseTempGuide(pourState.phases, tempIdx, baseTemp) : { show:false, temp:null, prev:null, changed:false, allSame:true };
+  const curTemp = (tempGuide.temp != null) ? tempGuide.temp : ((ph || pourState.phases[0]) ? phaseTempValue(ph || pourState.phases[0], baseTemp) : baseTemp);
   const tempPill = $('#pourTempPill');
   if (tempPill){
-    if (curTemp == null){
+    if (!tempGuide.show || tempGuide.temp == null){
       tempPill.classList.add('hidden'); tempPill.textContent = '';
+      tempPill.classList.remove('changed');
       tempPill.removeAttribute('data-step-temp');
+      tempPill.removeAttribute('data-prev-temp');
     } else {
+      const sameShown = !tempPill.classList.contains('hidden') && tempPill.getAttribute('data-step-temp') === String(tempGuide.temp);
+      if (!sameShown){
+        tempPill.innerHTML = '🌡️ ' + tempGuide.temp + '°C';
+        tempPill.setAttribute('data-step-temp', String(tempGuide.temp));
+        if (tempGuide.prev != null) tempPill.setAttribute('data-prev-temp', String(tempGuide.prev)); else tempPill.removeAttribute('data-prev-temp');
+        tempPill.setAttribute('aria-label', '단계 물온도 ' + tempGuide.temp + '°C' + (tempGuide.prev != null ? ' — 이전 ' + tempGuide.prev + '°C에서 변경' : ''));
+      }
       tempPill.classList.remove('hidden');
-      tempPill.innerHTML = '🌡️ ' + curTemp + '°C';
-      tempPill.setAttribute('data-step-temp', String(curTemp));
-      tempPill.classList.toggle('changed', prevTemp != null && Number(prevTemp) !== Number(curTemp));
+      tempPill.classList.add('changed');
     }
   }
   const sumTempNow = $('#sumTemp');
   if (sumTempNow && r) sumTempNow.textContent = (curTemp != null ? curTemp + '°C' : '');
+  /* 전체 단계 목록에서 지금 단계를 표시 */
+  const pstListNow = $('#pourStepList');
+  if (pstListNow && r){
+    const curPIdx = (active && pourState.activeIdx >= 0) ? String(pourState.activeIdx) : '-1';
+    if (pstListNow.getAttribute('data-cur') !== curPIdx){
+      pstListNow.setAttribute('data-cur', curPIdx);
+      $$('#pourStepList .pst-row').forEach(function(row){ row.classList.toggle('now', row.getAttribute('data-pidx') === curPIdx); });
+    }
+  }
 
   /* 2시 방향 유량 아래 — 현재 단계의 레시피 목표 유량 (레이저 그린) (#7845) */
   const flowTargetEl = $('#flowTargetReadout');
@@ -11144,23 +11900,12 @@ function renderPourUI(){
   if (badge && nameEl && hEl){
     if (!r){ badge.classList.add('hidden'); }
     else {
-      let lbl = '', hnd = '', imm = false, valve = false;
-      /* 배지가 가리키는 단계 — 추출 중이면 현재 단계, 시작 전이면 첫 단계 */
-      const bIdx = (active && ph) ? pourState.activeIdx : 0;
-      const bph = (active && ph) ? ph : pourState.phases[0];
-      if (bph){
-        if (active && ph && pourState.kind === 'drawdown'){ lbl = '드로다운'; hnd = '드로다운'; }
-        else { lbl = bph.label; hnd = handlingShort(bph.handling); imm = !!bph.immersion; }
-        /* 직전 단계가 침출이었고 지금이 개방 단계 — 배지에도 '밸브 열기'를 단계 내내 표시 */
-        const prevB = bIdx > 0 ? pourState.phases[bIdx - 1] : null;
-        valve = !!(prevB && prevB.immersion && !imm && !bph.isDrawdown);
-      }
-      if (imm) hnd = (hnd && hnd !== lbl ? hnd + ' · ' : '') + '🔒 침출';
-      if (valve) hnd = (hnd && hnd !== lbl ? hnd + ' · ' : '') + '🔓 밸브 열기';
-      nameEl.textContent = lbl;
-      hEl.textContent = (hnd && hnd !== lbl) ? hnd : '';   /* 라벨과 핸들링이 같으면 한 번만 보여 준다 */
-      badge.classList.toggle('imm', imm);
-      badge.classList.toggle('valve', valve);
+      /* 7시 단계 배지 — 가로 계기판(#edStepName·#edStepHnd)과 같은 공용 판정(pourStepBadgeState) */
+      const bs = pourStepBadgeState(pourState.phases, pourState.activeIdx, pourState.kind, active);
+      nameEl.textContent = bs.label;
+      hEl.textContent = bs.hnd;   /* 라벨과 핸들링이 같으면 한 번만 보여 준다 */
+      badge.classList.toggle('imm', bs.imm);
+      badge.classList.toggle('valve', bs.valve);
       badge.classList.remove('hidden');
     }
   }
@@ -11181,7 +11926,11 @@ function renderPourUI(){
     const valveOpenPhase = !!(prevPh && prevPh.immersion && !ph.immersion && !ph.isDrawdown);
     const nextPh = pourState.phases[pourState.activeIdx + 1];
     const nextHnd = nextPh ? handlingShort(nextPh.handling) : '';
-    const nextTxt = nextPh ? (nextPh.label + (nextHnd && nextHnd !== nextPh.label ? ' · ' + nextHnd : '')) : '';
+    const nextOpens = !!(ph.immersion && nextPh && !nextPh.immersion && !nextPh.isDrawdown);
+    const nextName = nextPh ? String(nextPh.label || '') : '';
+    const nextHndShow = !!(nextHnd && nextHnd !== nextName && nextHnd !== '대기' && nextHnd !== '드로다운' && !nextOpens);
+    const nextTxt = nextPh ? (nextName + (nextHndShow ? ' · ' + nextHnd : '')) : '';
+    const openHint = (nextOpens && !/열기|열림|open/i.test(nextName)) ? '🔓 밸브 열기' : '';
     if (pourState.kind === 'rest'){
       const sec = Math.max(1, Math.ceil(ph.endTimeSec - brew.elapsed - 0.0001));
       const restLabel = (nextPh && nextPh.isDrawdown) ? '드로다운까지' : '다음 푸어까지';
@@ -11190,17 +11939,16 @@ function renderPourUI(){
         /* 밸브를 연 채로 진행하는 대기 — 열기 안내는 그대로 두고 남은 시간은 아래 줄에 */
         valveOpenShown = true;
         if (statusMain){ statusMain.textContent = '🔓 밸브 열기 (추출 진행)'; statusMain.classList.remove('big'); }
-        if (statusSub) statusSub.textContent = restLabel + ' ' + fmtClock(sec) + (nextTxt ? ' · ' + nextTxt : '');
+        if (statusSub) statusSub.textContent = restLabel + ' ' + fmtClock(sec) + (nextTxt ? ' · ' + nextTxt : '') + (openHint ? ' · ' + openHint : '');
       } else {
         if (statusMain){
           if (sec <= 3){ statusMain.textContent = String(sec); statusMain.classList.add('big'); }
           else { statusMain.textContent = restLabel + ' ' + fmtClock(sec); statusMain.classList.remove('big'); }
         }
         if (statusSub){
-          /* 다음 단계 예고 — 다음이 개방(침출 해제) 단계면 🔓 밸브 열기도 함께 예고 */
-          const nextOpens = !!(ph.immersion && nextPh && !nextPh.immersion && !nextPh.isDrawdown);
+          /* 다음 단계 예고 — 다음이 개방(침출 해제) 단계면 🔓 밸브 열기도 함께 예고 (라벨에 이미 '밸브 열기'가 있으면 중복하지 않는다) */
           const base = sec <= 3 ? restLabel : nextTxt;
-          statusSub.textContent = base + (nextOpens ? (base ? ' · ' : '') + '🔓 밸브 열기' : '');
+          statusSub.textContent = base + (openHint ? (base ? ' · ' : '') + openHint : '');
         }
       }
       if (status) status.dataset.countdown = String(sec);
@@ -11242,6 +11990,7 @@ function renderPourUI(){
     status.classList.toggle('hidden', !showStatus);
     status.classList.toggle('drawdown', statusKind === 'drawdown');
     status.classList.toggle('valve-open', !!valveOpenShown);
+    status.classList.toggle('immersion', statusKind === 'immersion');
     status.classList.toggle('free', freeStyle);
     status.classList.toggle('shortage', !!shortTxt);
     if (statusShort){
@@ -11338,8 +12087,18 @@ function updatePourState(w){
   }
 
   let idx = phases.length - 1;
+  let found = false;
   for (let i = 0; i < phases.length; i++){
-    if (t < phases[i].endTimeSec - 0.0001){ idx = i; break; }
+    const phI = phases[i];
+    if (t < phI.endTimeSec - 0.0001 && t >= phI.startTimeSec - 0.0001){
+      /* 겹치는 단계(예: 주전자 냉각 끝 무렵 밸브 닫기)는 더 늦게 시작한 단계를 고른다 (2026-12-20 P0-1) */
+      if (!found || phI.startTimeSec >= phases[idx].startTimeSec){ idx = i; found = true; }
+    }
+  }
+  if (!found){
+    for (let i = 0; i < phases.length; i++){
+      if (t < phases[i].endTimeSec - 0.0001){ idx = i; break; }
+    }
   }
   if (pourState.earlyIdx > idx) idx = pourState.earlyIdx;
   let ph = phases[idx];
@@ -11469,6 +12228,12 @@ function updatePourState(w){
   pourState.shortage = shortage;
   /* 부족 경고음은 단계 키마다 1회만 — 같은 단계에서 프레임이 반복돼도 다시 울리지 않는다 */
   if (shortage && brew.running) warnPourShortage(shortage.key);
+  /* 단계 온도 변경 안내 — 온도가 바뀌는 푸어 단계에 들어갔을 때만 한 번 비프·진동 (세로·가로 공용) */
+  const tempR = currentPourRecipe();
+  if (brew.running && tempR){
+    const tGuide = phaseTempGuide(phases, idx, num(tempR.temp, null));
+    if (tGuide.show && tGuide.temp != null) announcePhaseTemp('temp-' + idx + '-' + tGuide.temp);
+  }
 
   if (brew.running && brew.targetDuration > 0 && t >= brew.targetDuration - 0.001){
     renderPourUI();
@@ -11495,6 +12260,7 @@ function startBrew(){
   pourState.pourResumed = false;
   pourState.shortage = null;
   pourState.shortWarnKey = '';
+  pourState.tempWarnKey = '';
   resetTargetSignal();
   pourState.lastCountdownSec = -1;
   pourState.activeIdx = -1;
@@ -11566,6 +12332,7 @@ function armPourStart(){
   pourState.pourResumed = false;
   pourState.shortage = null;
   pourState.shortWarnKey = '';
+  pourState.tempWarnKey = '';
   resetTargetSignal();
   pourState.lastCountdownSec = -1;
   pourState.activeIdx = -1;
@@ -11787,6 +12554,7 @@ function resetSessionKeepRecipe(){
   pourState.pourResumed = false;
   pourState.shortage = null;
   pourState.shortWarnKey = '';
+  pourState.tempWarnKey = '';
   resetTargetSignal();
   hideTargetSignalMessage();
   pourState.lastCountdownSec = -1;
@@ -14705,7 +15473,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-chadwang-2017', tab:'special', name:'차드 왕 (Chad Wang) V60', source:'2017 WBrC 챔피언',
-    dripper:'하리오 V60', filterType:'cone', dose:15, water:250, temp:92, grind:'', grindUm:null, totalTime:120,
+    dripper:'하리오 V60', filterType:'cone', dose:15, water:250, temp:92, grind:'매우 가는 분쇄 (약 400μm · C40 15클릭)', grindUm:400, totalTime:120,
     memo:'2017 WBrC — 15g/250g · 92℃ · 2:00. 30초 뜸 50g 뒤 한 번에 250g까지 붓고 30초 드로다운.',
     steps:[
       [0,30,50,'뜸들이기','뜸 50g',false,92],
@@ -14715,7 +15483,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-dujianing-2019', tab:'special', name:'두지아닝 (Du Jianing) 오리가미 3단 펄스', source:'2019 WBrC 챔피언',
-    dripper:'오리가미 드리퍼 M', filterType:'flat', dose:16, water:240, temp:94, grind:'', grindUm:null, totalTime:100,
+    dripper:'오리가미 드리퍼 M', filterType:'flat', dose:16, water:240, temp:94, grind:'중간 분쇄 (C40 28클릭 · 이중 분쇄)', grindUm:null, totalTime:100,
     memo:'2019 WBrC — 오리가미 · 16g/240g · 94℃ · 1:40. 3단 펄스(50 → 150 → 240g).',
     steps:[
       [0,30,50,'센터 푸어','1차 펄스 50g',false,94],
@@ -14725,9 +15493,9 @@ const RECIPE_LIBRARY = [
     ]
   },
   {
-    id:'lib-sherry-2022', tab:'special', name:'셔리 쉬 (Sherry Hsu) 저온 하이브리드', source:'2022 WBrC 챔피언',
-    dripper:'오레아 V3 / 칼리타 185', filterType:'flat', dose:14, water:200, temp:70, grind:'', grindUm:null, totalTime:120,
-    memo:'2022 WBrC — 70℃로 시작해 95℃로 올리는 하이브리드. 14g/200g · 2:00 · 50g씩 4회.',
+    id:'lib-sherry-2022', tab:'special', name:'셔리 쉬 (Sherry Hsu) 저온 블룸 · 고온 추출 (70→95℃)', source:'2022 WBrC 챔피언',
+    dripper:'오레아 V3 / 칼리타 185', filterType:'flat', dose:14, water:200, temp:70, tempRange:'70→95', grind:'혼합 분쇄 (약 1000μm 75% + 약 800μm 25%)', grindUm:null, totalTime:120,
+    memo:'2022 WBrC — 70℃로 뜸을 들인 뒤 95℃로 올려 뽑는 온도 스테이징 레시피(밸브 침출이 아님). 14g/200g · 2:00 · 50g씩 4회.',
     steps:[
       [0,30,50,'센터 푸어','70℃ 50g',false,70],
       [30,60,100,'센터 푸어','95℃ 100g',false,95],
@@ -14737,7 +15505,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-carlos-2023', tab:'special', name:'카를로스 메디나 (Carlos Medina) 5회 푸어', source:'2023 WBrC 챔피언',
-    dripper:'오리가미 에어', filterType:'cone', dose:15.5, water:250, temp:91, grind:'', grindUm:null, totalTime:160,
+    dripper:'오리가미 에어', filterType:'cone', dose:15.5, water:250, temp:91, grind:'중굵은 분쇄 (ZP6 5.2 · 중간~굵게)', grindUm:null, totalTime:160,
     memo:'2023 WBrC — 오리가미 에어 · 15.5g/250g · 91℃ · 2:40. 50g씩 5회, 30초 간격.',
     steps:[
       [0,30,50,'센터 푸어','1차 50g',false,91],
@@ -14760,7 +15528,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-george-2025', tab:'special', name:'조지 펑 (George Peng) SOLO 저온 마무리', source:'2025 WBrC 챔피언',
-    dripper:'SOLO 드리퍼', filterType:'flat', dose:15, water:210, temp:96, grind:'', grindUm:null, totalTime:105,
+    dripper:'SOLO 드리퍼', filterType:'flat', dose:15, water:210, temp:96, grind:'약 800μm (C40 26~27클릭)', grindUm:800, totalTime:105,
     memo:'2025 WBrC — SOLO 드리퍼 · 15g/210g · 96℃로 시작해 마지막은 80℃ · 1:45.',
     steps:[
       [0,30,30,'센터 푸어','96℃ 30g',false,96],
@@ -14825,8 +15593,8 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-std-v60official', tab:'standard', name:'하리오 V60 · 공식 기본 (15g/210g)', source:'하리오 공식',
-    dripper:'하리오 V60', filterType:'cone', dose:15, water:210, temp:null, grind:'중간 분쇄 (medium)', grindUm:null, totalTime:180,
-    memo:'15g:210g(1:14) · 3:00 이내 — 뜸은 커피의 2배(30g) 30초 → 커피의 4배(60g)씩 3회 나선으로. 제조사 원문 온도·μm 미표기(Hario UK 가이드 92~96℃)',
+    dripper:'하리오 V60', filterType:'cone', dose:15, water:210, temp:92, tempRange:'92~96', grind:'중간 분쇄 (medium)', grindUm:null, totalTime:180,
+    memo:'15g:210g(1:14) · 3:00 이내 — 뜸은 커피의 2배(30g) 30초 → 커피의 4배(60g)씩 3회 나선으로. 제조사 원문 온도·μm 미표기(Hario UK 가이드 92~96℃ — 안내 계산은 92℃ 기준)',
     steps:[
       [0,10,30,'써클 푸어 (원두까지)','뜸 30g'],[10,30,30,'뜸들이기','30초 대기'],
       [30,50,90,'써클 푸어 (원두까지)','1차 +60g'],[50,90,90,'뜸들이기'],
@@ -14881,6 +15649,16 @@ const RECIPE_LIBRARY = [
     ]
   }
 ];
+/* 2026-12-20 — 손으로 적은 참조 레시피 중 단계별 온도([6])가 비어 있던 단계는 레시피 대표 온도로 채운다.
+   (원문 수치를 새로 지어내지 않고, 이미 레시피에 적힌 온도를 그대로 따른다. 단계별로 다른 온도가 적힌 레시피는 그대로 둔다.) */
+RECIPE_LIBRARY.forEach(function(e){
+  if (!Array.isArray(e.steps)) return;
+  e.steps = e.steps.map(function(s){
+    const row = s.slice();
+    if (row[6] == null && e.temp != null && e.temp !== '') row[6] = e.temp;
+    return row;
+  });
+});
 const LIB_RUNTIME = {};        /* 바로 추출용 — 저장하지 않고 메모리에만 두는 레시피 */
 const LIB_RECIPE_CACHE = {};
 function libraryById(id){
@@ -14893,24 +15671,27 @@ function libraryToRecipe(entry){
   if (!entry) return null;
   const steps = [];
   let prevTarget = 0;
+  const baseTemp = (entry.temp != null && entry.temp !== '') ? num(entry.temp, null) : null;
   (entry.steps || []).forEach(function(s, i){
     const handling = normHandling(s[3]);
     const isDraw = handling === '드로다운';
-    /* '대기' 는 붓지 않고 기다리는 단계(밸브 닫기·침지·스월) — pour 0 · wait 로 두어야 g/s 가 0으로 보인다 */
-    const isWait = handling === '대기' || handling === '주전자 냉각';
+    const isWaitName = handling === '대기' || handling === '주전자 냉각';
     const start = num(s[0], 0), end = num(s[1], start);
-    const target = num(s[2], prevTarget);
-    const add = (isDraw || isWait) ? 0 : Math.max(0, round(target - prevTarget, 1));
-    const pourSec = (isDraw || isWait) ? 0 : round(Math.max(0, end - start), 1);
-    const waitSec = (isDraw || isWait) ? round(Math.max(0, end - start), 1) : 0;
-    const flow = (pourSec > 0 && add > 0) ? round(add / pourSec, 1) : 0;
+    const rawT = (s[2] != null && s[2] !== '') ? num(s[2], prevTarget) : prevTarget;
+    const target = Math.max(prevTarget, rawT);
+    /* 붓기 판정은 핸들링 글자가 아니라 '물량이 늘어나는가' — 핸들링이 '대기'여도 목표가 오르면 붓기다 (2026-12-20 P0-2).
+       반대로 이름이 붓기 같아도(뜸들이기 등) 물량이 그대로면 대기(0 g/s)로 둔다. */
+    const isPour = !isDraw && target > prevTarget + 0.001;
+    const add = isPour ? round(target - prevTarget, 1) : 0;
+    const tm = isDraw ? { add: 0, pour: 0, wait: round(Math.max(0, end - start), 1), flow: 0 }
+      : stepTimingFromEnd(start, end, add, handling);
     steps.push({
-      label: s[4] || (isDraw ? '드로다운' : (isWait ? '대기' : (handling === '뜸들이기' ? '뜸들이기' : handlingShort(handling)))),
+      label: s[4] || (isDraw ? '드로다운' : (isWaitName ? '대기' : (handling === '뜸들이기' ? '뜸들이기' : handlingShort(handling)))),
       handling: handling,
       kettleHeight: defaultKettleHeight(handling, i),
       immersion: !isDraw && !!s[5],
-      tempC: (s[6] != null) ? num(s[6], null) : null,
-      add: add, pour: pourSec, wait: waitSec, flow: flow,
+      tempC: (s[6] != null) ? num(s[6], null) : baseTemp,
+      add: tm.add, pour: tm.pour, wait: tm.wait, flow: tm.flow,
       targetCumulativeG: round(target, 1),
       startTimeSec: round(start, 1), endTimeSec: round(end, 1)
     });
@@ -14918,8 +15699,8 @@ function libraryToRecipe(entry){
   });
   return {
     id: entry.id, kind:'pour', library: entry.tab, source: entry.source,
-    name: entry.name, dripper: entry.dripper, immersionGear: entry.immersionGear || '', grind: entry.grind, grindUm: entry.grindUm,
-    temp: entry.temp, dose: entry.dose, water: entry.water, ice: entry.ice || 0,
+    name: entry.name, dripper: entry.dripper, immersionGear: entry.immersionGear || '', grind: entry.grind, grindShort: entry.grindShort || immersionGrindShort(entry.grind || ''), grindUm: entry.grindUm,
+    temp: entry.temp, tempRange: entry.tempRange || '', dose: entry.dose, water: entry.water, ice: entry.ice || 0,
     targetTimeSec: Math.max(entry.totalTime || 0, steps.length ? steps[steps.length - 1].endTimeSec : 0),
     drawdownSec: 0, noBean: true, memo: entry.memo, steps: steps
   };
@@ -14928,9 +15709,27 @@ function libraryRecipe(id){
   if (!LIB_RECIPE_CACHE[id]) LIB_RECIPE_CACHE[id] = libraryToRecipe(libraryById(id));
   return LIB_RECIPE_CACHE[id];
 }
+/* 카드·헤더용 물온도 표기 — 단계별 온도가 바뀌면 '90→70℃'처럼 범위로 보여 스테이징이 숨지 않게 한다 (2026-12-20) */
+function libraryTempLabel(entry){
+  if (!entry) return '';
+  let tr = String(entry.tempRange || '').trim().replace(/℃|°C/g, '').replace(/\s+/g, '');
+  if (/미확인/.test(tr)) tr = '';
+  if (!tr){
+    const vals = [];
+    (entry.steps || []).forEach(function(s){
+      const v = (s && s[6] != null && s[6] !== '') ? num(s[6], null) : null;
+      if (v != null && (vals.length === 0 || vals[vals.length - 1] !== v)) vals.push(v);
+    });
+    if (vals.length > 1) tr = vals.join('→');
+  }
+  if (tr) return tr + '℃';
+  if (entry.temp != null && entry.temp !== '') return entry.temp + '℃';
+  return '';
+}
 function libraryMeta(entry){
   const parts = [entry.dripper, entry.dose + 'g → ' + entry.water + 'g'];
-  if (entry.temp != null && entry.temp !== '') parts.push(entry.temp + '℃');
+  const tempTxt = libraryTempLabel(entry);
+  if (tempTxt) parts.push(tempTxt);
   const grindTxt = entry.grindShort || entry.grind || (entry.grindUm != null ? entry.grindUm + 'μm' : '');
   if (grindTxt) parts.push(grindTxt);
   if (entry.totalTime) parts.push(fmtClock(entry.totalTime));
@@ -14954,20 +15753,27 @@ function immersionDripperFor(item){
   if (/에어로|침출/.test(gt)) return '에어로프레스 (AeroPress)';
   if (/노바이패스/.test(gt)) return /트라이콜레이트|tricolate/i.test(nm) ? '트라이콜레이트' : '넥스트레벨 펄서';
   if (/밸브/.test(gt)) return /GINA|지나/i.test(nm) ? '고트 스토리 GINA' : '타임모어 델타 베이스';
-  return '하리오 스위치 (Hario Switch)';
+  /* 스위치 — 기본 장비 목록의 이름과 같게 '하리오 스위치 (V60 Switch)' 로 통일 (중복 표기·V60 그림 방지) */
+  return '하리오 스위치 (V60 Switch)';
 }
 function immersionGearFor(item){
   const gt = String(item.gear_type || '');
   const nm = String(item.name_ko || '') + ' ' + String(item.compatible_drippers || '');
   if (/스위치/.test(gt)) return '하리오 스위치 (V60 Switch)';
   if (/밸브/.test(gt)) return /GINA|지나/i.test(nm) ? '고트 스토리 GINA' : '타임모어 델타 스위치';
-  return '';   /* 클레버·에어로프레스·노바이패스는 드리퍼 자체가 침출 구조 */
+  /* 클레버·에어로프레스 — 드리퍼 자체가 침출 구조라도 편집 화면 '침출 장비' 칸이 비지 않게 이름을 채운다 (2026-12-20 P2-6) */
+  if (/클레버/.test(gt)) return '클레버 드리퍼';
+  if (/에어로|침출/.test(gt)) return '에어로프레스 (AeroPress)';
+  return '';
 }
 /* valve_mode(투과/침지 순서)를 카드 배지로 — 스페셜/스탠다드 목록에서 침출·하이브리드를 바로 구분 */
 function immersionStyleForItem(item){
-  const vm = String(item.valve_mode || '');
-  const hasP = /투과/.test(vm), hasS = /침지/.test(vm);
-  if (hasP && hasS) return { key:'hybrid', label:'하이브리드', cls:'hybrid' };
+  const vm = String(item.valve_mode || '').replace(/\s+/g, '');
+  const seq = vm ? vm.split('→').filter(Boolean) : [];
+  const hasS = seq.indexOf('침지') >= 0;
+  const hasP = seq.indexOf('투과') >= 0;
+  /* 침지→투과(2단)는 전량을 담갔다 빼는 '침출', 투과→침지→투과 같은 3단 이상 교차만 '하이브리드' (2026-12-20 P2-6) */
+  if (hasS && hasP && seq.length >= 3) return { key:'hybrid', label:'하이브리드', cls:'hybrid' };
   if (hasS) return { key:'immersion', label:'침출', cls:'steep' };
   return { key:'percolation', label:'퍼콜레이션', cls:'' };
 }
@@ -15002,7 +15808,7 @@ function immersionEntryFromItem(item){
     temp: (item.temp_start_c != null ? num(item.temp_start_c, null) : null),
     tempRange: String(item.temp_c || ''),
     grind: String(item.grind_text || ''), grindShort: immersionGrindShort(item.grind_text),
-    grindUm: (typeof item.grind_um === 'number' ? item.grind_um : null),
+    grindUm: (typeof item.grind_um === 'number') ? item.grind_um : (/^\d+(\.\d+)?$/.test(String(item.grind_um == null ? '' : item.grind_um).trim()) ? num(item.grind_um, null) : null),
     totalTime: num(item.total_sec, 0),
     filterType: /노바이패스/.test(String(item.gear_type || '')) ? 'zero' : 'immersion',
     style: style, valveMode: String(item.valve_mode || ''),
@@ -15133,24 +15939,30 @@ function recipeBookStepsHtml(r){
   const plan = pourPlan(r);
   if (!plan.length) return '';
   let prevImmersion = false;
+  /* 단계 온도가 바뀌는 레시피에서만 단계별 🌡️ 표시 — 모든 단계가 같은 온도면 반복 표시하지 않는다 (2026-12-20) */
+  const planTemps = plan.map(function(p){ return phaseTempValue(p, r.temp); }).filter(function(v){ return v != null; });
+  const tempVaries = planTemps.length > 1 && planTemps.some(function(v){ return Number(v) !== Number(planTemps[0]); });
   return '<div class="rb-steps">' + plan.map(function(p){
+    const isGap = !!p.isGap;
     const shortH = handlingShort(p.handling);
-    /* 드로다운은 핸들링 글자를 따로 안 붙이므로 라벨을 항상 보여 준다 */
-    const showLabel = p.isDrawdown ? true : (p.label && p.label !== shortH);
+    /* 드로다운·침출 대기는 핸들링 글자를 따로 안 붙이므로 라벨을 항상 보여 준다 */
+    const showLabel = (p.isDrawdown || isGap) ? true : (p.label && p.label !== shortH);
     /* 라벨이 이미 붓기 방식을 담고 있으면(예: '셈클(원두까지)→센터', '뜸들이기 (스월)')
        핸들링 글자를 한 번 더 붙이지 않는다 */
-    const labelCovers = showLabel && !!(p.label && (p.label.indexOf(shortH) >= 0 || p.label.indexOf('→') >= 0));
+    const labelCovers = showLabel && !!(p.label && (p.label.indexOf(shortH) >= 0 || p.label.indexOf('→') >= 0 || isGap));
     const parts = [];
     if (showLabel) parts.push('<b>' + escapeHtml(p.label) + '</b>');
     if (!p.isDrawdown && !labelCovers) parts.push('<span class="rb-hnd">' + escapeHtml(shortH) + '</span>');
-    /* 침출(밸브 닫힘) / 개방(밸브 열림) — 카드에서 한눈에 */
+    /* 침출(밸브 닫힘) / 개방(밸브 열림) — 카드에서 한눈에. 빈 구간('침출 대기')은 🔒 닫힘 / 🔓 열림 표시 */
     let valve = '';
-    if (p.immersion) valve = '<span class="rb-valve closed">🔒 침출(닫힘)</span>';
+    if (isGap) valve = p.immersion ? '<span class="rb-valve closed">🔒 닫힘</span>' : '<span class="rb-valve open">🔓 열림</span>';
+    else if (p.immersion) valve = '<span class="rb-valve closed">🔒 침출(닫힘)</span>';
     else if (prevImmersion) valve = '<span class="rb-valve open">🔓 개방(열림)</span>';
-    const tempBit = (p.tempC != null && p.tempC !== '') ? ' · 🌡️' + p.tempC + '°C' : '';
-    const out = '<span class="rb-step">' + parts.join(' ') + (valve ? ' ' + valve : '') +
+    const tempBit = (tempVaries && p.tempC != null && p.tempC !== '') ? ' · 🌡️' + p.tempC + '°C' : '';
+    const flowNum = p.isDrawdown || !(num(p.flow, 0) > 0) ? 0 : round(num(p.flow, 0), 1);
+    const out = '<span class="rb-step' + (isGap ? ' gap' : '') + '">' + parts.join(' ') + (valve ? ' ' + valve : '') +
       ' ' + fmtClock(p.startTimeSec) + '~' + fmtClock(p.endTimeSec) +
-      ' · ' + fmtTargetWeight(p.targetCumulativeG) + 'g' + (p.isDrawdown ? ' · 0g/s' : ' · ' + p.flow + 'g/s') + tempBit + '</span>';
+      ' · ' + fmtTargetWeight(p.targetCumulativeG) + 'g · ' + (p.isDrawdown ? '0g/s' : flowNum + 'g/s') + tempBit + '</span>';
     prevImmersion = !!p.immersion;
     return out;
   }).join('') + '</div>';
@@ -15186,20 +15998,28 @@ function renderRecipeBookTabs(){
   if (note){
     if (recipeBookTab === 'special'){
       const spAll = RECIPE_LIBRARY.filter(function(e){ return e && e.tab === 'special'; });
-      const spDb = spAll.filter(function(e){ return e.fromDb; }).length;
-      note.innerHTML = '* 표시는 <b>참조</b>입니다 — 월드 브루어스 챔피언과 유명 유튜버의 공개 레시피를 그대로 옮겼습니다. 침출·하이브리드 검증 DB(' + spDb + '종)를 포함해 스페셜 <b>' + spAll.length + '종</b>을 실었고, `내 레시피에 복사`로 내 장비·취향에 맞게 고쳐 쓰세요.';
+      const spDbList = spAll.filter(function(e){ return e.fromDb; });
+      const spDb = spDbList.length;
+      const spDbImm = spDbList.filter(function(e){ return libraryEntryShape(e) === 'immersion'; }).length;
+      const spDbZero = spDbList.filter(function(e){ return libraryEntryShape(e) === 'zero'; }).length;
+      note.innerHTML = '* 표시는 <b>참조</b>입니다 — 월드 브루어스 챔피언과 유명 유튜버의 공개 레시피를 그대로 옮겼습니다. 침출·하이브리드 검증 DB(' + spDb + '종: 침출형 ' + spDbImm + ' · 제로바이패스 ' + spDbZero + ')를 포함해 스페셜 <b>' + spAll.length + '종</b>을 실었고, `내 레시피에 복사`로 내 장비·취향에 맞게 고쳐 쓰세요.';
     } else if (recipeBookTab === 'standard'){
       const stAll = RECIPE_LIBRARY.filter(function(e){ return e && e.tab === 'standard'; });
-      const stDb = stAll.filter(function(e){ return e.fromDb; }).length;
-      note.innerHTML = '드리퍼·제조사 <b>공식</b>·스탠다드 기준입니다(침출·하이브리드 검증 DB ' + stDb + '종 포함 · 스탠다드 ' + stAll.length + '종). 원문이 붓기 방식을 적지 않은 단계는 앱 기본 <b>써클 푸어(원두까지)</b>로 두었습니다.';
+      const stDbList = stAll.filter(function(e){ return e.fromDb; });
+      const stDb = stDbList.length;
+      const stDbImm = stDbList.filter(function(e){ return libraryEntryShape(e) === 'immersion'; }).length;
+      const stDbZero = stDbList.filter(function(e){ return libraryEntryShape(e) === 'zero'; }).length;
+      note.innerHTML = '드리퍼·제조사 <b>공식</b>·스탠다드 기준입니다(침출·하이브리드 검증 DB ' + stDb + '종: 침출형 ' + stDbImm + ' · 제로바이패스 ' + stDbZero + ' 포함 · 스탠다드 ' + stAll.length + '종). 원문이 붓기 방식을 적지 않은 단계는 앱 기본 <b>써클 푸어(원두까지)</b>로 두었습니다.';
     } else {
       note.innerHTML = '';
     }
   }
 }
-/* 침출·하이브리드 배지 — DB 레시피의 밸브 구조(투과/침지 순서)를 카드 머리에 */
+/* 침출·하이브리드 배지 — DB 레시피의 밸브 구조 배지. 형태 필터(침출형)와 배지가 어긋나지 않도록
+   침출형으로 분류된 레시피에만 붙인다 — 제로바이패스(펄서 스캇 라오)에는 붙이지 않는다 (2026-12-20 P2-6). */
 function libraryStyleBadge(entry){
   if (!entry || !entry.style || entry.style.key === 'percolation') return '';
+  if (libraryEntryShape(entry) !== 'immersion') return '';
   return '<span class="rb-badge imstyle' + (entry.style.cls ? ' ' + entry.style.cls : '') + '">' + escapeHtml(entry.style.label) + '</span>';
 }
 function libraryCardHtml(entry){
@@ -19305,7 +20125,8 @@ function stepTimingFromEnd(startSec, endSec, addG, handling){
   const duration = Math.max(0, round(endSec - startSec, 1));
   if (handling === '드로다운') return { add: 0, pour: 0, wait: duration, flow: 0 };
   const add = Math.max(0, addG);
-  if (!(duration > 0)) return { add: add, pour: 0, wait: 0, flow: 0 };
+  /* 물량이 늘지 않는 단계(대기·밸브·교반·냉각·쉬는 시간)는 붓기 0 · 대기 전체 · 0g/s (2026-12-20) */
+  if (!(duration > 0) || !(add > 0)) return { add: add, pour: 0, wait: duration, flow: 0 };
   const avgFlow = add / duration;
   if (avgFlow >= STEP_BASE_FLOW){
     return { add: add, pour: duration, wait: 0, flow: round(Math.min(avgFlow, 20), 1) };
@@ -19330,12 +20151,19 @@ function snapshotStepRows(){
     const g = function(sel){ const el = row.querySelector(sel); return el ? el.value : ''; };
     const endSec = parseClockInput(g('.s-end'));
     const targetG = parseNumStrict(g('.s-target'));
+    /* 2026-12-20 P0-1 — 시작 시각·명시 여부도 함께 보존해야 종류를 바꿔도 빈 구간·겹침이 그대로 남는다 */
+    const startEl = row.querySelector('.s-start');
+    let startSec = startEl && startEl.dataset ? parseFloat(startEl.dataset.startSec) : NaN;
+    if (!isFinite(startSec) && startEl) startSec = parseClockInput(startEl.textContent || '');
+    const explicit = !!(startEl && startEl.dataset && startEl.dataset.explicit === '1');
     return {
       label: g('.s-name'),
       handling: normHandling(g('.s-handling')),
       kettleHeight: g('.s-height'),
       immersion: !!(row.querySelector('.s-imm') && row.querySelector('.s-imm').checked),
       tempC: (function(){ const el = row.querySelector('.s-temp'); const v = el ? String(el.value || '').trim() : ''; return v === '' ? null : num(v, null); })(),
+      startSec: isFinite(startSec) ? Math.max(0, startSec) : 0,
+      explicit: explicit,
       endSec: isFinite(endSec) ? endSec : 30,
       targetG: isFinite(targetG) ? targetG : ''
     };
@@ -19358,7 +20186,7 @@ function stepRowsFromSnapshot(rows){
   return (rows || []).map(function(r){
     return stepRowHtml({
       label: r.label, handling: r.handling, kettleHeight: r.kettleHeight, immersion: r.immersion, tempC: r.tempC,
-      startSec: 0, endSec: r.endSec, targetG: r.targetG
+      startSec: (r.startSec != null ? r.startSec : 0), startExplicit: !!r.explicit, endSec: r.endSec, targetG: r.targetG
     });
   }).join('');
 }
@@ -19373,7 +20201,7 @@ function stepRowHtml(s){
   const targetG = (s.targetG != null && s.targetG !== '') ? s.targetG : '';
   return '<div class="stepedit">' +
     '<div class="se-top">' +
-      '<div class="se-time"><span class="s-start">' + fmtClock(startSec) + '</span><span class="se-tilde">~</span>' +
+      '<div class="se-time"><span class="s-start" data-start-sec="' + startSec + '"' + (s.startExplicit ? ' data-explicit="1"' : '') + '>' + fmtClock(startSec) + '</span><span class="se-tilde">~</span>' +
         '<input class="input s-end" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="0:30" aria-label="종료 시각 (0:30 또는 30초)" value="' + escapeHtml(fmtClock(endSec)) + '"></div>' +
       '<div class="se-target"><input class="input s-target" type="number" inputmode="decimal" min="0" step="5" placeholder="목표 g" aria-label="목표 물량 (누적 g)" value="' + escapeHtml(String(targetG)) + '"><span class="se-unit">g</span></div>' +
       '<select class="input s-handling" aria-label="핸들링">' + opts.map(function(o){ return '<option value="' + escapeHtml(o.value) + '"' + (o.value === h ? ' selected' : '') + '>' + escapeHtml(o.label) + '</option>'; }).join('') + '</select>' +
@@ -19404,26 +20232,42 @@ function recipeFormRowsFromSteps(steps){
     if (isDraw) target = cum;
     else if (s.targetCumulativeG != null) target = num(s.targetCumulativeG, cum + num(s.add, 0));
     else target = cum + Math.max(0, num(s.add, 0));
+    const explicit = (s.startTimeSec != null || s.endTimeSec != null);
     rows.push({
       label: s.label || (isDraw ? '드로다운' : '푸어'),
       handling: handling,
       kettleHeight: s.kettleHeight || defaultKettleHeight(handling, i),
       immersion: !isDraw && !!s.immersion,
       tempC: (s.tempC != null && s.tempC !== '') ? num(s.tempC, null) : null,
-      startSec: start, endSec: end, targetG: target
+      startSec: start, endSec: end, targetG: target, startExplicit: explicit
     });
     t = end; cum = target;
   });
   return rows;
 }
-/* 각 행의 시작 시각을 이전 행의 종료 시각에서 자동 연결하고, 자동 계산 문구를 갱신한다 */
+/* 각 행의 시작 시각·길이·자동 계산 문구를 갱신한다.
+   2026-12-20 P0-1 — 저장된 레시피에서 온 행은 원본 시작 시각(data-explicit="1")을 그대로 유지한다.
+   그래서 빈 구간(① 종료 0:10 → ② 시작 0:30), 겹치는 단계(주전자 냉각 0:40~1:15 · 밸브 닫기 1:14~1:15)가
+   그대로 보이고, 길이 0으로 무너지지 않는다. 새로 만든 행(자동 연결)만 이전 행 종료에 이어 붙는다. */
+function rowStartSecOf(row, prevEnd){
+  const el = row && row.querySelector ? row.querySelector('.s-start') : null;
+  if (el && el.dataset && el.dataset.explicit === '1'){
+    const ds = parseFloat(el.dataset.startSec);
+    if (isFinite(ds)) return { sec: ds, explicit: true, el: el };
+  }
+  return { sec: prevEnd, explicit: false, el: el };
+}
 function refreshStepRows(){
   const rows = $$('#rSteps .stepedit');
   let prevEnd = 0, prevTarget = 0;
   rows.forEach(function(row){
     const getv = function(sel){ const el = row.querySelector(sel); return el ? el.value : ''; };
-    const startEl = row.querySelector('.s-start');
-    if (startEl) startEl.textContent = fmtClock(prevEnd);
+    const st = rowStartSecOf(row, prevEnd);
+    const startSec = st.sec;
+    if (st.el){
+      if (!st.explicit) st.el.dataset.startSec = String(prevEnd);
+      st.el.textContent = fmtClock(startSec);
+    }
     const handling = normHandling(getv('.s-handling')) || '써클 푸어 (원두까지)';
     const isDraw = handling === '드로다운';
     const tEl = row.querySelector('.s-target');
@@ -19433,23 +20277,26 @@ function refreshStepRows(){
       if (isDraw) tEl.value = prevTarget ? String(prevTarget) : '';
     }
     const endParsed = parseClockInput(getv('.s-end'));
-    const endOk = isFinite(endParsed) && endParsed > prevEnd;
-    const endEff = endOk ? endParsed : prevEnd;
+    /* 드로다운은 시작=종료(예: 오리가미 '80초 컴' 1:20~1:20)를 허용한다 — 0초 컷 표시 단계 */
+    const endOk = isFinite(endParsed) && (isDraw ? endParsed >= startSec - 0.0001 : endParsed > startSec + 0.0001);
+    const endEff = endOk ? endParsed : startSec;
     const rawTarget = isDraw ? prevTarget : parseNumStrict(getv('.s-target'));
     const autoEl = row.querySelector('.s-auto');
     if (autoEl){
       if (!endOk){
         autoEl.textContent = isFinite(endParsed)
-          ? ('종료 시각은 시작 ' + fmtClock(prevEnd) + '보다 늦어야 해요')
+          ? ('종료 시각은 시작 ' + fmtClock(startSec) + '보다 늦어야 해요')
           : '종료 시각을 적어 주세요 (예: 0:30 또는 30)';
       } else if (!isDraw && !isFinite(rawTarget)){
         autoEl.textContent = '목표 물량(g)을 적어 주세요';
-      } else if (!isDraw && rawTarget <= prevTarget){
-        autoEl.textContent = '목표 물량은 이전 단계(' + fmtTargetWeight(prevTarget) + 'g)보다 커야 해요';
+      } else if (!isDraw && rawTarget < prevTarget - 0.0001){
+        autoEl.textContent = '목표 물량은 이전 단계(' + fmtTargetWeight(prevTarget) + 'g)보다 작을 수 없어요';
       } else {
-        const add = isDraw ? 0 : Math.max(0, round(rawTarget - prevTarget, 1));
+        const tgtEff = isDraw ? prevTarget : (isFinite(rawTarget) ? rawTarget : prevTarget);
+        const add = isDraw ? 0 : Math.max(0, round(tgtEff - prevTarget, 1));
         const immChk = row.querySelector('.s-imm');
-        autoEl.textContent = stepAutoText(prevEnd, endEff, add, handling) +
+        const waitNote = (!isDraw && !(add > 0)) ? ' (물량 그대로 — 대기 · 0g/s)' : '';
+        autoEl.textContent = stepAutoText(startSec, endEff, add, handling) + waitNote +
           ((immChk && immChk.checked) ? ' · 🔒 밸브 닫고 침출' : '');
       }
     }
@@ -19457,7 +20304,7 @@ function refreshStepRows(){
     if (!isDraw && isFinite(rawTarget) && rawTarget > prevTarget) prevTarget = rawTarget;
   });
 }
-/* 행들 → 저장용 단계 배열 + 검증 오류 */
+/* 행들 → 저장용 단계 배열 + 검증 오류 (2026-12-20 P0-1 — 빈 구간·겹침·물량 동일 단계 허용) */
 function collectStepRows(){
   const rows = $$('#rSteps .stepedit');
   const steps = [];
@@ -19468,20 +20315,32 @@ function collectStepRows(){
     const rowNo = i + 1;
     const handling = normHandling(getv('.s-handling')) || '써클 푸어 (원두까지)';
     const isDraw = handling === '드로다운';
-    /* '대기' 는 물을 붓지 않는 단계(밸브 닫기·침지·스월) — 목표 물량은 그대로 둔다 */
     const isWait = handling === '대기';
+    const st = rowStartSecOf(row, prevEnd);
+    const start = st.sec;
     const end = parseClockInput(getv('.s-end'));
     if (!isFinite(end)){ errors.push(rowNo + '번째 단계: 종료 시각을 "0:30"이나 "30"처럼 적어 주세요'); return; }
-    if (end <= prevEnd){ errors.push(rowNo + '번째 단계: 종료 시각이 시작 시각(' + fmtClock(prevEnd) + ')보다 늦어야 합니다'); return; }
+    /* 비교 대상은 '이전 단계의 종료(prevEnd)'가 아니라 '이 단계 자신의 시작(start)'이다 —
+       빈 구간(시작 > 이전 종료)과 겹침(시작 < 이전 종료) 모두 허용한다. 드로다운만 시작=종료(0초 컷) 허용. */
+    if (isDraw ? (end < start - 0.0001) : (end <= start + 0.0001)){ errors.push(rowNo + '번째 단계: 종료 시각이 시작 시각(' + fmtClock(start) + ')보다 늦어야 합니다'); return; }
     let target;
-    if (isDraw || isWait) target = prevTarget;
+    if (isDraw) target = prevTarget;
     else {
-      target = parseNumStrict(getv('.s-target'));
-      if (!isFinite(target)){ errors.push(rowNo + '번째 단계: 목표 물량(g)을 적어 주세요'); return; }
-      if (target <= prevTarget){ errors.push(rowNo + '번째 단계: 목표 물량(g)은 이전 단계(' + fmtTargetWeight(prevTarget) + 'g)보다 커야 합니다'); return; }
+      const rawT = parseNumStrict(getv('.s-target'));
+      if (!isFinite(rawT)){
+        if (isWait) target = prevTarget;
+        else { errors.push(rowNo + '번째 단계: 목표 물량(g)을 적어 주세요'); return; }
+      } else {
+        /* 물량 증가는 붓기 단계의 일이다 — 대기·밸브·교반·냉각·쉬는 단계는 물량이 같아도 된다.
+           줄어드는 것만 오류로 막는다. */
+        if (rawT < prevTarget - 0.0001){ errors.push(rowNo + '번째 단계: 목표 물량(g)은 이전 단계(' + fmtTargetWeight(prevTarget) + 'g)보다 작을 수 없습니다'); return; }
+        target = rawT;
+      }
     }
-    const add = (isDraw || isWait) ? 0 : round(target - prevTarget, 1);
-    const tm = stepTimingFromEnd(prevEnd, end, add, handling);
+    const add = isDraw ? 0 : Math.max(0, round(target - prevTarget, 1));
+    /* 물량이 늘면 핸들링이 '대기'여도 붓기로 계산한다 (P0-2) — 늘지 않으면 대기 전체 · 0g/s */
+    const tm = isDraw ? { add: 0, pour: 0, wait: Math.max(0, round(end - start, 1)), flow: 0 }
+      : stepTimingFromEnd(start, end, add, handling);
     const label = (getv('.s-name') || '').trim() || (isDraw ? '드로다운' : '푸어');
     const height = (getv('.s-height') || '').trim();
     const immEl = row.querySelector('.s-imm');
@@ -19494,7 +20353,7 @@ function collectStepRows(){
       tempC: tempRaw === '' ? null : num(tempRaw, null),
       add: tm.add, pour: tm.pour, wait: tm.wait, flow: tm.flow,
       targetCumulativeG: round(target, 1),
-      startTimeSec: round(prevEnd, 1), endTimeSec: round(end, 1)
+      startTimeSec: round(start, 1), endTimeSec: round(end, 1)
     });
     prevEnd = end;
     prevTarget = target;
@@ -20027,13 +20886,35 @@ function saveRecipeForm(){
     if (!data.steps.length){ toast('푸어 단계를 하나 이상 넣어 주세요'); return; }
   }
   if (isEsp){ data.steps = []; data.duration = data.duration || 30; data.filterType = null; } else { data.piSec = null; }
+  /* 2026-12-20 — 라이브러리(스페셜·스탠다드) 참조 레시피는 DB.recipes가 아닌 LIB_RUNTIME에만 있다.
+     · 참조를 편집해 저장하면 내 레시피로 새로 저장한다.
+     · 참조·복사본에 붙어 있던 '원두 없음(noBean: true)' 표시는 원두를 고르거나 이름을 넣으면 해제한다
+       (예전에는 noBean이 남아 배전도만 보이고 원두 메타 #metaBean · #edPfBean 이 —로 나왔다). */
+  const hasBean = !!(data.beanId || data.beanName);
+  let cloneLibraryRef = false;
   if (editingRecipeId){
+    const inStore = DB.recipes.some(function(x){ return x && x.id === editingRecipeId; });
     const r = recipeById(editingRecipeId);
     if (!r){ toast('레시피를 찾을 수 없습니다'); return; }
-    Object.keys(data).forEach(function(k){ r[k] = data[k]; });
-    r.kind = isEsp ? 'espresso' : 'pour';
-  } else {
+    if (inStore){
+      Object.keys(data).forEach(function(k){ r[k] = data[k]; });
+      r.kind = isEsp ? 'espresso' : 'pour';
+      if (hasBean){ r.noBean = false; r.beanNo = null; }
+    } else {
+      cloneLibraryRef = true;   /* 라이브러리 참조 레시피를 직접 편집 → 저장 시 내 레시피로 복제 저장 */
+    }
+  }
+  if (!editingRecipeId || cloneLibraryRef){
+    const base = cloneLibraryRef ? recipeById(editingRecipeId) : null;
     const r = Object.assign({ id: uid('recipe'), beanNo: null, kind: isEsp ? 'espresso' : 'pour' }, data);
+    if (base){
+      r.copiedFrom = base.copiedFrom || base.id || null;
+      if (base.source) r.source = base.source;
+      if (base.library) r.library = base.library;
+      r.noBean = hasBean ? false : !!base.noBean;
+    } else if (hasBean){
+      r.noBean = false;
+    }
     DB.recipes.push(r);
     editingRecipeId = r.id;
   }
@@ -21930,12 +22811,12 @@ function bindEvents(){
     drawLiveChart();
     toast('화면 모드: ' + b.textContent);
   });
-  /* 화면 스킨 8종 — ◀ ▶ 화살표로 하나씩 순환(기본 3종 + Ivory Letterpress + Midnight Velvet + 13 Neon Tokyo + Christmas Edition) */
+  /* 화면 스킨 11종 — 목록/그리드에서 카드를 한 번 탭하면 바로 그 스킨으로 전환 (2026-12-20 마스터 결정) */
   const themeToggle = $('#themeToggle');
   if (themeToggle) themeToggle.addEventListener('click', function(e){
-    const b = e.target.closest('button[data-skin-step]');
+    const b = e.target.closest('button[data-theme-pick]');
     if (!b) return;
-    stepTheme(parseInt(b.getAttribute('data-skin-step'), 10) === -1 ? -1 : 1);
+    selectThemeById(b.getAttribute('data-theme-pick'));
   });
   $('#toggleSound').addEventListener('click', function(){
     DB.prefs.sound = !(DB.prefs.sound !== false);

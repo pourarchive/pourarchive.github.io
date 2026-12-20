@@ -17,11 +17,11 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 561,
+      "total": 567,
       "by_major": {
-        "드리퍼": 178,
+        "드리퍼": 181,
         "침출장비": 30,
-        "그라인더": 113,
+        "그라인더": 116,
         "수동머신": 51,
         "바스켓": 40,
         "저울": 14,
@@ -273,7 +273,7 @@
   "taxonomy": [
     {
       "major": "드리퍼",
-      "count": 178,
+      "count": 181,
       "mediums": [
         {
           "medium": "HARIO",
@@ -942,6 +942,24 @@
           ]
         },
         {
+          "medium": "Palatti",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "팔라티 테라 유니버설 드리퍼 (Palatti Terra)",
+              "id": "palatti-terra"
+            },
+            {
+              "minor": "팔라티 미스트 유니버설 드리퍼 (Palatti Mist)",
+              "id": "palatti-mist"
+            },
+            {
+              "minor": "팔라티 듄 유니버설 드리퍼 (Palatti Dune)",
+              "id": "palatti-dune"
+            }
+          ]
+        },
+        {
           "medium": "Brewista",
           "count": 2,
           "minors": [
@@ -1459,7 +1477,7 @@
     },
     {
       "major": "그라인더",
-      "count": 113,
+      "count": 116,
       "mediums": [
         {
           "medium": "TIMEMORE",
@@ -1780,6 +1798,28 @@
           ]
         },
         {
+          "medium": "Kinu",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "키누 M47 클래식 (Kinu M47 Classic)",
+              "id": "kinu-m47-classic"
+            },
+            {
+              "minor": "키누 M47 심플리시티 (Kinu M47 Simplicity)",
+              "id": "kinu-m47-simplicity"
+            },
+            {
+              "minor": "키누 M47 피닉스 (Kinu M47 Phoenix)",
+              "id": "kinu-m47-phoenix"
+            },
+            {
+              "minor": "키누 M68 V2 (Kinu M68 V2 Tabletop)",
+              "id": "kinu-m68-v2"
+            }
+          ]
+        },
+        {
           "medium": "Option-O",
           "count": 4,
           "minors": [
@@ -1838,6 +1878,24 @@
           ]
         },
         {
+          "medium": "Eureka",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "유레카 미뇽 스페치알리타 (Eureka Mignon Specialita)",
+              "id": "eureka-mignon-specialita"
+            },
+            {
+              "minor": "유레카 오로 싱글도즈 (Eureka Oro Single Dose)",
+              "id": "eureka-oro-single-dose"
+            },
+            {
+              "minor": "유레카 제우스 (Eureka Oro Zeus)",
+              "id": "eureka-zeus"
+            }
+          ]
+        },
+        {
           "medium": "Fellow",
           "count": 3,
           "minors": [
@@ -1856,24 +1914,6 @@
           ]
         },
         {
-          "medium": "Kinu",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "키누 M47 클래식 (Kinu M47 Classic)",
-              "id": "kinu-m47-classic"
-            },
-            {
-              "minor": "키누 M47 심플리시티 (Kinu M47 Simplicity)",
-              "id": "kinu-m47-simplicity"
-            },
-            {
-              "minor": "키누 M47 피닉스 (Kinu M47 Phoenix)",
-              "id": "kinu-m47-phoenix"
-            }
-          ]
-        },
-        {
           "medium": "Anfim",
           "count": 2,
           "minors": [
@@ -1884,20 +1924,6 @@
             {
               "minor": "안핌 SP II (Anfim SP II)",
               "id": "anfim-sp-ii"
-            }
-          ]
-        },
-        {
-          "medium": "Eureka",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "유레카 미뇽 스페치알리타 (Eureka Mignon Specialita)",
-              "id": "eureka-mignon-specialita"
-            },
-            {
-              "minor": "유레카 오로 싱글도즈 (Eureka Oro Single Dose)",
-              "id": "eureka-oro-single-dose"
             }
           ]
         },
@@ -1926,6 +1952,20 @@
             {
               "minor": "칼리타 넥스트 G2 (Kalita Next G2)",
               "id": "kalita-next-g2"
+            }
+          ]
+        },
+        {
+          "medium": "La Marzocco",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "라 마르조코 피코 (La Marzocco Pico)",
+              "id": "la-marzocco-pico"
+            },
+            {
+              "minor": "라 마르조코 제이 (La Marzocco Jay)",
+              "id": "la-marzocco-jay"
             }
           ]
         },
@@ -2072,16 +2112,6 @@
             {
               "minor": "레이버드 넥서스 64X (LAYBIRD Nexus 64X)",
               "id": "laybird-nexus-64x"
-            }
-          ]
-        },
-        {
-          "medium": "La Marzocco",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "라 마르조코 피코 (La Marzocco Pico)",
-              "id": "la-marzocco-pico"
             }
           ]
         },
@@ -9678,6 +9708,99 @@
       "search_text": "드리퍼 hario 하리오 v60 neo 세라믹 02 (hario v60 dripper neo ceramic 02) neo 세라믹 (2026-10, 무유 도자기) vdnc-02-gr(그레이) / vdnc-02-w(화이트) 그레이 화이트 (무유) 그레이, 화이트 (무유) 02 (1~4컵) 127×127×104mm 본체 세라믹(무유) + 홀더 실리콘 고무 하리오 v60 02 필터 (neo 02와 같은 규격으로 기재 — 세라믹 공식 페이지에 필터 규격 별도 표기 없음) 빠름 원뿔 60 스위치 베이스(하리오) 호환 — 본체와 홀더(실리콘 베이스)가 분리돼 장착 가능(제조사 공식) 2026-10-19 일본 발매(유통 표기) · hario 넷숍 품절(입하 시기 미정) · ¥16,500(세금 포함). 상자 포함 352g. 72리브→9리브 구조를 무유 자기로 재현, 일본 제조. ※기존 v60 neo 02(수지)와 별도 모델. 호환 v60 neo 세라믹 02 — 본체와 실리콘 홀더(베이스)가 분리돼 하리오 스위치 베이스에 직접 장착 가능(제조사 공식)."
     },
     {
+      "id": "palatti-terra",
+      "major": "드리퍼",
+      "medium": "Palatti",
+      "minor": "팔라티 테라 유니버설 드리퍼 (Palatti Terra)",
+      "name": "팔라티 테라 유니버설 드리퍼 (Palatti Terra)",
+      "category": "드리퍼",
+      "brand": "Palatti",
+      "generation_variant": "Universal Dripper (모듈식)",
+      "model_code": "Terra",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "101/102 규격(2~4인용 추정 — 미확인)",
+      "material": "더화 도자기 (베이스 분리형)",
+      "compatible_filters": "팔라티 102 또는 101·102·#1/#2 사다리꼴·바스켓 필터",
+      "flow_profile": "중-느림(바디감)",
+      "shape": "사다리꼴(트래피조이드) 3홀",
+      "angle_deg": "",
+      "compatibility": "팔라티 Terra/Mist/Dune 월·베이스 상호 호환(11조합)",
+      "img_side_slot": "assets/db/drippers/palatti-terra_side.png",
+      "img_top_slot": "assets/db/drippers/palatti-terra_top.png",
+      "notes": "팔라티 유니버설 드리퍼 — 벽면(월)과 받침(베이스)을 분리한 모듈식 구조(특허), Terra·Mist·Dune 3종 부품 혼용 시 최대 11조합. 더화(Dehua) 도자기 2,372°F 소성, 식기세척기 가능, FDA·Prop65. 태성무역 2026-10-30 국내 공식 론칭, 2026 서울카페쇼(11-11~14) 체리초이스 NEW 선정. 3종 세트 소비자가 130,000원·판매가 111,000원(팔라티코리아). 테라: 사다리꼴 3홀, 높은 커피 베드, 풀바디·풍부한 향미. palatti.com 단품 페이지· palatti.co.kr 3드리퍼 세트 페이지(2026-12-20).",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/palatti-terra_side.png",
+        "top": "assets/db/drippers/palatti-terra_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 palatti 팔라티 테라 유니버설 드리퍼 (palatti terra) universal dripper (모듈식) terra 미확인 101/102 규격(2~4인용 추정 — 미확인) 더화 도자기 (베이스 분리형) 팔라티 102 또는 101·102·#1/#2 사다리꼴·바스켓 필터 중-느림(바디감) 사다리꼴(트래피조이드) 3홀 팔라티 terra/mist/dune 월·베이스 상호 호환(11조합) 팔라티 유니버설 드리퍼 — 벽면(월)과 받침(베이스)을 분리한 모듈식 구조(특허), terra·mist·dune 3종 부품 혼용 시 최대 11조합. 더화(dehua) 도자기 2,372°f 소성, 식기세척기 가능, fda·prop65. 태성무역 2026-10-30 국내 공식 론칭, 2026 서울카페쇼(11-11~14) 체리초이스 new 선정. 3종 세트 소비자가 130,000원·판매가 111,000원(팔라티코리아). 테라: 사다리꼴 3홀, 높은 커피 베드, 풀바디·풍부한 향미. palatti.com 단품 페이지· palatti.co.kr 3드리퍼 세트 페이지(2026-12-20)."
+    },
+    {
+      "id": "palatti-mist",
+      "major": "드리퍼",
+      "medium": "Palatti",
+      "minor": "팔라티 미스트 유니버설 드리퍼 (Palatti Mist)",
+      "name": "팔라티 미스트 유니버설 드리퍼 (Palatti Mist)",
+      "category": "드리퍼",
+      "brand": "Palatti",
+      "generation_variant": "Universal Dripper (모듈식)",
+      "model_code": "Mist",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "01/02 V60형(미확인)",
+      "material": "더화 도자기 (베이스 분리형)",
+      "compatible_filters": "V60형 원추형 필터",
+      "flow_profile": "빠름(화사한 산미)",
+      "shape": "원뿔(V60 스타일)",
+      "angle_deg": "",
+      "compatibility": "팔라티 월·베이스 상호 호환(11조합)",
+      "img_side_slot": "assets/db/drippers/palatti-mist_side.png",
+      "img_top_slot": "assets/db/drippers/palatti-mist_top.png",
+      "notes": "팔라티 유니버설 드리퍼 — 벽면(월)과 받침(베이스)을 분리한 모듈식 구조(특허), Terra·Mist·Dune 3종 부품 혼용 시 최대 11조합. 더화(Dehua) 도자기 2,372°F 소성, 식기세척기 가능, FDA·Prop65. 태성무역 2026-10-30 국내 공식 론칭, 2026 서울카페쇼(11-11~14) 체리초이스 NEW 선정. 3종 세트 소비자가 130,000원·판매가 111,000원(팔라티코리아). 미스트: V60 스타일 원뿔 — 화사하고 과일 향 위주. palatti.com 제품 페이지(2026-12-20).",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/palatti-mist_side.png",
+        "top": "assets/db/drippers/palatti-mist_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 palatti 팔라티 미스트 유니버설 드리퍼 (palatti mist) universal dripper (모듈식) mist 미확인 01/02 v60형(미확인) 더화 도자기 (베이스 분리형) v60형 원추형 필터 빠름(화사한 산미) 원뿔(v60 스타일) 팔라티 월·베이스 상호 호환(11조합) 팔라티 유니버설 드리퍼 — 벽면(월)과 받침(베이스)을 분리한 모듈식 구조(특허), terra·mist·dune 3종 부품 혼용 시 최대 11조합. 더화(dehua) 도자기 2,372°f 소성, 식기세척기 가능, fda·prop65. 태성무역 2026-10-30 국내 공식 론칭, 2026 서울카페쇼(11-11~14) 체리초이스 new 선정. 3종 세트 소비자가 130,000원·판매가 111,000원(팔라티코리아). 미스트: v60 스타일 원뿔 — 화사하고 과일 향 위주. palatti.com 제품 페이지(2026-12-20)."
+    },
+    {
+      "id": "palatti-dune",
+      "major": "드리퍼",
+      "medium": "Palatti",
+      "minor": "팔라티 듄 유니버설 드리퍼 (Palatti Dune)",
+      "name": "팔라티 듄 유니버설 드리퍼 (Palatti Dune)",
+      "category": "드리퍼",
+      "brand": "Palatti",
+      "generation_variant": "Universal Dripper (모듈식)",
+      "model_code": "Dune",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "185 규격(155/185 바스켓 필터)",
+      "material": "더화 도자기 (베이스 분리형)",
+      "compatible_filters": "185·155 바스켓형(웨이브) 필터",
+      "flow_profile": "중간(균형)",
+      "shape": "플랫 바텀 5홀·웨이브 리브",
+      "angle_deg": "",
+      "compatibility": "팔라티 월·베이스 상호 호환(11조합)",
+      "img_side_slot": "assets/db/drippers/palatti-dune_side.png",
+      "img_top_slot": "assets/db/drippers/palatti-dune_top.png",
+      "notes": "팔라티 유니버설 드리퍼 — 벽면(월)과 받침(베이스)을 분리한 모듈식 구조(특허), Terra·Mist·Dune 3종 부품 혼용 시 최대 11조합. 더화(Dehua) 도자기 2,372°F 소성, 식기세척기 가능, FDA·Prop65. 태성무역 2026-10-30 국내 공식 론칭, 2026 서울카페쇼(11-11~14) 체리초이스 NEW 선정. 3종 세트 소비자가 130,000원·판매가 111,000원(팔라티코리아). 듄: 플랫 바텀 5홀·웨이브 리브, 균형 잡힌 추출. palatti.com 제품 페이지(2026-12-20).",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/palatti-dune_side.png",
+        "top": "assets/db/drippers/palatti-dune_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 palatti 팔라티 듄 유니버설 드리퍼 (palatti dune) universal dripper (모듈식) dune 미확인 185 규격(155/185 바스켓 필터) 더화 도자기 (베이스 분리형) 185·155 바스켓형(웨이브) 필터 중간(균형) 플랫 바텀 5홀·웨이브 리브 팔라티 월·베이스 상호 호환(11조합) 팔라티 유니버설 드리퍼 — 벽면(월)과 받침(베이스)을 분리한 모듈식 구조(특허), terra·mist·dune 3종 부품 혼용 시 최대 11조합. 더화(dehua) 도자기 2,372°f 소성, 식기세척기 가능, fda·prop65. 태성무역 2026-10-30 국내 공식 론칭, 2026 서울카페쇼(11-11~14) 체리초이스 new 선정. 3종 세트 소비자가 130,000원·판매가 111,000원(팔라티코리아). 듄: 플랫 바텀 5홀·웨이브 리브, 균형 잡힌 추출. palatti.com 제품 페이지(2026-12-20)."
+    },
+    {
       "id": "hario-v60-switch-02-glass",
       "major": "침출장비",
       "medium": "HARIO",
@@ -10991,19 +11114,19 @@
       "grind_source_note": "TIMEMORE Whirly 01S 제조사 권장(에스프레소 0.1~0.7·모카 0.6~0.8·푸어 1.7~2.1·프렌치 2.3~2.7), 에어로프레스 0.9~1.6은 유통(Brave Hardy) 표기 · 클릭식 다이얼 — 다이얼 0~9(사이 눈금 2개) · 1회전 30클릭(0.1=3클릭) · 1클릭 25μm → 클릭 수 = 다이얼 × 30 (0.1~0.7 = 3~21클릭 · 0.6~0.8 = 18~24클릭 · 1.7~2.1 = 51~63클릭 · 2.3~2.7 = 69~81클릭). 출처: TIMEMORE Whirly 01S 매뉴얼·pullandpour 리뷰·こまめ家 리뷰(2026-12-18 확인) · μm 밴드 = Honest Coffee Guide 표준 밴드",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 1,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 공식 페이지 대조: 에스프레소 0.1~0.7·모카 0.6~0.8·푸어오버 1.7~2.1·프렌치프레스 2.3~2.7, 0.025mm·S2C-042-EI 42mm 코니컬 버·60W 일치 확인. 에어로프레스 0.9~1.6은 제조사 페이지 미표기(유통 표기) — 비공식 표기 유지.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"0.1~0.7","brew_range":"푸어오버 1.7~2.1 / 프렌치프레스 2.3~2.7 (모카 0.6~0.8)"},"methods":{"turkish":null,"espresso":{"norm":[3.0,21.0],"u":["0.1","0.7"],"unit":"clicks","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"moka":{"norm":[18.0,24.0],"u":["0.6","0.8"],"unit":"clicks","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"aeropress":{"norm":[27.0,48.0],"u":["0.9","1.6"],"unit":"clicks","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"pourover":{"norm":[51.0,63.0],"u":["1.7","2.1"],"unit":"clicks","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"french_press":{"norm":[69.0,81.0],"u":["2.3","2.7"],"unit":"clicks","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"cold_brew":null,"v60":null},"confirmed_methods":5,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"espresso":{"norm":[3,21],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"참고"},"moka":{"norm":[18,24],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"참고"},"aeropress":{"norm":[27,48],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"참고"},"pourover":{"norm":[51,63],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"참고"},"french_press":{"norm":[69,81],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"참고"}},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":10,"medium":12,"dark":13,"unit":"clicks"},"moka":{"light":20,"medium":21,"dark":22,"unit":"clicks"},"aeropress":{"light":32,"medium":38,"dark":42,"unit":"clicks"},"pourover":{"light":54,"medium":57,"dark":59,"unit":"clicks"},"french_press":{"light":72,"medium":75,"dark":77,"unit":"clicks"}}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"clicks","method_units":{"espresso":"clicks","moka":"clicks","aeropress":"clicks","pourover":"clicks","french_press":"clicks"},"display_notation":"dial","display_unit":"다이얼","clicks_per_turn":30,"clicks_per_dial":30,"step_um":25.0,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.timemore.com/products/timemore-whirly-01s-portable-electric-grinder","domain":"timemore.com","kind":"제조사 공식","source":"TIMEMORE"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": true,
@@ -11013,7 +11136,7 @@
       "owned": true,
       "app_default": false,
       "grind": {"notation":"dial","unit":"다이얼","range_um":"","step_um":"25","source":"TIMEMORE Whirly 01S 제조사 권장(에스프레소 0.1~0.7·모카 0.6~0.8·푸어 1.7~2.1·프렌치 2.3~2.7), 에어로프레스 0.9~1.6은 유통(Brave Hardy) 표기","url":"","note":"클릭식 다이얼 — 다이얼 0~9(사이 눈금 2개) · 1회전 30클릭(0.1=3클릭) · 1클릭 25μm → 클릭 수 = 다이얼 × 30 (0.1~0.7 = 3~21클릭 · 0.6~0.8 = 18~24클릭 · 1.7~2.1 = 51~63클릭 · 2.3~2.7 = 69~81클릭). 출처: TIMEMORE Whirly 01S 매뉴얼·pullandpour 리뷰·こまめ家 리뷰(2026-12-18 확인)","methods":{"espresso":{"u":["0.1","0.7"],"n":[0.1,0.7],"um":[180,380],"notation":"dial"},"moka":{"u":["0.6","0.8"],"n":[0.6,0.8],"um":[360,660],"notation":"dial"},"aeropress":{"u":["0.9","1.6"],"n":[0.9,1.6],"um":[320,960],"notation":"dial"},"pourover":{"u":["1.7","2.1"],"n":[1.7,2.1],"um":[410,930],"notation":"dial"},"french_press":{"u":["2.3","2.7"],"n":[2.3,2.7],"um":[690,1300],"notation":"dial"}},"clicks_per_dial":30},
-      "search_text": "그라인더 timemore 타임모어 휘리 01s (timemore whirly 01s) 현행(휴대용 배터리) whirly 01s 블랙 화이트 블랙, 화이트 전동 코니컬 42mm s2c-042-ei (sus420 경화강, 58hrc) 알루미늄 합금, abs 클릭(다이얼 0.1~2.7 스케일, 1회전 30클릭) 25 0.1~0.7 푸어오버 1.7~2.1 / 프렌치프레스 2.3~2.7 (모카 0.6~0.8) 휴대용 배터리 전동(7.4wh, 약 3시간 충전, 에스프레소 20샷·푸어 35잔). 60w 모터, 760g, ø72×190mm, 호퍼 50g·캐치컵 45g(58mm 포터필터 대응), 18g 에스프레소 약 90초·15g 푸어 약 30초. ★ 마스터 보유. 하단 조절식(클릭) 미확인 0 미검증 true"
+      "search_text": "그라인더 timemore 타임모어 휘리 01s (timemore whirly 01s) 현행(휴대용 배터리) whirly 01s 블랙 화이트 블랙, 화이트 전동 코니컬 42mm s2c-042-ei (sus420 경화강, 58hrc) 알루미늄 합금, abs 클릭(다이얼 0.1~2.7 스케일, 1회전 30클릭) 25 0.1~0.7 푸어오버 1.7~2.1 / 프렌치프레스 2.3~2.7 (모카 0.6~0.8) 휴대용 배터리 전동(7.4wh, 약 3시간 충전, 에스프레소 20샷·푸어 35잔). 60w 모터, 760g, ø72×190mm, 호퍼 50g·캐치컵 45g(58mm 포터필터 대응), 18g 에스프레소 약 90초·15g 푸어 약 30초. ★ 마스터 보유. 하단 조절식(클릭) 미확인 0 1 조건부 통과 제조사 공식 페이지 대조: 에스프레소 0.1~0.7·모카 0.6~0.8·푸어오버 1.7~2.1·프렌치프레스 2.3~2.7, 0.025mm·s2c-042-ei 42mm 코니컬 버·60w 일치 확인. 에어로프레스 0.9~1.6은 제조사 페이지 미표기(유통 표기) — 비공식 표기 유지. 2026-12-20 true"
     },
     {
       "id": "timemore-c2",
@@ -12439,19 +12562,19 @@
       "grind_source_note": "Niche 공식 'The ultimate grind size guide for Niche grinders'(2025-04-01) · μm 밴드 = Honest Coffee Guide 표준 밴드",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 1,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 공식 가이드 대조: 에스프레소 0~10·모카포트 10~20·에어로프레스 20~30·V60 30~45·프렌치프레스 45+ 일치 확인. 프렌치프레스 상한 50은 근거 미확인 — 표기 정정 여부 판단 필요. 콜드브루는 공식 미표기.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (에스프레소 버 세트 사용 시)","brew_range":"미확인 (전용 필터 버 세트 사용 시)"},"methods":{"turkish":null,"espresso":{"norm":[0.0,10.0],"u":["0","10"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"moka":{"norm":[10.0,20.0],"u":["10","20"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"aeropress":{"norm":[20.0,30.0],"u":["20","30"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"pourover":{"norm":[30.0,45.0],"u":["30","45"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"french_press":{"norm":[45.0,50.0],"u":["45","50"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"cold_brew":null,"v60":null},"confirmed_methods":5,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"espresso":{"norm":[0.0,10.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"},"moka":{"norm":[10.0,20.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"},"aeropress":{"norm":[20.0,30.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"},"pourover":{"norm":[30.0,45.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"},"french_press":{"norm":[45.0,50.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"}},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":4.0,"medium":5.0,"dark":5.8,"unit":"dial"},"moka":{"light":12.5,"medium":15.0,"dark":17.0,"unit":"dial"},"aeropress":{"light":22.5,"medium":25.0,"dark":27.0,"unit":"dial"},"pourover":{"light":33.75,"medium":37.5,"dark":40.5,"unit":"dial"},"french_press":{"light":46.25,"medium":47.5,"dark":48.5,"unit":"dial"}}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"dial","method_units":{"espresso":"dial","moka":"dial","aeropress":"dial","pourover":"dial","french_press":"dial"},"display_notation":"dial","display_unit":"눈금","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.nichecoffee.co.uk/blogs/exploring-coffee/the-ultimate-grind-size-guide-for-niche-grinders","domain":"nichecoffee.co.uk","kind":"제조사 공식","source":"Niche Coffee(2025-04-01)"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": true,
@@ -12461,7 +12584,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"눈금","range_um":"","step_um":"미확인(스텝리스)","source":"Niche 공식 'The ultimate grind size guide for Niche grinders'(2025-04-01)","url":"","note":"","methods":{"espresso":{"u":["0","10"],"n":[0.0,10.0],"um":[180,380],"notation":"dial"},"moka":{"u":["10","20"],"n":[10.0,20.0],"um":[360,660],"notation":"dial"},"aeropress":{"u":["20","30"],"n":[20.0,30.0],"um":[320,960],"notation":"dial"},"pourover":{"u":["30","45"],"n":[30.0,45.0],"um":[410,930],"notation":"dial"},"french_press":{"u":["45","50"],"n":[45.0,50.0],"um":[690,1300],"notation":"dial"}}},
-      "search_text": "그라인더 niche coffee 니체 듀오 (niche duo) 플랫버(에스프레소/필터 버 세트) niche duo 블랙 화이트 블랙, 화이트 전동 플랫 83mm (에스프레소용·필터용 버 세트 선택) 알루미늄 + 오크 트림 스텝리스 미확인(스텝리스) 미확인 (에스프레소 버 세트 사용 시) 미확인 (전용 필터 버 세트 사용 시) 니체 제로(코니컬 63mm)와 별개 라인. 83mm 플랫 버로 싱글도징 대형 버 그룹에 속함. 미국 판매가 $779(2026 확인). 외부 다이얼 미확인 0 미검증 true"
+      "search_text": "그라인더 niche coffee 니체 듀오 (niche duo) 플랫버(에스프레소/필터 버 세트) niche duo 블랙 화이트 블랙, 화이트 전동 플랫 83mm (에스프레소용·필터용 버 세트 선택) 알루미늄 + 오크 트림 스텝리스 미확인(스텝리스) 미확인 (에스프레소 버 세트 사용 시) 미확인 (전용 필터 버 세트 사용 시) 니체 제로(코니컬 63mm)와 별개 라인. 83mm 플랫 버로 싱글도징 대형 버 그룹에 속함. 미국 판매가 $779(2026 확인). 외부 다이얼 미확인 0 1 조건부 통과 제조사 공식 가이드 대조: 에스프레소 0~10·모카포트 10~20·에어로프레스 20~30·v60 30~45·프렌치프레스 45+ 일치 확인. 프렌치프레스 상한 50은 근거 미확인 — 표기 정정 여부 판단 필요. 콜드브루는 공식 미표기. 2026-12-20 true"
     },
     {
       "id": "df64-gen2",
@@ -13009,19 +13132,19 @@
       "grind_source_note": "공식·검증 분쇄도표 확인되지 않음(스텝리스 다이얼 또는 방법별 표기 미공개)",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 튜토리얼 대조: 버 접촉점 기준 참고값(에스프레소 약 1 숫자+4 노치·MINI FILTER V60 약 3 숫자)·스텝리스 마이크로메트릭·64mm 플랫 버 확인. 일반 눈금 범위 도표는 비어 있음(미확인 유지).",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"에스프레소 중심(전 구간 조정 가능)","brew_range":"거친 쪽 조정 가능(필터는 부차적)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.mazzer.com/en/tutorial-mini/","domain":"mazzer.com","kind":"제조사 공식","source":"Mazzer Tutorial MINI"},{"url":"https://www.mazzer.com/en/burrs-tutorial/","domain":"mazzer.com","kind":"제조사 공식","source":"Mazzer 버 교체 튜토리얼"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": false,
@@ -13030,7 +13153,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 mazzer 메저 미니 (mazzer mini) mini (현행·도저/전자식) mini (mini a·mini b 등 전자식/도저식) 미확인 전동 플랫 64mm 베어링강 233m(k202d 옵션) 본체 재질 미확인 스텝리스 마이크로메트릭 미확인(스텝리스) 에스프레소 중심(전 구간 조정 가능) 거친 쪽 조정 가능(필터는 부차적) 전동 250w(라마르조코 표기)~350w(유통 표기) — 출처가 갈림. 1400rpm(50hz)/1600rpm(60hz), 호퍼 600g(상업)·280g(가정), 10.2kg(22.5lb), 17g 분쇄 약 9.7초. 메저 라인 최소형·저용량 보조 그라인더. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 mazzer 메저 미니 (mazzer mini) mini (현행·도저/전자식) mini (mini a·mini b 등 전자식/도저식) 미확인 전동 플랫 64mm 베어링강 233m(k202d 옵션) 본체 재질 미확인 스텝리스 마이크로메트릭 미확인(스텝리스) 에스프레소 중심(전 구간 조정 가능) 거친 쪽 조정 가능(필터는 부차적) 전동 250w(라마르조코 표기)~350w(유통 표기) — 출처가 갈림. 1400rpm(50hz)/1600rpm(60hz), 호퍼 600g(상업)·280g(가정), 10.2kg(22.5lb), 17g 분쇄 약 9.7초. 메저 라인 최소형·저용량 보조 그라인더. 외부 다이얼 0 2 조건부 통과 제조사 튜토리얼 대조: 버 접촉점 기준 참고값(에스프레소 약 1 숫자+4 노치·mini filter v60 약 3 숫자)·스텝리스 마이크로메트릭·64mm 플랫 버 확인. 일반 눈금 범위 도표는 비어 있음(미확인 유지). 2026-12-20 false"
     },
     {
       "id": "mazzer-super-jolly",
@@ -13068,19 +13191,19 @@
       "grind_source_note": "Pourist Mazzer Super Jolly V Pro 집계(제조사 제품 정보) — V Pro 다이얼 기준 · μm 밴드 = Honest Coffee Guide 표준 밴드",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 튜토리얼 대조: 버 접촉점 기준 세대별 참고값(Super Jolly 약 1 숫자+4 노치·V Pro 약 3½ 숫자) 확인. DB 에스프레소 1.5~3.5는 V Pro 기준에 가까움 — 세대(V Up/G/V Pro) 구분 표기 필요.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"에스프레소 중심","brew_range":"거친 쪽 조정 가능"},"methods":{"turkish":null,"espresso":{"norm":[1.5,3.5],"u":["1.5","3.5"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"moka":{"norm":[3.0,5.0],"u":["3.0","5.0"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"aeropress":{"norm":[3.5,6.5],"u":["3.5","6.5"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"pourover":{"norm":[5.5,7.5],"u":["5.5","7.5"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"french_press":{"norm":[7.5,9.5],"u":["7.5","9.5"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"cold_brew":null,"v60":null},"confirmed_methods":5,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"espresso":{"norm":[1.5,3.5],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"},"moka":{"norm":[3.0,5.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"},"aeropress":{"norm":[3.5,6.5],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"},"pourover":{"norm":[5.5,7.5],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"},"french_press":{"norm":[7.5,9.5],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"}},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":2.3,"medium":2.5,"dark":2.66,"unit":"dial"},"moka":{"light":3.5,"medium":4.0,"dark":4.4,"unit":"dial"},"aeropress":{"light":4.25,"medium":5.0,"dark":5.6,"unit":"dial"},"pourover":{"light":6.0,"medium":6.5,"dark":6.9,"unit":"dial"},"french_press":{"light":8.0,"medium":8.5,"dark":8.9,"unit":"dial"}}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"dial","method_units":{"espresso":"dial","moka":"dial","aeropress":"dial","pourover":"dial","french_press":"dial"},"display_notation":"dial","display_unit":"눈금","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.mazzer.com/en/tutorial-superjolly-v-pro/","domain":"mazzer.com","kind":"제조사 공식","source":"Mazzer Tutorial Super Jolly V Pro"},{"url":"https://www.mazzer.com/en/burrs-tutorial/","domain":"mazzer.com","kind":"제조사 공식","source":"Mazzer 버 교체 튜토리얼"}],
       "aggregator_paths": [{"name":"Pourist","url":null,"via":"mention"}],
       "independent_sources": [],
       "manufacturer_claim_no_url": true,
@@ -13090,7 +13213,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"눈금","range_um":"","step_um":"미확인(스텝리스)","source":"Pourist Mazzer Super Jolly V Pro 집계(제조사 제품 정보) — V Pro 다이얼 기준","url":"","note":"","methods":{"espresso":{"u":["1.5","3.5"],"n":[1.5,3.5],"um":[180,380],"notation":"dial"},"moka":{"u":["3.0","5.0"],"n":[3.0,5.0],"um":[360,660],"notation":"dial"},"aeropress":{"u":["3.5","6.5"],"n":[3.5,6.5],"um":[320,960],"notation":"dial"},"pourover":{"u":["5.5","7.5"],"n":[5.5,7.5],"um":[410,930],"notation":"dial"},"french_press":{"u":["7.5","9.5"],"n":[7.5,9.5],"um":[690,1300],"notation":"dial"}}},
-      "search_text": "그라인더 mazzer 메저 슈퍼졸리 (mazzer super jolly) super jolly (v up·g·도저/전자식) super jolly v up / super jolly g 미확인 전동 플랫 64mm (v pro 233m·g 205d 또는 zz k206p) 본체 재질 미확인 스텝리스 마이크로메트릭 미확인(스텝리스) 에스프레소 중심 거친 쪽 조정 가능 350w(v up)·550w(g), 1400rpm(50hz)/1600rpm(60hz), 17g 분쇄 6.1~8.9초, 무게 약 14kg(31lb)·g 17.5kg, 호퍼 1.1kg 또는 280g. g는 0.01g 중량 도징·iot 통계. 매장에서 가장 흔한 64mm 플랫 모델. 외부 다이얼 0 미검증 true"
+      "search_text": "그라인더 mazzer 메저 슈퍼졸리 (mazzer super jolly) super jolly (v up·g·도저/전자식) super jolly v up / super jolly g 미확인 전동 플랫 64mm (v pro 233m·g 205d 또는 zz k206p) 본체 재질 미확인 스텝리스 마이크로메트릭 미확인(스텝리스) 에스프레소 중심 거친 쪽 조정 가능 350w(v up)·550w(g), 1400rpm(50hz)/1600rpm(60hz), 17g 분쇄 6.1~8.9초, 무게 약 14kg(31lb)·g 17.5kg, 호퍼 1.1kg 또는 280g. g는 0.01g 중량 도징·iot 통계. 매장에서 가장 흔한 64mm 플랫 모델. 외부 다이얼 0 2 조건부 통과 제조사 튜토리얼 대조: 버 접촉점 기준 세대별 참고값(super jolly 약 1 숫자+4 노치·v pro 약 3½ 숫자) 확인. db 에스프레소 1.5~3.5는 v pro 기준에 가까움 — 세대(v up/g/v pro) 구분 표기 필요. 2026-12-20 true"
     },
     {
       "id": "mazzer-major",
@@ -13128,19 +13251,19 @@
       "grind_source_note": "공식·검증 분쇄도표 확인되지 않음(스텝리스 다이얼 또는 방법별 표기 미공개)",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 튜토리얼 대조: 버 접촉점 기준 참고값(Major 약 1 숫자+4 노치·Major V 약 4 숫자·83mm 플랫 버) 확인. 일반 눈금 범위 도표는 비어 있음(미확인 유지).",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"에스프레소 중심(다량 매장)","brew_range":"거친 쪽 조정 가능"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.mazzer.com/en/tutorial-major-v-major-vp/","domain":"mazzer.com","kind":"제조사 공식","source":"Mazzer Tutorial Major V / VP"},{"url":"https://www.mazzer.com/en/burrs-tutorial/","domain":"mazzer.com","kind":"제조사 공식","source":"Mazzer 버 교체 튜토리얼"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": false,
@@ -13149,7 +13272,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 mazzer 메저 메이저 (mazzer major v / vp) major v(1600rpm)·major vp(900rpm) major v electronic / major vp 미확인 전동 플랫 83mm (v 151a·vp k151h 고탄소강) 본체 재질 미확인 스텝리스 마이크로메트릭(vp memory track) 미확인(스텝리스) 에스프레소 중심(다량 매장) 거친 쪽 조정 가능 650w, 1600rpm(v)·900rpm(vp, 60hz 1080rpm), 20.5kg, 252×475×681mm, 호퍼 1.6kg, 17g 3.8~4.7초. vp는 저회전·k151h 버(수명 1,200kg, 표준 151a는 600kg). 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 mazzer 메저 메이저 (mazzer major v / vp) major v(1600rpm)·major vp(900rpm) major v electronic / major vp 미확인 전동 플랫 83mm (v 151a·vp k151h 고탄소강) 본체 재질 미확인 스텝리스 마이크로메트릭(vp memory track) 미확인(스텝리스) 에스프레소 중심(다량 매장) 거친 쪽 조정 가능 650w, 1600rpm(v)·900rpm(vp, 60hz 1080rpm), 20.5kg, 252×475×681mm, 호퍼 1.6kg, 17g 3.8~4.7초. vp는 저회전·k151h 버(수명 1,200kg, 표준 151a는 600kg). 외부 다이얼 0 2 조건부 통과 제조사 튜토리얼 대조: 버 접촉점 기준 참고값(major 약 1 숫자+4 노치·major v 약 4 숫자·83mm 플랫 버) 확인. 일반 눈금 범위 도표는 비어 있음(미확인 유지). 2026-12-20 false"
     },
     {
       "id": "mazzer-kony",
@@ -13187,19 +13310,19 @@
       "grind_source_note": "공식·검증 분쇄도표 확인되지 않음(스텝리스 다이얼 또는 방법별 표기 미공개)",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 튜토리얼 대조: 버 접촉점 기준 참고값(Kony 약 7 숫자·Kony S 약 9회전·63mm 코니컬 버) 확인. 구형 Kony와 Kony S 표기가 한 행에 섞여 있고 일반 눈금 범위 도표는 비어 있음(미확인 유지).",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"에스프레소 중심","brew_range":"거친 쪽 조정 가능"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.mazzer.com/en/tutorial-kony-s/","domain":"mazzer.com","kind":"제조사 공식","source":"Mazzer Tutorial Kony S"},{"url":"https://www.mazzer.com/en/burrs-tutorial/","domain":"mazzer.com","kind":"제조사 공식","source":"Mazzer 버 교체 튜토리얼"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": false,
@@ -13208,7 +13331,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 mazzer 메저 코니 (mazzer kony s) kony s(현행) kony s 미확인 전동 코니컬 63mm 본체 재질 미확인 스텝리스 마이크로메트릭 미확인(스텝리스) 에스프레소 중심 거친 쪽 조정 가능 350w(구형)·450w(kony s), 420~500rpm 저회전 코니컬, 20kg(44lb), 210×267×641mm급(25.25in 높이), 호퍼 1.3kg, 17g 4.6초. 저속이라 분쇄 열이 적음. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 mazzer 메저 코니 (mazzer kony s) kony s(현행) kony s 미확인 전동 코니컬 63mm 본체 재질 미확인 스텝리스 마이크로메트릭 미확인(스텝리스) 에스프레소 중심 거친 쪽 조정 가능 350w(구형)·450w(kony s), 420~500rpm 저회전 코니컬, 20kg(44lb), 210×267×641mm급(25.25in 높이), 호퍼 1.3kg, 17g 4.6초. 저속이라 분쇄 열이 적음. 외부 다이얼 0 2 조건부 통과 제조사 튜토리얼 대조: 버 접촉점 기준 참고값(kony 약 7 숫자·kony s 약 9회전·63mm 코니컬 버) 확인. 구형 kony와 kony s 표기가 한 행에 섞여 있고 일반 눈금 범위 도표는 비어 있음(미확인 유지). 2026-12-20 false"
     },
     {
       "id": "mazzer-zm",
@@ -13789,19 +13912,19 @@
       "grind_source_note": "MAVO Wizard 2.0 제조사 권장(버전별 버: Versatile·Espresso) · 1회전 24클릭·40μm/클릭 · μm 밴드 = Honest Coffee Guide 표준 밴드",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 페이지 대조: 1회전 24클릭·0.04mm(40μm)/클릭·38mm 420 스테인리스 코니컬(펜타곤/헥사고날)·0점 시계방향 리셋 확인. 제조사는 조절 방식을 'Internal adjustment'로만 표기 — '하단'인지 상단 내부인지 원문 문구로 확정되지 않음(미확인).",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"Versatile 버 14~18클릭 / Espresso 버 10~20클릭","brew_range":"푸어오버 38~42클릭 / 프렌치프레스 42~46 / 콜드브루 44~46"},"methods":{"turkish":null,"espresso":{"norm":[10.0,20.0],"u":["10","20"],"unit":"clicks","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"moka":null,"aeropress":null,"pourover":{"norm":[38.0,42.0],"u":["38","42"],"unit":"clicks","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"french_press":{"norm":[42.0,46.0],"u":["42","46"],"unit":"clicks","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"cold_brew":{"norm":[44.0,46.0],"u":["44","46"],"unit":"clicks","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"v60":null},"confirmed_methods":4,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"espresso":{"norm":[10,20],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"},"pourover":{"norm":[38,42],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"},"french_press":{"norm":[42,46],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"},"cold_brew":{"norm":[44,46],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"}},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":14,"medium":15,"dark":16,"unit":"clicks"},"pourover":{"light":39,"medium":40,"dark":41,"unit":"clicks"},"french_press":{"light":43,"medium":44,"dark":45,"unit":"clicks"},"cold_brew":{"light":44,"medium":45,"dark":45,"unit":"clicks"}}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"clicks","method_units":{"espresso":"clicks","pourover":"clicks","french_press":"clicks","cold_brew":"clicks"},"display_notation":"clicks","display_unit":"클릭","clicks_per_turn":24,"clicks_per_dial":null,"step_um":40.0,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://mavocoffee.com/products/wizard-coffee-grinder-2-0","domain":"mavocoffee.com","kind":"제조사 공식","source":"MAVO"},{"url":"https://mavocoffee.com/","domain":"mavocoffee.com","kind":"제조사 공식","source":"MAVO 제품 비교표"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": true,
@@ -13811,7 +13934,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"clicks","unit":"클릭","range_um":"","step_um":"40 (0.04mm/클릭)","source":"MAVO Wizard 2.0 제조사 권장(버전별 버: Versatile·Espresso) · 1회전 24클릭·40μm/클릭","url":"","note":"","methods":{"espresso":{"u":["10","20"],"n":[10.0,20.0],"um":[180,380],"notation":"clicks"},"pourover":{"u":["38","42"],"n":[38.0,42.0],"um":[410,930],"notation":"clicks"},"french_press":{"u":["42","46"],"n":[42.0,46.0],"um":[690,1300],"notation":"clicks"},"cold_brew":{"u":["44","46"],"n":[44.0,46.0],"um":[800,1400],"notation":"clicks"}}},
-      "search_text": "그라인더 mavo 마보 위자드 2.0 (mavo wizard 2.0) wizard 2.0 (versatile·espresso 버 선택) wizard 2.0 미확인 핸드 코니컬 38mm 420 스테인리스(6축 cnc, 55~58hrc) 알루미늄 보디, 원목 노브 클릭(내부 숫자 다이얼, 1회전 24클릭) 40 (0.04mm/클릭) versatile 버 14~18클릭 / espresso 버 10~20클릭 푸어오버 38~42클릭 / 프렌치프레스 42~46 / 콜드브루 44~46 용량 20g, 440g, 높이 약 15.5cm·지름 5cm(손잡이 포함 17cm), p5 듀얼 베어링. 버가 분리돼 펜타곤(versatile)·헥사고날(espresso) 버로 교체 가능. 입문용. 하단 조절식(클릭) 0 미검증 true"
+      "search_text": "그라인더 mavo 마보 위자드 2.0 (mavo wizard 2.0) wizard 2.0 (versatile·espresso 버 선택) wizard 2.0 미확인 핸드 코니컬 38mm 420 스테인리스(6축 cnc, 55~58hrc) 알루미늄 보디, 원목 노브 클릭(내부 숫자 다이얼, 1회전 24클릭) 40 (0.04mm/클릭) versatile 버 14~18클릭 / espresso 버 10~20클릭 푸어오버 38~42클릭 / 프렌치프레스 42~46 / 콜드브루 44~46 용량 20g, 440g, 높이 약 15.5cm·지름 5cm(손잡이 포함 17cm), p5 듀얼 베어링. 버가 분리돼 펜타곤(versatile)·헥사고날(espresso) 버로 교체 가능. 입문용. 하단 조절식(클릭) 0 2 조건부 통과 제조사 페이지 대조: 1회전 24클릭·0.04mm(40μm)/클릭·38mm 420 스테인리스 코니컬(펜타곤/헥사고날)·0점 시계방향 리셋 확인. 제조사는 조절 방식을 'internal adjustment'로만 표기 — '하단'인지 상단 내부인지 원문 문구로 확정되지 않음(미확인). 2026-12-20 true"
     },
     {
       "id": "mavo-phantox-pro",
@@ -14342,19 +14465,19 @@
       "grind_source_note": "Pourist Option-O LAGOM P100 집계(제조사 제품 정보) — 버록 기준 회전 표기 · μm 밴드 = Honest Coffee Guide 표준 밴드",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 제품 페이지·가이드 대조: 98mm 플랫 버(SSP High Uniformity)·스텝리스 각 라인(0.1)=7.5μm·200~1,700rpm·1,300W·14.8kg 확인. 방법별 분쇄도 도표는 공식에 없음 — DB 범위는 Pourist 집계(커뮤니티 보정) 유지.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"터키식~프렌치프레스 전 구간","brew_range":"전 구간(배치브루 대응)"},"methods":{"turkish":null,"espresso":{"norm":[1.2,1.7],"u":["+1.2","+1.7"],"unit":"notch","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"moka":null,"aeropress":null,"pourover":{"norm":[6.5,7.0],"u":["+6.5","+7.0"],"unit":"notch","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"french_press":{"norm":[9.0,9.0],"u":["+9","+9"],"unit":"notch","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"cold_brew":null,"v60":null},"confirmed_methods":3,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"espresso":{"norm":[1,2],"unit":"notch","basis":"제조사 기준(보정 없음)","confidence":"참고"},"pourover":{"norm":[6,7],"unit":"notch","basis":"제조사 기준(보정 없음)","confidence":"참고"},"french_press":{"norm":[9,9],"unit":"notch","basis":"제조사 기준(보정 없음)","confidence":"참고"}},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":1,"medium":2,"dark":2,"unit":"notch"},"pourover":{"light":6,"medium":6,"dark":7,"unit":"notch"},"french_press":{"light":9,"medium":9,"dark":9,"unit":"notch"}}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"notch","method_units":{"espresso":"notch","pourover":"notch","french_press":"notch"},"display_notation":"plus","display_unit":"눈금","clicks_per_turn":null,"clicks_per_dial":null,"step_um":7.5,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.option-o.com/lagom-p100","domain":"option-o.com","kind":"제조사 공식","source":"OPTION-O"},{"url":"https://www.option-o.com/guide-lagom-p100","domain":"option-o.com","kind":"제조사 공식","source":"OPTION-O 사용 가이드"}],
       "aggregator_paths": [{"name":"Pourist","url":null,"via":"mention"}],
       "independent_sources": [],
       "manufacturer_claim_no_url": true,
@@ -14364,7 +14487,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"plus","unit":"눈금","range_um":"","step_um":"7.5","source":"Pourist Option-O LAGOM P100 집계(제조사 제품 정보) — 버록 기준 회전 표기","url":"","note":"","methods":{"espresso":{"u":["+1.2","+1.7"],"n":[1.2,1.7],"um":[180,380],"notation":"plus"},"pourover":{"u":["+6.5","+7.0"],"n":[6.5,7.0],"um":[410,930],"notation":"plus"},"french_press":{"u":["+9","+9"],"n":[9.0,9.0],"um":[690,1300],"notation":"plus"}}},
-      "search_text": "그라인더 option-o 옵션오 라곰 p100 (option-o lagom p100) lagom p100 (98mm 플랫) lagom p100 미확인 전동 플랫 98mm ssp high uniformity 6061-t6 cnc 알루미늄(아노다이즈) 스텝리스(0.1눈금 = 0.0075mm) 7.5 터키식~프렌치프레스 전 구간 전 구간(배치브루 대응) bldc 피크 1300w, 200~1700rpm, 14.8kg, 15×23×39.5cm, 용량 100g, 리텐션 <0.1g, 5g/s(에스프레소). 오프셋 설계로 대형 버를 좁은 폭에 배치, 자동 정지·퍼지. 외부 다이얼 0 미검증 true"
+      "search_text": "그라인더 option-o 옵션오 라곰 p100 (option-o lagom p100) lagom p100 (98mm 플랫) lagom p100 미확인 전동 플랫 98mm ssp high uniformity 6061-t6 cnc 알루미늄(아노다이즈) 스텝리스(0.1눈금 = 0.0075mm) 7.5 터키식~프렌치프레스 전 구간 전 구간(배치브루 대응) bldc 피크 1300w, 200~1700rpm, 14.8kg, 15×23×39.5cm, 용량 100g, 리텐션 <0.1g, 5g/s(에스프레소). 오프셋 설계로 대형 버를 좁은 폭에 배치, 자동 정지·퍼지. 외부 다이얼 0 2 조건부 통과 제조사 제품 페이지·가이드 대조: 98mm 플랫 버(ssp high uniformity)·스텝리스 각 라인(0.1)=7.5μm·200~1,700rpm·1,300w·14.8kg 확인. 방법별 분쇄도 도표는 공식에 없음 — db 범위는 pourist 집계(커뮤니티 보정) 유지. 2026-12-20 true"
     },
     {
       "id": "option-o-lagom-mini-2",
@@ -14717,19 +14840,19 @@
       "grind_source_note": "Femobook 공식 FAQ(1회전 100클릭) — A4 에스프레소 140~160·핸드드립 260~300 · μm 밴드 = Honest Coffee Guide 표준 밴드",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 FAQ 대조: A4 에스프레소 140~160클릭·핸드드립 260~300클릭, 1회전 100클릭·8μm/클릭 일치 확인.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"에스프레소 튠(300단 미세 조정)","brew_range":"필터도 가능(에스프레소 중심 설계)"},"methods":{"turkish":null,"espresso":{"norm":[140.0,160.0],"u":["140","160"],"unit":"clicks","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"moka":null,"aeropress":null,"pourover":{"norm":[260.0,300.0],"u":["260","300"],"unit":"clicks","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":2,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"espresso":{"norm":[140,160],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"},"pourover":{"norm":[260,300],"unit":"clicks","basis":"제조사 기준(보정 없음)","confidence":"공식 주장(원문 URL 없음)"}},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":148,"medium":150,"dark":152,"unit":"clicks"},"pourover":{"light":270,"medium":280,"dark":288,"unit":"clicks"}}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"clicks","method_units":{"espresso":"clicks","pourover":"clicks"},"display_notation":"clicks","display_unit":"클릭","clicks_per_turn":null,"clicks_per_dial":null,"step_um":8.0,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.femobook.com/pages/faq_2026","domain":"femobook.com","kind":"제조사 공식","source":"Femobook FAQ 2026"},{"url":"https://www.femobook.com.tw/pages/faq-manual","domain":"femobook.com.tw","kind":"제조사 공식","source":"Femobook TW FAQ"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": true,
@@ -14739,7 +14862,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"clicks","unit":"클릭","range_um":"","step_um":"8","source":"Femobook 공식 FAQ(1회전 100클릭) — A4 에스프레소 140~160·핸드드립 260~300","url":"","note":"","methods":{"espresso":{"u":["140","160"],"n":[140.0,160.0],"um":[180,380],"notation":"clicks"},"pourover":{"u":["260","300"],"n":[260.0,300.0],"um":[410,930],"notation":"clicks"}}},
-      "search_text": "그라인더 femobook 페모북 a4 (femobook a4) a4 (48mm 티타늄 코팅·충전식) a4 샴페인 골드 블랙 샴페인 골드, 블랙 전동 코니컬 48mm 티타늄 코팅 알루미늄 보디(추정)·스테인리스 버 클릭(0.008mm, 300단 이상) 8 에스프레소 튠(300단 미세 조정) 필터도 가능(에스프레소 중심 설계) 53.7rpm(±12%) 정속, 18650 3셀 6000mah 충전식(충전당 30~50회), 2.6kg, 130×60×245mm, 용량 30±5g. 수직 직낙하 슈트·자석 브러시·90초 자동 정지. usb-c 충전. 외부 다이얼 미확인 0 미검증 true"
+      "search_text": "그라인더 femobook 페모북 a4 (femobook a4) a4 (48mm 티타늄 코팅·충전식) a4 샴페인 골드 블랙 샴페인 골드, 블랙 전동 코니컬 48mm 티타늄 코팅 알루미늄 보디(추정)·스테인리스 버 클릭(0.008mm, 300단 이상) 8 에스프레소 튠(300단 미세 조정) 필터도 가능(에스프레소 중심 설계) 53.7rpm(±12%) 정속, 18650 3셀 6000mah 충전식(충전당 30~50회), 2.6kg, 130×60×245mm, 용량 30±5g. 수직 직낙하 슈트·자석 브러시·90초 자동 정지. usb-c 충전. 외부 다이얼 미확인 0 2 조건부 통과 제조사 faq 대조: a4 에스프레소 140~160클릭·핸드드립 260~300클릭, 1회전 100클릭·8μm/클릭 일치 확인. 2026-12-20 true"
     },
     {
       "id": "femobook-a4z",
@@ -14777,19 +14900,19 @@
       "grind_source_note": "Femobook 공식 FAQ(1회전 100클릭, 핸드드립 150~170) + Coffee Chronicler 집계(프렌치 6.5=650·에어로프레스 3=300·모카 2=200클릭 환산) · μm 밴드 = Honest Coffee Guide 표준 밴드",
       "correction_confidence": "하",
       "sample_count": 1,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 FAQ(TW) 대조: A4Z 핸드드립 150~170클릭·상단 외부 조절 링·100클릭/회전·8μm/클릭·48mm 코니컬 확인. 모카 200·에어로프레스 300·프렌치 650은 Coffee Chronicler 환산값(공식 아님) — 커뮤니티 보정으로 분리 필요.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"미지원(필터 전용 설계)","brew_range":"푸어오버·필터 특화"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"moka":{"norm":[200,200],"unit":"clicks","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"aeropress":{"norm":[300,300],"unit":"clicks","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"pourover":{"norm":[150,170],"unit":"clicks","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"french_press":{"norm":[650,650],"unit":"clicks","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"}},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"moka":{"light":200,"medium":200,"dark":200,"unit":"clicks"},"aeropress":{"light":300,"medium":300,"dark":300,"unit":"clicks"},"pourover":{"light":155,"medium":160,"dark":164,"unit":"clicks"},"french_press":{"light":650,"medium":650,"dark":650,"unit":"clicks"}}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"clicks","method_units":{"moka":"clicks","aeropress":"clicks","pourover":"clicks","french_press":"clicks"},"display_notation":"clicks","display_unit":"클릭","clicks_per_turn":null,"clicks_per_dial":null,"step_um":8.0,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.femobook.com/pages/faq_2026","domain":"femobook.com","kind":"제조사 공식","source":"Femobook FAQ 2026"},{"url":"https://www.femobook.com.tw/pages/faq-manual","domain":"femobook.com.tw","kind":"제조사 공식","source":"Femobook TW FAQ"}],
       "aggregator_paths": [],
       "independent_sources": [{"name":"Coffee Chronicler","kind":"리뷰·측정","url":null,"via":"mention"}],
       "manufacturer_claim_no_url": true,
@@ -14799,7 +14922,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"clicks","unit":"클릭","range_um":"","step_um":"8","source":"Femobook 공식 FAQ(1회전 100클릭, 핸드드립 150~170) + Coffee Chronicler 집계(프렌치 6.5=650·에어로프레스 3=300·모카 2=200클릭 환산)","url":"","note":"","methods":{"moka":{"u":["200","200"],"n":[200.0,200.0],"um":[360,660],"notation":"clicks"},"aeropress":{"u":["300","300"],"n":[300.0,300.0],"um":[320,960],"notation":"clicks"},"pourover":{"u":["150","170"],"n":[150.0,170.0],"um":[410,930],"notation":"clicks"},"french_press":{"u":["650","650"],"n":[650.0,650.0],"um":[690,1300],"notation":"clicks"}}},
-      "search_text": "그라인더 femobook 페모북 a4z (femobook a4z) a4z (zp6 버·필터 특화) a4z 미확인 전동 코니컬 48mm 1zpresso zp6 버(스테인리스) 알루미늄 보디(추정) 클릭(0.008mm, 300단 이상) 8 미지원(필터 전용 설계) 푸어오버·필터 특화 53.7rpm bldc 정속, 2.6kg, 130×60×245mm, 6000mah(30~50회). 2023 wbrc 챔피언이 사용한 zp6 버를 전동화한 구성으로 클래리티 중심. 에스프레소는 권장하지 않음. 외부 다이얼 하 1 0 미검증 true"
+      "search_text": "그라인더 femobook 페모북 a4z (femobook a4z) a4z (zp6 버·필터 특화) a4z 미확인 전동 코니컬 48mm 1zpresso zp6 버(스테인리스) 알루미늄 보디(추정) 클릭(0.008mm, 300단 이상) 8 미지원(필터 전용 설계) 푸어오버·필터 특화 53.7rpm bldc 정속, 2.6kg, 130×60×245mm, 6000mah(30~50회). 2023 wbrc 챔피언이 사용한 zp6 버를 전동화한 구성으로 클래리티 중심. 에스프레소는 권장하지 않음. 외부 다이얼 하 1 2 조건부 통과 제조사 faq(tw) 대조: a4z 핸드드립 150~170클릭·상단 외부 조절 링·100클릭/회전·8μm/클릭·48mm 코니컬 확인. 모카 200·에어로프레스 300·프렌치 650은 coffee chronicler 환산값(공식 아님) — 커뮤니티 보정으로 분리 필요. 2026-12-20 true"
     },
     {
       "id": "femobook-a68",
@@ -15016,19 +15139,19 @@
       "grind_source_note": "Pourist Ditting 807 Lab Sweet 집계(제조사 제품 정보) — 1~10 숫자 다이얼 · μm 밴드 = Honest Coffee Guide 표준 밴드",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 3,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 매뉴얼·브로슈어 대조: 눈금 최솟값 1·분쇄 범위 130~1400μm·80mm 프리미엄 주강 버·1,400/1,700rpm·9g/s·호퍼 510g·700W·17.3kg 확인. 방법별 범위(1.5~3 / 2.5~4 / 3.5~5.5 / 6.5~8 / 8~10)는 Pourist 집계(커뮤니티 보정) 유지.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (분쇄 범위 130~1400μm)","brew_range":"130~1400μm (제조사)"},"methods":{"turkish":null,"espresso":{"norm":[1.5,3.0],"u":["1.5","3"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"moka":null,"aeropress":{"norm":[2.5,4.0],"u":["2.5","4"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"pourover":{"norm":[3.5,5.5],"u":["3.5","5.5"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"french_press":{"norm":[6.5,8.0],"u":["6.5","8"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"cold_brew":{"norm":[8.0,10.0],"u":["8","10"],"unit":"dial","basis":"차트 출처에 제조사·공식 자료 포함(방법별 대조 권장)","confidence":"참고","url_confirmed":false},"v60":null},"confirmed_methods":5,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"espresso":{"norm":[1.5,3.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"},"aeropress":{"norm":[2.5,4.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"},"pourover":{"norm":[3.5,5.5],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"},"french_press":{"norm":[6.5,8.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"},"cold_brew":{"norm":[8.0,10.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"참고"}},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":2.1,"medium":2.25,"dark":2.37,"unit":"dial"},"aeropress":{"light":2.88,"medium":3.25,"dark":3.55,"unit":"dial"},"pourover":{"light":4.0,"medium":4.5,"dark":4.9,"unit":"dial"},"french_press":{"light":6.88,"medium":7.25,"dark":7.55,"unit":"dial"},"cold_brew":{"light":8.5,"medium":9.0,"dark":9.4,"unit":"dial"}}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"dial","method_units":{"espresso":"dial","aeropress":"dial","pourover":"dial","french_press":"dial","cold_brew":"dial"},"display_notation":"dial","display_unit":"눈금","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://downloads.ditting.com/Service/Ditting_807_Shop_Grinder_Original_instruction_manual_EN.pdf","domain":"downloads.ditting.com","kind":"제조사 매뉴얼","source":"Ditting 807 Instruction Manual"},{"url":"https://downloads.ditting.com/Products/Ditting_807_Brochure.pdf","domain":"downloads.ditting.com","kind":"제조사 공식","source":"Ditting 807 Brochure"},{"url":"https://downloads.ditting.com/Products/Ditting_807_LAB_SWEET_shop_grinder_product_sheet.pdf","domain":"downloads.ditting.com","kind":"제조사 공식","source":"Ditting 807 LAB SWEET Product sheet"}],
       "aggregator_paths": [{"name":"Pourist","url":null,"via":"mention"}],
       "independent_sources": [],
       "manufacturer_claim_no_url": true,
@@ -15038,7 +15161,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"눈금","range_um":"","step_um":"미확인","source":"Pourist Ditting 807 Lab Sweet 집계(제조사 제품 정보) — 1~10 숫자 다이얼","url":"","note":"","methods":{"espresso":{"u":["1.5","3"],"n":[1.5,3.0],"um":[180,380],"notation":"dial"},"aeropress":{"u":["2.5","4"],"n":[2.5,4.0],"um":[320,960],"notation":"dial"},"pourover":{"u":["3.5","5.5"],"n":[3.5,5.5],"um":[410,930],"notation":"dial"},"french_press":{"u":["6.5","8"],"n":[6.5,8.0],"um":[690,1300],"notation":"dial"},"cold_brew":{"u":["8","10"],"n":[8.0,10.0],"um":[800,1400],"notation":"dial"}}},
-      "search_text": "그라인더 ditting 디팅 807 랩 스위트 (ditting 807 lab sweet) 807 lab sweet (현행) 807 lab sweet 미확인 전동 플랫 80mm 프리미엄 주강 버 버: 주강(본체 재질 미확인) 스텝리스 미확인 (분쇄 범위 130~1400μm) 130~1400μm (제조사) 1400/1700rpm, 9g/s, 호퍼 510g, 700w, 216×536×300mm, 17.4kg, 버 수명 약 2,500kg(제조사). 외부 다이얼 0 미검증 true"
+      "search_text": "그라인더 ditting 디팅 807 랩 스위트 (ditting 807 lab sweet) 807 lab sweet (현행) 807 lab sweet 미확인 전동 플랫 80mm 프리미엄 주강 버 버: 주강(본체 재질 미확인) 스텝리스 미확인 (분쇄 범위 130~1400μm) 130~1400μm (제조사) 1400/1700rpm, 9g/s, 호퍼 510g, 700w, 216×536×300mm, 17.4kg, 버 수명 약 2,500kg(제조사). 외부 다이얼 0 3 조건부 통과 제조사 매뉴얼·브로슈어 대조: 눈금 최솟값 1·분쇄 범위 130~1400μm·80mm 프리미엄 주강 버·1,400/1,700rpm·9g/s·호퍼 510g·700w·17.3kg 확인. 방법별 범위(1.5~3 / 2.5~4 / 3.5~5.5 / 6.5~8 / 8~10)는 pourist 집계(커뮤니티 보정) 유지. 2026-12-20 true"
     },
     {
       "id": "ditting-807",
@@ -15076,19 +15199,19 @@
       "grind_source_note": "공식·검증 분쇄도표 확인되지 않음(스텝리스 다이얼 또는 방법별 표기 미공개)",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 매뉴얼·브로슈어 대조: 눈금 최솟값 1·분쇄 범위 130~1400μm·80mm 특수강 버·17.3kg·500W급 확인. 방법별 눈금 범위는 공식·집계 모두 미확인.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인 (분쇄 범위 130~1400μm 등급)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://downloads.ditting.com/Service/Ditting_807_Shop_Grinder_Original_instruction_manual_EN.pdf","domain":"downloads.ditting.com","kind":"제조사 매뉴얼","source":"Ditting 807 Instruction Manual"},{"url":"https://downloads.ditting.com/Products/Ditting_807_Brochure.pdf","domain":"downloads.ditting.com","kind":"제조사 공식","source":"Ditting 807 Brochure"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": false,
@@ -15097,7 +15220,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 ditting 디팅 807 (ditting 807) 807 표준 807 미확인 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 미확인 (분쇄 범위 130~1400μm 등급) 1400/1700rpm, 7.5g/s, 500w, 216×536×300mm, 17.4kg. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 ditting 디팅 807 (ditting 807) 807 표준 807 미확인 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 미확인 (분쇄 범위 130~1400μm 등급) 1400/1700rpm, 7.5g/s, 500w, 216×536×300mm, 17.4kg. 외부 다이얼 0 2 조건부 통과 제조사 매뉴얼·브로슈어 대조: 눈금 최솟값 1·분쇄 범위 130~1400μm·80mm 특수강 버·17.3kg·500w급 확인. 방법별 눈금 범위는 공식·집계 모두 미확인. 2026-12-20 false"
     },
     {
       "id": "ditting-807-filter",
@@ -15135,19 +15258,19 @@
       "grind_source_note": "공식·검증 분쇄도표 확인되지 않음(스텝리스 다이얼 또는 방법별 표기 미공개)",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 2,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 매뉴얼·브로슈어 대조: 80mm 특수강 버·17.8kg·226×536×353mm 확인. 방법별 눈금 범위는 미확인.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://downloads.ditting.com/Service/Ditting_807_Shop_Grinder_Original_instruction_manual_EN.pdf","domain":"downloads.ditting.com","kind":"제조사 매뉴얼","source":"Ditting 807 Instruction Manual(807/807 LAB SWEET/807 FILTER 공통)"},{"url":"https://downloads.ditting.com/Products/Ditting_807_Brochure.pdf","domain":"downloads.ditting.com","kind":"제조사 공식","source":"Ditting 807 Brochure"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": false,
@@ -15156,7 +15279,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 ditting 디팅 807 필터 (ditting 807 filter) 807 filter (필터 특화) 807 filter 미확인 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 7.5g/s, 500w, 17.9kg, 226×536×353mm. 필터 커피 중심 모델. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 ditting 디팅 807 필터 (ditting 807 filter) 807 filter (필터 특화) 807 filter 미확인 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 7.5g/s, 500w, 17.9kg, 226×536×353mm. 필터 커피 중심 모델. 외부 다이얼 0 2 조건부 통과 제조사 매뉴얼·브로슈어 대조: 80mm 특수강 버·17.8kg·226×536×353mm 확인. 방법별 눈금 범위는 미확인. 2026-12-20 false"
     },
     {
       "id": "mahlkonig-e65s-gbw",
@@ -15373,19 +15496,19 @@
       "grind_source_note": "공식·검증 분쇄도표 확인되지 않음(스텝리스 다이얼 또는 방법별 표기 미공개)",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 1,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 매뉴얼 대조: 눈금 0~10·80mm 플랫 버·1,400/1,700rpm·6~8g/s·15kg·호퍼 1,800g 확인. DB 방법별 7단계 범위는 비어 있음(미확인 유지).",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://downloads.mahlkoenig.de/Service/Mahlkoenig_E80S_Espresso_Grinder_Original_instruction_manual_EN.pdf","domain":"downloads.mahlkoenig.de","kind":"제조사 매뉴얼","source":"Mahlkönig E80S Instruction Manual"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": false,
@@ -15394,7 +15517,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 mahlkönig 말코닉 e80s (mahlkönig e80s) e80s (시간 도징) e80s 미확인 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 1400/1700rpm, 520/600w, 호퍼 1800g, 24×63×34cm, 17.6kg. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 mahlkönig 말코닉 e80s (mahlkönig e80s) e80s (시간 도징) e80s 미확인 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 1400/1700rpm, 520/600w, 호퍼 1800g, 24×63×34cm, 17.6kg. 외부 다이얼 0 1 조건부 통과 제조사 매뉴얼 대조: 눈금 0~10·80mm 플랫 버·1,400/1,700rpm·6~8g/s·15kg·호퍼 1,800g 확인. db 방법별 7단계 범위는 비어 있음(미확인 유지). 2026-12-20 false"
     },
     {
       "id": "mahlkonig-tanzania",
@@ -16968,19 +17091,19 @@
       "grind_source_note": "BPLUS Apollo 사용설명서(에스프레소 10노치, 구형 가이드 7~9노치·2021년판 21~27) — 버전별 표기가 갈려 에스프레소만 기재 · μm 밴드 = Honest Coffee Guide 표준 밴드",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 1,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 페이지 대조: 48mm Italmill 코니컬 버(나노테크 코팅)·1,030g·최대 25g·버 보증 3년·상단 다이얼 확인. 노치·클릭 수는 제조사 페이지에 표기 없음(사용설명서·구형 가이드 근거) — 버 지름은 CoffeeGeek 47mm 표기와 상충.",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"에스프레소 대응","brew_range":"필터 대응"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"espresso":{"norm":[7,10],"unit":"notch","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"}},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":8,"medium":8,"dark":9,"unit":"notch"}}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"notch","method_units":{"espresso":"notch"},"display_notation":"notch","display_unit":"노치","clicks_per_turn":null,"clicks_per_dial":null,"step_um":30.0,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.bplus.biz/products/apollo-manual-hand-grinder","domain":"bplus.biz","kind":"제조사 공식","source":"BPLUS"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": false,
@@ -16990,7 +17113,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"notch","unit":"노치","range_um":"","step_um":"30μm/클릭 (2021 대만판 10μm/클릭)","source":"BPLUS Apollo 사용설명서(에스프레소 10노치, 구형 가이드 7~9노치·2021년판 21~27) — 버전별 표기가 갈려 에스프레소만 기재","url":"","note":"","methods":{"espresso":{"u":["7","10"],"n":[7.0,10.0],"um":[180,380],"notation":"notch"}}},
-      "search_text": "그라인더 bplus 비플러스 아폴로 (bplus apollo) apollo (현행 / 2021 대만판) apollo 실버 샴페인 골드 매트 블랙 실버, 샴페인 골드, 매트 블랙 핸드 코니컬 48mm 이탈밀 나노테크 코팅 버 cnc 일체형 알루미늄, sus304 축 + 2볼베어링 외부 다이얼 80스텝(0~10, 숫자당 5스텝) 30μm/클릭 (2021 대만판 10μm/클릭) 에스프레소 대응 필터 대응 1030g, 용량 25g, 대만, 3년 보증. 외부 조절식 미확인 0 미검증 false"
+      "search_text": "그라인더 bplus 비플러스 아폴로 (bplus apollo) apollo (현행 / 2021 대만판) apollo 실버 샴페인 골드 매트 블랙 실버, 샴페인 골드, 매트 블랙 핸드 코니컬 48mm 이탈밀 나노테크 코팅 버 cnc 일체형 알루미늄, sus304 축 + 2볼베어링 외부 다이얼 80스텝(0~10, 숫자당 5스텝) 30μm/클릭 (2021 대만판 10μm/클릭) 에스프레소 대응 필터 대응 1030g, 용량 25g, 대만, 3년 보증. 외부 조절식 미확인 0 1 조건부 통과 제조사 페이지 대조: 48mm italmill 코니컬 버(나노테크 코팅)·1,030g·최대 25g·버 보증 3년·상단 다이얼 확인. 노치·클릭 수는 제조사 페이지에 표기 없음(사용설명서·구형 가이드 근거) — 버 지름은 coffeegeek 47mm 표기와 상충. 2026-12-20 false"
     },
     {
       "id": "hario-ceramic-slim",
@@ -17090,19 +17213,19 @@
       "grind_source_note": "공식·검증 분쇄도표 확인되지 않음(스텝리스 다이얼 또는 방법별 표기 미공개)",
       "correction_confidence": "미확인",
       "sample_count": 0,
-      "source_url_count": 0,
+      "source_url_count": 1,
       "rejected_sources": "",
       "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
+      "verification_status": "조건부 통과",
+      "verification_note": "제조사 페이지 대조: MCWN-2-OV·167×85×215mm·30g·약 700g(박스 포함)·세라믹 버·올리브우드·일본 제조·¥11,000·호퍼 아래 조절 나사 확인. 클릭 단수 등 분쇄도 수치 도표는 공식에 없음(차트 비어 있음 유지).",
+      "modified_date": "2026-12-20",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {},
       "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
       "personal_offset": null,
       "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "source_urls": [{"url":"https://www.hario.com/product/coffee/grinder/MCWN.html","domain":"hario.com","kind":"제조사 공식","source":"HARIO"}],
       "aggregator_paths": [],
       "independent_sources": [],
       "manufacturer_claim_no_url": false,
@@ -17111,7 +17234,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 hario 하리오 세라믹 커피밀 우드 n (hario ceramic coffee mill wood n mcwn-2-ov) mcwn-2-ov (올리브 우드) mcwn-2-ov 올리브 우드 핸드 코니컬 세라믹 버 올리브 우드 본체·호퍼, 스테인리스 클릭식 (단수 미확인) 미확인 w167×d85×h215mm, 30g 용량, 약 700g(박스 포함), 일본. 하단 조절식(클릭) 0 미검증 false"
+      "search_text": "그라인더 hario 하리오 세라믹 커피밀 우드 n (hario ceramic coffee mill wood n mcwn-2-ov) mcwn-2-ov (올리브 우드) mcwn-2-ov 올리브 우드 핸드 코니컬 세라믹 버 올리브 우드 본체·호퍼, 스테인리스 클릭식 (단수 미확인) 미확인 w167×d85×h215mm, 30g 용량, 약 700g(박스 포함), 일본. 하단 조절식(클릭) 0 1 조건부 통과 제조사 페이지 대조: mcwn-2-ov·167×85×215mm·30g·약 700g(박스 포함)·세라믹 버·올리브우드·일본 제조·¥11,000·호퍼 아래 조절 나사 확인. 클릭 단수 등 분쇄도 수치 도표는 공식에 없음(차트 비어 있음 유지). 2026-12-20 false"
     },
     {
       "id": "femobook-a2",
@@ -17675,6 +17798,189 @@
       "app_default": false,
       "grind": {"notation":"dial","unit":"다이얼","range_um":"370 – 1260","step_um":"미확인","source":"Honest Coffee Guide 'timemore-sculptor-064'(터키 N/A·에스프레소 0·모카 0~5·에어로프레스 0~10.5·푸어 1~10·V60 1~5.5·프렌치 6~16·콜드브루 8~16·370~1260μm) · Daily Coffee News(2023-05-30: 064/064S 64mm 터보 버·스텝 36단·$449) · TIMEMORE Australia 사양(36단·800~1200rpm·4.1kg·256×100×225mm) · BrewMark(단종) · μm 밴드 = HCG 표준 밴드","url":"https://honestcoffeeguide.com/timemore-sculptor-064-grind-settings/ · https://dailycoffeenews.com/2023/05/30/a-closer-look-at-the-timemore-grinder-line-that-fetched-nearly-5-million-on-kickstarter/ · https://www.timemore.com.au/products/sculptor-064-electric-coffee-grinder-filter-only · https://brewmark.io/grinders/timemore-sculptor-064/buying-guide","note":"64mm 터보 버 필터 전용 — 에스프레소 미지원(제조사·HCG 모두 불가). 단종되어 신품 구매 불가(중고 시장용), DB 누락분 보강. 스텝 36단. HCG 도표 기준.","methods":{"moka":{"u":["0","5"],"n":[0.0,5.0],"um":[360,660],"notation":"dial"},"aeropress":{"u":["0","10.5"],"n":[0.0,10.5],"um":[320,960],"notation":"dial"},"pourover":{"u":["1","10"],"n":[1.0,10.0],"um":[410,930],"notation":"dial"},"french_press":{"u":["6","16"],"n":[6.0,16.0],"um":[690,1300],"notation":"dial"},"cold_brew":{"u":["8","16"],"n":[8.0,16.0],"um":[800,1400],"notation":"dial"}}},
       "search_text": "그라인더 timemore 타임모어 스컬프터 064 (터보 버·필터 전용·단종) 터보 버(필터 전용·단종) sculptor 064 블랙 화이트 블랙, 화이트 전동 플랫 64mm 터보 버(그라인딩랩스 협업 3열 톱니) 스테인리스·알루미늄 합금 하우징 (1세대 스컬프터 공통) 스텝(36단) 외부 다이얼 미확인 미지원 (터보 버·필터 전용) 필터·푸어오버·프렌치프레스·사이폰 1세대 스컬프터 4종 중 064s(에스프레소)의 쌍둥이 필터 모델. 64mm 터보 버·스텝 36단·800~1200rpm·150w·4.1kg·256×100×225mm·$449(출시). 단종되어 신품 구매 불가(중고 시장용) — db 누락분 보강용. 하 1 4 미검증 false"
+    },
+    {
+      "id": "eureka-zeus",
+      "major": "그라인더",
+      "medium": "Eureka",
+      "minor": "유레카 제우스 (Eureka Oro Zeus)",
+      "name": "유레카 제우스 (Eureka Oro Zeus)",
+      "category": "그라인더",
+      "brand": "Eureka",
+      "generation_variant": "Zeus (오로 상업용 싱글도징·2026)",
+      "model_code": "Zeus",
+      "colors": [
+        "매트 블랙",
+        "화이트",
+        "옐로",
+        "오렌지",
+        "카본"
+      ],
+      "colors_text": "매트 블랙, 화이트, 옐로, 오렌지, 카본",
+      "type": "전동",
+      "burr_type_mm": "플랫 85mm Pure Diamond (에스프레소·필터 올인원 설계)",
+      "material": "미확인 (공개 제원에 본체 재질 없음)",
+      "step_unit": "스텝리스 마이크로메트릭 (Easy Setting)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 분쇄도 눈금 도표 없음)",
+      "brew_range": "미확인 (제조사 분쇄도 눈금 도표 없음)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Eureka Zeus 공식 제품 페이지·Zeus 카탈로그 — 분쇄도 눈금 도표 미공개 · 올인원 버(에스프레소~필터) · 공식 수치 없어 7단계 미확인",
+      "ble_support": "",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/eureka-zeus_side.png",
+      "notes": "2026 상업용 싱글도징. 85mm Pure Diamond 플랫 버(수명 약 1,600kg), 가변 RPM 750~1,400(ICE Motion TECH 브러시리스 AC 모터, 400W), 처리량 에스프레소 1.5~5g/s·필터 2.5~10g/s(RPM에 따라), 잔량 0.12~0.13g, 525×225×400mm, 17kg, 호퍼 200g, 도징컵 80g, Blow-up 벨로우·노커, 모터 자동 정지. 가격 US$2,399(worldcoffeemap). 국내 2026-06-05 프로모션·2026-06-09 오진양행 런칭쇼, 2026-05 블랙워터이슈 소개. 출처: eureka.co.it 제품 페이지·Zeus 카탈로그 PDF, 오진양행 보도.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 분쇄도 눈금 도표 없음 — 모든 분쇄 범위 미확인. adjust_style(다이얼 위치)는 공식 문구 미확인.",
+      "modified_date": "2026-12-20",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (제조사 분쇄도 눈금 도표 없음)","brew_range":"미확인 (제조사 분쇄도 눈금 도표 없음)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.eureka.co.it/en/products/eureka+oro/commercial+grinders/zeus+range/126/","domain":"eureka.co.it","kind":"제조사 공식","source":"Eureka"},{"url":"https://www.jesuk.com/media/product_downloadable_documents/JAG65681_Zeus%20Catalogue.pdf","domain":"jesuk.com","kind":"제조사 카탈로그(유통사 호스팅)","source":"Eureka Zeus Catalogue"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/eureka-zeus_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 eureka 유레카 제우스 (eureka oro zeus) zeus (오로 상업용 싱글도징·2026) zeus 매트 블랙 화이트 옐로 오렌지 카본 매트 블랙, 화이트, 옐로, 오렌지, 카본 전동 플랫 85mm pure diamond (에스프레소·필터 올인원 설계) 미확인 (공개 제원에 본체 재질 없음) 스텝리스 마이크로메트릭 (easy setting) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 분쇄도 눈금 도표 없음) 2026 상업용 싱글도징. 85mm pure diamond 플랫 버(수명 약 1,600kg), 가변 rpm 750~1,400(ice motion tech 브러시리스 ac 모터, 400w), 처리량 에스프레소 1.5~5g/s·필터 2.5~10g/s(rpm에 따라), 잔량 0.12~0.13g, 525×225×400mm, 17kg, 호퍼 200g, 도징컵 80g, blow-up 벨로우·노커, 모터 자동 정지. 가격 us$2,399(worldcoffeemap). 국내 2026-06-05 프로모션·2026-06-09 오진양행 런칭쇼, 2026-05 블랙워터이슈 소개. 출처: eureka.co.it 제품 페이지·zeus 카탈로그 pdf, 오진양행 보도. 미확인 0 2 미검증 공식 분쇄도 눈금 도표 없음 — 모든 분쇄 범위 미확인. adjust_style(다이얼 위치)는 공식 문구 미확인. 2026-12-20 false"
+    },
+    {
+      "id": "la-marzocco-jay",
+      "major": "그라인더",
+      "medium": "La Marzocco",
+      "minor": "라 마르조코 제이 (La Marzocco Jay)",
+      "name": "라 마르조코 제이 (La Marzocco Jay)",
+      "category": "그라인더",
+      "brand": "La Marzocco",
+      "generation_variant": "Jay (2026 상업용)",
+      "model_code": "Jay",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 68mm 경화강 (라마르조코 설계·후면 장착 마그네틱 버 홀더)",
+      "material": "스테인리스 분쇄실 / 본체 재질 미확인",
+      "step_unit": "스텝리스 마이크로메트릭",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 분쇄도 눈금 도표 없음)",
+      "brew_range": "미확인 (에스프레소 중심 설계)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "La Marzocco USA Jay 공식 제품 페이지·La Marzocco Korea 발표 — 분쇄도 눈금 도표 미공개",
+      "ble_support": "",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/la-marzocco-jay_side.png",
+      "notes": "68mm 플랫 버·마그네틱 버 홀더(공구 없이 탈착), 스텝리스, 1,380~1,550rpm(18g <5초), 잔량 <2g, 자동 닫힘 호퍼 1kg, 204×356×468mm, 12kg, 700~800W, 커넥티드 스케일 연동 GbW, 앱 연동, 120V/220~240V. 가격 US$2,395(Coffee Machine Depot)~CAD$2,900(L'Heureux). 국내 2026-09-17 라마르조코 코리아 출시(지난 9월). 출처: lamarzoccousa.com Jay, lamarzoccokorea.co.kr 뉴스.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 분쇄도 눈금 도표 없음 — 모든 분쇄 범위 미확인.",
+      "modified_date": "2026-12-20",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (제조사 분쇄도 눈금 도표 없음)","brew_range":"미확인 (에스프레소 중심 설계)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://lamarzoccousa.com/commercial-products/coffee-grinders/jay/","domain":"lamarzoccousa.com","kind":"제조사 공식","source":"La Marzocco USA"},{"url":"https://lamarzoccokorea.co.kr/article/%EB%89%B4%EC%8A%A4/8/544/","domain":"lamarzoccokorea.co.kr","kind":"제조사 공식","source":"La Marzocco Korea"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/la-marzocco-jay_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 la marzocco 라 마르조코 제이 (la marzocco jay) jay (2026 상업용) jay 미확인 전동 플랫 68mm 경화강 (라마르조코 설계·후면 장착 마그네틱 버 홀더) 스테인리스 분쇄실 / 본체 재질 미확인 스텝리스 마이크로메트릭 외부 다이얼 미확인(스텝리스) 미확인 (제조사 분쇄도 눈금 도표 없음) 미확인 (에스프레소 중심 설계) 68mm 플랫 버·마그네틱 버 홀더(공구 없이 탈착), 스텝리스, 1,380~1,550rpm(18g <5초), 잔량 <2g, 자동 닫힘 호퍼 1kg, 204×356×468mm, 12kg, 700~800w, 커넥티드 스케일 연동 gbw, 앱 연동, 120v/220~240v. 가격 us$2,395(coffee machine depot)~cad$2,900(l'heureux). 국내 2026-09-17 라마르조코 코리아 출시(지난 9월). 출처: lamarzoccousa.com jay, lamarzoccokorea.co.kr 뉴스. 0 2 미검증 공식 분쇄도 눈금 도표 없음 — 모든 분쇄 범위 미확인. 2026-12-20 false"
+    },
+    {
+      "id": "kinu-m68-v2",
+      "major": "그라인더",
+      "medium": "Kinu",
+      "minor": "키누 M68 V2 (Kinu M68 V2 Tabletop)",
+      "name": "키누 M68 V2 (Kinu M68 V2 Tabletop)",
+      "category": "그라인더",
+      "brand": "Kinu",
+      "generation_variant": "M68 V2 (2026 신형 테이블탑)",
+      "model_code": "M68 V2",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 68mm Black Fusion (63HRC)",
+      "material": "스테인리스 스틸 + 항공용 알루미늄 (풀 메탈)",
+      "step_unit": "스텝리스 마이크로메트릭 (조절휠 1회전 최대 50분할)",
+      "adjust_style": "미확인",
+      "micron_per_step": "15 (0.015mm/분할)",
+      "espresso_range": "미확인 (제조사 분쇄도 눈금 도표 없음)",
+      "brew_range": "미확인 (에스프레소~브루잉 전 구간 대응 표기)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "15",
+      "grind_source_note": "Kinu Grinders 공식 M68 페이지 — 분쇄도 눈금 도표 미공개 · 조절휠 1분할 15μm(0.015mm) · 1회전 최대 50분할",
+      "ble_support": "",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kinu-m68-v2_side.png",
+      "notes": "테이블탑 수동. 68mm Black Fusion 코니컬 버(63HRC), 3.6:1 감속 기어, 진공 펌프 흡착 베이스, 수직 관통형 제로 리텐션 경로, 리시버 50g, 무게 3,354g(바이킹컴퍼니)·약 4.3kg(블랙워터이슈 표기 — 출처 상충), 보증 5년. 가격 €699(kinugrinders.de)·₩1,400,000(고고커피). 2026-04 서울커피엑스포 국내 첫 공개(바이킹컴퍼니). 출처: kinugrinders.de M68, buykingcompany.com, bwissue.com.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 분쇄도 눈금 도표 없음 — 분쇄 범위 미확인. 무게 표기 3,354g vs 4.3kg 상충.",
+      "modified_date": "2026-12-20",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (제조사 분쇄도 눈금 도표 없음)","brew_range":"미확인 (에스프레소~브루잉 전 구간 대응 표기)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":15.0,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kinugrinders.de/products/m68-tabletop-grinder-new","domain":"kinugrinders.de","kind":"제조사 공식","source":"Kinu Grinders"},{"url":"https://www.buykingcompany.com/kinu_05.html","domain":"buykingcompany.com","kind":"국내 공식 수입원","source":"바이킹컴퍼니"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kinu-m68-v2_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kinu 키누 m68 v2 (kinu m68 v2 tabletop) m68 v2 (2026 신형 테이블탑) m68 v2 미확인 핸드 코니컬 68mm black fusion (63hrc) 스테인리스 스틸 + 항공용 알루미늄 (풀 메탈) 스텝리스 마이크로메트릭 (조절휠 1회전 최대 50분할) 15 (0.015mm/분할) 미확인 (제조사 분쇄도 눈금 도표 없음) 미확인 (에스프레소~브루잉 전 구간 대응 표기) 테이블탑 수동. 68mm black fusion 코니컬 버(63hrc), 3.6:1 감속 기어, 진공 펌프 흡착 베이스, 수직 관통형 제로 리텐션 경로, 리시버 50g, 무게 3,354g(바이킹컴퍼니)·약 4.3kg(블랙워터이슈 표기 — 출처 상충), 보증 5년. 가격 €699(kinugrinders.de)·₩1,400,000(고고커피). 2026-04 서울커피엑스포 국내 첫 공개(바이킹컴퍼니). 출처: kinugrinders.de m68, buykingcompany.com, bwissue.com. 0 2 미검증 공식 분쇄도 눈금 도표 없음 — 분쇄 범위 미확인. 무게 표기 3,354g vs 4.3kg 상충. 2026-12-20 false"
     },
     {
       "id": "ikape-alkaid-i9",
