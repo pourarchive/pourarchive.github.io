@@ -11,7 +11,7 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var CACHE_NAME = CACHE_PREFIX + 'v36-2026-12-20';   /* 2026-12-20 설정 화면 스킨 선택기 좌우 화살표(◀ ▶) 순환 복원 — 11종 순환·현재 번호 N / 11·스킨 이름/설명·전환 애니메이션 (v35 변경 유지) */
+var CACHE_NAME = CACHE_PREFIX + 'v37-2026-12-20';   /* 2026-12-20 v37 — 검증 잔여분 4건(제로바이패스 배지·복사본 온도 스테이징·기존 복사본 마이그레이션·1초 겹침 정리) + 저울 무게 먹통 진단 로그·워치독 (v36 스킨 화살표·v35 변경 유지) */
 var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
   './assets/skins/paper-grain.svg', './assets/skins/velvet-bg.webp', './assets/skins/velvet-bg-landscape.webp', './assets/skins/neon-bg.webp', './assets/skins/neon-bg-landscape.webp',
   './assets/skins/xmas-knit-bg.webp', './assets/skins/xmas-knit-bg-landscape.webp',
