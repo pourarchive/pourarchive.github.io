@@ -11,8 +11,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var CACHE_NAME = CACHE_PREFIX + 'v38-2026-12-20';   /* 2026-12-20 v38 — 홈 브루잉(Brewing) 카드 아이콘을 브루잉 스탠드 일러스트(assets/home/brewing-icon.png)로 교체 (v37 검증 잔여분 4건·저울 진단 유지) */
-var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './assets/home/brewing-icon.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
+var CACHE_NAME = CACHE_PREFIX + 'v39-2026-12-20';   /* 2026-12-20 v39 — 새 심볼(동심원+물방울)·폰트 로고(POUR ARCHIVE) 적용: PWA 앱 아이콘·파비콘 교체, 상단 홈 버튼 심볼+폰트 락업(11종 스킨 자동 색), 스플래시 심볼 등장 → 왼쪽→오른쪽 폰트 생성(clip-path 와이프). 리듬게임 가로 스타일은 v39-draft 로 보류 */
+var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/brand/icon-192.png', './assets/brand/icon-512.png', './assets/brand/symbol-mask.png', './assets/brand/pour-mask.png', './assets/brand/archive-mask.png', './assets/home/brewing-icon.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
   './assets/skins/paper-grain.svg', './assets/skins/velvet-bg.webp', './assets/skins/velvet-bg-landscape.webp', './assets/skins/neon-bg.webp', './assets/skins/neon-bg-landscape.webp',
   './assets/skins/xmas-knit-bg.webp', './assets/skins/xmas-knit-bg-landscape.webp',
   './assets/skins/xmas-snow-tl.webp', './assets/skins/xmas-snow-tr.webp', './assets/skins/xmas-frost-bl.webp', './assets/skins/xmas-frost-br.webp',
