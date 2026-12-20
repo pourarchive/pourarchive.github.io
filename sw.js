@@ -11,7 +11,7 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var CACHE_NAME = CACHE_PREFIX + 'v40-2026-12-20';   /* 2026-12-20 v40 — 에스프레소 통합 지시서 단독: 프리인퓨전 판정(체크 ON/OFF · 시작 후 1.5초 고정 뒤 타이머) · 진단 단일 소스화(샷 퀄리티 총평·CV 재캘리브레이션) · 원두 상태(디게싱·배전도)·도징 g·그라인더 추천 정교화. 새 심볼·폰트 로고(v39) 포함. 가로 드리퍼 모션·리듬게임은 보류(v39 유지) */
+var CACHE_NAME = CACHE_PREFIX + 'v41-2026-12-21';   /* 2026-12-21 v41 — 월요일 대청소: 미사용 함수 12개·미사용 CSS 규칙 95개·옛 미리보기/빌드 산출물 제거(화면·문구·동작 변경 0) · 그라인더 열 오염 16행 범위 필드 정정(처리량을 notes로) · 화면 변경 없음 */
 var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/brand/icon-192.png', './assets/brand/icon-512.png', './assets/brand/symbol-mask.png', './assets/brand/pour-mask.png', './assets/brand/archive-mask.png', './assets/home/brewing-icon.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
   './assets/skins/paper-grain.svg', './assets/skins/velvet-bg.webp', './assets/skins/velvet-bg-landscape.webp', './assets/skins/neon-bg.webp', './assets/skins/neon-bg-landscape.webp',
   './assets/skins/xmas-knit-bg.webp', './assets/skins/xmas-knit-bg-landscape.webp',

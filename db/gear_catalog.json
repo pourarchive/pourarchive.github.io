@@ -14630,9 +14630,9 @@
       "material": "본체 재질 미확인(금속 도징 포크)",
       "step_unit": "스텝리스 마이크로메트릭",
       "micron_per_step": "미확인(스텝리스)",
-      "espresso_range": "에스프레소 1.8~2.5g/s",
-      "brew_range": "브루 2.5~3.5g/s(터키·모카·드립·프렌치프레스 표기)",
-      "notes": "1350rpm, 310W, 300g 호퍼, 5.6~6.5kg, 348×120×191mm, 터치 디스플레이 2도즈+연속. ACE 정전기 방지·사일런트 테크놀로지. 홈 카페 표준형.",
+      "espresso_range": "미확인",
+      "brew_range": "미확인",
+      "notes": "1350rpm, 310W, 300g 호퍼, 5.6~6.5kg, 348×120×191mm, 터치 디스플레이 2도즈+연속. ACE 정전기 방지·사일런트 테크놀로지. 홈 카페 표준형. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 에스프레소 1.8~2.5g/s·브루 2.5~3.5g/s.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -14671,7 +14671,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"rot","unit":"회전","range_um":"195 – 1400","step_um":"미확인(스텝리스)","source":"Honest Coffee Guide 'eureka-mignon-specialita' 분쇄도표","url":"https://honestcoffeeguide.com/eureka-mignon-specialita-grind-settings/","note":"","methods":{"turkish":{"u":["0","0"],"n":[0.0,0.0],"um":[40,220],"notation":"rot"},"espresso":{"u":["0","3.5"],"n":[0.0,3.5],"um":[180,380],"notation":"rot"},"moka":{"u":["3.5","1+3"],"n":[3.5,13.0],"um":[360,660],"notation":"plus"},"aeropress":{"u":["2.5","2+3"],"n":[2.5,23.0],"um":[320,960],"notation":"plus"},"pourover":{"u":["4.5","2+2.5"],"n":[4.5,22.5],"um":[410,930],"notation":"plus"},"french_press":{"u":["1+4","3+4"],"n":[14.0,34.0],"um":[690,1300],"notation":"plus"},"cold_brew":{"u":["2+0.5","4+0"],"n":[20.5,40.0],"um":[800,1400],"notation":"plus"},"v60":{"u":["4.5","1+4"],"n":[4.5,14.0],"um":[400,700],"notation":"plus"}}},
-      "search_text": "그라인더 eureka 유레카 미뇽 스페치알리타 (eureka mignon specialita) mignon specialità (55mm·전자식 도징) mignon specialità 16cr 매트 블랙 화이트 크롬(18wd 컬러 변형) 매트 블랙, 화이트, 크롬(18wd 컬러 변형) 전동 플랫 55mm 경화강 본체 재질 미확인(금속 도징 포크) 스텝리스 마이크로메트릭 미확인(스텝리스) 에스프레소 1.8~2.5g/s 브루 2.5~3.5g/s(터키·모카·드립·프렌치프레스 표기) 1350rpm, 310w, 300g 호퍼, 5.6~6.5kg, 348×120×191mm, 터치 디스플레이 2도즈+연속. ace 정전기 방지·사일런트 테크놀로지. 홈 카페 표준형. 외부 다이얼 미확인 0 1 미검증 false"
+      "search_text": "그라인더 eureka 유레카 미뇽 스페치알리타 (eureka mignon specialita) mignon specialità (55mm·전자식 도징) mignon specialità 16cr 매트 블랙 화이트 크롬(18wd 컬러 변형) 매트 블랙, 화이트, 크롬(18wd 컬러 변형) 전동 플랫 55mm 경화강 본체 재질 미확인(금속 도징 포크) 스텝리스 마이크로메트릭 미확인(스텝리스) 미확인 1350rpm, 310w, 300g 호퍼, 5.6~6.5kg, 348×120×191mm, 터치 디스플레이 2도즈+연속. ace 정전기 방지·사일런트 테크놀로지. 홈 카페 표준형. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 에스프레소 1.8~2.5g/s·브루 2.5~3.5g/s. 외부 다이얼 0 1 미검증 false"
     },
     {
       "id": "eureka-oro-single-dose",
@@ -14694,9 +14694,9 @@
       "material": "본체 재질 미확인(15° 기울어진 보디)",
       "step_unit": "스텝리스 마이크로메트릭(킹사이즈 다이얼·회전 카운터)",
       "micron_per_step": "미확인(스텝리스)",
-      "espresso_range": "에스프레소 2.5~3.0g/s",
-      "brew_range": "브루 3.0~4.1g/s",
-      "notes": "1650rpm, 320W, 싱글도즈 호퍼 45g, 7.2kg, 370×133×260mm. 블로우업·15° 경사·제로 리텐션 챔버(Pro). 나사 구멍 없는 상부 블라인드 버로 리텐션 최대 70% 감소(제조사).",
+      "espresso_range": "미확인",
+      "brew_range": "미확인",
+      "notes": "1650rpm, 320W, 싱글도즈 호퍼 45g, 7.2kg, 370×133×260mm. 블로우업·15° 경사·제로 리텐션 챔버(Pro). 나사 구멍 없는 상부 블라인드 버로 리텐션 최대 70% 감소(제조사). 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 에스프레소 2.5~3.0g/s·브루 3.0~4.1g/s.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -14734,7 +14734,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 eureka 유레카 오로 싱글도즈 (eureka oro single dose) oro mignon single dose (65mm pure diamond) oro mignon single dose / single dose pro 매트 블랙&크롬 화이트&크롬 올크롬 매트 블랙&크롬, 화이트&크롬, 올크롬 전동 플랫 65mm pure diamond(상부 블라인드 버) 본체 재질 미확인(15° 기울어진 보디) 스텝리스 마이크로메트릭(킹사이즈 다이얼·회전 카운터) 미확인(스텝리스) 에스프레소 2.5~3.0g/s 브루 3.0~4.1g/s 1650rpm, 320w, 싱글도즈 호퍼 45g, 7.2kg, 370×133×260mm. 블로우업·15° 경사·제로 리텐션 챔버(pro). 나사 구멍 없는 상부 블라인드 버로 리텐션 최대 70% 감소(제조사). 외부 다이얼 미확인 0 미검증 false"
+      "search_text": "그라인더 eureka 유레카 오로 싱글도즈 (eureka oro single dose) oro mignon single dose (65mm pure diamond) oro mignon single dose / single dose pro 매트 블랙&크롬 화이트&크롬 올크롬 매트 블랙&크롬, 화이트&크롬, 올크롬 전동 플랫 65mm pure diamond(상부 블라인드 버) 본체 재질 미확인(15° 기울어진 보디) 스텝리스 마이크로메트릭(킹사이즈 다이얼·회전 카운터) 미확인(스텝리스) 미확인 1650rpm, 320w, 싱글도즈 호퍼 45g, 7.2kg, 370×133×260mm. 블로우업·15° 경사·제로 리텐션 챔버(pro). 나사 구멍 없는 상부 블라인드 버로 리텐션 최대 70% 감소(제조사). 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 에스프레소 2.5~3.0g/s·브루 3.0~4.1g/s. 외부 다이얼 0 미검증 false"
     },
     {
       "id": "acaia-orbit",
@@ -15061,9 +15061,9 @@
       "material": "본체 재질 미확인",
       "step_unit": "스텝리스(Quick Set 웜기어)",
       "micron_per_step": "미확인(스텝리스)",
-      "espresso_range": "4~5g/s(제조사 표기)",
+      "espresso_range": "미확인",
       "brew_range": "거친 쪽 조정 가능(에스프레소 중심)",
-      "notes": "400W(구형 US 표기)·500W(체아도 2022 차트), 1480rpm(50Hz)/1700rpm(60Hz), 호퍼 1.6kg, 17g 약 4초. Steady Lock(버 간격 유지)·사일런트 시스템·터치스크린 3도즈. 무게 미확인.",
+      "notes": "400W(구형 US 표기)·500W(체아도 2022 차트), 1480rpm(50Hz)/1700rpm(60Hz), 호퍼 1.6kg, 17g 약 4초. Steady Lock(버 간격 유지)·사일런트 시스템·터치스크린 3도즈. 무게 미확인. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 4~5g/s(제조사 표기).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -15101,7 +15101,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 ceado 체아도 e37s (ceado e37s) e37s (83mm 플랫·온디맨드) e37s 미확인 전동 플랫 83mm 본체 재질 미확인 스텝리스(quick set 웜기어) 미확인(스텝리스) 4~5g/s(제조사 표기) 거친 쪽 조정 가능(에스프레소 중심) 400w(구형 us 표기)·500w(체아도 2022 차트), 1480rpm(50hz)/1700rpm(60hz), 호퍼 1.6kg, 17g 약 4초. steady lock(버 간격 유지)·사일런트 시스템·터치스크린 3도즈. 무게 미확인. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 ceado 체아도 e37s (ceado e37s) e37s (83mm 플랫·온디맨드) e37s 미확인 전동 플랫 83mm 본체 재질 미확인 스텝리스(quick set 웜기어) 미확인(스텝리스) 거친 쪽 조정 가능(에스프레소 중심) 400w(구형 us 표기)·500w(체아도 2022 차트), 1480rpm(50hz)/1700rpm(60hz), 호퍼 1.6kg, 17g 약 4초. steady lock(버 간격 유지)·사일런트 시스템·터치스크린 3도즈. 무게 미확인. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 4~5g/s(제조사 표기). 외부 다이얼 0 미검증 false"
     },
     {
       "id": "ditting-807-lab-sweet",
@@ -15298,9 +15298,9 @@
       "material": "버: 특수강(본체 재질 미확인)",
       "step_unit": "스텝리스",
       "micron_per_step": "미확인",
-      "espresso_range": "4~5g/s @250μm (50Hz)",
+      "espresso_range": "미확인",
       "brew_range": "미확인",
-      "notes": "1400/1700rpm, 440/580W, 호퍼 1200g, 19.5×62×28.3cm, 12.2kg, 버 수명 약 800kg. GbW 중량 도징.",
+      "notes": "1400/1700rpm, 440/580W, 호퍼 1200g, 19.5×62×28.3cm, 12.2kg, 버 수명 약 800kg. GbW 중량 도징. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 4~5g/s @250μm(50Hz). 제조사 매뉴얼 눈금 0(최고움)~8(최굵움).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "전자식",
@@ -15339,7 +15339,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"눈금","range_um":"","step_um":"미확인","source":"Pourist Mahlkönig E65S 집계(제조사 제품 정보) — GbW 동일 다이얼","url":"","note":"","methods":{"espresso":{"u":["1.0","3.0"],"n":[1.0,3.0],"um":[180,380],"notation":"dial"}}},
-      "search_text": "그라인더 mahlkönig 말코닉 e65s gbw (mahlkönig e65s gbw) e65s gbw (grind-by-weight, 레거시) e65s gbw 미확인 전동 플랫 65mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 4~5g/s @250μm (50hz) 1400/1700rpm, 440/580w, 호퍼 1200g, 19.5×62×28.3cm, 12.2kg, 버 수명 약 800kg. gbw 중량 도징. 전자식 0 미검증 true"
+      "search_text": "그라인더 mahlkönig 말코닉 e65s gbw (mahlkönig e65s gbw) e65s gbw (grind-by-weight, 레거시) e65s gbw 미확인 전동 플랫 65mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 1400/1700rpm, 440/580w, 호퍼 1200g, 19.5×62×28.3cm, 12.2kg, 버 수명 약 800kg. gbw 중량 도징. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 4~5g/s @250μm(50hz). 제조사 매뉴얼 눈금 0(최고움)~8(최굵움). 전자식 0 미검증 true"
     },
     {
       "id": "mahlkonig-e65s",
@@ -15358,9 +15358,9 @@
       "material": "버: 특수강(본체 재질 미확인)",
       "step_unit": "스텝리스",
       "micron_per_step": "미확인",
-      "espresso_range": "4~7g/s",
+      "espresso_range": "미확인",
       "brew_range": "미확인",
-      "notes": "1400/1700rpm, 440/580/510W, 호퍼 1200g, 19.5×58.3×28.3cm, 11.2kg, 버 수명 약 800kg.",
+      "notes": "1400/1700rpm, 440/580/510W, 호퍼 1200g, 19.5×58.3×28.3cm, 11.2kg, 버 수명 약 800kg. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 4~7g/s. 제조사 매뉴얼 눈금 0(최고움)~8(최굵움).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -15399,7 +15399,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"눈금","range_um":"","step_um":"미확인","source":"Pourist Mahlkönig E65S 집계(제조사 제품 정보) — 에스프레소 전용 설정만 공개","url":"","note":"","methods":{"espresso":{"u":["1.0","3.0"],"n":[1.0,3.0],"um":[180,380],"notation":"dial"}}},
-      "search_text": "그라인더 mahlkönig 말코닉 e65s (mahlkönig e65s) e65s (시간 도징) e65s 미확인 전동 플랫 65mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 4~7g/s 1400/1700rpm, 440/580/510w, 호퍼 1200g, 19.5×58.3×28.3cm, 11.2kg, 버 수명 약 800kg. 외부 다이얼 0 미검증 true"
+      "search_text": "그라인더 mahlkönig 말코닉 e65s (mahlkönig e65s) e65s (시간 도징) e65s 미확인 전동 플랫 65mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 1400/1700rpm, 440/580/510w, 호퍼 1200g, 19.5×58.3×28.3cm, 11.2kg, 버 수명 약 800kg. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 4~7g/s. 제조사 매뉴얼 눈금 0(최고움)~8(최굵움). 외부 다이얼 0 미검증 true"
     },
     {
       "id": "mahlkonig-e80s-gbw",
@@ -15418,9 +15418,9 @@
       "material": "버: 특수강(본체 재질 미확인)",
       "step_unit": "스텝리스",
       "micron_per_step": "미확인",
-      "espresso_range": "6~7g/s @250μm (50Hz)",
+      "espresso_range": "미확인",
       "brew_range": "미확인",
-      "notes": "1400/1700rpm, 520/600W, 호퍼 1800g, 24×63×34cm, 18.0kg, 버 수명 약 1,500kg.",
+      "notes": "1400/1700rpm, 520/600W, 호퍼 1800g, 24×63×34cm, 18.0kg, 버 수명 약 1,500kg. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 6~7g/s @250μm(50Hz).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "전자식",
@@ -15458,7 +15458,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 mahlkönig 말코닉 e80s gbw (mahlkönig e80s gbw) e80s gbw (레거시) e80s gbw 미확인 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 6~7g/s @250μm (50hz) 1400/1700rpm, 520/600w, 호퍼 1800g, 24×63×34cm, 18.0kg, 버 수명 약 1,500kg. 전자식 0 미검증 false"
+      "search_text": "그라인더 mahlkönig 말코닉 e80s gbw (mahlkönig e80s gbw) e80s gbw (레거시) e80s gbw 미확인 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 1400/1700rpm, 520/600w, 호퍼 1800g, 24×63×34cm, 18.0kg, 버 수명 약 1,500kg. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 6~7g/s @250μm(50hz). 전자식 0 미검증 false"
     },
     {
       "id": "mahlkonig-e80s",
@@ -15540,8 +15540,8 @@
       "step_unit": "스텝리스",
       "micron_per_step": "미확인",
       "espresso_range": "미확인",
-      "brew_range": "약 13g/s (제조사 표기)",
-      "notes": "1370/1700rpm(출처 1480/1780), 호퍼 800g(매뉴얼 700g), 590W, 21×64×30cm, 15.5kg. 필터 중심 대용량.",
+      "brew_range": "미확인",
+      "notes": "1370/1700rpm(출처 1480/1780), 호퍼 800g(매뉴얼 700g), 590W, 21×64×30cm, 15.5kg. 필터 중심 대용량. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 약 13g/s(제조사 표기). 제조사 매뉴얼 눈금 1(터키식)~9(굵게).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -15579,7 +15579,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 mahlkönig 말코닉 탄자니아 (mahlkönig tanzania) tanzania (레거시) tanzania 블랙 앤트러사이트 블랙, 앤트러사이트 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 미확인 약 13g/s (제조사 표기) 1370/1700rpm(출처 1480/1780), 호퍼 800g(매뉴얼 700g), 590w, 21×64×30cm, 15.5kg. 필터 중심 대용량. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 mahlkönig 말코닉 탄자니아 (mahlkönig tanzania) tanzania (레거시) tanzania 블랙 앤트러사이트 블랙, 앤트러사이트 전동 플랫 80mm 특수강 버 버: 특수강(본체 재질 미확인) 스텝리스 미확인 1370/1700rpm(출처 1480/1780), 호퍼 800g(매뉴얼 700g), 590w, 21×64×30cm, 15.5kg. 필터 중심 대용량. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 약 13g/s(제조사 표기). 제조사 매뉴얼 눈금 1(터키식)~9(굵게). 외부 다이얼 0 미검증 false"
     },
     {
       "id": "anfim-luna",
@@ -15601,9 +15601,9 @@
       "material": "버: 특수강(본체 재질 미확인)",
       "step_unit": "스텝리스",
       "micron_per_step": "미확인",
-      "espresso_range": "약 3.7g/s @250μm",
+      "espresso_range": "미확인",
       "brew_range": "미확인",
-      "notes": "1500/1800rpm, 440/530W(EU), 호퍼 2.0kg, 195×580×371mm, 11.2kg, 버 수명 약 800kg, 3.5인치 터치스크린.",
+      "notes": "1500/1800rpm, 440/530W(EU), 호퍼 2.0kg, 195×580×371mm, 11.2kg, 버 수명 약 800kg, 3.5인치 터치스크린. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 약 3.7g/s @250μm.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -15641,7 +15641,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 anfim 안핌 루나 (anfim luna) luna (현행) luna 블랙 화이트 블랙, 화이트 전동 플랫 65mm 특수강 버(독일산) 버: 특수강(본체 재질 미확인) 스텝리스 미확인 약 3.7g/s @250μm 1500/1800rpm, 440/530w(eu), 호퍼 2.0kg, 195×580×371mm, 11.2kg, 버 수명 약 800kg, 3.5인치 터치스크린. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 anfim 안핌 루나 (anfim luna) luna (현행) luna 블랙 화이트 블랙, 화이트 전동 플랫 65mm 특수강 버(독일산) 버: 특수강(본체 재질 미확인) 스텝리스 미확인 1500/1800rpm, 440/530w(eu), 호퍼 2.0kg, 195×580×371mm, 11.2kg, 버 수명 약 800kg, 3.5인치 터치스크린. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 약 3.7g/s @250μm. 외부 다이얼 0 미검증 false"
     },
     {
       "id": "anfim-sp-ii",
@@ -15666,9 +15666,9 @@
       "material": "버: 티타늄 코팅(본체 재질 미확인)",
       "step_unit": "스텝리스",
       "micron_per_step": "미확인",
-      "espresso_range": "5~6kg/일, 2.2초/샷(제조사 표기)",
+      "espresso_range": "미확인",
       "brew_range": "미확인",
-      "notes": "650rpm, 720W, 호퍼 2.0kg, 220×620×370mm, 16.3kg. 단종 모델.",
+      "notes": "650rpm, 720W, 호퍼 2.0kg, 220×620×370mm, 16.3kg. 단종 모델. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 5~6kg/일, 2.2초/샷(제조사 표기).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -15707,7 +15707,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"눈금","range_um":"170 – 510","step_um":"미확인","source":"Honest Coffee Guide 'anfim-sp-ii' 분쇄도표","url":"https://honestcoffeeguide.com/anfim-sp-ii-grind-settings/","note":"","methods":{"turkish":{"u":["0.0","2.0"],"n":[0.0,2.0],"um":[40,220],"notation":"dial"},"espresso":{"u":["0.3","8.3"],"n":[0.3,8.3],"um":[180,380],"notation":"dial"},"moka":{"u":["8.0","14.0"],"n":[8.0,14.0],"um":[360,660],"notation":"dial"},"aeropress":{"u":["6.1","14.0"],"n":[6.1,14.0],"um":[320,960],"notation":"dial"},"pourover":{"u":["10.0","14.0"],"n":[10.0,14.0],"um":[410,930],"notation":"dial"},"french_press":{"u":["14.0","14.0"],"n":[14.0,14.0],"um":[690,1300],"notation":"dial"},"cold_brew":{"u":["14.0","14.0"],"n":[14.0,14.0],"um":[800,1400],"notation":"dial"},"v60":{"u":["9.3","14.0"],"n":[9.3,14.0],"um":[400,700],"notation":"dial"}}},
-      "search_text": "그라인더 anfim 안핌 sp ii (anfim sp ii) sp ii (단종) sp ii 블랙 화이트 그레이 실버 레드 블랙, 화이트, 그레이, 실버, 레드 전동 플랫 75mm 티타늄 코팅 버 버: 티타늄 코팅(본체 재질 미확인) 스텝리스 미확인 5~6kg/일, 2.2초/샷(제조사 표기) 650rpm, 720w, 호퍼 2.0kg, 220×620×370mm, 16.3kg. 단종 모델. 외부 다이얼 0 1 미검증 false"
+      "search_text": "그라인더 anfim 안핌 sp ii (anfim sp ii) sp ii (단종) sp ii 블랙 화이트 그레이 실버 레드 블랙, 화이트, 그레이, 실버, 레드 전동 플랫 75mm 티타늄 코팅 버 버: 티타늄 코팅(본체 재질 미확인) 스텝리스 미확인 650rpm, 720w, 호퍼 2.0kg, 220×620×370mm, 16.3kg. 단종 모델. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 5~6kg/일, 2.2초/샷(제조사 표기). 외부 다이얼 0 1 미검증 false"
     },
     {
       "id": "victoria-arduino-mythos-one",
@@ -15726,9 +15726,9 @@
       "material": "버: 티타늄(본체 재질 미확인)",
       "step_unit": "스텝리스",
       "micron_per_step": "미확인",
-      "espresso_range": "약 2.7초/도즈",
+      "espresso_range": "미확인",
       "brew_range": "미확인",
-      "notes": "800W, 230V, 호퍼 1.3kg, 188×510×400mm, 23kg(순중량). Clima Pro 온도 제어·Clump Crusher.",
+      "notes": "800W, 230V, 호퍼 1.3kg, 188×510×400mm, 23kg(순중량). Clima Pro 온도 제어·Clump Crusher. 도징 시간(분쇄 눈금 아님, 2026-12-21 대청소 정정): 약 2.7초/도즈.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -15766,7 +15766,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 victoria arduino 빅토리아 아르두이노 미토스 원 (victoria arduino mythos one) mythos one (clima pro) mythos one 미확인 전동 플랫 75mm 티타늄 버 버: 티타늄(본체 재질 미확인) 스텝리스 약 2.7초/도즈 800w, 230v, 호퍼 1.3kg, 188×510×400mm, 23kg(순중량). clima pro 온도 제어·clump crusher. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 victoria arduino 빅토리아 아르두이노 미토스 원 (victoria arduino mythos one) mythos one (clima pro) mythos one 미확인 전동 플랫 75mm 티타늄 버 버: 티타늄(본체 재질 미확인) 스텝리스 800w, 230v, 호퍼 1.3kg, 188×510×400mm, 23kg(순중량). clima pro 온도 제어·clump crusher. 도징 시간(분쇄 눈금 아님, 2026-12-21 대청소 정정): 약 2.7초/도즈. 외부 다이얼 0 미검증 false"
     },
     {
       "id": "victoria-arduino-my75",
@@ -15788,9 +15788,9 @@
       "material": "버: 티타늄(본체 재질 미확인)",
       "step_unit": "스텝리스",
       "micron_per_step": "미확인",
-      "espresso_range": "2.7~3.5g/s",
+      "espresso_range": "미확인",
       "brew_range": "미확인",
-      "notes": "호퍼 1.5kg, 195×395×479mm, 23.8kg, 600/1200W, 터치스크린, 3도즈.",
+      "notes": "호퍼 1.5kg, 195×395×479mm, 23.8kg, 600/1200W, 터치스크린, 3도즈. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 2.7~3.5g/s.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -15828,7 +15828,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 victoria arduino 빅토리아 아르두이노 미토스 my75 (victoria arduino mythos my75) my75 (터치스크린·시간 도징) amythostimd750002(b) / 015(w) 블랙 화이트 블랙, 화이트 전동 플랫 75mm 티타늄 버 버: 티타늄(본체 재질 미확인) 스텝리스 미확인 2.7~3.5g/s 호퍼 1.5kg, 195×395×479mm, 23.8kg, 600/1200w, 터치스크린, 3도즈. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 victoria arduino 빅토리아 아르두이노 미토스 my75 (victoria arduino mythos my75) my75 (터치스크린·시간 도징) amythostimd750002(b) / 015(w) 블랙 화이트 블랙, 화이트 전동 플랫 75mm 티타늄 버 버: 티타늄(본체 재질 미확인) 스텝리스 미확인 호퍼 1.5kg, 195×395×479mm, 23.8kg, 600/1200w, 터치스크린, 3도즈. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 2.7~3.5g/s. 외부 다이얼 0 미검증 false"
     },
     {
       "id": "la-marzocco-pico",
@@ -15847,9 +15847,9 @@
       "material": "버: 스틸(본체 재질 미확인)",
       "step_unit": "단계식(스텝)",
       "micron_per_step": "미확인",
-      "espresso_range": "1.5~1.7g/s",
+      "espresso_range": "미확인",
       "brew_range": "미확인",
-      "notes": "호퍼 0.3kg, 700~800rpm, 300~350W, 39×15.4×28.5cm, 7.8kg, 2도즈+수동.",
+      "notes": "호퍼 0.3kg, 700~800rpm, 300~350W, 39×15.4×28.5cm, 7.8kg, 2도즈+수동. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 1.5~1.7g/s. 제조사: 약 180단계 조정·0점을 26에 맞추면 에스프레소 보통 7~15.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -15887,7 +15887,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 la marzocco 라 마르조코 피코 (la marzocco pico) pico (현행) pico 미확인 전동 코니컬 39mm 스틸 버 버: 스틸(본체 재질 미확인) 단계식(스텝) 1.5~1.7g/s 호퍼 0.3kg, 700~800rpm, 300~350w, 39×15.4×28.5cm, 7.8kg, 2도즈+수동. 외부 다이얼 0 미검증 false"
+      "search_text": "그라인더 la marzocco 라 마르조코 피코 (la marzocco pico) pico (현행) pico 미확인 전동 코니컬 39mm 스틸 버 버: 스틸(본체 재질 미확인) 단계식(스텝) 호퍼 0.3kg, 700~800rpm, 300~350w, 39×15.4×28.5cm, 7.8kg, 2도즈+수동. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 1.5~1.7g/s. 제조사: 약 180단계 조정·0점을 26에 맞추면 에스프레소 보통 7~15. 외부 다이얼 0 미검증 false"
     },
     {
       "id": "baratza-sette-270wi",
@@ -16087,8 +16087,8 @@
       "step_unit": "10 매크로 × 26 마이크로 (260단계)",
       "micron_per_step": "미확인",
       "espresso_range": "미확인",
-      "brew_range": "1.3~2.7g/s",
-      "notes": "호퍼 300g, 6.0kg, 130W, 중량·시간 도징, 1950rpm.",
+      "brew_range": "미확인",
+      "notes": "호퍼 300g, 6.0kg, 130W, 중량·시간 도징, 1950rpm. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 1.3~2.7g/s.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -16127,7 +16127,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"다이얼","range_um":"230 – 1150","step_um":"미확인","source":"Honest Coffee Guide 'baratza-forte-bg' 분쇄도표","url":"https://honestcoffeeguide.com/baratza-forte-bg-grind-settings/","note":"","methods":{"espresso":{"u":["1A","2Q"],"n":[26.0,68.0],"um":[180,380],"notation":"letter"},"moka":{"u":["2L","5R"],"n":[63.0,147.0],"um":[360,660],"notation":"letter"},"aeropress":{"u":["2A","8X"],"n":[52.0,231.0],"um":[320,960],"notation":"letter"},"pourover":{"u":["2Z","8P"],"n":[77.0,223.0],"um":[410,930],"notation":"letter"},"french_press":{"u":["6A","10Z"],"n":[156.0,285.0],"um":[690,1300],"notation":"letter"},"cold_brew":{"u":["7F","10Z"],"n":[187.0,285.0],"um":[800,1400],"notation":"letter"},"v60":{"u":["2W","6C"],"n":[74.0,158.0],"um":[400,700],"notation":"letter"}}},
-      "search_text": "그라인더 baratza 바라짜 포르테 bg (baratza forte bg) forte bg (브루잉) forte bg 미확인 전동 플랫 54mm 스틸 버 버: 스틸, 본체 다이캐스트 아연 합금 10 매크로 × 26 마이크로 (260단계) 1.3~2.7g/s 호퍼 300g, 6.0kg, 130w, 중량·시간 도징, 1950rpm. 외부 다이얼 0 1 미검증 false"
+      "search_text": "그라인더 baratza 바라짜 포르테 bg (baratza forte bg) forte bg (브루잉) forte bg 미확인 전동 플랫 54mm 스틸 버 버: 스틸, 본체 다이캐스트 아연 합금 10 매크로 × 26 마이크로 (260단계) 호퍼 300g, 6.0kg, 130w, 중량·시간 도징, 1950rpm. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 1.3~2.7g/s. 외부 다이얼 0 1 미검증 false"
     },
     {
       "id": "kalita-nice-cut-g",
@@ -16150,8 +16150,8 @@
       "step_unit": "15단 다이얼",
       "micron_per_step": "미확인",
       "espresso_range": "미확인",
-      "brew_range": "약 100g/분",
-      "notes": "120W, 호퍼·리시버 50g, 120×229×337mm, 2.3kg, 100V 일본 전용. 유통 무게 3kg 표기 있음.",
+      "brew_range": "미확인",
+      "notes": "120W, 호퍼·리시버 50g, 120×229×337mm, 2.3kg, 100V 일본 전용. 유통 무게 3kg 표기 있음. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 약 100g/분.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -16190,7 +16190,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"다이얼","range_um":"420 – 1400","step_um":"미확인","source":"Honest Coffee Guide 'kalita-nice-cut-g' 분쇄도표","url":"https://honestcoffeeguide.com/kalita-nice-cut-g-grind-settings/","note":"","methods":{"moka":{"u":["1","2"],"n":[1.0,2.0],"um":[360,660],"notation":"dial"},"aeropress":{"u":["1","3.5"],"n":[1.0,3.5],"um":[320,960],"notation":"dial"},"pourover":{"u":["1","3.5"],"n":[1.0,3.5],"um":[410,930],"notation":"dial"},"french_press":{"u":["2.5","5"],"n":[2.5,5.0],"um":[690,1300],"notation":"dial"},"cold_brew":{"u":["3","6"],"n":[3.0,6.0],"um":[800,1400],"notation":"dial"},"v60":{"u":["1","2"],"n":[1.0,2.0],"um":[400,700],"notation":"dial"}}},
-      "search_text": "그라인더 kalita 칼리타 나이스컷 g (kalita nice cut g) nice cut g (현행) nice cut g 클래식 아이언 아이보리 클래식 아이언, 아이보리 전동 플랫 커팅 버 (몰리브덴강·카본 코팅) 버: 몰리브덴강(본체 재질 미확인) 15단 다이얼 미확인 약 100g/분 120w, 호퍼·리시버 50g, 120×229×337mm, 2.3kg, 100v 일본 전용. 유통 무게 3kg 표기 있음. 외부 다이얼 0 1 미검증 false"
+      "search_text": "그라인더 kalita 칼리타 나이스컷 g (kalita nice cut g) nice cut g (현행) nice cut g 클래식 아이언 아이보리 클래식 아이언, 아이보리 전동 플랫 커팅 버 (몰리브덴강·카본 코팅) 버: 몰리브덴강(본체 재질 미확인) 15단 다이얼 미확인 120w, 호퍼·리시버 50g, 120×229×337mm, 2.3kg, 100v 일본 전용. 유통 무게 3kg 표기 있음. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 약 100g/분. 외부 다이얼 0 1 미검증 false"
     },
     {
       "id": "kalita-next-g2",
@@ -16274,8 +16274,8 @@
       "step_unit": "미확인",
       "micron_per_step": "미확인",
       "espresso_range": "미확인 (커트 버 옵션 시 에스프레소)",
-      "brew_range": "400g/분",
-      "notes": "130×240×362mm, 4.6kg(구 카탈로그 5.0kg), 호퍼 200g, 100V, 130W.",
+      "brew_range": "미확인",
+      "notes": "130×240×362mm, 4.6kg(구 카탈로그 5.0kg), 호퍼 200g, 100V, 130W. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 400g/분.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -16314,7 +16314,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"다이얼","range_um":"290 – 1090","step_um":"미확인","source":"Honest Coffee Guide 'fuji-royal-r-220' 분쇄도표","url":"https://honestcoffeeguide.com/fuji-royal-r-220-grind-settings/","note":"","methods":{"espresso":{"u":["1","2"],"n":[1.0,2.0],"um":[180,380],"notation":"dial"},"moka":{"u":["2","5"],"n":[2.0,5.0],"um":[360,660],"notation":"dial"},"aeropress":{"u":["1.5","8.5"],"n":[1.5,8.5],"um":[320,960],"notation":"dial"},"pourover":{"u":["2.5","8"],"n":[2.5,8.0],"um":[410,930],"notation":"dial"},"french_press":{"u":["5.5","10"],"n":[5.5,10.0],"um":[690,1300],"notation":"dial"},"cold_brew":{"u":["7","10"],"n":[7.0,10.0],"um":[800,1400],"notation":"dial"},"v60":{"u":["2.5","5.5"],"n":[2.5,5.5],"um":[400,700],"notation":"dial"}}},
-      "search_text": "그라인더 fuji royal 후지 로열 r-220 (fuji royal r-220, 밀록) r-220 (고전 명기) r-220 레드 블랙 옐로 레드, 블랙, 옐로 전동 플랫 (커트 버 옵션) 버: 미확인 미확인 미확인 (커트 버 옵션 시 에스프레소) 400g/분 130×240×362mm, 4.6kg(구 카탈로그 5.0kg), 호퍼 200g, 100v, 130w. 외부 다이얼 0 1 미검증 false"
+      "search_text": "그라인더 fuji royal 후지 로열 r-220 (fuji royal r-220, 밀록) r-220 (고전 명기) r-220 레드 블랙 옐로 레드, 블랙, 옐로 전동 플랫 (커트 버 옵션) 버: 미확인 미확인 미확인 (커트 버 옵션 시 에스프레소) 130×240×362mm, 4.6kg(구 카탈로그 5.0kg), 호퍼 200g, 100v, 130w. 처리량(분쇄 눈금 아님, 2026-12-21 대청소 정정): 400g/분. 외부 다이얼 0 1 미검증 false"
     },
     {
       "id": "breville-smart-grinder-pro",
@@ -16398,9 +16398,9 @@
       "material": "버: 미확인",
       "step_unit": "매크로 15단 × 0.1mm + 마이크로 10단 × 0.02mm",
       "micron_per_step": "미확인",
-      "espresso_range": "3.8~5.5g(에스프레소)",
-      "brew_range": "5.0~7.0g(필터)",
-      "notes": "6.8kg, 275×176×525mm, 호퍼 200/1000g, 73dB.",
+      "espresso_range": "미확인",
+      "brew_range": "미확인",
+      "notes": "6.8kg, 275×176×525mm, 호퍼 200/1000g, 73dB. 처리량/도징량 표기로 보여 범위에서 제외(2026-12-21 대청소 정정): 3.8~5.5g(에스프레소)·5.0~7.0g(필터). 공식 매뉴얼 권장 눈금은 리스트레토 4~8·에스프레소 6~10·론기 8~12·필터 4~12(마이크로 1).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -16439,7 +16439,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"매크로","range_um":"","step_um":"미확인","source":"Etzinger etzMAX 공식 매뉴얼(매크로 0.1mm/스텝·마이크로 0.01mm/스텝) — 리스트레토 4~8 · 에스프레소 6~10 · 필터 3~12 (마이크로 1 고정)","url":"","note":"","methods":{"espresso":{"u":["6","10"],"n":[6.0,10.0],"um":[180,380],"notation":"dial"},"pourover":{"u":["3","12"],"n":[3.0,12.0],"um":[410,930],"notation":"dial"}}},
-      "search_text": "그라인더 etzinger 에칭거 에츠맥스 lt (etzinger etzmax lt) etzmax lt 블랙 화이트 블랙, 화이트 전동 코니컬 32mm 버: 미확인 매크로 15단 × 0.1mm + 마이크로 10단 × 0.02mm 미확인 3.8~5.5g(에스프레소) 5.0~7.0g(필터) 6.8kg, 275×176×525mm, 호퍼 200/1000g, 73db. 외부 다이얼 0 미검증 true"
+      "search_text": "그라인더 etzinger 에칭거 에츠맥스 lt (etzinger etzmax lt) etzmax lt 블랙 화이트 블랙, 화이트 전동 코니컬 32mm 버: 미확인 매크로 15단 × 0.1mm + 마이크로 10단 × 0.02mm 미확인 6.8kg, 275×176×525mm, 호퍼 200/1000g, 73db. 처리량/도징량 표기로 보여 범위에서 제외(2026-12-21 대청소 정정): 3.8~5.5g(에스프레소)·5.0~7.0g(필터). 공식 매뉴얼 권장 눈금은 리스트레토 4~8·에스프레소 6~10·론기 8~12·필터 4~12(마이크로 1). 외부 다이얼 0 미검증 true"
     },
     {
       "id": "etzinger-etzmax-plus",
