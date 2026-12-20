@@ -11,7 +11,7 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var CACHE_NAME = CACHE_PREFIX + 'v35-2026-12-20';   /* 2026-12-20 레시피 원두 저장(라이브러리 복사·편집 noBean 해제) · 다중 침출 가로 계기판(밸브 닫기/열기·단계 전환·목표) · 단계별 물온도 안내(온도가 바뀌는 푸어 단계만, 세로·가로) · 스플래시 POUR ARCHIVE 로고 4종 수정 */
+var CACHE_NAME = CACHE_PREFIX + 'v36-2026-12-20';   /* 2026-12-20 설정 화면 스킨 선택기 좌우 화살표(◀ ▶) 순환 복원 — 11종 순환·현재 번호 N / 11·스킨 이름/설명·전환 애니메이션 (v35 변경 유지) */
 var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
   './assets/skins/paper-grain.svg', './assets/skins/velvet-bg.webp', './assets/skins/velvet-bg-landscape.webp', './assets/skins/neon-bg.webp', './assets/skins/neon-bg-landscape.webp',
   './assets/skins/xmas-knit-bg.webp', './assets/skins/xmas-knit-bg-landscape.webp',

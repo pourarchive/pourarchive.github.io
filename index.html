@@ -6510,7 +6510,7 @@ html[data-theme="ivory-letterpress"] .sheet::before{
 
 
 /* ============================================================================
-   2026-12-20 V2 결정 반영 — 12번 POUR 로고 스킨별 색 토큰 · 13번 스킨 11종 목록/그리드 선택
+   2026-12-20 V2 결정 반영 — 12번 POUR 로고 스킨별 색 토큰 (13번 스킨 선택기는 v36 에서 좌우 화살표 순환으로 복원)
    ============================================================================ */
 /* ---------- 12번: POUR 로고 스킨별 팔레트 ---------- */
 html[data-theme="racing-green"]{--logo-pour:#22C55E;--logo-glow:0 0 14px rgba(34,197,94,.38)}
@@ -6526,56 +6526,7 @@ html[data-theme="aurora-glass"]{--logo-pour:#7CF7D4;--logo-glow:0 0 14px rgba(12
 html[data-theme="red-sheep-2027"]{--logo-pour:#A61C1C;--logo-glow:0 1px 0 rgba(201,162,75,.35)}
 html[data-theme] .logo .lo-pour{color:var(--logo-pour,#22C55E)!important;text-shadow:var(--logo-glow,none)!important}
 
-/* ---------- 13번: 스킨 11종 목록/그리드 선택 UI ---------- */
-.skin-picker.skin-grid-wrap{display:flex;flex-direction:column;gap:8px}
-.skin-picker.skin-grid-wrap .skin-stage{min-height:0;padding:8px 10px;border-radius:14px;justify-content:flex-start}
-.skin-picker.skin-grid-wrap .skin-info{flex-direction:row;align-items:center;justify-content:flex-start;gap:9px;text-align:left;width:100%}
-.skin-picker.skin-grid-wrap .skin-swatches{flex:none;gap:4px}
-.skin-picker.skin-grid-wrap .skin-swatches i{width:16px;height:16px}
-.skin-cur-text{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1}
-.skin-picker.skin-grid-wrap .skin-name{font-size:14px}
-.skin-picker.skin-grid-wrap .skin-desc{font-size:10px;line-height:1.3}
-.skin-picker.skin-grid-wrap .skin-meta{font-size:10px}
-.skin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:2px}
-.skin-card{position:relative;display:flex;align-items:center;gap:8px;width:100%;min-height:56px;padding:6px 7px;text-align:left;
-  border:1px solid var(--line);border-radius:12px;background:var(--surface2);color:var(--txt-strong);font-family:inherit;
-  touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:border-color .12s,box-shadow .12s,transform .08s}
-.skin-card:active{transform:scale(.985)}
-.skin-card:focus-visible{outline:2px solid var(--point);outline-offset:2px}
-.skin-card.on{border-color:var(--point);background:var(--point-soft);box-shadow:0 0 0 1.5px var(--point),inset 0 1px 0 rgba(255,255,255,.14)}
-.skin-prev{position:relative;flex:none;width:38px;height:44px;border-radius:9px;overflow:hidden;display:block;
-  background:linear-gradient(155deg,var(--sp0,#000) 0 58%,var(--sp1,#22C55E) 58% 100%);
-  box-shadow:0 0 0 1px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.22)}
-.skin-prev .sp-bar{position:absolute;left:5px;right:5px;top:7px;height:4px;border-radius:2px;background:var(--sp1,#22C55E);opacity:.95}
-.skin-prev .sp-card{position:absolute;left:5px;right:5px;top:15px;height:14px;border-radius:4px;background:var(--sp2,#fff);opacity:.9}
-.skin-prev .sp-dots{position:absolute;left:5px;bottom:5px;display:flex;gap:3px}
-.skin-prev .sp-dots i{width:6px;height:6px;border-radius:50%;display:block}
-.skin-prev .sp-dot1{background:var(--sp0,#000);box-shadow:0 0 0 1px var(--sp1,#22C55E)}
-.skin-prev .sp-dot2{background:var(--sp2,#fff);box-shadow:0 0 0 1px rgba(0,0,0,.18)}
-/* 스킨별 텍스처 미리보기 — 실제 스킨 배경 래스터를 작은 스와치에 얹는다 */
-.skin-prev[data-prev-theme="ivory-letterpress"]{background:url("assets/skins/paper-grain.svg"),linear-gradient(155deg,#EFE8DC 0 58%,#C6B69D 58%)}
-.skin-prev[data-prev-theme="midnight-velvet"]{background:linear-gradient(155deg,#0E162D 0 58%,#C9A96E 58%),url("assets/skins/velvet-bg.webp") center/cover}
-.skin-prev[data-prev-theme="midnight-velvet"]{background:url("assets/skins/velvet-bg.webp") center/cover}
-.skin-prev[data-prev-theme="midnight-velvet"]::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 0 62%,rgba(201,169,110,.72) 62% 100%)}
-.skin-prev[data-prev-theme="neon-tokyo"]{background:linear-gradient(155deg,#0C0716 0 55%,#FF2E93 55% 78%,#00F0FF 78% 100%)}
-.skin-prev[data-prev-theme="christmas"]{background:url("assets/skins/xmas-knit-bg.webp") center/cover}
-.skin-prev[data-prev-theme="christmas"]::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 0 60%,rgba(212,175,99,.78) 60% 100%)}
-.skin-prev[data-prev-theme="amber-terminal"]{background:url("assets/skins/amber-bg.webp") center/cover}
-.skin-prev[data-prev-theme="amber-terminal"]::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 0 62%,rgba(255,140,26,.78) 62% 100%)}
-.skin-prev[data-prev-theme="white-paper"]{background:url("assets/skins/paper-white-bg.webp") center/cover}
-.skin-prev[data-prev-theme="white-paper"]::after{content:"";position:absolute;right:0;top:0;width:13px;height:6px;background:#F4C21C}
-.skin-prev[data-prev-theme="aurora-glass"]{background:linear-gradient(155deg,#060B1A 0 45%,#2EE66B 45% 68%,#2DD4BF 68% 84%,#8B5CF6 84% 100%)}
-.skin-prev[data-prev-theme="red-sheep-2027"]{background:url("assets/skins/hanji-bg.webp") center/cover}
-.skin-prev[data-prev-theme="red-sheep-2027"]::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 0 60%,rgba(166,28,28,.78) 60% 100%)}
-.skin-card-txt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
-.skin-card-name{display:block;font-size:11.5px;font-weight:800;line-height:1.22;letter-spacing:-.01em;color:var(--txt-strong);word-break:keep-all;overflow-wrap:anywhere}
-.skin-card-sub{display:block;font-size:9px;font-weight:700;color:var(--muted);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.skin-card-chk{display:none;position:absolute;right:5px;top:5px;width:16px;height:16px;border-radius:50%;align-items:center;justify-content:center;
-  background:var(--point);color:var(--point-ink);font-size:10px;font-weight:900;line-height:1;box-shadow:0 1px 3px rgba(0,0,0,.3)}
-.skin-card.on .skin-card-chk{display:inline-flex}
-.skin-card.on .skin-card-name{color:var(--txt-strong)}
-.skin-card.on .skin-prev{box-shadow:0 0 0 1.5px var(--point),0 0 8px var(--point-soft)}
-@media (max-width:340px){.skin-grid{gap:4px}.skin-card{padding:5px 6px;gap:6px}.skin-prev{width:32px;height:40px}.skin-card-name{font-size:10.5px}}
+/* 13번 스킨 선택기는 2026-12-20 v36 에서 좌우 화살표(◀ ▶) 순환으로 복원 — 기본 CSS(.skin-picker · .skin-arrow · .skin-stage)는 위 "설정 > 화면 스킨" 절에 있다. */
 
 
 /* 12번 보강 — 스킨 토큰을 그대로 쓴 스킨별 직접 규칙(구형 브라우저·jsdom 계산값 호환) */
@@ -7764,20 +7715,19 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
 
       <div class="setting-block">
         <div class="setting-label">화면 스킨</div>
-        <div class="skin-picker skin-grid-wrap" id="themeToggle" role="group" aria-label="화면 스킨">
+        <div class="skin-picker" id="themeToggle" role="group" aria-label="화면 스킨">
+          <button type="button" class="skin-arrow" id="themePrev" data-skin-step="-1" aria-label="이전 스킨">◀</button>
           <div class="skin-stage">
             <div class="skin-info" id="themeInfo" aria-live="polite">
               <div class="skin-swatches" id="themeSwatches" aria-hidden="true"><i></i><i></i><i></i></div>
-              <div class="skin-cur-text">
-                <div class="skin-name" id="themeName">레이싱 그린</div>
-                <div class="skin-meta"><span class="skin-count" id="themeCount">1 / 11</span><span class="skin-tag" id="themeTag">기본</span></div>
-                <div class="skin-desc" id="themeDesc">기본 블랙 + 레이저 그린</div>
-              </div>
+              <div class="skin-name" id="themeName">레이싱 그린</div>
+              <div class="skin-meta"><span class="skin-count" id="themeCount">1 / 11</span><span class="skin-tag" id="themeTag">기본</span></div>
+              <div class="skin-desc" id="themeDesc">기본 블랙 + 레이저 그린</div>
             </div>
           </div>
-          <div class="skin-grid" id="themeGrid" role="radiogroup" aria-label="스킨 11종 목록 선택"></div>
+          <button type="button" class="skin-arrow" id="themeNext" data-skin-step="1" aria-label="다음 스킨">▶</button>
         </div>
-        <div class="hint" style="margin-top:6px">스킨을 한 번 탭하면 바로 바뀝니다. 저울 연결등·5g 부족 경고·컷/유량 빨간선 같은 상태 색은 스킨과 관계없이 그대로 유지됩니다.</div>
+        <div class="hint" style="margin-top:6px">◀ ▶ 화살표로 스킨을 넘기며 바로 바꿔 볼 수 있습니다. 저울 연결등·5g 부족 경고·컷/유량 빨간선 같은 상태 색은 스킨과 관계없이 그대로 유지됩니다.</div>
       </div>
 
       <div class="setting-row">
@@ -10253,7 +10203,7 @@ function applyLayout(){
 }
 /* ---------------- 화면 스킨 11종 (2026-12-20) ----------------
    DB.prefs.theme = APP_THEMES 의 id → html[data-theme]. 기본 3종(레이싱 그린·모노 블랙·모노 화이트) + Ivory Letterpress + Midnight Velvet + Neon Tokyo + Christmas Edition + Amber Terminal + 화이트 종이 + Aurora Glass + 2027 붉은 양 한지.
-   설정의 화면 스킨은 11종 목록/그리드에서 카드를 한 번 탭해 바로 전환하고, 현재 스킨 요약·활성 배지·미리보기 스와치가 함께 보인다.
+   설정의 화면 스킨은 좌우 화살표(◀ ▶)로 11종을 하나씩 순환하고, 넘길 때 방향에 맞춰 이름·스와치가 슬라이드·페이드된다.
    색 전환은 CSS 변수와 drawChart(chartPalette)가 맡는다. 상태·알람 색(저울 초록불·5g 부족 경고·컷/유량 빨간선·파란 써클 스월·핑크 목표)은
    모든 스킨에서 고정이다. 상단 POUR 로고는 스킨별 --logo-pour 토큰으로 각 팔레트에 맞는 색을 쓴다(2026-12-20 마스터 결정). */
 const APP_THEMES = [
@@ -10282,37 +10232,12 @@ function themeIndex(t){
   for (let i = 0; i < APP_THEMES.length; i++){ if (APP_THEMES[i].id === t) return i; }
   return 0;
 }
-function renderThemeGrid(){
-  const grid = $('#themeGrid');
-  if (!grid) return;
-  if (!grid.children.length){
-    grid.innerHTML = APP_THEMES.map(function(th){
-      const sw = th.sw || ['#000000','#22C55E','#FFFFFF'];
-      return '<button type="button" class="skin-card" data-theme-pick="' + th.id + '" role="radio" aria-checked="false" aria-label="' + escapeHtml(th.name) + ' 스킨 선택">' +
-        '<span class="skin-prev" data-prev-theme="' + th.id + '" aria-hidden="true" style="--sp0:' + sw[0] + ';--sp1:' + sw[1] + ';--sp2:' + sw[2] + '">' +
-          '<span class="sp-bar"></span><span class="sp-card"></span><span class="sp-dots"><i class="sp-dot1"></i><i class="sp-dot2"></i></span>' +
-        '</span>' +
-        '<span class="skin-card-txt"><span class="skin-card-name">' + escapeHtml(th.name) + '</span><span class="skin-card-sub">' + escapeHtml(th.tag || '') + '</span></span>' +
-        '<span class="skin-card-chk" aria-hidden="true">✓</span>' +
-      '</button>';
-    }).join('');
-  }
-  const cur = appTheme();
-  $$('#themeGrid .skin-card').forEach(function(card){
-    const on = card.getAttribute('data-theme-pick') === cur;
-    card.classList.toggle('on', on);
-    card.setAttribute('aria-checked', on ? 'true' : 'false');
-  });
-}
-function selectThemeById(id, dir){
-  let th = null;
-  for (let i = 0; i < APP_THEMES.length; i++){ if (APP_THEMES[i].id === id) th = APP_THEMES[i]; }
-  if (!th) return appTheme();
-  const oldIdx = themeIndex(appTheme());
-  const newIdx = themeIndex(th.id);
-  let d = dir;
-  if (d !== 1 && d !== -1) d = newIdx > oldIdx ? 1 : (newIdx < oldIdx ? -1 : 0);
-  DB.prefs.theme = th.id;
+function stepTheme(dir){
+  const n = APP_THEMES.length;
+  const d = dir < 0 ? -1 : 1;
+  const i = themeIndex(appTheme());
+  const next = APP_THEMES[((i + d) % n + n) % n];
+  DB.prefs.theme = next.id;
   saveDB();
   applyTheme(d);
   /* 그래프 캔버스는 JS 가 색을 직접 칠하므로 테마가 바뀌면 다시 그린다 */
@@ -10320,15 +10245,8 @@ function selectThemeById(id, dir){
   try { drawOpenLogCharts(); } catch (err) {}
   try { if (draft && $('#noteChart')) drawChart($('#noteChart'), draftChartData(draft), { height: 170 }); } catch (err) {}
   try { if (expertDashVisible()) renderExpertDash(); } catch (err) {}
-  toast('화면 스킨 · ' + th.name);
-  return th.id;
-}
-function stepTheme(dir){
-  const n = APP_THEMES.length;
-  const d = dir < 0 ? -1 : 1;
-  const i = themeIndex(appTheme());
-  const next = APP_THEMES[((i + d) % n + n) % n];
-  return selectThemeById(next.id, d);
+  toast('화면 스킨 · ' + next.name);
+  return next.id;
 }
 function applyTheme(dir){
   const t = appTheme();
@@ -10338,9 +10256,7 @@ function applyTheme(dir){
   try { document.documentElement.style.colorScheme = info.scheme || 'dark'; } catch (e) {}
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute('content', info.color || '#000000');
-  /* 설정 화면 스킨 선택기 — 현재 스킨 요약 + 11종 목록/그리드(탭 한 번으로 전환) */
-  try { renderThemeGrid(); } catch (err) {}
-  /* 설정 화면 현재 스킨 — 이름·순번·스와치·설명이 방향에 맞게 슬라이드·페이드로 들어온다 */
+  /* 설정 화면 화살표 선택기 — 이름·순번·스와치·설명이 방향에 맞게 슬라이드·페이드로 들어온다 */
   const nameEl = $('#themeName'), cntEl = $('#themeCount'), descEl = $('#themeDesc'), tagEl = $('#themeTag'), swEl = $('#themeSwatches'), infoEl = $('#themeInfo');
   if (nameEl) nameEl.textContent = info.name;
   if (cntEl) cntEl.textContent = (idx + 1) + ' / ' + APP_THEMES.length;
@@ -22811,12 +22727,12 @@ function bindEvents(){
     drawLiveChart();
     toast('화면 모드: ' + b.textContent);
   });
-  /* 화면 스킨 11종 — 목록/그리드에서 카드를 한 번 탭하면 바로 그 스킨으로 전환 (2026-12-20 마스터 결정) */
+  /* 화면 스킨 11종 — ◀ ▶ 화살표로 하나씩 순환(기본 3종 + Ivory Letterpress + Midnight Velvet + Neon Tokyo + Christmas Edition + Amber Terminal + 화이트 종이 + Aurora Glass + 2027 붉은 양 한지) */
   const themeToggle = $('#themeToggle');
   if (themeToggle) themeToggle.addEventListener('click', function(e){
-    const b = e.target.closest('button[data-theme-pick]');
+    const b = e.target.closest('button[data-skin-step]');
     if (!b) return;
-    selectThemeById(b.getAttribute('data-theme-pick'));
+    stepTheme(parseInt(b.getAttribute('data-skin-step'), 10) === -1 ? -1 : 1);
   });
   $('#toggleSound').addEventListener('click', function(){
     DB.prefs.sound = !(DB.prefs.sound !== false);
