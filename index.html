@@ -6524,17 +6524,24 @@ html[data-theme="mono-white"] #toast{color:#111110}
 .rb-step{white-space:normal!important;max-width:100%!important;min-width:0!important;overflow-wrap:anywhere!important;line-height:1.4}
 
 /* ---------- P2-6 저울 연결 칩 최소폭 · 메타 말줄임 해소 ---------- */
+/* v53 — 푸어오버 상단 행: 저울 알약이 길어져도(TIMEMORE_Dot · 타임모어 (닷 · 베이직 3 링크))
+   [가로]·[루틴]·[레시피 추천] 버튼과 겹치지 않게 알약만 줄어들며 말줄임(…).
+   버튼은 flex-shrink:0 으로 제 자리 유지 · 행 밖으로 넘침 금지(overflow:hidden). */
 .brew-statusline{gap:6px}
-.brew-statusline > .row{gap:0;overflow:visible!important;flex-wrap:nowrap}
-.scale-pill{flex:0 0 auto!important;min-width:max-content!important;overflow:visible!important;text-overflow:clip!important;justify-content:center}
-.scale-pill .txt{overflow:visible!important;text-overflow:clip!important}
+.brew-statusline > .row{gap:0;overflow:hidden!important;flex-wrap:nowrap;min-width:0}
+.brew-statusline .scale-pill{flex:0 1 auto!important;min-width:0!important;max-width:100%!important;overflow:hidden!important;text-overflow:ellipsis!important;justify-content:flex-start}
+.brew-statusline .scale-pill .txt{min-width:0;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap}
+.brew-statusline .status-actions{flex:0 0 auto!important;min-width:0}
+.brew-statusline .status-actions .landscape-btn,
+.brew-statusline .status-actions .routine-btn,
+.brew-statusline .status-actions .recommend-btn{flex:0 0 auto!important}
 @media (max-width:400px){
   .brew-statusline{gap:5px}
   .brew-statusline .status-actions{gap:4px}
   .brew-statusline .status-actions .routine-btn{padding:4px 7px;font-size:10.5px}
   .brew-statusline .status-actions .recommend-btn{padding:4px 8px;font-size:10.5px}
   .brew-statusline .status-actions .landscape-btn{padding:4px 7px;font-size:10.5px}
-  .scale-pill{padding:3px 8px;font-size:10.5px;gap:4px}
+  .brew-statusline .scale-pill{padding:3px 8px;font-size:10.5px;gap:4px}
   .brew-statusline .auto-tare-status{font-size:9.5px;margin-left:4px}
 }
 /* v45 — 추출 화면 메타: 도구명(한글명만 · 1~2줄)이 그래프 공간을 먹지 않게 2줄 상한 */
@@ -9625,11 +9632,14 @@ function parseTimemore(b){
   const op = b[2], cmd = b[3];
   const len = (b[4] << 8) | b[5];
   if (b.length < 6 + len + 2) return null;
-  /* P1-2③ — Timemore 수신 CRC 검증: 깨진 패킷은 무게로 통과시키지 않는다 */
+  /* P1-2③ — Timemore 수신 CRC 검증: 깨진 패킷은 무게로 통과시키지 않는다
+     v53 — 실물 TIMEMORE Dot(TES017) 펌웨어는 앱→저울 명령에 CRC-16/MODBUS 를 쓰지만
+     저울→앱 Notify(op 0x01) 패킷의 마지막 2바이트 CRC 필드는 00 00 으로 비워 보낸다
+     (open-scale-protocol / decaid-timemore-dot 드라이버 확인). 00 00(0) 또는 MODBUS CRC 일치만 통과. */
   const bodyLen = 6 + len;
   const gotCrc = (b[bodyLen] << 8) | b[bodyLen + 1];
   const calcCrc = crc16modbus(b.subarray(0, bodyLen));
-  if (gotCrc !== calcCrc) return { w: null, f: null, t: null, proto: 'timemore', note: 'CRC 불일치' };
+  if (gotCrc !== 0 && gotCrc !== calcCrc) return { w: null, f: null, t: null, proto: 'timemore', note: 'CRC 불일치' };
   const p = b.subarray(6, 6 + len);
   if (op === 0x01 && cmd === 0x01 && len >= 9){
     return {
