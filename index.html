@@ -1461,13 +1461,18 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .gdb-est-note{font-size:10.5px;color:var(--dim);line-height:1.4;flex:1 1 100%}
 .gdb-est-fill{margin-left:auto}
 .gdb-est-match{border-style:dashed}
-.bean-est{margin-top:6px;padding:7px 9px;border:1px dashed var(--line);border-radius:10px;background:rgba(255,255,255,.02)}
+/* 2026-12-21 v52 — 평가 노트 풀폭 개편: 카드 상단(썸네일·제목·버튼) 아래로 내려 가로 100% 사용 · 점선 박스·중첩 박스 제거 · 얇은 구분선 */
+.item.bean-card{flex-wrap:wrap}
+.item.bean-card>.bean-est{flex:0 0 100%;width:100%;box-sizing:border-box}
+.bean-est{margin-top:0;padding:9px 0 0;border:0;border-top:1px solid var(--line-soft);border-radius:0;background:transparent}
 .bean-est-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.bean-est-tag{font-size:9px;font-weight:900;letter-spacing:.02em;color:var(--amber);border:1px dashed currentColor;border-radius:999px;padding:1px 6px}
-.bean-est-meta{font-size:9px;font-weight:700;color:var(--dim)}
-.bean-est-wit{font-size:11.5px;line-height:1.5;color:var(--ok-text);margin-top:4px;letter-spacing:-.01em}
-.bean-est-bal{display:inline-block;font-size:10px;font-weight:800;color:var(--muted);background:var(--el-bg);border:1px solid var(--line-soft);border-radius:7px;padding:2px 6px;margin-top:4px}
-.bean-est-why{font-size:10px;color:var(--dim);line-height:1.4;margin-top:4px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}
+.bean-est-tag{font-size:9.5px;font-weight:900;letter-spacing:.02em;color:var(--amber);border:1px solid currentColor;border-radius:999px;padding:1px 7px}
+.bean-est-meta{font-size:10px;font-weight:700;color:var(--dim)}
+.bean-est-wit{font-size:12px;line-height:1.5;color:var(--ok-text);margin-top:4px;letter-spacing:-.01em}
+.bean-est-bal{display:block;font-size:11.5px;font-weight:800;color:var(--txt-2);background:none;border:0;border-radius:0;padding:0;margin:0}
+.bean-est-why{font-size:10.5px;color:var(--dim);line-height:1.5;margin-top:8px;padding-top:7px;border-top:1px solid var(--line-soft)}
+/* 원두 시트 갈래 버튼 — '산지 원두 · 국기 (내 블렌딩)' 라벨이 2칸에 들어가도록 살짝 조정 */
+#beanSrcTabs button{font-size:11.5px;line-height:1.3;padding:4px 3px;letter-spacing:-.02em}
 .bean-thumb-blend{position:relative;display:block}
 .bean-thumb-blend .bt-flag{position:absolute;display:block;line-height:0}
 .bean-thumb-blend .bt-flag svg{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.22),0 2px 5px rgba(0,0,0,.35)}
@@ -1565,29 +1570,29 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .blend-reco.in-sheet .br-name{font-size:12px}
 .blend-reco.in-sheet .br-parts{gap:2px;margin-top:6px}
 .blend-reco.in-sheet .br-why{-webkit-line-clamp:2}
-/* 2026-12-21 v50 — 로스터리식 평가 카드 (원두 시트 · 블렌딩 탭 카드 공통) */
-.bean-est-sec{margin-top:6px;padding-top:5px;border-top:1px dashed var(--line-soft)}
-.bean-est-k{display:block;font-size:9px;font-weight:900;letter-spacing:.04em;color:var(--teal);margin-bottom:2px}
-.bean-est-comp{display:flex;flex-direction:column;gap:2px}
-.bee-comp{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;font-size:10px;line-height:1.4;color:var(--dim)}
+/* 2026-12-21 v52 — 로스터리식 평가 노트 (원두 시트 · 블렌딩 탭 카드 공통) · 중첩 박스 없이 얇은 구분선 + 라벨/본문 줄 · 줄임(clamp) 해제 */
+.bean-est-sec{margin-top:8px;padding-top:7px;border-top:1px solid var(--line-soft)}
+.bean-est-k{display:block;font-size:10px;font-weight:900;letter-spacing:.04em;color:var(--teal);margin-bottom:3px}
+.bean-est-comp{display:flex;flex-direction:column;gap:3px}
+.bee-comp{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;font-size:11px;line-height:1.45;color:var(--dim)}
 .bee-comp b{font-weight:800;color:var(--txt-2)}
 .bee-comp span{color:var(--dim)}
-.bean-est-comp .bee-comp{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bean-est-comp .bee-comp{display:block;white-space:normal;overflow:visible;text-overflow:clip}
 .bean-est-comp .bee-comp b{margin-right:4px}
-.bean-est-diag{font-size:10.5px;font-weight:800;line-height:1.4;color:var(--txt-2)}
-.bean-est-ratio{font-size:10px;color:var(--dim);line-height:1.4;margin-top:1px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-.bean-est-use{font-size:10.5px;font-weight:800;line-height:1.45;color:var(--ok-text);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.bean-est-diag{font-size:11.5px;font-weight:800;line-height:1.45;color:var(--txt-2)}
+.bean-est-ratio{font-size:11px;color:var(--dim);line-height:1.5;margin-top:2px;display:block;overflow:visible}
+.bean-est-use{font-size:11.5px;font-weight:800;line-height:1.5;color:var(--ok-text);display:block;overflow:visible}
 .gdb-specs .gdb-eval{flex:1 1 100%;width:100%}
-.gdb-eval{display:flex;flex-direction:column;gap:6px}
-.gdb-eval-block{border:1px solid var(--line-soft);border-radius:10px;padding:7px 9px;background:var(--surface2)}
-.gdb-eval-k{font-size:9.5px;font-weight:900;letter-spacing:.04em;color:var(--teal);margin-bottom:3px}
-.gdb-eval-comps{display:flex;flex-direction:column;gap:2px;margin-bottom:4px}
-.gdb-eval-line{font-size:11px;line-height:1.5;color:var(--muted);display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
-.gdb-eval-line b{flex:none;font-size:9.5px;font-weight:900;color:var(--dim)}
+.gdb-eval{display:flex;flex-direction:column;gap:0;width:100%}
+.gdb-eval-sec{margin-top:8px;padding-top:7px;border-top:1px solid var(--line-soft)}
+.gdb-eval-k{font-size:10px;font-weight:900;letter-spacing:.04em;color:var(--teal);margin-bottom:3px}
+.gdb-eval-comps{display:flex;flex-direction:column;gap:3px;margin-bottom:4px}
+.gdb-eval-line{font-size:11.5px;line-height:1.55;color:var(--muted);display:block}
+.gdb-eval-line b{flex:none;font-size:10px;font-weight:900;color:var(--dim)}
 .gdb-eval-diag{font-weight:800;color:var(--txt-2)}
 .gdb-eval-use{font-weight:800;color:var(--ok-text)}
-.gdb-eval-bal{font-size:12px;font-weight:900;color:var(--txt-2)}
-.gdb-eval-why{font-size:10px;line-height:1.45;color:var(--dim);padding:0 2px}
+.gdb-eval-bal{font-size:12.5px;font-weight:900;color:var(--txt-2)}
+.gdb-eval-why{font-size:10.5px;line-height:1.5;color:var(--dim);margin-top:8px;padding-top:7px;border-top:1px solid var(--line-soft)}
 .gdb-est-tag-note{color:var(--teal);border-color:var(--teal)}
 
 /* 장비 등록 시트 — 대분류 → 중분류 → 소분류 */
@@ -7182,7 +7187,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
           </div>
           <div class="rb-tab-note" id="beanTabNote"></div>
 
-          <!-- v51 — 추천 블렌딩 사양은 블렌딩 탭이 아니라 원두 시트의 개인 블렌딩(#bCompSection) 안으로 이동했다. 블렌딩 탭에는 블렌딩된 원두만 보인다. -->
+          <!-- v52 — 추천 블렌딩 사양은 원두 시트의 '산지 원두 · 국기 (내 블렌딩)' 갈래에서 개인 블렌딩 신규 생성(보유 싱글 원두 2종 이상)일 때만 보인다. 블렌딩 탭에는 블렌딩된 원두만 보인다. -->
 
           <!-- 물 탭 — 일반 정수물 · 시판 생수 · 블렌딩물 비교 추천 -->
           <div class="water-tools" id="waterPanel" hidden>
@@ -7493,7 +7498,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
     </div>
     <div class="stack">
       <div class="seg seg2 b-single-only" id="beanSrcTabs" role="group" aria-label="원두 DB 갈래">
-        <button type="button" data-bsrc="origin" class="on" aria-pressed="true">산지 원두 · 국기</button>
+        <button type="button" data-bsrc="origin" class="on" aria-pressed="true">산지 원두 · 국기 (내 블렌딩)</button>
         <button type="button" data-bsrc="brand" aria-pressed="false">로스터리 · 브랜드</button>
       </div>
       <div id="bSearchBlock" class="b-single-only">
@@ -7537,7 +7542,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
       </div>
       <div class="bc-ref" id="bCompRef" hidden></div>
       <div class="bean-comp" id="bCompSection" hidden>
-        <!-- v51 — 추천 블렌딩 사양 (스마트 추천 · 개인 블렌딩으로 등록 ON 시트 안에서만 노출 · 기본 펼침 / 1탭 접기) -->
+        <!-- v52 — 추천 블렌딩 사양 (스마트 추천 · 산지 원두 · 국기 (내 블렌딩) 갈래 + 개인 블렌딩으로 등록 ON + 신규 생성 + 보유 싱글 원두 2종 이상일 때만 노출 · 기본 펼침 / 1탭 접기) -->
         <div class="blend-reco in-sheet" id="blendPanel" hidden>
           <div class="bt-head">
             <button type="button" class="br-toggle" id="btnBlendRecoToggle" aria-expanded="true" aria-controls="blendRecoBody">
@@ -19262,12 +19267,17 @@ function renderBeanCompSection(keepState){
   const vis = beanCompVisible();
   const sec = $('#bCompSection'), ref = $('#bCompRef'), box = $('#bCompRows'), msg = $('#bCompMsg');
   if (sec) sec.hidden = !vis;
-  /* v51 — 추천 블렌딩 사양은 개인 블렌딩으로 등록 ON인 시트에서만 보인다(블렌딩 탭 미노출) */
+  /* v52 — 추천 블렌딩 사양은 '산지 원두 · 국기 (내 블렌딩)' 갈래 + 개인 블렌딩 ON + 신규 생성 + 보유 싱글 원두 2종 이상일 때만 보인다(수정 모드·브랜드 갈래·블렌딩 탭 미노출) */
   const recoPanel = $('#blendPanel');
   if (recoPanel){
-    const recoVis = vis && !!beanSheet.personalBlend;
+    const recoVis = vis && blendRecoVisible();
     recoPanel.hidden = !recoVis;
     if (recoVis) renderBlendPanel();
+    else {
+      /* v52 — 숨길 때는 이전에 그려 둔 추천 카드·모드 문구도 비워 둔다 */
+      const rl = $('#blendRecoList'); if (rl) rl.innerHTML = '';
+      const rm = $('#blendRecoMode'); if (rm) rm.textContent = '';
+    }
   }
   const hint = $('#bCompHint'), title = $('#bCompTitle'), addBtn = $('#btnCompAdd');
   if (title) title.textContent = beanSheet.personalBlend ? '블렌딩 원두' : '블렌딩 구성';
@@ -19434,24 +19444,25 @@ function beanEstUseText(est){
   if (!est || !est.purpose) return '';
   return est.purpose.text + (est.purpose.reason ? ' — ' + est.purpose.reason : '');
 }
-/* v50 — 원두 시트(#bDbDesc) 안의 로스터리식 평가 카드 본문 (구성·배전 비율 / 평가 / 용도 / 밸런스 5점 / 근거) */
+/* v52 — 원두 시트(#bDbDesc) 안의 로스터리식 평가 영역 (중첩 박스 없이 시트 폭 전체를 쓰는 구분선 + 라벨 섹션) */
 function beanEvalSpecsHtml(est){
   const comps = beanEstCompRowsHtml(est);
   const roast = beanEstRoastLineHtml(est);
   return '<div class="gdb-eval" data-est-eval="1" data-est-v50="1">' +
-    '<div class="gdb-eval-block" data-est-sec="comp"><div class="gdb-eval-k">구성 · 배전 비율</div>' +
+    '<div class="gdb-eval-sec" data-est-sec="comp"><div class="gdb-eval-k">구성 · 배전 비율</div>' +
       '<div class="gdb-eval-comps" data-est-comp="1">' + comps + '</div>' + roast + '</div>' +
-    '<div class="gdb-eval-block" data-est-sec="eval"><div class="gdb-eval-k">평가</div>' +
+    '<div class="gdb-eval-sec" data-est-sec="eval"><div class="gdb-eval-k">평가</div>' +
       '<div class="gdb-eval-line gdb-eval-diag" data-est-diag="1" data-est-spread="' + (est.spread != null ? est.spread : '') + '">' + escapeHtml(est.spreadDiag) + '</div>' +
       '<div class="gdb-eval-line gdb-eval-ratio" data-est-ratio="1">' + escapeHtml(est.ratioDiag) + '</div></div>' +
-    '<div class="gdb-eval-block" data-est-sec="use"><div class="gdb-eval-k">용도</div>' +
+    '<div class="gdb-eval-sec" data-est-sec="use"><div class="gdb-eval-k">용도</div>' +
       '<div class="gdb-eval-line gdb-eval-use" data-est-use="1">' + escapeHtml(beanEstUseText(est)) + '</div></div>' +
-    '<div class="gdb-eval-block" data-est-sec="bal"><div class="gdb-eval-k">밸런스</div>' +
+    '<div class="gdb-eval-sec" data-est-sec="bal"><div class="gdb-eval-k">밸런스</div>' +
       '<div class="gdb-eval-bal" data-est-balance="1">' + escapeHtml(est.balance ? est.balance.text : '') + '</div></div>' +
     '<div class="gdb-eval-why">근거 — ' + escapeHtml(est.evidence) + '</div>' +
   '</div>';
 }
-/* v50 — 블렌딩 탭 카드: 컵 노트 유무와 관계없이 개인 블렌딩(유효 구성 2개 이상)이면 항상 표시 */
+/* v50 — 블렌딩 탭 카드: 컵 노트 유무와 관계없이 개인 블렌딩(유효 구성 2개 이상)이면 항상 표시
+   v52 — 카드 상단(썸네일·제목·버튼) 아래로 내려 카드 가로 100% 폭을 쓰는 평가 노트 · 박스 없이 구분선 + 라벨/본문 */
 function beanCardEstHtml(b){
   if (!b || !Array.isArray(b.components) || !b.components.length) return '';
   if (!beanIsPersonalBlendStored(b)) return '';
@@ -19460,7 +19471,7 @@ function beanCardEstHtml(b){
   if (!est || !est.ready) return '';
   const notes = String(b.notes || '').trim();
   const wit = notes || est.notesText;
-  return '<div class="bean-est" data-bean-est="1" data-est-band="' + escapeHtml(est.band) + '" data-est-v50="1">' +
+  return '<div class="bean-est" data-bean-est="1" data-est-band="' + escapeHtml(est.band) + '" data-est-v52="1">' +
     '<div class="bean-est-head"><span class="bean-est-tag">' + (notes ? '내 컵 노트' : '자동 추정') + '</span>' +
       '<span class="bean-est-meta">' + (est.weighted ? '비율 가중' : '비율 비공개 · 무가중') + '</span></div>' +
     (wit ? '<div class="bean-est-wit" data-est-wit="1">“' + escapeHtml(wit) + '”</div>' : '') +
@@ -19471,7 +19482,8 @@ function beanCardEstHtml(b){
       '<div class="bean-est-ratio" data-est-ratio="1">' + escapeHtml(est.ratioDiag) + '</div></div>' +
     '<div class="bean-est-sec" data-est-sec="use"><span class="bean-est-k">용도</span>' +
       '<div class="bean-est-use" data-est-use="1">' + escapeHtml(beanEstUseText(est)) + '</div></div>' +
-    '<div class="bean-est-bal" data-est-balance="1">' + escapeHtml(est.balance ? est.balance.text : '') + '</div>' +
+    '<div class="bean-est-sec" data-est-sec="bal"><span class="bean-est-k">밸런스</span>' +
+      '<div class="bean-est-bal" data-est-balance="1">' + escapeHtml(est.balance ? est.balance.text : '') + '</div></div>' +
     '<div class="bean-est-why">근거 — 구성 산지·가공·배전도 기준 · ' + escapeHtml(est.weighted ? ('비율 가중 ' + est.comps.map(function(c){ return beanFmtNum(c.ratioPct); }).join('/')) : '비율 비공개 — 무가중(균등 비율 아님)') +
       (est.roastAvgAgtron != null ? (' · 대표 배전도 ' + est.roastText + ' (Agtron ' + beanFmtNum(est.roastAvgAgtron) + ')') : '') + '</div>' +
   '</div>';
@@ -19495,14 +19507,14 @@ function beanCardHtml(b){
     : '';
   const compLine = beanCompositionLine(b);
   const estHtml = beanCardEstHtml(b);
-  return '<div class="item" data-beanid="' + escapeHtml(b.id) + '">' +
+  /* v52 — 평가 노트(.bean-est)는 .mid 밖 카드 직계 자식으로 내려 flex-wrap 으로 카드 가로 100% 폭을 쓴다 */
+  return '<div class="item bean-card" data-beanid="' + escapeHtml(b.id) + '">' +
     beanThumbHtml(b) +
     '<div class="mid">' +
       '<div class="nm">' + escapeHtml(b.name) + '</div>' +
       (meta ? '<div class="meta">' + escapeHtml(meta) + '</div>' : '') +
       (b.notes && !estHtml ? '<div class="notes">' + escapeHtml(b.notes) + '</div>' : '') +
       (compLine ? '<div class="bean-comp-line" data-comp-line="1">' + escapeHtml(compLine) + '</div>' : '') +
-      estHtml +
       roastLine +
       '<div class="degas-line ' + cls + '">' + escapeHtml(dg.label) + '</div>' +
       (dg.state === 'none' ? '' : '<div class="degas-bar' + (dg.state === 'done' ? ' done' : '') + '"><i style="width:' + dg.pct + '%"></i></div>') +
@@ -19510,7 +19522,9 @@ function beanCardHtml(b){
     '<div class="right">' + badge + alarm +
       '<button class="btn iconbtn ghost bean-bell' + (b.degasAlarm ? ' on' : '') + '" type="button" data-alarmbean="' + escapeHtml(b.id) + '" aria-label="디게싱 알람 켜기/끄기">' + BELL_SVG + '</button>' +
       '<button class="btn iconbtn ghost" type="button" data-delbean="' + escapeHtml(b.id) + '" aria-label="삭제">✕</button>' +
-    '</div></div>';
+    '</div>' +
+    estHtml +
+  '</div>';
 }
 
 function waterCardHtml(w){
@@ -19626,6 +19640,7 @@ function renderBeans(){
   if (tabName) tabName.textContent = tab;
   renderBeanTabs();
   /* v51 — 블렌딩 탭에는 블렌딩된 원두 카드만 표시한다. 추천 블렌딩 사양(#blendPanel)은 개인 블렌딩 시트(#bCompSection) 안에서만 보인다 */
+  /* v52 — 그 중에서도 '산지 원두 · 국기 (내 블렌딩)' 갈래 · 개인 블렌딩 신규 생성 · 보유 싱글 원두 2종 이상일 때만 노출 */
   const waterPanel = $('#waterPanel');
   if (waterPanel) waterPanel.hidden = tab !== '물';
   if (tab === '블렌딩'){
@@ -19831,9 +19846,8 @@ function blendRecoSmartList(){
   return out.length >= 2 ? out : [];
 }
 function buildBlendRecos(){
-  const smart = blendRecoSmartList();
-  if (smart.length >= 2) return smart;
-  return blendRecoDefaultList();
+  /* v52 — 기본 4종 폴백 노출 제거: 보유 싱글 원두 2종 이상의 맞춤 추천만 반환한다 */
+  return blendRecoSmartList();
 }
 function blendRecoCardHtml(r, idx){
   const parts = (r.parts || []).map(function(p){
@@ -19868,10 +19882,24 @@ function renderBlendPanel(){
   const list = $('#blendRecoList');
   if (!list) return;
   const recos = buildBlendRecos();
+  const panel = $('#blendPanel');
   const mode = $('#blendRecoMode');
-  const smart = !!(recos[0] && recos[0].kind === 'smart');
-  if (mode) mode.textContent = smart ? ('보유 원두 맞춤 ' + recos.length + '종 · 누르면 시트에 바로 채워짐') : ('기본 대표 ' + recos.length + '종 · 누르면 시트에 바로 채워짐');
+  if (!recos.length){
+    list.innerHTML = '';
+    if (panel) panel.hidden = true;
+    return;
+  }
+  if (panel) panel.hidden = false;
+  if (mode) mode.textContent = '보유 원두 맞춤 ' + recos.length + '종 · 누르면 시트에 바로 채워짐';
   list.innerHTML = recos.map(blendRecoCardHtml).join('');
+}
+/* v52 — 추천 블렌딩 사양(#blendPanel) 노출 조건:
+   산지 원두 · 국기 (내 블렌딩) 갈래 + 개인 블렌딩으로 등록 ON + 신규 생성(!beanSheet.editId) + 보유 싱글 원두 2종 이상 */
+function blendRecoVisible(){
+  if (beanSheet.src !== 'origin') return false;
+  if (!beanSheet.personalBlend) return false;
+  if (beanSheet.editId) return false;
+  return soloBeans().length >= 2;
 }
 /* 추천 구성 → 개인 블렌딩 구성 카드 행 (1~3번 원두: 산지·가공·개별 배전도·비율) */
 function blendRecoRows(reco){
