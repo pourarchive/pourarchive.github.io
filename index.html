@@ -1462,7 +1462,7 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .bean-est-meta{font-size:9px;font-weight:700;color:var(--dim)}
 .bean-est-wit{font-size:11.5px;line-height:1.5;color:var(--ok-text);margin-top:4px;letter-spacing:-.01em}
 .bean-est-bal{display:inline-block;font-size:10px;font-weight:800;color:var(--muted);background:var(--el-bg);border:1px solid var(--line-soft);border-radius:7px;padding:2px 6px;margin-top:4px}
-.bean-est-why{font-size:10px;color:var(--dim);line-height:1.4;margin-top:4px}
+.bean-est-why{font-size:10px;color:var(--dim);line-height:1.4;margin-top:4px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden}
 .bean-thumb-blend{position:relative;display:block}
 .bean-thumb-blend .bt-flag{position:absolute;display:block;line-height:0}
 .bean-thumb-blend .bt-flag svg{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.22),0 2px 5px rgba(0,0,0,.35)}
@@ -1523,6 +1523,55 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .bc-hits{max-height:150px}
 .bean-est-roast{font-size:10px;font-weight:800;color:var(--dim);margin-top:4px}
 .bean-est-roast b{color:var(--text)}
+/* 2026-12-21 v50 — 추천 블렌딩 사양 카드 (블렌딩 탭 상단 · 스마트 추천 방식) */
+.blend-reco .bt-head{flex-wrap:wrap}
+.br-list{display:flex;flex-direction:column;gap:8px}
+.br-card{border:1px solid var(--line-soft);border-radius:12px;padding:9px 10px;background:var(--el-bg);cursor:pointer}
+.br-card:active{background:rgba(255,255,255,.05)}
+.br-card.top{border-color:rgba(34,197,94,.4);background:rgba(34,197,94,.06)}
+.br-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.br-badge{flex:none;font-size:9.5px;font-weight:900;color:var(--point-ink);background:var(--green);border-radius:999px;padding:1px 7px}
+.br-name{flex:1;min-width:0;font-size:12.5px;line-height:1.3;letter-spacing:-.01em;color:var(--txt-2)}
+.br-tag{flex:none;font-size:9px;font-weight:800;color:var(--teal);background:var(--cyan-soft);border:1px solid rgba(45,212,191,.25);border-radius:999px;padding:1px 6px;white-space:nowrap}
+.br-parts{margin-top:7px;display:flex;flex-direction:column;gap:3px}
+.br-part{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);min-width:0}
+.br-flag{flex:none;width:18px;height:12px;line-height:0}
+.br-flag svg{display:block;width:18px;height:auto;border-radius:2px}
+.br-pn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:800;color:var(--txt-2)}
+.br-pm{flex:none;font-size:10px;color:var(--dim);white-space:nowrap}
+.br-pp{flex:none;width:38px;text-align:right;font-weight:900;color:var(--green);font-variant-numeric:tabular-nums}
+.br-meta{margin-top:6px;font-size:10px;font-weight:800;color:var(--dim);line-height:1.4}
+.br-diag{margin-top:2px;font-size:10px;font-weight:700;color:var(--muted);line-height:1.4}
+.br-bal{display:inline-block;font-size:10px;font-weight:800;color:var(--txt-2);background:var(--surface2);border:1px solid var(--line-soft);border-radius:7px;padding:2px 7px;margin-top:4px}
+.br-use{margin-top:5px;font-size:11px;font-weight:800;color:var(--ok-text);line-height:1.4}
+.br-use b{font-size:9.5px;font-weight:900;color:var(--teal);background:var(--cyan-soft);border-radius:5px;padding:1px 5px;margin-right:4px}
+.br-why{margin-top:4px;font-size:10.5px;color:var(--dim);line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.br-foot{margin-top:6px;text-align:right}
+.br-load{font-size:10.5px;font-weight:800;color:var(--teal)}
+/* 2026-12-21 v50 — 로스터리식 평가 카드 (원두 시트 · 블렌딩 탭 카드 공통) */
+.bean-est-sec{margin-top:6px;padding-top:5px;border-top:1px dashed var(--line-soft)}
+.bean-est-k{display:block;font-size:9px;font-weight:900;letter-spacing:.04em;color:var(--teal);margin-bottom:2px}
+.bean-est-comp{display:flex;flex-direction:column;gap:2px}
+.bee-comp{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;font-size:10px;line-height:1.4;color:var(--dim)}
+.bee-comp b{font-weight:800;color:var(--txt-2)}
+.bee-comp span{color:var(--dim)}
+.bean-est-comp .bee-comp{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bean-est-comp .bee-comp b{margin-right:4px}
+.bean-est-diag{font-size:10.5px;font-weight:800;line-height:1.4;color:var(--txt-2)}
+.bean-est-ratio{font-size:10px;color:var(--dim);line-height:1.4;margin-top:1px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.bean-est-use{font-size:10.5px;font-weight:800;line-height:1.45;color:var(--ok-text);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.gdb-specs .gdb-eval{flex:1 1 100%;width:100%}
+.gdb-eval{display:flex;flex-direction:column;gap:6px}
+.gdb-eval-block{border:1px solid var(--line-soft);border-radius:10px;padding:7px 9px;background:var(--surface2)}
+.gdb-eval-k{font-size:9.5px;font-weight:900;letter-spacing:.04em;color:var(--teal);margin-bottom:3px}
+.gdb-eval-comps{display:flex;flex-direction:column;gap:2px;margin-bottom:4px}
+.gdb-eval-line{font-size:11px;line-height:1.5;color:var(--muted);display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+.gdb-eval-line b{flex:none;font-size:9.5px;font-weight:900;color:var(--dim)}
+.gdb-eval-diag{font-weight:800;color:var(--txt-2)}
+.gdb-eval-use{font-weight:800;color:var(--ok-text)}
+.gdb-eval-bal{font-size:12px;font-weight:900;color:var(--txt-2)}
+.gdb-eval-why{font-size:10px;line-height:1.45;color:var(--dim);padding:0 2px}
+.gdb-est-tag-note{color:var(--teal);border-color:var(--teal)}
 
 /* 장비 등록 시트 — 대분류 → 중분류 → 소분류 */
 .gdb-pick{display:flex;flex-direction:column;gap:8px;padding:10px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface2)}
@@ -7116,31 +7165,13 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
           </div>
           <div class="rb-tab-note" id="beanTabNote"></div>
 
-          <!-- 블렌딩 탭 — 보유 싱글 원두 추천 조합 · 1kg 기준 비율↔소량 도징 환산 -->
-          <div class="blend-tools" id="blendPanel" hidden>
+          <!-- 블렌딩 탭 — v50 추천 블렌딩 사양 (스마트 추천 방식: 보유 싱글 2종 이상이면 맞춤 3~4종 · 미만이면 기본 대표 4종) -->
+          <div class="blend-tools blend-reco" id="blendPanel" hidden>
             <div class="bt-head">
-              <span class="bt-title">✨ 보유 원두로 추천 블렌딩</span>
-              <span class="bt-sub">1kg 기준 2~3종</span>
+              <span class="bt-title">✨ 추천 블렌딩 사양</span>
+              <span class="bt-sub" id="blendRecoMode"></span>
             </div>
-            <div class="seg bt-goals" id="blendGoals" role="group" aria-label="블렌딩 목적">
-              <button type="button" data-bgoal="choco" class="on" aria-pressed="true">초콜릿·너티</button>
-              <button type="button" data-bgoal="balance" aria-pressed="false">밸런스</button>
-              <button type="button" data-bgoal="fruit" aria-pressed="false">과일 산미</button>
-            </div>
-            <div class="bt-dose">
-              <label class="bt-dose-l" for="blendDose">도징</label>
-              <input class="input bt-dose-in" id="blendDose" type="number" inputmode="decimal" min="5" max="100" step="0.5" value="18.5" aria-label="도징량(g)">
-              <span class="bt-dose-unit">g</span>
-              <div class="bt-quick" id="blendDoseQuick">
-                <button type="button" data-bdose="15">15</button>
-                <button type="button" data-bdose="18.5">18.5</button>
-                <button type="button" data-bdose="20">20</button>
-                <button type="button" data-bdose="50">50</button>
-              </div>
-            </div>
-            <div class="btc-legend" id="blendLegend"></div>
-            <div class="bt-list" id="blendRecoList"></div>
-            <button class="btn small wide ghost" id="btnBlendCustom" type="button">＋ 내 원두 계산기 (보유 싱글 조합)</button>
+            <div class="br-list" id="blendRecoList"></div>
           </div>
 
           <!-- 물 탭 — 일반 정수물 · 시판 생수 · 블렌딩물 비교 추천 -->
@@ -16427,16 +16458,86 @@ function beanBlendRoastOf(comps, beanLike, roastKeyOverride){
     fromComps: anyOwn, usedFallback: usedFallback, infos: infos, bandInfo: bandInfo, anyKnown: knownEntries.length > 0,
     excludedCount: excluded, missingCount: missing };
 }
+/* 2026-12-21 v50 — 로스터리식 평가 (구성·배전 비율 / 평가 / 용도 / 밸런스 5점)
+   · 밸런스 5점 척도: 0~1 점수를 1.0~5.0 · 0.5 단위로 환산 */
+function beanBlendScore5(v){
+  const n = clamp(Number(v) || 0, 0, 1);
+  return Math.round((1 + n * 4) * 2) / 2;
+}
+function beanBlendFmt5(n){
+  const v = Math.round((Number(n) || 0) * 2) / 2;
+  return v.toFixed(1);
+}
+/* v50 — 배전 편차 진단: 입력된 원두들의 Agtron 최소~최대 간극(spread = max - min) */
+function beanBlendSpreadOf(roastSum){
+  const infos = (roastSum && roastSum.infos) || [];
+  const own = infos.filter(function(x){ return x && x.known && x.agtron != null && isFinite(Number(x.agtron)); })
+    .map(function(x){ return Number(x.agtron); });
+  if (!roastSum || !roastSum.fromComps || own.length < 2){
+    const n = (roastSum && roastSum.fromComps) ? own.length : 0;
+    return { spread: null, level: '', text: n === 1 ? '배전 편차 — 원두별 배전도를 2개 이상 지정하면 진단합니다' : '배전 편차 — 원두별 배전도를 지정하면 진단합니다' };
+  }
+  const min = Math.min.apply(null, own), max = Math.max.apply(null, own);
+  const spread = Math.round(max - min);
+  if (spread <= 12) return { spread: spread, level: 'low', text: '배전 편차 ' + spread + ' — 추출 속도 균일 · 안정적' };
+  if (spread <= 24) return { spread: spread, level: 'mid', text: '배전 편차 ' + spread + ' — 복합미 좋음 · 중온 추출 권장' };
+  return { spread: spread, level: 'high', text: '배전 편차 ' + spread + ' — 과·미추출 동시 주의 · 90~92°C 중온 권장' };
+}
+/* v50 — 비율 분포 코멘트: 주도 베이스 ≥60% / 2~3종 균형 / 20~25% 포인트 탑노트 등 결정론적 1줄 진단 */
+function beanBlendRatioDiag(compList, weighted){
+  const list = (compList || []).filter(function(c){ return c && c.ratioPct != null && isFinite(Number(c.ratioPct)); });
+  if (!weighted || !list.length) return '비율 비공개 — 무가중 평균(균등 비율 아님)으로 계산';
+  const sorted = list.slice().sort(function(a, b){ return (Number(b.ratioPct) - Number(a.ratioPct)); });
+  const top = sorted[0], bottom = sorted[sorted.length - 1];
+  const fmtP = function(c){ return beanFmtNum(c.ratioPct) + '%'; };
+  const point = sorted.filter(function(c){ return c !== top && Number(c.ratioPct) >= 20 && Number(c.ratioPct) <= 25; })[0] || null;
+  if (Number(top.ratioPct) >= 60){
+    return '주도 베이스 ' + top.label + ' ' + fmtP(top) + (point ? (' · 포인트 탑노트 ' + point.label + ' ' + fmtP(point)) : '') + ' — 중심 맛을 단단히 잡는 베이스형';
+  }
+  if (point){
+    return '2~3종 균형 — ' + top.label + ' ' + fmtP(top) + ' 중심 + 포인트 탑노트 ' + point.label + ' ' + fmtP(point);
+  }
+  if (sorted.length >= 2 && (Number(top.ratioPct) - Number(bottom.ratioPct)) <= 15){
+    return '2~3종 균형 — 비율 고른 편 (최대 ' + fmtP(top) + ' · 최소 ' + fmtP(bottom) + ')';
+  }
+  return '최대 ' + top.label + ' ' + fmtP(top) + ' 기준 분포 — 최소 ' + bottom.label + ' ' + fmtP(bottom);
+}
+/* v50 — 추천 추출 용도: 대표 Agtron + 산미/단맛/바디 5점 조합 → 추천 추출 1줄 + 근거 1줄 */
+function beanBlendPurposeOf(avgAgtron, bal){
+  const sa = bal ? beanBlendFmt5(bal.acidity) : '-', sw = bal ? beanBlendFmt5(bal.sweet) : '-', sb = bal ? beanBlendFmt5(bal.body) : '-';
+  const ag = (avgAgtron != null && isFinite(Number(avgAgtron))) ? beanFmtNum(avgAgtron) : '';
+  if (!ag){
+    return { text: '아메리카노 · 밸런스 에스프레소 · 핫 푸어오버', reason: '대표 배전도를 알 수 없어 중배전 기준의 가장 무난한 추출을 제안합니다' };
+  }
+  const a = Number(avgAgtron);
+  if (a >= 80){
+    return { text: '핸드드립 · 아이스 필터', reason: '밝은 배전 Agtron ' + ag + ' — 산미 ' + sa + '/5 중심이라 뜨거운/차가운 핸드드립에서 꽃·과일 향이 맑게 살아납니다' };
+  }
+  if (a >= 70){
+    return { text: '핫/아이스 푸어오버 · 클린 필터', reason: '중약배전 Agtron ' + ag + ' — 산미 ' + sa + '/5 · 단맛 ' + sw + '/5 균형이라 필터 추출에서 깨끗하게 떨어집니다' };
+  }
+  if (a >= 60){
+    return { text: '아메리카노 · 밸런스 에스프레소 · 핫 푸어오버', reason: '중배전 Agtron ' + ag + ' — 산미 ' + sa + '/5 · 단맛 ' + sw + '/5 · 바디 ' + sb + '/5가 고르게 잡힌 중심 배전입니다' };
+  }
+  if (a >= 50){
+    if (bal && bal.body >= 3.5 && bal.sweet >= 3.5){
+      return { text: '에스프레소 · 라떼', reason: '중강배전 Agtron ' + ag + ' — 바디 ' + sb + '/5 · 단맛 ' + sw + '/5라 진한 에스프레소와 우유(라떼)에 잘 받칩니다' };
+    }
+    return { text: '아메리카노 · 밸런스 에스프레소 · 핫 푸어오버', reason: '중강배전 Agtron ' + ag + ' — 산미 ' + sa + '/5가 남아 아메리카노·핫 푸어오버까지 폭넓게 맞습니다' };
+  }
+  return { text: '에스프레소 · 라떼', reason: '강배전 Agtron ' + ag + ' — 산미 ' + sa + '/5로 낮고 바디 ' + sb + '/5 중심이라 에스프레소·라떼에 적합합니다' };
+}
 function beanBlendEstimate(bean, roastKeyOverride){
   const out = { ready: false, hasComponents: false, band: '', bandKey: '', bandLabel: '', weighted: false, roastWeighted: false,
     roastAvgAgtron: null, roastStep: null, roastText: '', roastFromComps: false, roastUsedFallback: false, compRoasts: [],
-    comps: [], matched: 0, excluded: [], flavors: [], notesText: '', balance: null, evidence: '', evidenceParts: [] };
+    comps: [], matched: 0, excluded: [], flavors: [], notesText: '', balance: null,
+    spread: null, spreadLevel: '', spreadDiag: '', ratioDiag: '', purpose: null,
+    evidence: '', evidenceParts: [] };
   const comps = Array.isArray(bean && bean.components) ? bean.components : [];
   out.hasComponents = comps.length > 0;
   if (!comps.length) return out;
   const readyCat = (typeof BeanDB !== 'undefined' && BeanDB && BeanDB.state === 'ready' && Array.isArray(BeanDB.originItems) && BeanDB.originItems.length > 0);
-  if (!readyCat) return out;   /* 카탈로그 미로드 — 추정을 비워 두고 로드 완료 후 다시 그린다 */
-  out.ready = true;
+  out.ready = readyCat;
   /* v49 — 블렌딩 대표 배전도: 구성별 배전도 × 비율 가중 평균 */
   const roastSum = beanBlendRoastOf(comps, bean, roastKeyOverride);
   out.band = roastSum.band; out.bandKey = roastSum.key; out.bandLabel = roastSum.label;
@@ -16455,7 +16556,7 @@ function beanBlendEstimate(bean, roastKeyOverride){
     const c = x.comp;
     const ri = roastSum.infos[idx] || { band: '', text: '', known: false, fromComp: false, agtron: null };
     return { label: x.m.label, matchLevel: x.m.level, matchText: x.m.text,
-      processArch: beanEstProcessArch(c.process),
+      process: String(c.process || ''), processArch: beanEstProcessArch(c.process),
       ratioPct: (c.ratioPct != null && c.ratioPct !== '' && isFinite(Number(c.ratioPct))) ? Number(c.ratioPct) : null,
       roastBand: ri.band || '', roastText: ri.text || '', roastKnown: !!ri.known, roastFromComp: !!ri.fromComp,
       agtron: ri.agtron != null ? ri.agtron : null };
@@ -16463,6 +16564,57 @@ function beanBlendEstimate(bean, roastKeyOverride){
   matches.forEach(function(x){ if (x.m.level === 'fail') out.excluded.push(x.m.label); });
   const okList = matches.map(function(x, idx){ return { x: x, idx: idx }; }).filter(function(o){ return o.x.m.items.length > 0; });
   out.matched = okList.length;
+  const bandOfComp = function(idx){
+    const ri = roastSum.infos[idx];
+    if (ri && ri.known && ri.band) return ri.band;
+    return out.band || 'medium';
+  };
+  /* v50 — 로스터리식 평가 4종은 카탈로그 매칭과 무관하게 구성·배전도만으로 계산한다 */
+  const sp = beanBlendSpreadOf(roastSum);
+  out.spread = sp.spread; out.spreadLevel = sp.level; out.spreadDiag = sp.text;
+  out.ratioDiag = beanBlendRatioDiag(out.comps, out.weighted);
+  /* v50 — 밸런스 5점 척도(1.0~5.0 · 0.5 단위): 배전 밴드 기본값 + 구성별 가공 보정의 비율 가중 평균 */
+  const acc = { body: 0, acidity: 0, sweet: 0 };
+  const balWsum = comps.reduce(function(a, c){ return a + (out.weighted ? (Number(c.ratioPct) || 0) : 1); }, 0) || 1;
+  comps.forEach(function(c, idx){
+    const w = (out.weighted ? (Number(c.ratioPct) || 0) : 1) / balWsum;
+    const cband = bandOfComp(idx);
+    const rr = BEAN_EST_BALANCE_RULES.roast[cband] || BEAN_EST_BALANCE_RULES.roast.medium;
+    const arch = beanEstProcessArch(c.process);
+    const adj = BEAN_EST_BALANCE_RULES.process[arch] || BEAN_EST_BALANCE_RULES.process[''];
+    acc.body += w * clamp(rr.body + adj.body, 0, 1);
+    acc.acidity += w * clamp(rr.acidity + adj.acidity, 0, 1);
+    acc.sweet += w * clamp(rr.sweet + adj.sweet, 0, 1);
+  });
+  const b5 = { acidity: beanBlendScore5(acc.acidity), sweet: beanBlendScore5(acc.sweet), body: beanBlendScore5(acc.body), raw: acc };
+  b5.text = '산미 ' + beanBlendFmt5(b5.acidity) + '/5 · 단맛 ' + beanBlendFmt5(b5.sweet) + '/5 · 바디 ' + beanBlendFmt5(b5.body) + '/5';
+  out.balance = b5;
+  out.purpose = beanBlendPurposeOf(roastSum.avgAgtron, b5);
+  /* 근거 — 구성 산지·가공·개별 배전도, 대표 배전도(가중/무가중 평균), 비율 가중/무가중, 매칭 단계, 제외 구성 */
+  const parts = [];
+  parts.push('구성 산지·가공·배전도 기준');
+  if (roastSum.fromComps && roastSum.anyKnown){
+    parts.push('대표 배전도 ' + out.roastText + ' (Agtron ' + roastSum.avgAgtron + ' · ' + (roastSum.weighted ? '비율 가중 평균' : '무가중 평균') + (roastSum.excludedCount ? ' · 배전도 미지정 ' + roastSum.excludedCount + '개 제외' : '') + ')');
+    parts.push('원두별 배전도 ' + comps.map(function(c, i){
+      const ri = roastSum.infos[i];
+      return beanEstCompLabel(c) + ' ' + ((ri && ri.text) ? ri.text : '미지정');
+    }).join(' · '));
+  } else if (roastSum.usedFallback && roastSum.anyKnown){
+    parts.push('대표 배전도 ' + out.roastText + ' (공통 배전도 기준)');
+  }
+  parts.push('배전도 ' + out.bandLabel + ' → ' + out.band + ' 밴드');
+  parts.push(out.weighted ? ('비율 가중 ' + comps.map(function(c){ return beanFmtNum(c.ratioPct); }).join('/')) : '비율 비공개 — 무가중(균등 비율 아님)');
+  parts.push('매칭 ' + out.comps.map(function(c){
+    if (c.matchLevel === 'farm') return c.label + ' 농장';
+    if (c.matchLevel === 'region') return c.label + ' 지역';
+    if (c.matchLevel === 'country') return c.label + ' 국가 기준';
+    if (c.matchLevel === 'pending') return c.label + ' 확인 중';
+    return c.label + ' 매칭 실패(제외)';
+  }).join(' · '));
+  if (out.excluded.length) parts.push('추정 제외 ' + out.excluded.join(', '));
+  out.evidenceParts = parts;
+  out.evidence = parts.join(' · ');
+  if (!readyCat) return out;   /* 카탈로그 미로드 — 향미 추정만 비워 두고 로드 완료 후 다시 그린다 */
   if (!okList.length) return out;
   const wsum = okList.reduce(function(a, o){
     return a + (out.weighted ? (Number(o.x.comp.ratioPct) || 0) : 1);
@@ -16472,11 +16624,6 @@ function beanBlendEstimate(bean, roastKeyOverride){
     if (!name || !(v > 0)) return;
     if (!(name in score)){ score[name] = 0; order.push(name); }
     score[name] += v;
-  };
-  const bandOfComp = function(idx){
-    const ri = roastSum.infos[idx];
-    if (ri && ri.known && ri.band) return ri.band;
-    return out.band || 'medium';
   };
   okList.forEach(function(o){
     const x = o.x, c = x.comp;
@@ -16498,49 +16645,6 @@ function beanBlendEstimate(bean, roastKeyOverride){
   out.flavors = order.map(function(nm, i){ return { name: nm, score: Math.round(score[nm] * 1000) / 1000, i: i }; })
     .sort(function(a, b){ return (b.score - a.score) || (a.i - b.i); });
   out.notesText = out.flavors.slice(0, BEAN_EST_NOTE_CAP).map(function(f){ return f.name; }).join(', ');
-  /* 밸런스 — 각 원두의 배전도 밴드 기본값 + 구성별 가공 보정을 비율 가중 평균 → 구간 라벨(v49) */
-  const acc = { body: 0, acidity: 0, sweet: 0 };
-  okList.forEach(function(o){
-    const c = o.x.comp;
-    const w = (out.weighted ? (Number(c.ratioPct) || 0) : 1) / wsum;
-    const cband = bandOfComp(o.idx);
-    const rr = BEAN_EST_BALANCE_RULES.roast[cband] || BEAN_EST_BALANCE_RULES.roast.medium;
-    const arch = beanEstProcessArch(c.process);
-    const adj = BEAN_EST_BALANCE_RULES.process[arch] || BEAN_EST_BALANCE_RULES.process[''];
-    acc.body += w * clamp(rr.body + adj.body, 0, 1);
-    acc.acidity += w * clamp(rr.acidity + adj.acidity, 0, 1);
-    acc.sweet += w * clamp(rr.sweet + adj.sweet, 0, 1);
-  });
-  const lvlOf = function(v){
-    const L = BEAN_EST_BALANCE_RULES.levels;
-    for (let i = 0; i < L.length; i++) if (v <= L[i].max) return L[i].label;
-    return L[L.length - 1].label;
-  };
-  const lb = lvlOf(acc.body), la = lvlOf(acc.acidity), ls = lvlOf(acc.sweet);
-  out.balance = { body: lb, acidity: la, sweet: ls, text: '바디 ' + lb + ' · 산미 ' + la + ' · 단맛 ' + ls };
-  /* 근거 — 구성 산지·가공·개별 배전도, 대표 배전도(가중/무가중 평균), 비율 가중/무가중, 매칭 단계, 제외 구성 */
-  const parts = [];
-  parts.push('구성 산지·가공·배전도 기준');
-  if (roastSum.fromComps && roastSum.anyKnown){
-    parts.push('대표 배전도 ' + out.roastText + ' (Agtron ' + roastSum.avgAgtron + ' · ' + (roastSum.weighted ? '비율 가중 평균' : '무가중 평균') + (roastSum.excludedCount ? ' · 배전도 미지정 ' + roastSum.excludedCount + '개 제외' : '') + ')');
-    parts.push('원두별 배전도 ' + comps.map(function(c, i){
-      const ri = roastSum.infos[i];
-      return beanEstCompLabel(c) + ' ' + ((ri && ri.text) ? ri.text : '미지정');
-    }).join(' · '));
-  } else if (roastSum.usedFallback && roastSum.anyKnown){
-    parts.push('대표 배전도 ' + out.roastText + ' (공통 배전도 기준)');
-  }
-  parts.push('배전도 ' + out.bandLabel + ' → ' + out.band + ' 밴드');
-  parts.push(out.weighted ? ('비율 가중 ' + comps.map(function(c){ return beanFmtNum(c.ratioPct); }).join('/')) : '비율 비공개 — 무가중(균등 비율 아님)');
-  parts.push('매칭 ' + out.comps.map(function(c){
-    if (c.matchLevel === 'farm') return c.label + ' 농장';
-    if (c.matchLevel === 'region') return c.label + ' 지역';
-    if (c.matchLevel === 'country') return c.label + ' 국가 기준';
-    return c.label + ' 매칭 실패(제외)';
-  }).join(' · '));
-  if (out.excluded.length) parts.push('추정 제외 ' + out.excluded.join(', '));
-  out.evidenceParts = parts;
-  out.evidence = parts.join(' · ');
   return out;
 }
 /* v43 규칙 재사용 — '예상 향미' 칩의 빈자리를 채우는 구성 산지 추정. v48부터 농장→지역→국가 매칭·배전 밴드·
@@ -18453,11 +18557,34 @@ function roastStepForHint(s){
   const p = recRoastTextParse(t);
   return roastStepFromParsed(p);
 }
+/* v50 보정 — 단계 고유 명칭(roastName 의 시티·풀시티·하이… / roastEn / roastLevel '#55')은
+   8단계 하나만을 정확히 가리킨다. 5밴드 라벨(roast='중강배전')은 #55 시티·#45 풀시티를 구별하지 못해
+   텍스트보다 먼저 고유 명칭으로 확정한다(예: 개인 블렌딩 가중 평균 대표 배전도 #55 · 시티). */
+function roastStepFromUniqueHint(b){
+  if (!b) return null;
+  const jp = String(b.roastName || '').trim();
+  if (jp){
+    for (let i = 0; i < ROAST_STEPS.length; i++) if (ROAST_STEPS[i].jp === jp) return ROAST_STEPS[i];
+  }
+  const en = String(b.roastEn || '').trim().toLowerCase();
+  if (en){
+    for (let i = 0; i < ROAST_STEPS.length; i++) if (ROAST_STEPS[i].en.toLowerCase() === en) return ROAST_STEPS[i];
+  }
+  const lv = String(b.roastLevel || '');
+  const m = lv.match(/#(\d{2,3})\b/);
+  if (m){
+    const ag = parseInt(m[1], 10);
+    for (let i = 0; i < ROAST_STEPS.length; i++) if (ROAST_STEPS[i].agtron === ag) return ROAST_STEPS[i];
+  }
+  return null;
+}
 /* 원두 카드·레시피의 배전도 → 8단계 (표시 전용 — 측정 Agtron 이 있을 때만 숫자 Agtron 사용) */
 function roastStepOfBean(b){
   if (!b) return null;
   const a = recRoastAgtronOfBean(b);
   if (a != null){ const s = roastStepByAgtron(a); if (s) return s; }
+  const exact = roastStepFromUniqueHint(b);
+  if (exact) return exact;
   const p = recRoastTextParse(b.roast || '') || recRoastTextParse(b.roastName || '');
   if (p) return roastStepFromParsed(p);
   return null;
@@ -19248,29 +19375,75 @@ function renderBeanTabs(){
   if (beanTab === '싱글'){
     note.innerHTML = '내가 등록한 <b>싱글오리진</b> — 나라·지역·공장 순서로 찾아 넣고, 카드를 누르면 배전도·디게싱 알람을 바꿉니다. 국기는 나라, 로스터리 원두는 브랜드 마크로 보입니다.';
   } else if (beanTab === '블렌딩'){
-    note.innerHTML = '<b>로스터리 블렌딩</b>은 <b>+ 블렌딩 추가</b>(브랜드 갈래), <b>개인 블렌딩</b>은 원두 시트의 <b>개인 블렌딩으로 등록</b> 토글, <b>내 원두 계산기</b>는 보유 싱글 원두로 1kg 조합을 짜는 아래 추천·계산기입니다. 도징량을 바꾸면 소분 g까지 바로 환산됩니다.';
+    note.innerHTML = '<b>로스터리 블렌딩</b>은 <b>+ 블렌딩 추가</b>(브랜드 갈래), <b>개인 블렌딩</b>은 원두 시트의 <b>개인 블렌딩으로 등록</b> 토글, 위 <b>추천 블렌딩 사양</b> 카드는 보유 싱글 원두 성향(2종 미만이면 기본 대표 4종)으로 짠 조합을 개인 블렌딩 시트에 바로 불러옵니다.';
   } else {
     note.innerHTML = '내가 등록한 물 — <b>Ca · Mg · KH · GH · TDS · pH</b>와 맛 성향을 카드에서 바로 봅니다. 위 추천은 원두·방식에 맞춘 비교입니다.';
   }
 }
-/* v48 §6 · v49 — 개인 블렌딩 카드의 자동 맛노트·밸런스·대표 배전도 (노트가 없을 때만 · 카탈로그 로드 후에만 · 저장 안 함) */
+/* v48 §6 · v49 · v50 — 개인 블렌딩 카드의 로스터리식 평가 카드 (컵 노트가 있어도 항상 표시 · 저장 안 함) */
+/* v50 — 유효 구성 수 (나라·표기가 있는 행) */
+function beanBlendValidCompCount(comps){
+  return (Array.isArray(comps) ? comps : []).filter(function(c){ return c && String(c.labelRaw || c.country || '').trim() !== ''; }).length;
+}
+/* v50 — 구성 & 배전 비율: 원두별 산지·가공·개별 배전도·비율 1줄씩 */
+function beanEstCompRowsHtml(est){
+  return (est && est.comps ? est.comps : []).map(function(c){
+    const ratioTxt = (c.ratioPct != null && isFinite(Number(c.ratioPct))) ? beanFmtNum(c.ratioPct) + '%' : '';
+    const mtag = c.matchLevel === 'farm' ? '농장 매칭' : (c.matchLevel === 'region' ? '지역 매칭' : (c.matchLevel === 'country' ? '국가 기준' : ''));
+    const meta = [c.process || c.processArch || '', c.roastText || '배전도 미지정', ratioTxt, mtag].filter(Boolean).join(' · ');
+    return '<div class="bee-comp" data-est-comp-row="1"><b>' + escapeHtml(c.label) + '</b><span>' + escapeHtml(meta) + '</span></div>';
+  }).join('');
+}
+function beanEstRoastLineHtml(est){
+  if (!est || !est.roastText) return '';
+  return '<div class="bean-est-roast" data-est-roast="1">대표 배전도 <b>' + escapeHtml(est.roastText) + '</b>' +
+    (est.roastAvgAgtron != null ? ' · Agtron ' + escapeHtml(String(est.roastAvgAgtron)) : '') +
+    (est.roastFromComps ? (est.roastWeighted ? ' · 비율 가중 평균' : ' · 무가중 평균') : (est.roastUsedFallback ? ' · 공통 배전도' : '')) + '</div>';
+}
+function beanEstUseText(est){
+  if (!est || !est.purpose) return '';
+  return est.purpose.text + (est.purpose.reason ? ' — ' + est.purpose.reason : '');
+}
+/* v50 — 원두 시트(#bDbDesc) 안의 로스터리식 평가 카드 본문 (구성·배전 비율 / 평가 / 용도 / 밸런스 5점 / 근거) */
+function beanEvalSpecsHtml(est){
+  const comps = beanEstCompRowsHtml(est);
+  const roast = beanEstRoastLineHtml(est);
+  return '<div class="gdb-eval" data-est-eval="1" data-est-v50="1">' +
+    '<div class="gdb-eval-block" data-est-sec="comp"><div class="gdb-eval-k">구성 · 배전 비율</div>' +
+      '<div class="gdb-eval-comps" data-est-comp="1">' + comps + '</div>' + roast + '</div>' +
+    '<div class="gdb-eval-block" data-est-sec="eval"><div class="gdb-eval-k">평가</div>' +
+      '<div class="gdb-eval-line gdb-eval-diag" data-est-diag="1" data-est-spread="' + (est.spread != null ? est.spread : '') + '">' + escapeHtml(est.spreadDiag) + '</div>' +
+      '<div class="gdb-eval-line gdb-eval-ratio" data-est-ratio="1">' + escapeHtml(est.ratioDiag) + '</div></div>' +
+    '<div class="gdb-eval-block" data-est-sec="use"><div class="gdb-eval-k">용도</div>' +
+      '<div class="gdb-eval-line gdb-eval-use" data-est-use="1">' + escapeHtml(beanEstUseText(est)) + '</div></div>' +
+    '<div class="gdb-eval-block" data-est-sec="bal"><div class="gdb-eval-k">밸런스</div>' +
+      '<div class="gdb-eval-bal" data-est-balance="1">' + escapeHtml(est.balance ? est.balance.text : '') + '</div></div>' +
+    '<div class="gdb-eval-why">근거 — ' + escapeHtml(est.evidence) + '</div>' +
+  '</div>';
+}
+/* v50 — 블렌딩 탭 카드: 컵 노트 유무와 관계없이 개인 블렌딩(유효 구성 2개 이상)이면 항상 표시 */
 function beanCardEstHtml(b){
   if (!b || !Array.isArray(b.components) || !b.components.length) return '';
-  if (String(b.notes || '').trim()) return '';   /* 사용자·로스터리 노트가 항상 우선 */
+  if (!beanIsPersonalBlendStored(b)) return '';
+  if (beanBlendValidCompCount(b.components) < 2) return '';
   const est = beanBlendEstimate(b);
-  if (!est || !est.ready || !est.matched || !est.notesText) return '';
-  const roastLine = est.roastText
-    ? '<div class="bean-est-roast" data-est-roast="1">대표 배전도 <b>' + escapeHtml(est.roastText) + '</b>' +
-      (est.roastAvgAgtron != null ? ' · Agtron ' + escapeHtml(String(est.roastAvgAgtron)) : '') +
-      (est.roastFromComps ? (est.roastWeighted ? ' · 비율 가중 평균' : ' · 무가중 평균') : (est.roastUsedFallback ? ' · 공통 배전도' : '')) + '</div>'
-    : '';
-  return '<div class="bean-est" data-bean-est="1" data-est-band="' + escapeHtml(est.band) + '">' +
-    '<div class="bean-est-head"><span class="bean-est-tag">자동 추정</span>' +
+  if (!est || !est.ready) return '';
+  const notes = String(b.notes || '').trim();
+  const wit = notes || est.notesText;
+  return '<div class="bean-est" data-bean-est="1" data-est-band="' + escapeHtml(est.band) + '" data-est-v50="1">' +
+    '<div class="bean-est-head"><span class="bean-est-tag">' + (notes ? '내 컵 노트' : '자동 추정') + '</span>' +
       '<span class="bean-est-meta">' + (est.weighted ? '비율 가중' : '비율 비공개 · 무가중') + '</span></div>' +
-    roastLine +
-    '<div class="bean-est-wit">“' + escapeHtml(est.notesText) + '”</div>' +
+    (wit ? '<div class="bean-est-wit" data-est-wit="1">“' + escapeHtml(wit) + '”</div>' : '') +
+    '<div class="bean-est-sec" data-est-sec="comp"><span class="bean-est-k">구성 · 배전 비율</span>' +
+      '<div class="bean-est-comp" data-est-comp="1">' + beanEstCompRowsHtml(est) + '</div>' + beanEstRoastLineHtml(est) + '</div>' +
+    '<div class="bean-est-sec" data-est-sec="eval"><span class="bean-est-k">평가</span>' +
+      '<div class="bean-est-diag" data-est-diag="1" data-est-spread="' + (est.spread != null ? est.spread : '') + '">' + escapeHtml(est.spreadDiag) + '</div>' +
+      '<div class="bean-est-ratio" data-est-ratio="1">' + escapeHtml(est.ratioDiag) + '</div></div>' +
+    '<div class="bean-est-sec" data-est-sec="use"><span class="bean-est-k">용도</span>' +
+      '<div class="bean-est-use" data-est-use="1">' + escapeHtml(beanEstUseText(est)) + '</div></div>' +
     '<div class="bean-est-bal" data-est-balance="1">' + escapeHtml(est.balance ? est.balance.text : '') + '</div>' +
-    '<div class="bean-est-why">근거 — ' + escapeHtml(est.evidence) + '</div>' +
+    '<div class="bean-est-why">근거 — 구성 산지·가공·배전도 기준 · ' + escapeHtml(est.weighted ? ('비율 가중 ' + est.comps.map(function(c){ return beanFmtNum(c.ratioPct); }).join('/')) : '비율 비공개 — 무가중(균등 비율 아님)') +
+      (est.roastAvgAgtron != null ? (' · 대표 배전도 ' + est.roastText + ' (Agtron ' + beanFmtNum(est.roastAvgAgtron) + ')') : '') + '</div>' +
   '</div>';
 }
 function beanCardHtml(b){
@@ -19297,7 +19470,7 @@ function beanCardHtml(b){
     '<div class="mid">' +
       '<div class="nm">' + escapeHtml(b.name) + '</div>' +
       (meta ? '<div class="meta">' + escapeHtml(meta) + '</div>' : '') +
-      (b.notes ? '<div class="notes">' + escapeHtml(b.notes) + '</div>' : '') +
+      (b.notes && !estHtml ? '<div class="notes">' + escapeHtml(b.notes) + '</div>' : '') +
       (compLine ? '<div class="bean-comp-line" data-comp-line="1">' + escapeHtml(compLine) + '</div>' : '') +
       estHtml +
       roastLine +
@@ -19435,7 +19608,7 @@ function renderBeans(){
     list.innerHTML = tab === '물'
       ? '<div class="empty gear-empty">등록된 물이 없습니다 · <b>+ 물 추가</b>로 마시는 생수·정수물·조합 기준수를 등록해 보세요</div>'
       : (tab === '블렌딩'
-        ? '<div class="empty gear-empty">등록된 블렌딩이 없습니다 · <b>+ 블렌딩 추가</b>는 로스터리 블렌딩, 원두 시트의 <b>개인 블렌딩으로 등록</b> 토글은 개인 블렌딩, 아래 <b>내 원두 계산기</b>는 보유 싱글 조합입니다</div>'
+        ? '<div class="empty gear-empty">등록된 블렌딩이 없습니다 · <b>+ 블렌딩 추가</b>는 로스터리 블렌딩, 원두 시트의 <b>개인 블렌딩으로 등록</b> 토글은 개인 블렌딩, 위 <b>추천 블렌딩 사양</b> 카드를 누르면 그 구성이 개인 블렌딩 시트에 불러옵니다</div>'
         : '<div class="empty gear-empty">등록된 원두가 없습니다 · <b>+ 싱글 추가</b>로 산지(국기)나 로스터리 원두를 등록해 보세요</div>');
     renderDegasBanner();
     return;
@@ -19449,16 +19622,6 @@ function renderBeans(){
 /* 예전 이름 유지 — 물 프리퍼런스만 맞춰 둔다(입력칸은 이제 물 등록 시트 안에 있다) */
 function renderWaterForm(){ syncWaterPrefs(); }
 
-/* =====================================================================
-   블렌딩 탭 — 보유 싱글 원두로 짠 1kg 조합 추천 · 커스텀 계산기
-   · 추천은 싱글 탭에 등록한 원두의 배전도·컵 노트만 보고 고른다(2~3종, 1kg 비율·g)
-   · 도징량(15·18.5·20·50g…)을 넣으면 같은 비율의 소분 g을 바로 환산한다
-   ===================================================================== */
-const BLEND_GOALS = [
-  { key:'choco',   label:'초콜릿·너티', desc:'진한 초콜릿·견과·카라멜 중심' },
-  { key:'balance', label:'밸런스',     desc:'단맛·바디·산미를 고르게' },
-  { key:'fruit',   label:'과일 산미',   desc:'베리·시트러스 산미를 살림' }
-];
 const BLEND_WORDS = {
   choco: /초콜릿|초코|카카오|코코아|아몬드|헤이즐넛|너트|견과|고소|피칸|캐러멜|카라멜|흑설탕|브라운슈가|몰트|구운|빵|바닐라|토피|다크/,
   fruit: /베리|블루베리|라즈베리|딸기|체리|자두|살구|복숭아|백도|오렌지|감귤|레몬|라임|시트러스|자몽|파인애플|망고|구아바|포도|사과|배|키위|쥬시|주시|석류|무화과|열대/,
@@ -19491,150 +19654,220 @@ function blendGoalScore(p, goal){
   if (goal === 'fruit') return p.fruit * 1.6 + p.acid * 1.0 + (p.i <= 4 ? 0.8 : 0) + p.sweet * 0.2 - (p.decaf ? 0.3 : 0);
   return p.sweet * 0.9 + p.body * 0.6 + (p.i >= 3 && p.i <= 5 ? 1.2 : 0) + Math.min(p.choco, 2) * 0.4 + Math.min(p.fruit, 2) * 0.4 - (p.decaf ? 0.3 : 0);
 }
-function blendBar(v){
-  const n = clamp(Math.round(num(v, 0)), 0, 5);
-  let s = '';
-  for (let i = 0; i < 5; i++) s += (i < n ? '●' : '○');
-  return s;
-}
-/* parts: [{ p(profile), pct }] → 도징 환산·맛 요약 공용 */
-function blendTaste(parts){
-  const sum = parts.reduce(function(a, x){ return a + x.pct; }, 0) || 100;
-  const mix = { acid:0, body:0, sweet:0 };
-  parts.forEach(function(x){
-    const w = x.pct / sum;
-    mix.acid += x.p.acid * w; mix.body += x.p.body * w; mix.sweet += x.p.sweet * w;
+const blendState = { dose:18.5 };
+/* =====================================================================
+   2026-12-21 v50 — 추천 블렌딩 사양 (스마트 추천 방식 · 기존 "보유 원두로 조합" 패널 대체)
+   · 보유 싱글 원두(DB.beans 중 블렌딩이 아닌 원두)가 2종 이상이면:
+     보유 원두의 산지·가공·배전도·컵 노트 성향을 보고 실제로 섞을 수 있는 맞춤 3~4종을 자동 생성
+   · 2종 미만이면: 기본 대표 추천 사양 4종 폴백
+   · 카드를 누르면 개인 블렌딩 원두 시트가 열리고 구성(산지·가공·개별 배전도·비율)이 자동 세팅된다
+   ===================================================================== */
+const BLEND_RECO_DEFAULTS = [
+  { key:'daily', name:'올라운드 데일리 밸런스', use:'아메리카노 · 핫 필터',
+    why:'중배전 베이스에 중강 단맛·중약 산미를 얹어 매일 마시기 좋은 균형 — 가장 무난한 중심 사양',
+    parts:[ { country:'콜롬비아', process:'워시드', agtron:65, ratio:50 },
+            { country:'브라질', process:'내추럴', agtron:45, ratio:30 },
+            { country:'에티오피아', process:'워시드', agtron:75, ratio:20 } ] },
+  { key:'floral', name:'화사한 플로럴 필터', use:'핸드드립 · 아이스 필터',
+    why:'약배전 에티오피아의 꽃·과일 산미를 코스타리카 허니 단맛과 케냐 산미로 받쳐 맑고 화사한 필터용',
+    parts:[ { country:'에티오피아', process:'워시드', agtron:85, ratio:50 },
+            { country:'코스타리카', process:'허니', agtron:75, ratio:30 },
+            { country:'케냐', process:'워시드', agtron:75, ratio:20 } ] },
+  { key:'espresso', name:'묵직한 에스프레소 · 라떼', use:'에스프레소 · 밀크베버리지',
+    why:'강배전 브라질·중강 콜롬비아로 바디와 단맛을 두껍게 쌓아 우유(라떼)에도 지지 않는 묵직함',
+    parts:[ { country:'브라질', process:'내추럴', agtron:35, ratio:50 },
+            { country:'콜롬비아', process:'워시드', agtron:45, ratio:30 },
+            { country:'과테말라', process:'워시드', agtron:55, ratio:20 } ] },
+  { key:'modern', name:'과일향 모던 에스프레소', use:'모던 에스프레소 · 아이스 아메리카노',
+    why:'허니 단맛 베이스에 내추럴 에티오피아의 베리·과일향을 얹어 산뜻함이 남는 모던 에스프레소',
+    parts:[ { country:'코스타리카', process:'허니', agtron:65, ratio:45 },
+            { country:'에티오피아', process:'내추럴', agtron:75, ratio:35 },
+            { country:'콜롬비아', process:'워시드', agtron:65, ratio:20 } ] }
+];
+/* 추천 카드 구성 → beanBlendEstimate 입력(로스터리식 평가: 대표 배전도·편차·용도·밸런스 5점) */
+function blendRecoComps(reco){
+  return (reco && reco.parts ? reco.parts : []).map(function(p){
+    const rf = beanCompRoastFields(p.stepIdx);
+    const comp = { country: p.country || '', labelRaw: p.country ? '' : (p.name || ''), region: p.region || '', farm: p.farm || '',
+      process: p.process || '', ratioPct: p.ratio, matchLevel: 'country_only' };
+    if (rf.roastIdx){
+      comp.roast = rf.roast; comp.agtron = rf.agtron; comp.roastKey = rf.roastKey; comp.roastName = rf.roastName;
+      comp.roastEn = rf.roastEn; comp.roastIdx = rf.roastIdx; comp.agtronSource = 'chip';
+    }
+    if (p.flag) comp.flag = p.flag;
+    if (p.itemId) comp.catalogItemId = p.itemId;
+    return comp;
   });
-  return {
-    acid: Math.round(mix.acid * 10) / 10,
-    body: Math.round(mix.body * 10) / 10,
-    sweet: Math.round(mix.sweet * 10) / 10,
-    text: '바디 ' + blendBar(mix.body) + ' · 단맛 ' + blendBar(mix.sweet) + ' · 산미 ' + blendBar(mix.acid)
+}
+function blendRecoFinish(reco){
+  const est = beanBlendEstimate({ components: blendRecoComps(reco) });
+  reco.eval = est;
+  if (!reco.use && est && est.purpose) reco.use = est.purpose.text;
+  return reco;
+}
+function blendRecoDefaultList(){
+  return BLEND_RECO_DEFAULTS.map(function(preset){
+    const parts = preset.parts.map(function(p){
+      const step = roastStepByAgtron(p.agtron) || roastStepByIndex(4);
+      const iso = isoForCountry(p.country) || detectCountryFromName(p.country) || '';
+      return { name: p.country, country: p.country, region: '', farm: '', process: p.process,
+        agtron: step.agtron, stepIdx: step.i, ratio: p.ratio, flag: (iso && FLAG_SVG[iso]) ? iso : '', beanId: '', itemId: '' };
+    });
+    return blendRecoFinish({ kind:'default', key: preset.key, name: preset.name, use: preset.use, why: preset.why, parts: parts });
+  });
+}
+/* 보유 싱글 원두 1종 → 추천 구성 재료 */
+function blendRecoBeanInfo(b){
+  const prof = blendBeanProfile(b);
+  const step = prof.step || roastStepByIndex(4);
+  const iso = detectCountryFromName(b.name) || '';
+  const countryRaw = iso ? countryNameForIso(iso) : countryLabel(b.country || '');
+  const known = countryRaw && beanCompKnownCountry(countryRaw);
+  const farm = String(b.minor || '').trim();
+  const region = String(b.region || b.medium || '').trim();
+  return { beanId: b.id, name: blendBeanShort(b), fullName: String(b.name || ''),
+    country: known ? countryRaw : '', region: region, farm: (farm && farm !== region) ? farm : '',
+    process: String(b.process || '').trim(), agtron: step.agtron, stepIdx: step.i,
+    flag: (iso && FLAG_SVG[iso]) ? iso : '', prof: prof, notes: String(b.notes || '') };
+}
+/* 맞춤 추천 3~4종 — 보유 원두의 성향 점수(밸런스·과일산미·초콜릿바디)로 베이스와 포인트를 고른다 */
+function blendRecoSmartList(){
+  const list = soloBeans();
+  if (list.length < 2) return [];
+  const infos = list.map(blendRecoBeanInfo);
+  const byScore = function(goal){
+    return infos.map(function(inf, i){ return { inf: inf, i: i, s: blendGoalScore(inf.prof, goal) }; })
+      .sort(function(a, b){ return (b.s - a.s) || (a.i - b.i); })
+      .map(function(x){ return x.inf; });
   };
-}
-function blendPartReasonList(p, goal){
-  const tail = p.step ? ' (' + p.step.band + ')' : '';
-  const list = [];
-  if (goal === 'choco'){
-    if (p.choco >= 2) list.push('초콜릿·견과 향으로 중심을 잡습니다');
-    if (p.sweet >= 3.5) list.push('꿀·카라멜 단맛으로 뒷맛을 올립니다');
-    if (p.fruit >= 2) list.push('살짝 과일 산미로 무거운 초콜릿을 끊어 줍니다');
-    if (p.body >= 3.5) list.push('바디를 보태 묵직함을 더합니다');
-    list.push('같은 초콜릿 계열로 무게를 더합니다', '고소한 향으로 층을 만듭니다', '끝맛을 길게 잡아 줍니다');
-  } else if (goal === 'fruit'){
-    if (p.fruit >= 2) list.push('베리·시트러스 산미를 담당합니다');
-    if (p.sweet >= 3.5) list.push('단맛으로 산미를 감싸 둥글게 만듭니다');
-    if (p.choco >= 2) list.push('초콜릿 바디로 산미의 뼈대를 잡습니다');
-    if (p.acid >= 3) list.push('산미를 한 겹 더해 밝기를 올립니다');
-    list.push('바디를 받쳐 산미가 튀지 않게 합니다', '단맛으로 끝맛을 정리합니다', '향을 보태 깊이를 더합니다');
-  } else {
-    if (p.sweet >= 3.5) list.push('단맛으로 중심을 잡습니다');
-    if (p.choco >= 2) list.push('고소한 바디로 무게를 더합니다');
-    if (p.fruit >= 2) list.push('산미를 살짝 보태 지루하지 않게 합니다');
-    if (p.body >= 3.5) list.push('바디를 더해 빈틈을 매웁니다');
-    list.push('균형을 받쳐 완성도를 높입니다', '향을 더해 층을 만듭니다');
-  }
-  return list.map(function(t){ return t + tail; });
-}
-function blendComboWhy(parts, goal){
-  const used = {};
-  return parts.map(function(x){
-    const list = blendPartReasonList(x.p, goal);
-    let reason = list.filter(function(t){ return !used[t]; })[0] || list[0] || '';
-    used[reason] = 1;
-    return blendBeanShort(x.p.b) + ' ' + x.pct + '% — ' + reason;
-  }).join(' / ');
-}
-/* 추천 조합 — 점수 순으로 베이스를 잡고 2종·3종·베이스강조 세 가지 모양으로 짠다 */
-function blendRecommend(goal){
-  goal = BLEND_GOALS.some(function(g){ return g.key === goal; }) ? goal : 'choco';
-  const profs = soloBeans().map(blendBeanProfile);
-  if (profs.length < 2) return [];
-  const scored = profs.map(function(p){ return { p:p, s: blendGoalScore(p, goal) }; })
-    .sort(function(a, b){ return (b.s - a.s) || String(a.p.b.name).localeCompare(String(b.p.b.name), 'ko'); });
-  const shapes = [
-    { tag:'2종', parts:[[0, 60], [1, 40]] },
-    { tag:'3종', parts:[[0, 50], [1, 30], [2, 20]] },
-    { tag:'2종', parts:[[0, 70], [3, 30]] }
-  ];
+  const pick = function(sorted, used, n){
+    const out = [];
+    for (let i = 0; i < sorted.length && out.length < n; i++){
+      if (used.indexOf(sorted[i].beanId) < 0) out.push(sorted[i]);
+    }
+    return out;
+  };
+  const bal = byScore('balance'), fru = byScore('fruit'), cho = byScore('choco');
   const out = [], seen = {};
-  shapes.forEach(function(sh){
-    const parts = [];
-    sh.parts.forEach(function(pr){
-      const it = scored[pr[0]];
-      if (it) parts.push({ p: it.p, pct: pr[1] });
-    });
-    if (parts.length < 2) return;
-    const key = parts.map(function(x){ return x.p.b.id; }).sort().join('|');
-    if (seen[key]) return;
-    seen[key] = 1;
-    out.push({
-      tag: sh.tag, goal: goal, parts: parts,
-      title: parts.map(function(x){ return blendBeanShort(x.p.b); }).join(' + '),
-      taste: blendTaste(parts),
-      why: blendComboWhy(parts, goal)
-    });
-  });
-  return out;
+  const add = function(key, name, use, why, pairs){
+    if (!pairs || pairs.length < 2) return;
+    const ids = pairs.map(function(x){ return x.inf.beanId; });
+    if (ids.filter(function(v, i){ return ids.indexOf(v) === i; }).length < 2) return;
+    const sum = pairs.reduce(function(a, x){ return a + x.ratio; }, 0);
+    if (Math.abs(sum - 100) > 0.01) return;
+    const sig = pairs.map(function(x){ return x.inf.beanId + ':' + x.ratio; }).join('|');
+    if (seen[sig]) return;
+    seen[sig] = 1;
+    out.push(blendRecoFinish({ kind:'smart', key: key, name: name, use: use || '', why: why,
+      parts: pairs.map(function(x){
+        return { name: x.inf.name, country: x.inf.country, region: x.inf.region, farm: x.inf.farm, process: x.inf.process,
+          agtron: x.inf.agtron, stepIdx: x.inf.stepIdx, ratio: x.ratio, flag: x.inf.flag, beanId: x.inf.beanId, itemId: x.inf.itemId || '' };
+      }) }));
+  };
+  const names = function(pairs){ return pairs.map(function(x){ return x.inf.name + ' ' + x.ratio + '%'; }).join(' + '); };
+  /* 1) 밸런스 데일리 — 종합 점수 상위: 3종이면 50/30/20, 2종이면 50/50 */
+  {
+    const three = bal.length >= 3;
+    const pairs = three
+      ? [{ inf: bal[0], ratio: 50 }, { inf: bal[1], ratio: 30 }, { inf: bal[2], ratio: 20 }]
+      : [{ inf: bal[0], ratio: 50 }, { inf: bal[1], ratio: 50 }];
+    add('balance', '밸런스 데일리 블렌딩', '', '보유 원두 성향 점수 상위 조합 — ' + names(pairs) + '로 단맛·바디·산미를 고르게',
+      pairs);
+  }
+  /* 2) 산미·향미 강조 (필터형) — 과일·산미 점수 상위 60/40 */
+  {
+    const pairs = [{ inf: fru[0], ratio: 60 }, { inf: fru[1], ratio: 40 }];
+    add('fruit', '산미·향미 강조 블렌딩', '', '산미·과일 노트가 강한 ' + fru[0].name + ' 60% 중심에 ' + fru[1].name + ' 40%를 받쳐 밝고 화사한 필터형',
+      pairs);
+  }
+  /* 3) 진한 바디 · 에스프레소형 — 초콜릿·바디 점수 상위 70/30 */
+  {
+    const pairs = [{ inf: cho[0], ratio: 70 }, { inf: cho[1], ratio: 30 }];
+    add('bold', '진한 바디 · 에스프레소 블렌딩', '', '초콜릿·바디 성향이 가장 강한 ' + cho[0].name + ' ' + 70 + '%를 베이스로 ' + cho[1].name + ' ' + 30 + '%를 더해 우유에도 묵직한 에스프레소형',
+      pairs);
+  }
+  /* 4) 3종 레이어드 (보유 3종 이상) — 밸런스 베이스 50 + 바디 30 + 향미 포인트 20 */
+  if (infos.length >= 3){
+    const base = bal[0];
+    const mid = pick(cho, [base.beanId], 1)[0] || pick(bal, [base.beanId], 1)[0];
+    const point = pick(fru, [base.beanId, mid ? mid.beanId : ''], 1)[0];
+    if (mid && point){
+      const pairs = [{ inf: base, ratio: 50 }, { inf: mid, ratio: 30 }, { inf: point, ratio: 20 }];
+      add('layered', '3종 레이어드 블렌딩', '', base.name + ' 50% 베이스에 ' + mid.name + ' 30% 바디, ' + point.name + ' 20% 향미 포인트를 얹은 3층 조합',
+        pairs);
+    }
+  }
+  return out.length >= 2 ? out : [];
 }
-const blendState = { goal:'choco', dose:18.5 };
-function blendComboHtml(c, idx){
-  const dose = blendState.dose;
-  const rows = c.parts.map(function(x){
-    const kg = Math.round(x.pct * 100) / 10;
-    const dg = Math.round(dose * x.pct / 100 * 10) / 10;
-    return '<div class="btc-part"><span class="n">' + escapeHtml(blendBeanShort(x.p.b)) + '</span>' +
-      '<span class="p">' + x.pct + '%</span>' +
-      '<span class="g">' + fmtTargetWeight(kg) + 'g</span>' +
-      '<span class="d">' + fmtTargetWeight(dg) + 'g</span></div>';
+function buildBlendRecos(){
+  const smart = blendRecoSmartList();
+  if (smart.length >= 2) return smart;
+  return blendRecoDefaultList();
+}
+function blendRecoCardHtml(r, idx){
+  const parts = (r.parts || []).map(function(p){
+    const flag = p.flag && FLAG_SVG[p.flag] ? flagSvg(p.flag) : '';
+    const step = roastStepByAgtron(p.agtron);
+    return '<div class="br-part" data-br-part="1"><span class="br-flag">' + flag + '</span>' +
+      '<span class="br-pn">' + escapeHtml(p.name) + '</span>' +
+      '<span class="br-pm">' + escapeHtml([p.process, step ? (step.band + ' #' + step.agtron) : ''].filter(Boolean).join(' · ')) + '</span>' +
+      '<span class="br-pp">' + beanFmtNum(p.ratio) + '%</span></div>';
   }).join('');
-  return '<div class="bt-card' + (idx === 0 ? ' top' : '') + '" data-bcombo="' + idx + '">' +
-    '<div class="btc-head"><b>' + escapeHtml(c.title) + '</b><span class="btc-tag">' + escapeHtml(c.tag) + ' · 1kg</span></div>' +
-    '<div class="btc-parts">' + rows + '</div>' +
-    '<div class="btc-taste"><span class="bar">' + escapeHtml(c.taste.text) + '</span></div>' +
-    '<div class="btc-why">' + escapeHtml(c.why) + '</div>' +
-    '<button class="btn small wide btc-btn" type="button" data-breg="' + idx + '">이 조합으로 블렌딩 등록</button></div>';
+  const ev = r.eval || {};
+  const roastTxt = ev.roastText
+    ? ('대표 배전도 ' + ev.roastText + (ev.roastAvgAgtron != null ? ' · Agtron ' + beanFmtNum(ev.roastAvgAgtron) : '') +
+       (ev.roastWeighted ? ' · 비율 가중 평균' : ' · 무가중 평균'))
+    : '';
+  const balTxt = ev.balance ? ev.balance.text : '';
+  const diagTxt = ev.spreadDiag || '';
+  return '<div class="br-card' + (idx === 0 ? ' top' : '') + '" data-breco="' + idx + '" data-br-kind="' + escapeHtml(r.kind) + '" role="button" tabindex="0" aria-label="' + escapeHtml(r.name) + ' — 개인 블렌딩으로 불러오기">' +
+    '<div class="br-head"><span class="br-badge">' + (idx === 0 ? '최우선 추천' : '추천') + '</span>' +
+      '<b class="br-name">' + escapeHtml(r.name) + '</b>' +
+      '<span class="br-tag">' + escapeHtml(r.kind === 'smart' ? '보유 원두 맞춤' : '기본 사양') + '</span></div>' +
+    '<div class="br-parts">' + parts + '</div>' +
+    (roastTxt ? '<div class="br-meta" data-br-roast="1">' + escapeHtml(roastTxt) + '</div>' : '') +
+    (diagTxt ? '<div class="br-diag" data-br-diag="1">' + escapeHtml(diagTxt) + '</div>' : '') +
+    (balTxt ? '<div class="br-bal" data-br-bal="1">' + escapeHtml(balTxt) + '</div>' : '') +
+    '<div class="br-use" data-br-use="1"><b>추천 용도</b> ' + escapeHtml(r.use || '') + '</div>' +
+    '<div class="br-why" data-br-why="1">' + escapeHtml(r.why || '') + '</div>' +
+    '<div class="br-foot"><span class="br-load">개인 블렌딩으로 불러오기 →</span></div>' +
+  '</div>';
 }
 function renderBlendPanel(){
   const list = $('#blendRecoList');
   if (!list) return;
-  $$('#blendGoals button').forEach(function(b){
-    const on = b.getAttribute('data-bgoal') === blendState.goal;
-    b.classList.toggle('on', on);
-    b.setAttribute('aria-pressed', on ? 'true' : 'false');
-  });
-  const doseEl = $('#blendDose');
-  if (doseEl && document.activeElement !== doseEl) doseEl.value = String(blendState.dose);
-  $$('#blendDoseQuick button').forEach(function(b){
-    b.classList.toggle('on', Math.abs(num(b.getAttribute('data-bdose'), 0) - blendState.dose) < 0.001);
-  });
-  const legend = $('#blendLegend');
-  if (legend) legend.textContent = '원두 · 비율 · 1kg g · 도징 ' + fmtTargetWeight(blendState.dose) + 'g';
-  const combos = blendRecommend(blendState.goal);
-  if (!combos.length){
-    list.innerHTML = '<div class="bt-empty"><b>싱글</b> 탭에 원두를 2종 이상 등록하면, 배전도·컵 노트를 보고 1kg 조합을 짜 드립니다.</div>';
-    return;
-  }
-  list.innerHTML = combos.map(blendComboHtml).join('');
+  const recos = buildBlendRecos();
+  const mode = $('#blendRecoMode');
+  const smart = !!(recos[0] && recos[0].kind === 'smart');
+  if (mode) mode.textContent = smart ? ('보유 원두 맞춤 ' + recos.length + '종 · 누르면 개인 블렌딩으로 불러옴') : ('기본 대표 ' + recos.length + '종 · 누르면 개인 블렌딩으로 불러옴');
+  list.innerHTML = recos.map(blendRecoCardHtml).join('');
 }
-function blendRegisterCombo(idx){
-  const combos = blendRecommend(blendState.goal);
-  const c = combos[idx];
-  if (!c){ toast('추천 조합을 다시 계산했습니다 — 한 번 더 눌러 주세요'); renderBlendPanel(); return null; }
-  const goal = BLEND_GOALS.filter(function(g){ return g.key === c.goal; })[0];
-  const bean = createBlendBean({
-    name: c.title,
-    parts: c.parts.map(function(x){ return { beanId: x.p.b.id, name: x.p.b.name, pct: x.pct }; }),
-    dose: blendState.dose,
-    goal: c.goal,
-    notes: (goal ? goal.label : '') + ' · ' + c.taste.text,
-    memo: '추천 조합 · ' + c.tag + (goal ? ' · ' + goal.label : '')
+/* 추천 카드 → 개인 블렌딩 원두 시트에 구성 자동 세팅 */
+function openBeanSheetFromBlendReco(reco){
+  if (!reco || !Array.isArray(reco.parts) || !reco.parts.length) return false;
+  openBeanSheet(null);
+  beanSheet.personalBlend = true;
+  beanSheet.compRows = reco.parts.map(function(p){
+    const rf = beanCompRoastFields(p.stepIdx);
+    let iso = p.flag || '';
+    if (!iso && p.country) iso = isoForCountry(p.country) || '';
+    return newBeanCompRow({
+      countryInput: p.country || '', region: p.region || '', farm: p.farm || '', process: p.process || '',
+      ratio: beanFmtNum(p.ratio), roastIdx: rf.roastIdx, roast: rf.roast, agtron: rf.agtron, roastKey: rf.roastKey,
+      roastName: rf.roastName, roastEn: rf.roastEn, agtronSource: 'chip',
+      flagPick: (iso && FLAG_SVG[iso]) ? ('flag:' + iso) : 'auto', itemId: p.itemId || '',
+      matchLevel: p.country ? 'country_only' : '', fromCatalog: false, labelRaw: p.country ? '' : (p.name || ''), collapsed: true
+    });
   });
-  if (!bean){ toast('블렌딩을 만들지 못했습니다 — 원두를 확인해 주세요'); return null; }
-  renderBeans();
-  renderAllBeanSelects();
-  toast('블렌딩을 등록했습니다 · ' + bean.name);
-  return bean;
+  if ($('#bName')) $('#bName').value = reco.name || '';
+  if ($('#bNotes')) $('#bNotes').value = '';
+  renderBeanPersonalToggle();
+  renderBeanCompSection(true);
+  renderBeanPeek();
+  refreshBeanSheetEstimate();
+  if (typeof loadBeanCatalog === 'function' && BeanDB.state === 'idle' && !BeanDB.promise) loadBeanCatalog();
+  toast('추천 사양을 개인 블렌딩 시트에 불러왔습니다 · ' + reco.name);
+  return true;
 }
 function nextBlendNo(){
   const n = DB.beans.filter(function(b){ return b && b.blend; }).length + 1;
@@ -20501,8 +20734,10 @@ function firstProcess(s){
   if (!t) return '';
   return t.split(/[,·/]/)[0].trim();
 }
-/* 2026-12-21 v48 §6-9 — 개인 블렌딩 자동 추정 설명 카드. 카탈로그 블렌드와 같은 형식(맛노트 문장 + 밸런스 칩)에
-   "자동 추정" 라벨·근거를 붙인다. 컵노트(#bNotes)가 있으면 추정을 비우고(노트 우선), 카탈로그 미로드면 비워 둔다. */
+/* 2026-12-21 v48 §6-9 · v50 — 개인 블렌딩 로스터리식 평가 카드.
+   v50부터 컵 노트가 입력돼 있어도(유효 구성 2개 이상) 카드를 항상 표시한다:
+   · 컵 노트 미입력 → 자동 추정 맛노트 + [이 추정으로 채우기]
+   · 컵 노트 입력 → 사용자 컵노트("…") 유지 · [이 추정으로 채우기]만 숨김 · 아래 평가 4종은 그대로 */
 function renderBeanDesc(item){
   const box = $('#bDbDesc');
   if (!box) return;
@@ -20511,7 +20746,8 @@ function renderBeanDesc(item){
   if (beanSheet.personalBlend){
     const notesVal = (($('#bNotes') && $('#bNotes').value) || '').trim();
     const est = beanSheetBlendEstimate();
-    if (notesVal || !est.ready || !est.matched || !est.notesText){
+    const validCount = beanBlendComponentsFromRows(beanSheet.compRows || []).length;
+    if (validCount < 2 || !est.ready){
       box.hidden = true;
       hideEst();
       return;
@@ -20519,32 +20755,21 @@ function renderBeanDesc(item){
     box.hidden = false;
     const name = $('#bDbName'), series = $('#bDbSeries'), wit = $('#bDbWit'), specs = $('#bDbSpecs');
     const comps = beanSheet.compRows || [];
+    const witTxt = notesVal || est.notesText;
     if (name) name.textContent = (($('#bName') && $('#bName').value) || '').trim() || '개인 블렌딩';
-    if (series) series.textContent = '개인 블렌딩 · 자동 추정 · 구성 산지·가공·배전도 기준';
-    if (wit) wit.textContent = '“' + est.notesText + '”';
-    if (specs){
-      const roastRow = est.roastText ? ['대표 배전도', est.roastText + (est.roastAvgAgtron != null ? ' (Agtron ' + est.roastAvgAgtron + ')' : '') + (est.roastFromComps ? (est.roastWeighted ? ' · 비율 가중 평균' : ' · 무가중 평균') : (est.roastUsedFallback ? ' · 공통 배전도' : ''))] : null;
-      const rows = [
-        ['밸런스', est.balance ? est.balance.text : ''],
-        roastRow,
-        ['배전도', est.bandLabel + ' → ' + est.band + ' 밴드'],
-        ['비율 ', est.weighted ? ('가중 ' + est.comps.map(function(c){ return beanFmtNum(c.ratioPct); }).join('/')) : '비공개 — 무가중(균등 비율 아님)'],
-        ['근거', '구성 산지·가공·배전도 기준']
-      ].filter(Boolean);
-      const matchSpecs = est.comps.map(function(c){
-        const tag = c.matchLevel === 'farm' ? '농장 매칭' : (c.matchLevel === 'region' ? '지역 매칭' : (c.matchLevel === 'country' ? '국가 기준' : '매칭 실패(제외)'));
-        return '<span class="gdb-spec gdb-est-match" data-est-match="' + escapeHtml(c.matchLevel) + '"><b>' + escapeHtml(c.label) + '</b>' +
-          (c.roastText ? ' ' + escapeHtml(c.roastText) : '') + ' · ' + escapeHtml(tag) + '</span>';
-      }).join('');
-      specs.innerHTML = rows.filter(function(r){ return r[1]; }).map(function(r){
-        return '<span class="gdb-spec"><b>' + escapeHtml(r[0]) + '</b>' + escapeHtml(String(r[1])) + '</span>';
-      }).join('') + matchSpecs;
-    }
+    if (series) series.textContent = '개인 블렌딩 · ' + (notesVal ? '내 컵 노트' : '자동 추정') + ' · 구성 산지·가공·배전도 기준';
+    if (wit) wit.textContent = witTxt ? '“' + witTxt + '”' : '';
+    if (specs) specs.innerHTML = beanEvalSpecsHtml(est);
     if (estFoot){
       estFoot.hidden = false;
-      estFoot.innerHTML = '<span class="gdb-est-tag">자동 추정</span>' +
-        '<span class="gdb-est-note">로스터리 공식 노트가 아닙니다 — 구성 ' + comps.length + '개 원두의 산지·가공·개별 배전도를 비율 가중으로 합쳐 계산한 참고값입니다. 컵노트를 직접 적으면 추정은 비워집니다.</span>' +
-        '<button class="btn small ghost gdb-est-fill" type="button" data-bfillnotes="1">이 추정으로 채우기</button>';
+      if (notesVal){
+        estFoot.innerHTML = '<span class="gdb-est-tag gdb-est-tag-note">내 컵 노트</span>' +
+          '<span class="gdb-est-note">직접 적은 컵 노트를 맛노트에 우선 표시합니다 — 구성 ' + comps.length + '개 원두 기준의 구성·배전 비율·평가·용도·밸런스는 아래에서 그대로 계산합니다.</span>';
+      } else {
+        estFoot.innerHTML = '<span class="gdb-est-tag">자동 추정</span>' +
+          '<span class="gdb-est-note">로스터리 공식 노트가 아닙니다 — 구성 ' + comps.length + '개 원두의 산지·가공·개별 배전도를 비율 가중으로 합쳐 계산한 참고값입니다. 컵노트를 직접 적어도 아래 평가는 구성 기준으로 계속 표시됩니다.</span>' +
+          '<button class="btn small ghost gdb-est-fill" type="button" data-bfillnotes="1">이 추정으로 채우기</button>';
+      }
     }
     return;
   }
@@ -20979,6 +21204,8 @@ function saveBeanFromFormCore(opt){
     if (collectComps && compRes && (compRes.comps || []).length){
       const rsum = beanBlendRoastOf(compRes.comps, beanSheetEstimateInput());
       if (rsum.fromComps && rsum.step){
+        /* v50 보정 — 상단 대표 배전도 스텝도 가중 평균 단계로 맞춰 저장·재열기·카드 하단 배지가 모두 일치한다 */
+        beanSheet.roastIdx = rsum.step.i;
         data.roast = rsum.step.band;
         data.agtron = rsum.step.agtron;
         data.agtronSource = 'chip';
@@ -27382,32 +27609,23 @@ function bindEvents(){
     renderBeans();
   });
 
-  /* 블렌딩 탭 — 목적 · 도징 환산 · 추천 조합 등록 */
-  if ($('#blendGoals')) $('#blendGoals').addEventListener('click', function(e){
-    const b = e.target.closest('[data-bgoal]');
-    if (!b) return;
-    const g = b.getAttribute('data-bgoal');
-    if (g === blendState.goal) return;
-    blendState.goal = g;
-    renderBlendPanel();
-  });
-  if ($('#blendDose')) $('#blendDose').addEventListener('input', function(){
-    const v = num(this.value, 0);
-    if (v > 0) blendState.dose = Math.round(clamp(v, 5, 100) * 10) / 10;
-    renderBlendPanel();
-  });
-  if ($('#blendDoseQuick')) $('#blendDoseQuick').addEventListener('click', function(e){
-    const b = e.target.closest('[data-bdose]');
-    if (!b) return;
-    blendState.dose = Math.round(clamp(num(b.getAttribute('data-bdose'), 18.5), 5, 100) * 10) / 10;
-    renderBlendPanel();
-  });
-  if ($('#blendRecoList')) $('#blendRecoList').addEventListener('click', function(e){
-    const b = e.target.closest('[data-breg]');
-    if (!b) return;
-    blendRegisterCombo(num(b.getAttribute('data-breg'), 0));
-  });
-  if ($('#btnBlendCustom')) $('#btnBlendCustom').addEventListener('click', function(){ openBlendSheet(null); });
+  /* 블렌딩 탭 — v50 추천 블렌딩 사양 카드 클릭 → 개인 블렌딩 원두 시트에 구성 자동 세팅 */
+  if ($('#blendRecoList')){
+    $('#blendRecoList').addEventListener('click', function(e){
+      const card = e.target.closest('[data-breco]');
+      if (!card) return;
+      const reco = buildBlendRecos()[num(card.getAttribute('data-breco'), 0)];
+      if (!reco){ renderBlendPanel(); toast('추천 사양을 다시 계산했습니다 — 한 번 더 눌러 주세요'); return; }
+      openBeanSheetFromBlendReco(reco);
+    });
+    $('#blendRecoList').addEventListener('keydown', function(e){
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const card = e.target.closest ? e.target.closest('[data-breco]') : null;
+      if (!card) return;
+      e.preventDefault();
+      card.click();
+    });
+  }
   if ($('#btnBlendClose')) $('#btnBlendClose').addEventListener('click', function(){ closeModal('blendModal'); });
   if ($('#blendModal')) $('#blendModal').addEventListener('click', function(e){ if (e.target === this) closeModal('blendModal'); });
   if ($('#btnBlendSave')) $('#btnBlendSave').addEventListener('click', saveBlendFromForm);
