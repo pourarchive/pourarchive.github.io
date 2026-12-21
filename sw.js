@@ -11,7 +11,7 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var CACHE_NAME = CACHE_PREFIX + 'v41-2026-12-21';   /* 2026-12-21 v41 — 월요일 대청소: 미사용 함수 12개·미사용 CSS 규칙 95개·옛 미리보기/빌드 산출물 제거(화면·문구·동작 변경 0) · 그라인더 열 오염 16행 범위 필드 정정(처리량을 notes로) · 화면 변경 없음 */
+var CACHE_NAME = CACHE_PREFIX + 'v43-2026-12-21';   /* 2026-12-21 v43 — 에스프레소 프리인퓨전 판정식 ON 가산(timerElapsedSec + preinfusionSec) · 로스터리 블렌딩 구성요소 수동 다중 입력(components · 최대 6행 · 비율 검증 · disclosureLevel) · 카탈로그 구성 원문 저장·백필 마이그레이션 · 구성 산지 추정 향미(노트 없을 때만) */
 var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/brand/icon-192.png', './assets/brand/icon-512.png', './assets/brand/symbol-mask.png', './assets/brand/pour-mask.png', './assets/brand/archive-mask.png', './assets/home/brewing-icon.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
   './assets/skins/paper-grain.svg', './assets/skins/velvet-bg.webp', './assets/skins/velvet-bg-landscape.webp', './assets/skins/neon-bg.webp', './assets/skins/neon-bg-landscape.webp',
   './assets/skins/xmas-knit-bg.webp', './assets/skins/xmas-knit-bg-landscape.webp',

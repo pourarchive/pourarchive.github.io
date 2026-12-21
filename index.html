@@ -620,8 +620,10 @@ html[data-theme="red-sheep-2027"] .pst-temp-chip.changed{color:#8A1C1C}
   position:fixed;inset:0;z-index:70;background:var(--overlay-bg);
   display:flex;align-items:center;justify-content:center;padding:20px 16px calc(20px + var(--safe-b));
   backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  overflow-y:auto;-webkit-overflow-scrolling:touch;   /* 가로처럼 낮은 화면에서도 카드 끝까지 스크롤 가능 */
 }
 .cut-card{
+  margin:auto;   /* 카드가 화면보다 길면 위가 잘리지 않고 스크롤로 끝까지 보인다 */
   width:100%;max-width:420px;background:var(--sheet-bg);border:1px solid var(--line);border-radius:22px;
   padding:26px 20px 20px;text-align:center;
   box-shadow:0 24px 70px rgba(0,0,0,.8);
@@ -649,6 +651,18 @@ html[data-theme="red-sheep-2027"] .pst-temp-chip.changed{color:#8A1C1C}
 .cut-actions .btn.primary{background:var(--green);color:var(--point-ink)}
 /* ✨ 프리스타일 컷 결과 — 이 추출을 자동 보정해 레시피로 저장 */
 .cut-actions .btn.save-recipe{background:rgba(34,197,94,.14);border-color:rgba(34,197,94,.55);color:var(--ok-text);font-weight:800}
+/* 2026-12-21 v42 — 가로처럼 높이가 낮은 화면(≤480px)에서도 완료 카드 통계·버튼 3종이 한 화면에 들어오게 압축 */
+@media (max-height: 480px){
+  .cut-overlay{padding:10px 16px calc(10px + var(--safe-b))}
+  .cut-card{padding:14px 18px}
+  .cut-title{font-size:34px}
+  .cut-sub{margin-top:3px}
+  .cut-stats{margin-top:10px}
+  .cut-stats > div{padding:8px 6px}
+  .cut-saved{margin-top:8px;padding:4px 10px}
+  .cut-actions{gap:6px;margin-top:10px}
+  .cut-actions .btn{min-height:40px;font-size:13.5px}
+}
 
 /* tablet brew layout */
 /* 태블릿 모드는 앱 폭을 넓혀 2열이 실제로 숨 쉬게 한다 — 폭이 600px에 묶이면 원(300px)이 왼쪽 칸을
@@ -1171,6 +1185,9 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .rb-memo{font-size:11px;color:var(--dim);line-height:1.45;margin-top:6px;padding-left:7px;border-left:2px solid var(--line)}
 .rb-lib .rb-actions .btn{min-height:32px}
 .rsummary-err{color:#F87171;font-weight:700}
+.rsummary-warn{display:block;margin-top:4px;color:#F59E0B;font-weight:700;font-size:11px;line-height:1.45}
+.rb-badge.rb-warn{color:#F59E0B;border-color:rgba(245,158,11,.55);background:rgba(245,158,11,.14)}
+.rb-mismatch{margin-top:6px;font-size:11px;line-height:1.45;color:#F59E0B;font-weight:700}
 
 /* ============ beans / gear ============ */
 .item{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line-soft)}
@@ -1353,6 +1370,39 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .roast-chip .rc-dot{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 -2px 3px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.15)}
 .bean-manual[hidden]{display:none}
 .bean-manual{border:1px dashed var(--line);border-radius:12px;padding:9px 10px;background:rgba(255,255,255,.02)}
+/* 2026-12-21 v43 — 로스터리 블렌딩 구성요소 수동 다중 입력 */
+.bean-comp[hidden]{display:none}
+.bean-comp{border:1px dashed var(--line);border-radius:12px;padding:9px 10px;background:rgba(255,255,255,.02)}
+.bc-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.bc-head .field{margin:0}
+.bc-ref[hidden]{display:none}
+.bc-ref{font-size:11.5px;line-height:1.45;color:var(--dim);border:1px solid rgba(34,197,94,.35);border-radius:10px;padding:7px 9px;background:rgba(34,197,94,.06);margin-bottom:7px}
+.bc-ref b{color:var(--green);font-weight:800}
+.bc-rows{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.bc-row{display:grid;grid-template-columns:1.1fr 1fr 1fr 0.9fr 66px 32px;gap:5px;align-items:center}
+.bc-row .input{min-width:0;padding:7px 7px;font-size:12px}
+.bc-row .bc-pct{text-align:right}
+.bc-row .bc-del{width:32px;height:32px;padding:0;justify-content:center}
+@media (max-width:560px){
+  .bean-comp .bc-row-hd{display:none}
+  .bc-row{grid-template-columns:1.2fr 0.9fr 0.72fr 54px 30px;grid-template-areas:"country country region ratio del" "farm process process ratio del";align-items:stretch}
+  .bc-row .bc-country{grid-area:country}
+  .bc-row .bc-region{grid-area:region}
+  .bc-row .bc-farm{grid-area:farm}
+  .bc-row .bc-process{grid-area:process}
+  .bc-row .bc-ratio{grid-area:ratio}
+  .bc-row .bc-del{grid-area:del;width:30px;height:auto;min-height:32px}
+}
+.bc-row-hd{display:grid;grid-template-columns:1.1fr 1fr 1fr 0.9fr 66px 32px;gap:5px;font-size:10px;font-weight:700;color:var(--dim);padding:0 2px}
+.bc-empty{font-size:11.5px;color:var(--dim);padding:4px 2px}
+.bc-sum{font-size:11.5px;font-weight:700;color:var(--dim);margin-top:6px;min-height:16px}
+.bc-sum.on{color:var(--green)}
+.bc-sum.bad{color:#F87171}
+.bc-msg{font-size:11.5px;font-weight:700;color:#F87171;margin-top:4px;line-height:1.4}
+.bc-msg[hidden]{display:none}
+.bean-comp-line{font-size:11.5px;font-weight:700;color:var(--green);margin:3px 0 2px;line-height:1.35}
+.chip-est{display:inline-block;margin-left:4px;font-size:9px;font-weight:700;opacity:.85;color:var(--dim)}
+.chip[data-bsrc="origin_estimate"]{border-style:dashed;border-color:var(--dim)}
 .bm-title{font-size:10.5px;color:var(--dim);margin-bottom:6px;letter-spacing:-.01em}
 .bm-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .bm-grid input:nth-child(1){grid-column:1/-1}
@@ -6616,26 +6666,6 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
         </div>
       </div>
 
-      <!-- CUT screen -->
-      <div id="cutOverlay" class="cut-overlay hidden" role="dialog" aria-modal="true" aria-label="추출 완료">
-        <div class="cut-card">
-          <div class="cut-kicker">EXTRACTION COMPLETE</div>
-          <h2 class="cut-title">컷 <span>(CUT)</span></h2>
-          <div class="cut-sub" id="cutSub">추출을 기록했습니다</div>
-          <div class="cut-stats">
-            <div><span>최종 시간</span><b id="cutTime" class="mono">0:00.0</b></div>
-            <div><span>최종 무게</span><b id="cutWeight" class="mono">0.0g</b></div>
-            <div><span>비율</span><b id="cutRatio" class="mono">—</b></div>
-          </div>
-          <div class="cut-saved" id="cutSaved">기록에 자동 저장됨 ✓</div>
-          <div class="cut-actions">
-            <button id="btnCutSaveRecipe" class="btn save-recipe hidden" type="button">✨ 이 추출을 레시피로 저장</button>
-            <button id="btnCutNote" class="btn primary" type="button">테이스팅 노트 작성</button>
-            <button id="btnCutAgain" class="btn" type="button">다시 추출</button>
-            <button id="btnCutHome" class="btn ghost" type="button">홈으로</button>
-          </div>
-        </div>
-      </div>
     </section>
 
     <!-- ================= ESPRESSO ================= -->
@@ -7116,6 +7146,27 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
   </div>
 </div>
 
+  <!-- CUT screen -->
+  <div id="cutOverlay" class="cut-overlay hidden" role="dialog" aria-modal="true" aria-label="추출 완료">
+    <div class="cut-card">
+      <div class="cut-kicker">EXTRACTION COMPLETE</div>
+      <h2 class="cut-title">컷 <span>(CUT)</span></h2>
+      <div class="cut-sub" id="cutSub">추출을 기록했습니다</div>
+      <div class="cut-stats">
+        <div><span>최종 시간</span><b id="cutTime" class="mono">0:00.0</b></div>
+        <div><span>최종 무게</span><b id="cutWeight" class="mono">0.0g</b></div>
+        <div><span>비율</span><b id="cutRatio" class="mono">—</b></div>
+      </div>
+      <div class="cut-saved" id="cutSaved">기록에 자동 저장됨 ✓</div>
+      <div class="cut-actions">
+        <button id="btnCutSaveRecipe" class="btn save-recipe hidden" type="button">✨ 이 추출을 레시피로 저장</button>
+        <button id="btnCutNote" class="btn primary" type="button">테이스팅 노트 작성</button>
+        <button id="btnCutAgain" class="btn" type="button">다시 추출</button>
+        <button id="btnCutHome" class="btn ghost" type="button">홈으로</button>
+      </div>
+    </div>
+  </div>
+
 <!-- ================= RECIPE SHEET ================= -->
 <div class="modal" id="recipeModal">
   <div class="sheet">
@@ -7316,6 +7367,17 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
           <input class="input" id="bRegionText" placeholder="지역 (예: 니에리)" aria-label="지역 직접 입력">
           <input class="input" id="bFarmText" placeholder="농장 (예: 키린야가)" aria-label="농장 직접 입력">
         </div>
+      </div>
+      <div class="bc-ref" id="bCompRef" hidden></div>
+      <div class="bean-comp" id="bCompSection" hidden>
+        <div class="bc-head">
+          <label class="field">블렌딩 구성 <span class="hint">최대 6개 · 비율은 전부 적거나 전부 비워 두세요 · 0개 = 구성 비공개</span></label>
+          <button class="btn small ghost" id="btnCompAdd" type="button">+ 구성 추가</button>
+        </div>
+        <div class="bc-row-hd"><span>나라 · 표기</span><span class="bc-region">지역</span><span>농장</span><span>가공</span><span>비율 %</span><span></span></div>
+        <div class="bc-rows" id="bCompRows"></div>
+        <div class="bc-sum" id="bCompSum"></div>
+        <div class="bc-msg" id="bCompMsg" hidden></div>
       </div>
       <div class="gdb-desc" id="bDbDesc" hidden>
         <div class="gdb-desc-head"><span class="gdb-desc-name" id="bDbName"></span><span class="gdb-desc-series" id="bDbSeries"></span></div>
@@ -7909,7 +7971,7 @@ function defaultPrefs(){
     espFreeDose:18.5,
     landscapeSkin:'expert',
     theme:'racing-green',
-    seedClearedV1:false, immersionGearV1:false
+    seedClearedV1:false, immersionGearV1:false, blendComponentsV1:false
   };
 }
 
@@ -7956,6 +8018,64 @@ function migrateImmersionGearSplit(){
   return moved;
 }
 
+/* 2026-12-21 v43 — (4-2) 수동 등록한 기존 블렌딩 중 산지 1개(country)가 들어간 것을 구성 1행으로 옮긴다.
+   · 비율은 null — 1개만 입력할 수 있던 시절의 값이라 전체 구성이 아니다(100으로 만들지 않는다).
+   · 내 블렌딩(parts) · #17 디카페인 오리지널 블렌딩 · 카탈로그 블렌딩(catalog==='blend'|catalogId)은 건드리지 않는다.
+   · components 배열이 이미 있으면(0행 포함) 건너뛴다 — 두 번 실행해도 변화 없음. */
+function migrateManualBlendComponents(){
+  let moved = 0;
+  (DB.beans || []).forEach(function(b){
+    if (!b || typeof b !== 'object') return;
+    if (Array.isArray(b.components)) return;
+    if (b.id === 'bean_17' || /^#17\b/.test(String(b.name || ''))) return;
+    if (Array.isArray(b.parts) && b.parts.length) return;
+    if (b.blend === true) return;
+    if (b.catalog === 'blend' || b.catalogId) return;
+    if (!beanProcessIsBlend(b.process)) return;
+    const c = String(b.country || '').trim();
+    if (!c) return;
+    b.components = [{ country: c, region: String(b.region || b.medium || '').trim(), farm: String(b.minor || '').trim(),
+      process: '', ratioPct: null, labelRaw: '', matchLevel: 'country_only' }];
+    b.disclosureLevel = 'components_only';
+    b.compositionRaw = c;
+    b.compositionAsOf = todayISO();
+    moved++;
+  });
+  return moved;
+}
+/* 2026-12-21 v43 — (4-1) 카탈로그로 등록한 기존 블렌딩(catalog==='blend') 백필 — loadBeanCatalog 완료 후 실행.
+   · components 가 이미 비어 있지 않은 원두(사용자가 편집한 원두)는 절대 덮지 않는다.
+   · compositionRaw 를 채우고, 카탈로그 항목에 components 가 있으면 함께 복사한다. */
+function migrateBlendComponentsFromCatalog(){
+  if (typeof BeanDB === 'undefined' || BeanDB.state !== 'ready') return 0;
+  let filled = 0;
+  (DB.beans || []).forEach(function(b){
+    if (!b || b.catalog !== 'blend') return;
+    if (Array.isArray(b.components) && b.components.length) return;
+    const item = b.catalogId ? BeanDB.byId[b.catalogId] : null;
+    if (!item) return;
+    let changed = false;
+    if (!beanCompValidRaw(b.compositionRaw)){
+      const raw = beanCompValidRaw(item.composition);
+      if (raw){ b.compositionRaw = raw; b.compositionAsOf = b.compositionAsOf || todayISO(); changed = true; }
+    }
+    if (Array.isArray(item.components) && item.components.length){
+      b.components = item.components.map(function(c){
+        const x = normalizeCatalogComponent(c);
+        return { country: x.country, region: x.region, farm: x.farm, process: x.process, ratioPct: x.ratioPct, labelRaw: x.labelRaw, matchLevel: x.matchLevel };
+      });
+      b.disclosureLevel = item.disclosure_level || item.disclosureLevel || deriveDisclosureFromStoredComps(b.components);
+      if (!beanCompValidRaw(b.compositionRaw)) b.compositionRaw = beanComponentsSummary(b.components);
+      b.compositionAsOf = b.compositionAsOf || todayISO();
+      changed = true;
+    } else if (changed && (!b.disclosureLevel || b.disclosureLevel === 'undisclosed')){
+      b.disclosureLevel = item.composition_disclosed ? 'components_only' : 'undisclosed';
+    }
+    if (changed) filled++;
+  });
+  if (filled) saveDB();
+  return filled;
+}
 /* 2026-12-20 v37 — 업데이트 전 저장된 기존 복사본 마이그레이션.
    예전 libraryToRecipe 는 DB handlingKind 가 '대기'인 단계(실제로는 물량이 늘어나는 붓기)를
    add 0 · pour 0 · wait 전체 · flow 0 으로 복사했다. 그래서 카드에 '대기 · 0g/s' 로 남았다.
@@ -8070,6 +8190,13 @@ function loadDB(){
     DB.prefs.immersionSplitV1 = true;
     saveDB();
   }
+  /* 2026-12-21 v43 — 수동 등록한 기존 블렌딩 중 산지 1개가 들어간 것을 구성 1행으로 옮긴다(1회·멱등).
+     카탈로그 블렌딩 백필은 카탈로그 로드 완료 시점(loadBeanCatalog)에서 한다. */
+  if (!DB.prefs.blendComponentsV1){
+    migrateManualBlendComponents();
+    DB.prefs.blendComponentsV1 = true;
+    saveDB();
+  }
   /* 예전 버전의 단일 recipeId → 모드별로 이관 */
   if (!DB.prefs.pourRecipeId && DB.prefs.recipeId){
     const oldR = recipeById(DB.prefs.recipeId);
@@ -8100,6 +8227,7 @@ function seedDB(){
   DB.prefs.seedClearedV1 = true;
   DB.prefs.immersionGearV1 = true;
   DB.prefs.immersionSplitV1 = true;
+  DB.prefs.blendComponentsV1 = true;
   saveDB();
 }
 
@@ -11690,7 +11818,12 @@ function renderPourRecipeInfo(){
   if (sumDose) sumDose.textContent = (r.dose != null ? r.dose + 'g' : '');
   if (sumRoast) sumRoast.textContent = recipeRoast(r) || '—';
   const water = recipeTarget(r);
-  if (sumWater) sumWater.textContent = water ? water + 'g' : '';
+  const mmWater = recipeWaterMismatch(r);
+  if (sumWater){
+    sumWater.textContent = water ? (water + 'g' + (mmWater ? ' ⚠️' : '')) : '';
+    if (mmWater) sumWater.setAttribute('title', waterMismatchText(mmWater) + ' — 편집에서 단계를 온수 기준으로 맞춰 주세요');
+    else sumWater.removeAttribute('title');
+  }
   const dur = recipeDuration(r);
   if (sumTime) sumTime.textContent = dur ? fmtClock(dur) : '';
   if (sumTempEl) sumTempEl.textContent = recipeTempLabel(r, '°C') || '—';
@@ -14279,7 +14412,7 @@ function finishEspresso(){
   draft.preinfusionSec = piSnap.hasPi ? piSnap.piSec : 0;
   draft.preinfusionIncluded = !!piSnap.include;
   draft.timerElapsedSec = draft.duration;          /* 종료 − (시작 + 1.5) */
-  draft.judgmentSec = piSnap.judgeDur;             /* ON: timerElapsedSec · OFF: max(0, timerElapsedSec − preinfusionSec) */
+  draft.judgmentSec = piSnap.judgeDur;             /* ON: timerElapsedSec + preinfusionSec · OFF: max(0, timerElapsedSec − preinfusionSec) */
   draft.judgedTotalSec = piSnap.judgeDur;
   renderNote();
   openView('note');
@@ -14721,21 +14854,24 @@ function espPiInfo(l){
   if (!hasPi) include = false;
   const piSec = written > 0 ? written : measured;        /* 판정에 쓰는 프리인퓨전 초 */
   const rawTotal = Math.max(0, num(l.duration, 0));
-  /* 마스터 확정 타이머 (2026-12-20): duration 은 1.5초 고정 뒤부터 흐른 '총 추출시간' — PI 구간도 타이머가 흘러
-     이미 포함돼 있다. 체크 ON = 그 시간 그대로(PI 포함 · 유량이 늘든 안 늘든) / 체크 OFF = 총 시간 − PI 초. */
+  /* 마스터 확정 판정식 (2026-12-21): timerElapsedSec = 종료 − (시작 + 1.5) (= duration)
+     체크 ON  : judgmentSec = timerElapsedSec + preinfusionSec
+     체크 OFF : judgmentSec = max(0, timerElapsedSec − preinfusionSec)
+     ON 도 PI 초를 더한다(마스터 확정 판정식). */
+  const snapTimer = (l.timerElapsedSec != null && isFinite(num(l.timerElapsedSec, NaN))) ? Math.max(0, num(l.timerElapsedSec, 0)) : null;
+  const timerElapsed = snapTimer != null ? snapTimer : rawTotal;
   const extractionSec = hasPi ? Math.max(0, anaR(rawTotal - piSec, 1)) : rawTotal;
-  let judgeDur = rawTotal;
-  if (hasPi && !include) judgeDur = anaR(Math.max(0, rawTotal - Math.min(rawTotal, piSec)), 1);
+  let judgeDur;
+  if (hasPi) judgeDur = anaR(include ? (timerElapsed + piSec) : Math.max(0, timerElapsed - Math.min(timerElapsed, piSec)), 1);
+  else judgeDur = rawTotal;
   /* 기록 스냅숏(정리본 1장-4·5): preinfusionSec · preinfusionIncluded · timerElapsedSec · judgmentSec
-     (이전 이름 piPlanSec · piInclude · judgedTotalSec 도 계속 읽는다). 판정용 총시간 스냅숏이 있으면 그것이 최종 —
-     레시피를 나중에 고쳐도 흔들리지 않는다.
-     고정 판정식: timerElapsedSec = 종료 − (시작 + 1.5) / ON: judgmentSec = timerElapsedSec (중복 가산 금지) /
-                  OFF: judgmentSec = max(0, timerElapsedSec − preinfusionSec) */
-  const snapJudge = num(l.judgmentSec, 0) > 0 ? num(l.judgmentSec, 0) : num(l.judgedTotalSec, 0);
-  if (snapJudge > 0 && hasPi) judgeDur = anaR(snapJudge, 1);
+     (이전 이름 piPlanSec · piInclude · judgedTotalSec 도 계속 읽는다).
+     저장된 judgmentSec 스냅숏은 예전 판정식(ON 가산 없음)으로 계산된 값이 있을 수 있으므로 그대로 믿지 않고,
+     preinfusionIncluded · preinfusionSec · timerElapsedSec 스냅숏으로 항상 위 확정 판정식으로 다시 계산한다.
+     세 스냅숏이 없으면 duration · 레시피 값으로 계산한다(예전 기록도 읽는 즉시 새 판정식으로 판정). */
   return { hasPi: hasPi, include: hasPi ? include : false, written: written, measured: measured,
     piSec: piSec, rawTotal: rawTotal, extractionSec: extractionSec, judgeDur: judgeDur,
-    timerElapsedSec: rawTotal, judgmentSec: judgeDur, judgedTotalSec: judgeDur,
+    timerElapsedSec: timerElapsed, judgmentSec: judgeDur, judgedTotalSec: judgeDur,
     source: written > 0 ? 'recipe' : (measured > 0 ? 'measured' : 'none') };
 }
 function espJudgeDuration(l){
@@ -15312,6 +15448,15 @@ function anaEstimateHtml(d){
   out.push('<div class="ana-line">' + bevLine + '</div>');
   out.push('<div class="ana-line">도징 ' + fmtTargetWeight(est.dose) + 'g · 비율 <b>1:' + anaR(est.ratio, 1) + '</b>' +
     (est.ice > 0 ? ' (온수 기준)' : '') + '</div>');
+  /* 2026-12-21 v42 — 실제 부은 양(finalWeight)이 온수(총수량 칸)와 10% 이상 다르면 그 사실을 분석에 표시한다.
+     최종 음료·비율 표기(온수+얼음−잔류, 온수 기준 비율)는 그대로 두고 추정 신뢰도만 알린다. */
+  if (!est.isEsp){
+    const fwRaw = (d && d.finalWeight != null && isFinite(num(d.finalWeight, NaN))) ? num(d.finalWeight, 0) : null;
+    if (fwRaw != null && est.water > 0 && Math.abs(fwRaw - est.water) / est.water >= 0.10){
+      const pct = Math.round((fwRaw - est.water) / est.water * 100);
+      out.push('<div class="ana-line warn" data-pour-mismatch="1">⚠️ 실제 부은 양 ' + fmtTargetWeight(fwRaw) + 'g이 온수 ' + fmtTargetWeight(est.water) + 'g보다 ' + (pct > 0 ? '+' : '') + pct + '% — 총수량(온수) 기준으로 추정한 농도·수율이 실제 추출과 어긋날 수 있습니다</div>');
+    }
+  }
   if (est.isEsp){
     const piE = espPiInfo(d);
     const jdE = espJudgeDuration(d);
@@ -15489,21 +15634,77 @@ function flavorGroupOf(name){
   }
   return '기타';
 }
+/* 2026-12-21 v43 추가 확정(§5 차선) — 국가만 공개된 블렌딩의 '예상 향미' 빈자리만 채우는 구성 산지 추정.
+   · 구성 국가(components[].country)에 해당하는 싱글 카탈로그(db/beans_catalog.json)의 roast_notes 에서
+     빈출 향미를 세어 돌려준다. 표시 전용 — 추천 온도·분쇄도·진단 로직은 이 함수를 쓰지 않는다.
+   · 로스터리 테이스팅 노트(bean.notes)가 있으면 호출부(beanExpectedFlavors)가 이 추정을 쓰지 않는다. */
+function beanOriginEstimateFlavors(bean){
+  if (!bean) return [];
+  const comps = Array.isArray(bean.components) ? bean.components : [];
+  if (!comps.length) return [];
+  const countries = [];
+  comps.forEach(function(c){
+    const n = String((c && c.country) || '').trim();
+    if (n && countries.indexOf(n) < 0) countries.push(n);
+  });
+  if (!countries.length) return [];
+  const items = (typeof BeanDB !== 'undefined' && BeanDB && Array.isArray(BeanDB.originItems)) ? BeanDB.originItems : [];
+  if (!items.length) return [];
+  const counts = {}, order = [];
+  items.forEach(function(it){
+    if (!it) return;
+    const cty = String(it.country || '').trim();
+    if (countries.indexOf(cty) < 0) return;
+    const rn = it.roast_notes;
+    if (!rn || typeof rn !== 'object') return;
+    Object.keys(rn).forEach(function(k){
+      String(rn[k] || '').split(/[,，、·/|]+/).forEach(function(tok){
+        const t = String(tok || '').trim();
+        if (!t) return;
+        for (let i = 0; i < BEAN_FLAVOR_ALIASES.length; i++){
+          if (BEAN_FLAVOR_ALIASES[i][1].test(t)){
+            const name = BEAN_FLAVOR_ALIASES[i][0];
+            if (!counts[name]){ counts[name] = 0; order.push(name); }
+            counts[name]++;
+            return;
+          }
+        }
+      });
+    });
+  });
+  return order.map(function(n, i){ return { name: n, count: counts[n], i: i }; })
+    .sort(function(a, b){ return (b.count - a.count) || (a.i - b.i); })
+    .slice(0, 4)
+    .map(function(x){ return { name: x.name, group: flavorGroupOf(x.name), estimated: true, src: 'origin_estimate', label: '구성 산지 추정' }; });
+}
 function beanExpectedFlavors(bean, roastKey){
   if (!bean) return [];
   const seen = {}, out = [];
-  const push = function(name){
+  const push = function(name, extra){
     if (!name || seen[name]) return;
     seen[name] = 1;
-    out.push({ name:name, group:flavorGroupOf(name) });
+    const item = { name:name, group:flavorGroupOf(name) };
+    if (extra) Object.keys(extra).forEach(function(k){ item[k] = extra[k]; });
+    out.push(item);
   };
-  String(bean.notes || '').split(/[,，、·/|]+/).forEach(function(tok){
+  const notesStr = String(bean.notes || '').trim();
+  notesStr.split(/[,，、·/|]+/).forEach(function(tok){
     const t = String(tok || '').trim();
     if (!t) return;
     for (let i = 0; i < BEAN_FLAVOR_ALIASES.length; i++){
       if (BEAN_FLAVOR_ALIASES[i][1].test(t)){ push(BEAN_FLAVOR_ALIASES[i][0]); return; }
     }
   });
+  /* 2026-12-21 정본 §5 확정 — 로스터리 노트가 우선이다.
+     노트 토큰으로 칩이 다 차면(기본 빈도 4) 추정은 붙이지 않고, 노트가 없거나 부족해 빈자리가 있을 때만
+     구성 국가들의 싱글 roast_notes 빈출 향미를 빈자리 수만큼 뒤에 '구성 산지 추정' 라벨로 채운다. */
+  const NOTE_CHIP_CAP = 4;
+  if (out.length < NOTE_CHIP_CAP && Array.isArray(bean.components) && bean.components.length){
+    const est = beanOriginEstimateFlavors(bean);
+    for (let i = 0; i < est.length && out.length < NOTE_CHIP_CAP; i++){
+      if (est[i].name) push(est[i].name, { estimated: true, src: 'origin_estimate', label: '구성 산지 추정' });
+    }
+  }
   const proc = String(bean.process || '');
   const arch = /디카페인|decaf/i.test(proc) ? '디카페인'
     : (/허니|honey/i.test(proc) ? '허니'
@@ -15539,10 +15740,13 @@ function renderBeanFlavors(){
   box.hidden = false;
   box.innerHTML = '<div class="bf-head"><b>이 원두의 예상 향미</b> <span class="hint">눌러서 바로 추가</span></div>' +
     '<div class="chips">' + chips.map(function(c){
+      const isEst = !!(c && (c.estimated || c.src === 'origin_estimate'));
       return '<button type="button" class="chip ' + (chosen[c.name] ? 'on' : '') + '" data-bflavor="' + escapeHtml(c.name) +
-        '" data-bgroup="' + escapeHtml(c.group) + '">' + escapeHtml(c.name) + '</button>';
+        '" data-bgroup="' + escapeHtml(c.group) + '"' + (isEst ? ' data-bsrc="origin_estimate" title="구성 산지 추정"' : '') + '>' + escapeHtml(c.name) +
+        (isEst ? '<span class="chip-est">구성 산지 추정</span>' : '') + '</button>';
     }).join('') + '</div>' +
-    '<div class="bf-src">' + escapeHtml([bean.name, bean.roast, bean.process].filter(Boolean).join(' · ')) + ' · 원두 노트로 추정</div>';
+    '<div class="bf-src">' + escapeHtml([bean.name, bean.roast, bean.process].filter(Boolean).join(' · ')) +
+      (chips.some(function(c){ return c && c.estimated; }) ? ' · 구성 산지 추정 = 구성 국가의 싱글 카탈로그 노트 빈출 기준' : ' · 원두 노트로 추정') + '</div>';
 }
 
 function renderFlavorGroups(){
@@ -16618,11 +16822,14 @@ function recipeBookStepsHtml(r){
 function recipeBookItemHtml(r){
   const isEsp = recipeKind(r) === 'espresso';
   const isCur = (currentRecipeId === r.id);
+  const mm = recipeWaterMismatch(r);
   return '<div class="rb-item' + (isCur ? ' current' : '') + '" data-recipe-id="' + r.id + '" data-kind="' + (isEsp ? 'espresso' : 'pour') + '" data-shape="' + (isEsp ? '' : recipeShapeOf(r)) + '">' +
     '<div class="rb-head"><span class="rb-kind' + (isEsp ? ' esp' : '') + '">' + (isEsp ? '에스프레소' : '브루잉') + '</span>' +
       '<span class="rb-name">' + escapeHtml(r.name || '이름 없음') + '</span>' +
-      (isCur ? '<span class="rb-badge">사용 중</span>' : '') + (r.recommended ? '<span class="rb-badge">추천</span>' : '') + '</div>' +
+      (isCur ? '<span class="rb-badge">사용 중</span>' : '') + (r.recommended ? '<span class="rb-badge">추천</span>' : '') +
+      (mm ? '<span class="rb-badge rb-warn" title="단계 합계가 총수량(온수)과 다릅니다 — 자동 수정하지 않았습니다">⚠️ 단계≠온수</span>' : '') + '</div>' +
     '<div class="rb-meta">' + escapeHtml(recipeBookMeta(r) || '—') + '</div>' +
+    (mm ? '<div class="rb-mismatch">⚠️ ' + escapeHtml(waterMismatchText(mm)) + ' — 단계 목표가 총수량(온수)과 달라 저장된 목표(' + fmtTargetWeight(mm.total) + 'g)까지 안내됩니다. 편집에서 단계를 온수 기준으로 맞춰 주세요.</div>' : '') +
     recipeBookStepsHtml(r) +
     '<div class="rb-actions">' +
       '<button class="btn small" type="button" data-rload="' + r.id + '">불러오기</button>' +
@@ -17009,6 +17216,7 @@ function beanIsBlend(b){
   if (b.blend === true) return true;
   if (b.kind === 'espresso') return true;
   if (b.catalog === 'blend') return true;
+  if (Array.isArray(b.components) && b.components.length) return true;
   if (Array.isArray(b.parts) && b.parts.length) return true;
   return /블렌드|블렌딩|blend/i.test(String(b.process || ''));
 }
@@ -17342,6 +17550,194 @@ function fillCountryList(){
   }).join('');
 }
 
+/* =====================================================================
+   2026-12-21 v43 — 로스터리 블렌딩 구성요소(components) 수동 다중 입력
+   · 내 블렌딩의 parts 와는 완전히 별개 필드다(blendModal · blendCardHtml · 합계 계산은 건드리지 않는다).
+   · 0행 = 구성 비공개. 비율은 전부 적거나(합계 100±0.5) 전부 비움 — 균등 배분으로 채우지 않는다.
+   · '그 외' 같은 자유 표기는 나라로 해석하지 않고 labelRaw 에 원문 그대로 둔다.
+   ===================================================================== */
+function beanFmtNum(v){ const n = Math.round(Number(v) * 10) / 10; return isFinite(n) ? String(n) : ''; }
+function beanProcessIsBlend(v){ return /블렌드|블렌딩|blend/i.test(String(v == null ? '' : v)); }
+function beanCompKnownCountry(name){
+  const s = String(name || '').trim();
+  if (!s) return false;
+  if (Object.prototype.hasOwnProperty.call(COUNTRY_ISO, s)) return true;
+  if (typeof BeanDB !== 'undefined' && Array.isArray(BeanDB.originItems)){
+    for (let i = 0; i < BeanDB.originItems.length; i++){
+      if (String(BeanDB.originItems[i].country || '').trim() === s) return true;
+    }
+  }
+  return false;
+}
+function beanCompValidRaw(s){ const t = String(s == null ? '' : s).trim(); return (t && !/^미확인$/.test(t)) ? t : ''; }
+function beanCompVisible(){
+  if (beanSheet.src === 'brand') return true;
+  const p = ($('#bProcess') && $('#bProcess').value) || '';
+  return beanProcessIsBlend(p);
+}
+function normalizeCatalogComponent(c){
+  c = c || {};
+  const ratioRaw = (c.ratioPct != null) ? c.ratioPct : (c.ratio_pct != null ? c.ratio_pct : (c.ratio != null ? c.ratio : (c.pct != null ? c.pct : null)));
+  let ratioPct = null;
+  if (ratioRaw !== '' && ratioRaw != null && isFinite(Number(ratioRaw))) ratioPct = Math.round(Number(ratioRaw) * 10) / 10;
+  const labelRaw = String(c.labelRaw != null ? c.labelRaw : (c.label_raw != null ? c.label_raw : '')).trim();
+  const country = String(c.country || '').trim();
+  const region = String(c.region || '').trim();
+  const farm = String(c.farm != null ? c.farm : (c.farm_station != null ? c.farm_station : '')).trim();
+  const process = String(c.process || '').trim();
+  let matchLevel = String(c.matchLevel || c.match_level || '').trim();
+  if (!matchLevel) matchLevel = labelRaw ? 'other' : (farm ? 'farm_text' : 'country_only');
+  return { country: labelRaw ? '' : country, region: region, farm: farm, process: process, ratioPct: ratioPct, labelRaw: labelRaw, matchLevel: matchLevel, fromCatalog: true };
+}
+function beanCompStoredToRow(c){
+  c = c || {};
+  const labelRaw = String(c.labelRaw || '').trim();
+  const country = String(c.country || '').trim();
+  const ratio = (c.ratioPct != null && c.ratioPct !== '' && isFinite(Number(c.ratioPct))) ? beanFmtNum(c.ratioPct) : '';
+  return { countryInput: labelRaw || country, region: String(c.region || ''), farm: String(c.farm || ''), process: String(c.process || ''),
+    ratio: ratio, matchLevel: String(c.matchLevel || ''), fromCatalog: !!c.fromCatalog, labelRaw: labelRaw };
+}
+function beanComponentsSummary(comps){
+  return (comps || []).map(function(c){
+    const nm = String((c && (c.labelRaw || c.country)) || '').trim();
+    if (!nm) return '';
+    const rt = (c.ratioPct != null && c.ratioPct !== '' && isFinite(Number(c.ratioPct))) ? ' ' + beanFmtNum(c.ratioPct) + '%' : '';
+    return nm + rt;
+  }).filter(Boolean).join(' · ');
+}
+function deriveDisclosureFromStoredComps(comps){
+  if (!Array.isArray(comps) || !comps.length) return 'undisclosed';
+  const filled = comps.filter(function(c){ return c && c.ratioPct != null && c.ratioPct !== '' && isFinite(Number(c.ratioPct)); });
+  if (!filled.length) return 'components_only';
+  const hasOther = comps.some(function(c){ return c && c.labelRaw; });
+  return hasOther ? 'partial_other' : (filled.length === comps.length ? 'full_ratio' : 'partial_other');
+}
+function beanCompositionLine(b){
+  if (!b) return '';
+  const comps = Array.isArray(b.components) ? b.components : [];
+  let txt = '';
+  if (comps.length){
+    const anyRatio = comps.some(function(c){ return c && c.ratioPct != null && c.ratioPct !== '' && isFinite(Number(c.ratioPct)); });
+    const body = beanComponentsSummary(comps);
+    txt = anyRatio ? body : (body ? body + ' (비율 비공개)' : '');
+  } else {
+    const raw = beanCompValidRaw(b.compositionRaw);
+    if (raw) txt = raw;
+    else if (beanIsBlend(b)) txt = '구성 비공개';
+  }
+  return txt;
+}
+function beanCompRowHtml(r, i){
+  r = r || {};
+  return '<div class="bc-row" data-crow="' + i + '">' +
+    '<input class="input bc-country" data-ccomp="country" data-ci="' + i + '" list="countryList" placeholder="나라 · 그 외" value="' + escapeHtml(r.countryInput || '') + '" aria-label="구성 ' + (i + 1) + ' 나라">' +
+    '<input class="input bc-region" data-ccomp="region" data-ci="' + i + '" placeholder="지역" value="' + escapeHtml(r.region || '') + '" aria-label="구성 ' + (i + 1) + ' 지역">' +
+    '<input class="input bc-farm" data-ccomp="farm" data-ci="' + i + '" placeholder="농장" value="' + escapeHtml(r.farm || '') + '" aria-label="구성 ' + (i + 1) + ' 농장">' +
+    '<input class="input bc-process" data-ccomp="process" data-ci="' + i + '" list="processList" placeholder="가공" value="' + escapeHtml(r.process || '') + '" aria-label="구성 ' + (i + 1) + ' 가공">' +
+    '<input class="input bc-pct bc-ratio" type="number" inputmode="decimal" min="0" max="100" step="0.1" data-ccomp="ratio" data-ci="' + i + '" placeholder="%" value="' + escapeHtml(r.ratio || '') + '" aria-label="구성 ' + (i + 1) + ' 비율">' +
+    '<button class="btn iconbtn ghost bc-del" type="button" data-cdelcomp="' + i + '" aria-label="구성 ' + (i + 1) + ' 삭제">✕</button>' +
+  '</div>';
+}
+function syncBeanCompRowsState(){
+  const rows = beanSheet.compRows || [];
+  $$('#bCompRows .bc-row').forEach(function(el, i){
+    const st = rows[i] || {};
+    const get = function(k){ const e = el.querySelector('[data-ccomp="' + k + '"]'); return e ? e.value : ''; };
+    st.countryInput = get('country'); st.region = get('region'); st.farm = get('farm'); st.process = get('process'); st.ratio = get('ratio');
+    rows[i] = st;
+  });
+  beanSheet.compRows = rows;
+}
+function updateBeanCompSum(){
+  const sumEl = $('#bCompSum');
+  if (!sumEl) return;
+  const rows = beanSheet.compRows || [];
+  sumEl.className = 'bc-sum';
+  if (!rows.length){ sumEl.textContent = '구성 0개 — 구성 비공개로 저장됩니다'; return; }
+  const vals = [];
+  let invalid = false;
+  rows.forEach(function(r){
+    const s = String(r.ratio == null ? '' : r.ratio).trim();
+    if (s === '') return;
+    const n = Number(s);
+    if (!isFinite(n) || n < 0){ invalid = true; return; }
+    vals.push(n);
+  });
+  if (invalid){ sumEl.textContent = '비율은 0 이상의 숫자로 적어 주세요'; sumEl.className = 'bc-sum bad'; return; }
+  if (!vals.length){ sumEl.textContent = rows.length + '개 구성 · 비율 전부 비움 (비율 비공개)'; return; }
+  const total = Math.round(vals.reduce(function(a, b){ return a + b; }, 0) * 10) / 10;
+  if (vals.length < rows.length){
+    sumEl.textContent = '비율 합계 ' + beanFmtNum(total) + '% · 비율을 적은 행 ' + vals.length + '/' + rows.length + ' — 전부 적거나 전부 비워 주세요';
+    sumEl.className = 'bc-sum bad';
+  } else if (Math.abs(total - 100) <= 0.5){
+    sumEl.textContent = '비율 합계 ' + beanFmtNum(total) + '% — 100% OK';
+    sumEl.className = 'bc-sum on';
+  } else {
+    sumEl.textContent = '비율 합계 ' + beanFmtNum(total) + '% — 100%가 아닙니다';
+    sumEl.className = 'bc-sum bad';
+  }
+}
+function renderBeanCompSection(keepState){
+  if (!keepState) syncBeanCompRowsState();
+  const vis = beanCompVisible();
+  const sec = $('#bCompSection'), ref = $('#bCompRef'), box = $('#bCompRows'), msg = $('#bCompMsg');
+  if (sec) sec.hidden = !vis;
+  if (ref){
+    ref.hidden = !(vis && beanSheet.compRefText);
+    ref.innerHTML = (vis && beanSheet.compRefText) ? '<b>구성 원문 참고</b> — ' + escapeHtml(beanSheet.compRefText) : '';
+  }
+  if (msg){ msg.hidden = true; msg.textContent = ''; }
+  if (box){
+    if (!vis) box.innerHTML = '';
+    else {
+      const rows = beanSheet.compRows || [];
+      box.innerHTML = rows.length ? rows.map(beanCompRowHtml).join('') : '<div class="bc-empty">구성 행이 없습니다 — 0개로 두면 구성 비공개로 저장됩니다.</div>';
+    }
+  }
+  if (vis) updateBeanCompSum();
+}
+function collectBeanComponentsFromForm(){
+  syncBeanCompRowsState();
+  const rows = beanSheet.compRows || [];
+  const comps = [];
+  for (let i = 0; i < rows.length; i++){
+    const r = rows[i] || {};
+    const rawIn = String(r.countryInput || '').trim();
+    if (!rawIn) continue;                 /* 나라·표기가 빈 행은 저장 시 버린다 */
+    const region = String(r.region || '').trim();
+    const farm = String(r.farm || '').trim();
+    const process = String(r.process || '').trim();
+    const isKnown = beanCompKnownCountry(rawIn);
+    const country = isKnown ? rawIn : '';
+    const labelRaw = isKnown ? '' : rawIn;
+    const rs = String(r.ratio == null ? '' : r.ratio).trim();
+    let ratioPct = null;
+    if (rs !== ''){
+      const n = Number(rs);
+      if (!isFinite(n) || n < 0) return { ok: false, message: '비율은 0 이상의 숫자로 적어 주세요 (' + (i + 1) + '번째 행)' };
+      ratioPct = Math.round(n * 10) / 10;
+    }
+    let ml;
+    if (r.matchLevel && (r.fromCatalog || r.matchLevel === 'farm_exact' || r.matchLevel === 'region_rep')) ml = r.matchLevel;
+    else ml = labelRaw ? 'other' : (farm ? 'farm_text' : 'country_only');
+    comps.push({ country: country, region: region, farm: farm, process: process, ratioPct: ratioPct, labelRaw: labelRaw, matchLevel: ml });
+  }
+  const hasOther = comps.some(function(c){ return !!c.labelRaw; });
+  if (!comps.length) return { ok: true, comps: [], disclosureLevel: 'undisclosed', compositionRaw: '', compositionAsOf: todayISO() };
+  const filled = comps.filter(function(c){ return c.ratioPct != null; });
+  const blank = comps.filter(function(c){ return c.ratioPct == null; });
+  const total = Math.round(filled.reduce(function(a, c){ return a + c.ratioPct; }, 0) * 10) / 10;
+  if (!filled.length) return { ok: true, comps: comps, disclosureLevel: 'components_only', compositionRaw: beanComponentsSummary(comps), compositionAsOf: todayISO() };
+  if (!blank.length){
+    if (Math.abs(total - 100) > 0.5) return { ok: false, message: '비율 합계가 ' + beanFmtNum(total) + '%입니다 — 합계 100%가 되어야 저장할 수 있습니다 (현재 합계 ' + beanFmtNum(total) + '%)' };
+    return { ok: true, comps: comps, disclosureLevel: hasOther ? 'partial_other' : 'full_ratio', compositionRaw: beanComponentsSummary(comps), compositionAsOf: todayISO() };
+  }
+  if (hasOther && Math.abs(total - 100) <= 0.5){
+    return { ok: true, comps: comps, disclosureLevel: 'partial_other', compositionRaw: beanComponentsSummary(comps), compositionAsOf: todayISO() };
+  }
+  return { ok: false, message: '비율을 전부 적거나 전부 비워 주세요 — 일부 행에만 비율이 적혀 있습니다 (현재 합계 ' + beanFmtNum(total) + '%)' };
+}
+
 function beanDegasDays(b){
   const n = parseInt(b && b.degasDays, 10);
   return (isFinite(n) && n >= 0) ? n : defaultDegasDays(b);
@@ -17411,12 +17807,14 @@ function beanCardHtml(b){
   const roastLine = (step || b.roast)
     ? '<div class="roast-row">' + roastChipHtml(b) + (step ? '<span class="roast-taste">' + escapeHtml(step.short) + '</span>' : '') + '</div>'
     : '';
+  const compLine = beanCompositionLine(b);
   return '<div class="item" data-beanid="' + escapeHtml(b.id) + '">' +
     beanThumbHtml(b) +
     '<div class="mid">' +
       '<div class="nm">' + escapeHtml(b.name) + '</div>' +
       (meta ? '<div class="meta">' + escapeHtml(meta) + '</div>' : '') +
       (b.notes ? '<div class="notes">' + escapeHtml(b.notes) + '</div>' : '') +
+      (compLine ? '<div class="bean-comp-line" data-comp-line="1">' + escapeHtml(compLine) + '</div>' : '') +
       roastLine +
       '<div class="degas-line ' + cls + '">' + escapeHtml(dg.label) + '</div>' +
       (dg.state === 'none' ? '' : '<div class="degas-bar' + (dg.state === 'done' ? ' done' : '') + '"><i style="width:' + dg.pct + '%"></i></div>') +
@@ -17542,7 +17940,11 @@ function renderBeans(){
   const blendPanel = $('#blendPanel'), waterPanel = $('#waterPanel');
   if (blendPanel) blendPanel.hidden = tab !== '블렌딩';
   if (waterPanel) waterPanel.hidden = tab !== '물';
-  if (tab === '블렌딩') renderBlendPanel();
+  if (tab === '블렌딩'){
+    renderBlendPanel();
+    /* 카탈로그 기반 블렌딩 구성 원문 백필을 위해 블렌딩 탭을 열 때 한 번 불러온다 */
+    if (typeof loadBeanCatalog === 'function' && BeanDB.state === 'idle' && !BeanDB.promise) loadBeanCatalog();
+  }
   if (tab === '물') renderWaterPanel();
   if (!items.length){
     list.innerHTML = tab === '물'
@@ -18428,7 +18830,8 @@ function registerAdviceWater(key){
    ===================================================================== */
 const BEAN_DB_PATHS = { origin: 'db/beans_catalog.json', blends: 'db/roastery_blends_catalog.json' };
 const BeanDB = { state: 'idle', originItems: [], blendItems: [], brands: [], byId: {}, error: '', promise: null };
-const beanSheet = { src: 'origin', itemId: null, editId: null, pick: '', roastIdx: 0 };
+const beanSheet = { src: 'origin', itemId: null, editId: null, pick: '', roastIdx: 0, compRows: [], compRefText: '' };
+const BEAN_COMP_MAX = 6;
 
 function loadBeanCatalog(){
   if (BeanDB.promise) return BeanDB.promise;
@@ -18469,6 +18872,10 @@ function loadBeanCatalog(){
     if (BeanDB.state !== 'ready') BeanDB.error = '항목 없음';
     renderBeanDbState();
     renderBeanSheetOptions();
+    /* 카탈로그가 필요한 백필은 로드 완료 시점에 — 기존 저장본의 카탈로그 블렌딩에 구성 원문을 채운다 */
+    try {
+      if (typeof migrateBlendComponentsFromCatalog === 'function' && migrateBlendComponentsFromCatalog() > 0 && typeof renderBeans === 'function') renderBeans();
+    } catch (e){}
     return BeanDB;
   }).catch(function(e){
     BeanDB.state = 'error';
@@ -18775,11 +19182,16 @@ function applyBeanDbItem(item){
     if ($('#bProcess')) $('#bProcess').value = '블렌드';
     if ($('#bNotes')) $('#bNotes').value = item.tasting_notes || '';
     fillBeanManual('', '', '');
+    /* 카탈로그 항목에 components 배열이 있으면 행으로 채워 편집 가능하게 — 없으면 원문 참고만(텍스트를 파싱해 지어내지 않는다) */
+    beanSheet.compRows = (Array.isArray(item.components) ? item.components : []).map(function(c){ return beanCompStoredToRow(normalizeCatalogComponent(c)); });
+    beanSheet.compRefText = beanCompValidRaw(item.composition);
   } else {
     if ($('#bName')) $('#bName').value = originDisplayName(item);
     if ($('#bProcess')) $('#bProcess').value = firstProcess(item.processes);
     if ($('#bNotes')) $('#bNotes').value = (item.roast_notes && (item.roast_notes.medium || item.roast_notes.light)) || '';
     fillBeanManual(item.country || '', item.medium || '', String(item.minor || '').replace(/\s*지역\s*대표$/, '').trim());
+    beanSheet.compRows = [];
+    beanSheet.compRefText = '';
   }
   renderProcessPick(item);
   if ($('#bFlagPick')){
@@ -18788,6 +19200,7 @@ function applyBeanDbItem(item){
   }
   if (step) selectRoastStep(step.i); else selectRoastStep(0);
   renderBeanDesc(item);
+  renderBeanCompSection(true);
   renderBeanPeek();
   const hits = $('#bSearchHits');
   if (hits){ hits.hidden = true; hits.innerHTML = ''; }
@@ -18798,6 +19211,8 @@ function openBeanSheet(editId, opt){
   beanSheet.itemId = null;
   beanSheet.pick = '';
   beanSheet.roastIdx = 0;
+  beanSheet.compRows = [];
+  beanSheet.compRefText = '';
   const b = editId ? beanById(editId) : null;
   const title = $('#beanSheetTitle'), saveBtn = $('#btnBeanSave');
   if (title) title.textContent = b ? '원두 편집' : (opt.title || '원두 추가');
@@ -18822,6 +19237,11 @@ function openBeanSheet(editId, opt){
     if ($('#bNotes')) $('#bNotes').value = b.notes || '';
     if ($('#bDegasDays')) $('#bDegasDays').value = isFinite(parseInt(b.degasDays, 10)) ? String(parseInt(b.degasDays, 10)) : '';
     fillBeanManual(b.country || countryNameForIso(b.countryCode) || '', b.medium || '', b.minor || '');
+    beanSheet.compRows = Array.isArray(b.components) ? b.components.map(beanCompStoredToRow) : [];
+    const catItem = b.catalogId ? BeanDB.byId[b.catalogId] : null;
+    const refRaw = beanCompValidRaw(b.compositionRaw);
+    if (refRaw && !(Array.isArray(b.components) && b.components.length)) beanSheet.compRefText = refRaw;
+    else if (catItem && catItem.kind === 'blend') beanSheet.compRefText = beanCompValidRaw(catItem.composition);
     const step = roastStepOfBean(b);
     if (step) selectRoastStep(step.i, true);
   } else {
@@ -18829,6 +19249,10 @@ function openBeanSheet(editId, opt){
     beanSheet.pick = 'auto';
     fillBeanManual('', '', '');
     selectRoastStep(0);
+    /* 블렌딩 탭의 '+ 블렌딩 추가' 로 열면 가공법을 블렌드로 시작 — 구성 0행(비공개)도 블렌딩 탭에 남는다 */
+    if (beanSheet.src === 'brand' && opt && opt.title && /블렌딩/.test(String(opt.title)) && $('#bProcess')){
+      $('#bProcess').value = '블렌드';
+    }
   }
   if ($('#bFlagPick')){
     const opts = $$('#bFlagPick option').map(function(o){ return o.value; });
@@ -18839,6 +19263,7 @@ function openBeanSheet(editId, opt){
   renderBeanDbState();
   renderBeanSheetOptions();
   renderBeanDesc(beanSheet.itemId ? BeanDB.byId[beanSheet.itemId] : null);
+  renderBeanCompSection(true);
   renderBeanPeek();
   renderBeanDegasChips();
   renderBeanDegasPreview();
@@ -18934,6 +19359,40 @@ function saveBeanFromForm(){
     source: item ? 'db' : 'custom'
   };
   const existing = beanSheet.editId ? beanById(beanSheet.editId) : null;
+  /* 2026-12-21 v43 — 블렌딩 구성요소: 보이는 섹션일 때만 폼에서 읽는다(싱글 원두의 기존 필드는 건드리지 않음) */
+  if (beanCompVisible()){
+    const compRes = collectBeanComponentsFromForm();
+    if (!compRes.ok){
+      const msgEl = $('#bCompMsg');
+      if (msgEl){ msgEl.textContent = compRes.message; msgEl.hidden = false; }
+      toast(compRes.message);
+      return;
+    }
+    let compRaw = compRes.compositionRaw || '';
+    let compAsOf = compRes.compositionAsOf || todayISO();
+    let compDisc = compRes.disclosureLevel;
+    if (!compRes.comps.length && item && item.kind === 'blend'){
+      /* 카탈로그에 components 가 아직 없는 동안: 구성 원문만 compositionRaw 로 반드시 저장(오프라인에서도 카드에 보임) */
+      const rawCat = beanCompValidRaw(item.composition);
+      if (rawCat){ compRaw = rawCat; compAsOf = todayISO(); if (!compDisc || compDisc === 'undisclosed') compDisc = item.composition_disclosed ? 'components_only' : 'undisclosed'; }
+    }
+    /* 오프라인(카탈로그 차단)에서 원문만 저장된 블렌딩을 편집·저장해도 원문을 잃지 않는다 */
+    if (!compRes.comps.length && existing && !(Array.isArray(existing.components) && existing.components.length)){
+      const exRaw = beanCompValidRaw(existing.compositionRaw);
+      if (!compRaw && exRaw){ compRaw = exRaw; compAsOf = existing.compositionAsOf || compAsOf; if (!compDisc || compDisc === 'undisclosed') compDisc = existing.disclosureLevel || 'components_only'; }
+    }
+    data.components = compRes.comps;
+    data.disclosureLevel = compDisc;
+    data.compositionRaw = compRaw;
+    data.compositionAsOf = compAsOf;
+    /* 스칼라 country/region/minor 는 하위호환용 — 첫 구성요소 값으로 동기화(국기·fillBeanManual 복원용) */
+    if (compRes.comps.length){
+      const c0 = compRes.comps[0];
+      if (c0.country){ data.country = c0.country; data.countryCode = isoForCountry(c0.country) || ''; data.flag = data.countryCode; }
+      data.region = c0.region || ''; data.medium = data.region;
+      data.minor = c0.farm || '';
+    }
+  }
   if (existing){
     Object.keys(data).forEach(function(k){ existing[k] = data[k]; });
     toast('원두를 수정했습니다 · ' + beanDegas(existing).label);
@@ -21217,9 +21676,11 @@ function setRecipeDrinkModeButtons(mode){
       : '아이스 — 총액량을 온수 60% + 얼음 40%로 나눠 붓습니다')
     : '핫 — 얼음 0g으로 저장됩니다';
   const wl = $('#rWaterLabel');
-  if (wl) wl.textContent = isEspSheet() ? ((mode === 'ice' && espChillingBallOn()) ? '추출량 g' : '목표 추출량') : '총수량 g (물)';
+  if (wl) wl.textContent = isEspSheet() ? ((mode === 'ice' && espChillingBallOn()) ? '추출량 g' : '목표 추출량') : (mode === 'ice' ? '온수 g' : '총수량 g (물)');
 }
-/* 핫 → 얼음 칸을 잠그고 0으로. 아이스 → 다시 열고 값 복원/기본 60:40.
+/* 핫 → 얼음 칸을 잠그고 0으로. 아이스 → 다시 열고 핫→아이스는 총액량을 온수 60% + 얼음 40%로 나누고
+   단계 목표도 온수 기준으로 비례 축소한다 (아이스→핫은 온수+얼음을 총수량으로 합치고 단계 비례 확대).
+   사용자가 단계를 직접 고쳤으면(sheetStepsManual) 단계는 건드리지 않고 저장 시 경고로 처리한다.
    에스프레소는 아이스에서 칠링볼 ON · 얼음 0g — 추출량은 핫과 같은 값 그대로 (볼은 희석하지 않는다) */
 function setRecipeDrinkMode(mode, opts){
   opts = opts || {};
@@ -21229,14 +21690,23 @@ function setRecipeDrinkMode(mode, opts){
   const esp = isEspSheet();
   const water = $('#rWater');
   const cb = $('#rEspChillingBall');
+  const wNum = parseNumStrict(water ? water.value : '');
+  const iNum = parseNumStrict(ice.value);
+  const prevIce = parseNumStrict(ice.dataset.prevIce);
+  const curIce = (isFinite(iNum) && iNum > 0) ? iNum : ((isFinite(prevIce) && prevIce > 0) ? prevIce : 0);
   if (want === 'hot'){
-    const cur = parseNumStrict(ice.value);
-    if (isFinite(cur) && cur > 0) ice.dataset.prevIce = String(cur);
+    if (isFinite(iNum) && iNum > 0) ice.dataset.prevIce = String(iNum);
+    else if (isFinite(prevIce) && prevIce > 0) ice.dataset.prevIce = String(prevIce);
     ice.value = '0';
     ice.disabled = true;
-    /* 추출량은 건드리지 않는다 — 핫/아이스가 같은 추출량을 쓴다 */
     if (water && water.dataset) delete water.dataset.hotWater;
     if (cb) cb.checked = false;
+    /* 2026-12-21 v42 — 아이스→핫: 물에 넣은 얼음을 다시 총액량으로 합친다 (온수 + 얼음 → 총수량, 단계 비례 확대) */
+    if (!esp && water && isFinite(wNum) && wNum > 0 && curIce > 0){
+      const totalUp = round(wNum + curIce, 1);
+      water.value = String(totalUp);
+      if (!sheetStepsManual) scaleSheetStepTargets(totalUp);
+    }
     setRecipeDrinkModeButtons('hot');
   } else {
     if (esp && water){
@@ -21247,12 +21717,20 @@ function setRecipeDrinkMode(mode, opts){
       ice.disabled = true;
     } else {
       ice.disabled = false;
-      const prev = parseNumStrict(ice.dataset.prevIce);
       const given = parseNumStrict(opts.value);
-      const cur = parseNumStrict(ice.value);
-      if (isFinite(given) && given > 0) ice.value = String(given);
-      else if (isFinite(prev) && prev > 0){ ice.value = String(prev); delete ice.dataset.prevIce; }
-      else if (!(isFinite(cur) && cur > 0)) ice.value = String(defaultRecipeIceFor(water ? water.value : ''));
+      /* 2026-12-21 v42 — 핫→아이스: 기존 총수량을 총액량으로 보고 온수 60% + 얼음 40%로 나눈다.
+         힌트 문구와 실제 동작을 일치시키고, 단계 목표도 온수 기준으로 비례 축소한다 (직접 고친 단계는 유지). */
+      if (!esp && water && isFinite(wNum) && wNum > 0){
+        const newWater = round(wNum * 0.6, 1);
+        const newIce = round(wNum - newWater, 1);
+        water.value = String(newWater);
+        ice.value = String((isFinite(given) && given > 0) ? given : newIce);
+        if (!sheetStepsManual) scaleSheetStepTargets(newWater);
+      } else {
+        if (isFinite(given) && given > 0) ice.value = String(given);
+        else if (isFinite(prevIce) && prevIce > 0){ ice.value = String(prevIce); delete ice.dataset.prevIce; }
+        else if (!(isFinite(iNum) && iNum > 0)) ice.value = String(defaultRecipeIceFor(water ? water.value : ''));
+      }
       if (cb) cb.checked = false;
     }
     setRecipeDrinkModeButtons('ice');
@@ -21499,6 +21977,55 @@ function readRecipeForm(){
     steps: col.steps
   };
 }
+/* 2026-12-21 v42 — 레시피 정합성: water = 드리퍼에 붓는 온수, 단계 최종 누적 = water, 얼음은 서버에만.
+   단계 합계가 총수량(온수)과 다르면(예: 핫 320g 레시피를 아이스로 바꾸며 얼음만 채운 경우) 저장을 막고
+   비례 축소를 확인한다. 이미 저장된 불일치 레시피는 자동 수정하지 않고 목록·요약에 경고만 표시한다. */
+function pourStepTotalOf(r){
+  if (!r || recipeKind(r) !== 'pour') return 0;
+  const plan = pourPlan(r);
+  if (!plan.length) return num(r.water, 0);
+  return num(plan[plan.length - 1].targetCumulativeG, 0);
+}
+function recipeWaterMismatch(r){
+  if (!r || recipeKind(r) !== 'pour') return null;
+  const water = num(r.water, 0);
+  if (!(water > 0) || !Array.isArray(r.steps) || !r.steps.length) return null;
+  const total = pourStepTotalOf(r);
+  if (!(total > 0) || Math.abs(total - water) < 0.5) return null;
+  return { water: water, total: total, diff: round(total - water, 1) };
+}
+function waterMismatchText(mm){
+  if (!mm) return '';
+  return '단계 합계 ' + fmtTargetWeight(mm.total) + 'g ≠ 온수 ' + fmtTargetWeight(mm.water) + 'g';
+}
+/* 레시피 시트 단계 목표를 새 온수 총량에 비례 축소/확대 — 붓기 시간은 그대로 두고 목표(g)만 조정,
+   마지막 붓기 단계는 정확히 새 총량에 맞춘다 (반올림 오차로 합계가 어긋나지 않게). */
+function scaleSheetStepTargets(newTotal){
+  const rows = $$('#rSteps .stepedit');
+  if (!rows.length || !(newTotal > 0)) return false;
+  const info = rows.map(function(row){
+    const h = normHandling((row.querySelector('.s-handling') || {}).value);
+    const isDraw = h === '드로다운';
+    const t = isDraw ? null : parseNumStrict((row.querySelector('.s-target') || {}).value);
+    return { row: row, isDraw: isDraw, t: (!isDraw && isFinite(t) && t > 0) ? t : null };
+  });
+  let lastT = 0;
+  info.forEach(function(x){ if (x.t != null && x.t > lastT) lastT = x.t; });
+  if (!(lastT > 0)) return false;
+  const k = newTotal / lastT;
+  let lastPourRow = null;
+  info.forEach(function(x){
+    if (x.t == null) return;
+    const el = x.row.querySelector('.s-target');
+    if (el){ el.value = String(Math.round(x.t * k * 10) / 10); lastPourRow = x.row; }
+  });
+  if (lastPourRow){
+    const el = lastPourRow.querySelector('.s-target');
+    if (el) el.value = String(round(newTotal, 1));
+  }
+  updateRecipeSummary();
+  return true;
+}
 function updateRecipeSummary(){
   refreshStepRows();
   const out = $('#rSummary');
@@ -21521,8 +22048,12 @@ function updateRecipeSummary(){
   const dur = col.endSec;
   const dose = ($('#rDose') || {}).value;
   const ratio = (dose && target) ? (target / num(dose, 0)) : 0;
+  const wNow = parseNumStrict(($('#rWater') || {}).value);
+  const mmSum = (isFinite(wNow) && wNow > 0 && target > 0 && Math.abs(target - wNow) >= 0.5)
+    ? '<span class="rsummary-warn" id="rSummaryWarn">⚠️ 단계 합계 ' + fmtTargetWeight(target) + 'g ≠ 온수 ' + fmtTargetWeight(wNow) + 'g — 저장하면 단계를 온수 기준으로 비례 축소할지 물어봅니다</span>'
+    : '';
   out.innerHTML = '합계 <b>' + fmtTargetWeight(target) + 'g</b> · 단계 ' + col.steps.length + '개 · 계획 ' + (dur ? fmtClock(dur) : '—') +
-    (ratio ? ' · 1:' + (Math.round(ratio * 10) / 10) : '') + recipeDrinkSummary();
+    (ratio ? ' · 1:' + (Math.round(ratio * 10) / 10) : '') + recipeDrinkSummary() + mmSum;
 }
 function saveRecipeForm(){
   const isEsp = $('#recipeModal').classList.contains('espresso');
@@ -21544,6 +22075,24 @@ function saveRecipeForm(){
     const col = collectStepRows();
     if (col.errors.length){ toast(col.errors[0]); return; }
     if (!data.steps.length){ toast('푸어 단계를 하나 이상 넣어 주세요'); return; }
+    /* 2026-12-21 v42 — 단계 합계(실제 추출 목표)와 총수량(온수)이 어긋나면 저장 전에 확인한다.
+       핫/아이스 공통: 예: 핫 320g 레시피를 아이스로 바꾸며 얼음 120g만 채우면 단계는 320g 그대로 남는다. */
+    if (data.water != null && data.water > 0 && col.totalG > 0 && Math.abs(col.totalG - data.water) >= 0.5){
+      const sumTxt = fmtTargetWeight(col.totalG), waterTxt = fmtTargetWeight(data.water);
+      openConfirmModal({
+        kind: 'warn',
+        title: '단계 합계 ' + sumTxt + 'g ≠ 온수 ' + waterTxt + 'g',
+        message: '단계 합계 ' + sumTxt + 'g이 총수량 ' + waterTxt + 'g과 다릅니다 — 단계를 ' + waterTxt + 'g 기준으로 비례 축소할까요?',
+        sub: '축소하면 추출 안내 목표가 ' + waterTxt + 'g에서 멈춥니다 · 취소하면 저장하지 않습니다',
+        okText: '비례 축소 후 저장',
+        cancelText: '저장 취소',
+        onOk: function(){
+          scaleSheetStepTargets(data.water);
+          saveRecipeForm();
+        }
+      });
+      return;
+    }
   }
   if (isEsp){ data.steps = []; data.duration = data.duration || 30; data.filterType = null; data.piInclude = data.piInclude !== false; } else { data.piSec = null; data.piInclude = null; }
   /* 2026-12-20 — 라이브러리(스페셜·스탠다드) 참조 레시피는 DB.recipes가 아닌 LIB_RUNTIME에만 있다.
@@ -24281,6 +24830,36 @@ function bindEvents(){
   $('#btnBeanCancel').addEventListener('click', function(){ closeModal('beanModal'); });
   $('#beanModal').addEventListener('click', function(e){ if (e.target === this) closeModal('beanModal'); });
   $('#btnBeanSave').addEventListener('click', saveBeanFromForm);
+  /* 2026-12-21 v43 — 블렌딩 구성 행 추가 · 삭제 · 입력(합계 표시) */
+  if ($('#bCompRows')){
+    $('#bCompRows').addEventListener('input', function(e){
+      if (!e.target.closest('[data-ccomp]')) return;
+      syncBeanCompRowsState();
+      updateBeanCompSum();
+      const m = $('#bCompMsg'); if (m){ m.hidden = true; m.textContent = ''; }
+    });
+    $('#bCompRows').addEventListener('click', function(e){
+      const del = e.target.closest('[data-cdelcomp]');
+      if (!del) return;
+      syncBeanCompRowsState();
+      const i = num(del.getAttribute('data-cdelcomp'), 0);
+      beanSheet.compRows.splice(i, 1);
+      renderBeanCompSection(true);
+    });
+  }
+  if ($('#btnCompAdd')) $('#btnCompAdd').addEventListener('click', function(){
+    syncBeanCompRowsState();
+    const rows = beanSheet.compRows || [];
+    if (rows.length >= BEAN_COMP_MAX){
+      const m = '블렌딩 구성은 최대 ' + BEAN_COMP_MAX + '개까지 추가할 수 있습니다';
+      const msg = $('#bCompMsg'); if (msg){ msg.textContent = m; msg.hidden = false; }
+      toast(m);
+      return;
+    }
+    rows.push({ countryInput: '', region: '', farm: '', process: '', ratio: '', matchLevel: '', fromCatalog: false });
+    beanSheet.compRows = rows;
+    renderBeanCompSection(true);
+  });
 
   /* 원두 시트 — 산지(국기) / 로스터리·브랜드 갈래 + 대분류 → 중분류 → 소분류 + 가공방식 */
   if ($('#beanSrcTabs')) $('#beanSrcTabs').addEventListener('click', function(e){
@@ -24294,6 +24873,7 @@ function bindEvents(){
     renderBeanSheetOptions();
     renderBeanDesc(null);
     renderProcessPick(null);
+    renderBeanCompSection(true);
     renderBeanPeek();
   });
   if ($('#bSearch')) $('#bSearch').addEventListener('input', function(){ renderBeanSearchHits($('#bSearch').value); });
@@ -24312,7 +24892,9 @@ function bindEvents(){
   });
   if ($('#bProcessPick')) $('#bProcessPick').addEventListener('change', function(){
     if (this.value && $('#bProcess')) $('#bProcess').value = this.value;
+    renderBeanCompSection(false);
   });
+  if ($('#bProcess')) $('#bProcess').addEventListener('input', function(){ renderBeanCompSection(false); });
   if ($('#bRoastChips')) $('#bRoastChips').addEventListener('click', function(e){
     const b = e.target.closest('[data-roast]');
     if (!b) return;
