@@ -1,18 +1,33 @@
-/* POUR ARCHIVE 서비스워커 — HTML·네비게이션은 Network-First, 나머지 정적 파일은 Cache-First.
- *
- * 앱(index.html)은 계속 업데이트되므로 캐시가 새 버전을 가리면 안 된다:
- *  - 문서/네비게이션 요청: 항상 네트워크를 먼저 시도하고, 성공하면 캐시를 갱신한 뒤 그 응답을 돌려준다.
- *    네트워크가 실패(오프라인·서버 오류)할 때만 캐시로 폴백한다.
- *  - 아이콘·매니페스트 같은 정적 파일: 캐시 우선, 없으면 네트워크에서 받아 캐시에 넣는다.
- *  - 새 워커는 install 에서 바로 대기열을 건너뛰고(skipWaiting), activate 에서 기존 페이지를
- *    즉시 제어하며(clients.claim) 이전 버전 캐시를 지운다.
+/* POUR ARCHIVE 서비스워커 v47 (2026-12-21)
+ *  - 앱 셸(HTML·매니페스트): 버전별 APP_CACHE · Network-First + 타임아웃(느리면 캐시 폴백)
+ *  - 정적 자산(아이콘·스킨)과 DB JSON 7종: 버전과 분리된 ASSET_CACHE(고정 이름) — 새 버전 설치 때
+ *    이미 있는 자산은 다시 받지 않아 약 11.3MB 전체 재다운로드를 없앤다.
+ *  - DB JSON 은 Network-First(성공 시 ASSET_CACHE 갱신) — 오프라인일 때만 캐시.
+ *  - precache 실패는 삼키지 않고 console.warn 으로 남긴다.
+ *  - activate 에서 이전 버전 캐시를 정리하고 즉시 제어(clients.claim)한다.
  */
 'use strict';
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var CACHE_NAME = CACHE_PREFIX + 'v45-2026-12-21';   /* 2026-12-21 v45 — 분쇄도 우선순위 개편(재조정안 A 8단계 Agtron 600~770μm · 디카페인 +10μm) · ±10% 범위·계열 우선/전체 7밴드 폴백 환산 · 개인 보정(DB.prefs.personalGrind) · 추출 화면 도구명 한글명만·메타 압축 */
-var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/brand/icon-192.png', './assets/brand/icon-512.png', './assets/brand/symbol-mask.png', './assets/brand/pour-mask.png', './assets/brand/archive-mask.png', './assets/home/brewing-icon.png', './db/immersion_recipes.json', './db/gear_catalog.json', './db/recommended_profiles.json',
+var APP_VERSION = 'v47-2026-12-21';
+var CACHE_NAME = CACHE_PREFIX + 'v47-2026-12-21';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
+var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
+var DATA_TIMEOUT_MS = 4000;
+
+var APP_ASSETS = ['./', './index.html', './manifest.webmanifest'];
+var DB_ASSETS = [
+  './db/beans_catalog.json',
+  './db/roastery_blends_catalog.json',
+  './db/water_catalog.json',
+  './db/water_blending_formulas.json',
+  './db/gear_catalog.json',
+  './db/immersion_recipes.json',
+  './db/recommended_profiles.json'
+];
+var STATIC_ASSETS = [
+  './assets/brand/icon-192.png', './assets/brand/icon-512.png', './assets/brand/symbol-mask.png', './assets/brand/pour-mask.png', './assets/brand/archive-mask.png', './assets/home/brewing-icon.png',
   './assets/skins/paper-grain.svg', './assets/skins/velvet-bg.webp', './assets/skins/velvet-bg-landscape.webp', './assets/skins/neon-bg.webp', './assets/skins/neon-bg-landscape.webp',
   './assets/skins/xmas-knit-bg.webp', './assets/skins/xmas-knit-bg-landscape.webp',
   './assets/skins/xmas-snow-tl.webp', './assets/skins/xmas-snow-tr.webp', './assets/skins/xmas-frost-bl.webp', './assets/skins/xmas-frost-br.webp',
@@ -23,20 +38,37 @@ var CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './assets/bra
   './assets/skins/paper-white-bg.webp', './assets/skins/paper-white-bg-landscape.webp',
   './assets/skins/hanji-bg.webp', './assets/skins/hanji-bg-landscape.webp',
   './assets/skins/sheep-corner-tl.webp', './assets/skins/sheep-corner-tr.webp', './assets/skins/sheep-corner-bl.webp', './assets/skins/sheep-corner-br.webp',
-  './assets/skins/sheep-lamb.webp', './assets/skins/sheep-cluster.webp', './assets/skins/sheep-brew.webp', './assets/skins/sheep-splash.webp', './assets/skins/sheep-meihua.webp', './assets/skins/sheep-cloud-gold.webp', './assets/skins/sheep-cloud-red.webp', './assets/skins/sheep-flower.webp'];
+  './assets/skins/sheep-lamb.webp', './assets/skins/sheep-cluster.webp', './assets/skins/sheep-brew.webp', './assets/skins/sheep-splash.webp', './assets/skins/sheep-meihua.webp', './assets/skins/sheep-cloud-gold.webp', './assets/skins/sheep-cloud-red.webp', './assets/skins/sheep-flower.webp'
+];
+var CORE_ASSETS = APP_ASSETS.concat(DB_ASSETS).concat(STATIC_ASSETS);
+
+function logPrecacheFailure(url, err) {
+  try { console.warn('[SW] precache 실패', url, (err && err.message) || err); } catch (e) {}
+  try { self.__precacheFailures = (self.__precacheFailures || []).concat([{ url: url, error: String((err && err.message) || err) }]); } catch (e) {}
+}
 
 self.addEventListener('install', function (event) {
   self.skipWaiting();
-  event.waitUntil(
-    caches.open(CACHE_NAME).then(function (cache) {
-      /* 하나가 실패해도 설치는 계속한다(오프라인 첫 설치 등) */
-      return Promise.all(
-        CORE_ASSETS.map(function (url) {
-          return cache.add(new Request(url, { cache: 'reload' })).catch(function () {});
-        })
-      );
-    })
-  );
+  event.waitUntil((async function () {
+    var failed = 0;
+    /* 앱 셸은 버전 캐시에 새로 받는다 */
+    var appCache = await caches.open(CACHE_NAME);
+    await Promise.all(APP_ASSETS.map(function (url) {
+      return appCache.add(new Request(url, { cache: 'reload' })).catch(function (err) { failed++; logPrecacheFailure(url, err); });
+    }));
+    /* 자산·DB는 버전 독립 캐시 — 이미 있으면 건너뛰어 전체 재다운로드를 막는다 */
+    var assetCache = await caches.open(ASSET_CACHE);
+    await Promise.all(DB_ASSETS.concat(STATIC_ASSETS).map(async function (url) {
+      try {
+        var existing = await assetCache.match(url, { ignoreSearch: true });
+        if (existing) return;
+        var res = await fetch(new Request(url, { cache: 'reload' }));
+        if (!res || !res.ok){ failed++; logPrecacheFailure(url, 'HTTP ' + (res ? res.status : 'no response')); return; }
+        await assetCache.put(url, res.clone());
+      } catch (err) { failed++; logPrecacheFailure(url, err); }
+    }));
+    if (failed) { try { console.warn('[SW] precache 실패 ' + failed + '건 — 오프라인 첫 설치는 일부 자산이 빠를 수 있음'); } catch (e) {} }
+  })());
 });
 
 self.addEventListener('activate', function (event) {
@@ -44,7 +76,8 @@ self.addEventListener('activate', function (event) {
     caches.keys().then(function (keys) {
       return Promise.all(
         keys.map(function (key) {
-          if (key !== CACHE_NAME && (key.indexOf(CACHE_PREFIX) === 0 || LEGACY_CACHE_PREFIXES.some(function (p) { return key.indexOf(p) === 0; }))) return caches.delete(key);
+          if (key === CACHE_NAME || key === ASSET_CACHE) return null;
+          if (key.indexOf(CACHE_PREFIX) === 0 || LEGACY_CACHE_PREFIXES.some(function (p) { return key.indexOf(p) === 0; })) return caches.delete(key);
           return null;
         })
       );
@@ -73,6 +106,34 @@ function offlineResponse() {
   });
 }
 
+/* Network-First 타임아웃 — 느린 네트워크에서 오래 기다리지 않고 캐시로 폴백 */
+function fetchWithTimeout(request, ms) {
+  return new Promise(function (resolve, reject) {
+    var done = false;
+    var ctrl = null;
+    try { if (typeof AbortController !== 'undefined') ctrl = new AbortController(); } catch (e) {}
+    var timer = setTimeout(function () {
+      if (done) return;
+      done = true;
+      try { if (ctrl) ctrl.abort(); } catch (e) {}
+      var err = new Error('network timeout ' + ms + 'ms');
+      err.name = 'TimeoutError';
+      reject(err);
+    }, ms);
+    var init = { cache: 'no-store' };
+    if (ctrl) init.signal = ctrl.signal;
+    var p;
+    try { p = fetch(new Request(request, init)); } catch (e) { p = fetch(request, init); }
+    Promise.resolve(p).then(function (res) {
+      if (done) return;
+      done = true; try { clearTimeout(timer); } catch (e) {} resolve(res);
+    }, function (err) {
+      if (done) return;
+      done = true; try { clearTimeout(timer); } catch (e) {} reject(err);
+    });
+  });
+}
+
 function fromCache(cache, request) {
   return cache.match(request, { ignoreSearch: true }).then(function (hit) {
     if (hit) return hit;
@@ -83,27 +144,27 @@ function fromCache(cache, request) {
   });
 }
 
-/* Network-First: 새 버전이 항상 먼저 보인다. 네트워크 실패 시에만 캐시. */
+/* 앱 셸 Network-First: 새 버전이 항상 먼저 보인다. 실패·타임아웃 시 캐시로 폴백. */
 function networkFirst(request) {
   return caches.open(CACHE_NAME).then(function (cache) {
-    return fetch(new Request(request, { cache: 'no-store' })).then(function (response) {
+    return fetchWithTimeout(request, NETWORK_TIMEOUT_MS).then(function (response) {
       if (response && response.ok) {
         cache.put(request, response.clone()).catch(function () {});
       }
       return response;
-    }).catch(function () {
+    }).catch(function (err) {
       return fromCache(cache, request).then(function (hit) {
-        return hit || offlineResponse();
+        if (hit) return hit;
+        return offlineResponse();
       });
     });
   });
 }
 
-/* DB JSON(db/gear_catalog.json 등)도 Network-First — 캐시를 계속 물리면 DB를 고쳐도 앱이 옛 목록을 보여 준다.
- * 오프라인일 때만 캐시된 JSON을 쓰고, 그것도 없으면 503(앱은 직접 입력으로 넘어간다). */
+/* DB JSON(db/gear_catalog.json 등)도 Network-First + 타임아웃 — 자산 캐시(버전 독립)에 저장. */
 function dataNetworkFirst(request) {
-  return caches.open(CACHE_NAME).then(function (cache) {
-    return fetch(new Request(request, { cache: 'no-store' })).then(function (response) {
+  return caches.open(ASSET_CACHE).then(function (cache) {
+    return fetchWithTimeout(request, DATA_TIMEOUT_MS).then(function (response) {
       if (response && response.ok) {
         cache.put(request, response.clone()).catch(function () {});
       }
@@ -121,9 +182,9 @@ function dataNetworkFirst(request) {
   });
 }
 
-/* Cache-First: 아이콘·매니페스트 등 잘 바뀌지 않는 파일. */
+/* Cache-First: 아이콘·스킨 등 잘 바뀌지 않는 파일 — 버전 독립 자산 캐시. */
 function cacheFirst(request) {
-  return caches.open(CACHE_NAME).then(function (cache) {
+  return caches.open(ASSET_CACHE).then(function (cache) {
     return cache.match(request, { ignoreSearch: true }).then(function (hit) {
       if (hit) return hit;
       return fetch(request).then(function (response) {
@@ -132,7 +193,9 @@ function cacheFirst(request) {
         }
         return response;
       }).catch(function () {
-        return offlineResponse();
+        return caches.open(CACHE_NAME).then(function (appCache) {
+          return appCache.match(request, { ignoreSearch: true }).then(function (hit2) { return hit2 || offlineResponse(); });
+        });
       });
     });
   });

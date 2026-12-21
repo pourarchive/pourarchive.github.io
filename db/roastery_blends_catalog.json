@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "POUR ARCHIVE 로스터리 블렌딩 원두 카탈로그 — 로스터리 → 배전도 → 블렌드",
-    "version": "1.0",
+    "version": "1.1",
     "created": "2026-12-17",
     "generated_by": "db/build_db.py",
     "sources": [
@@ -39,7 +39,13 @@
         "다크": 8,
         "미확인": 14
       },
-      "composition_disclosed": 37
+      "composition_disclosed": 37,
+      "by_disclosure_level": {
+        "full_ratio": 26,
+        "undisclosed": 10,
+        "partial_other": 1,
+        "components_only": 10
+      }
     },
     "fields": {
       "roast_level": "로스터리 표기 원문(예: '미디엄 다크 (Difluid 색도 61)') — 정규화 값은 medium(roast_group)",
@@ -50,7 +56,9 @@
       "body_acidity_balance": "공식 노트에서 읽히는 바디·산미·단맛 성향 요약(측정값 아님)",
       "official_url": "공식 홈페이지 또는 로스터리 공식 판매처 상품 페이지",
       "notes": "출처 구분(자사몰/판매처 상품정보고시)과 판매처 간 표기 차이·단종 여부",
-      "search_text": "소문자 검색 문자열"
+      "search_text": "소문자 검색 문자열",
+      "components": "구성 산지 배열 — {country, region, farm, process, ratioPct(number|null), labelRaw, matchLevel}. 비공개는 [] · 국가만 공개면 ratioPct null",
+      "disclosure_level": "full_ratio(전 행 비율 공개) · partial_other(일부 비율+그 외) · components_only(산지만 공개) · undisclosed(비공개 0행)"
     },
     "policy": "확인되지 않은 배합 비율·배전도는 추측하지 않고 '미확인'으로 표기. 판매처 상품정보고시(원산지)는 로스터리가 신고한 값이라 준공식으로 취급하고 notes에 출처를 밝힘."
   },
@@ -566,7 +574,37 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 강(쌉싸름한 단맛)",
       "official_url": "https://fritz.co.kr/product/detail.html?product_no=91",
       "notes": "구성·배전도는 10X10·컬리 상품정보고시(원산지·로스팅 정도) 기준. 프릳츠 공식 페이지는 '달콤 쌉싸름한 향미와 묵직한 바디'만 문장으로 안내하고 구성·배전도를 숫자로 적지 않음. 200g 17,000원, 로스팅 후 7일 이내 판매.",
-      "search_text": "프릳츠 (fritz coffee company) 미디엄다크 올드독 (old dog) 미디엄 다크 (중강배전) 코스타리카 40% · 인도 35% · 과테말라 25% true 다크 초콜릿, 흑설탕, 구운 피칸, 고소한 여운 에스프레소·라떼 중심, 드립 가능 바디 강 · 산미 낮음 · 단맛 강(쌉싸름한 단맛) 구성·배전도는 10x10·컬리 상품정보고시(원산지·로스팅 정도) 기준. 프릳츠 공식 페이지는 '달콤 쌉싸름한 향미와 묵직한 바디'만 문장으로 안내하고 구성·배전도를 숫자로 적지 않음. 200g 17,000원, 로스팅 후 7일 이내 판매."
+      "search_text": "프릳츠 (fritz coffee company) 미디엄다크 올드독 (old dog) 미디엄 다크 (중강배전) 코스타리카 40% · 인도 35% · 과테말라 25% true 다크 초콜릿, 흑설탕, 구운 피칸, 고소한 여운 에스프레소·라떼 중심, 드립 가능 바디 강 · 산미 낮음 · 단맛 강(쌉싸름한 단맛) 구성·배전도는 10x10·컬리 상품정보고시(원산지·로스팅 정도) 기준. 프릳츠 공식 페이지는 '달콤 쌉싸름한 향미와 묵직한 바디'만 문장으로 안내하고 구성·배전도를 숫자로 적지 않음. 200g 17,000원, 로스팅 후 7일 이내 판매.",
+      "components": [
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 35.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 25.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "fritz-everything-good",
@@ -583,7 +621,46 @@
       "body_acidity_balance": "바디 중 · 산미 약~중 · 단맛 중강",
       "official_url": "https://fritz.co.kr/product/detail.html?product_no=92",
       "notes": "구성은 컬리 상품정보고시 기준(가공 허니·세미워시드·워시드·내추럴 혼합). 2020년 유통 표기는 코스타리카 30%·에티오피아 20%·과테말라 30%·인도 20%로 지금과 비율이 달라, 연도·로트에 따라 배합이 바뀌는 것으로 보임(공식 공지 미확인). 공식 문구 '은은한 산미와 달콤한 풍미'.",
-      "search_text": "프릳츠 (fritz coffee company) 미디엄 잘 되어 가시나 (everything good) 미디엄 (중배전) 과테말라 30% · 인도 30% · 에티오피아 20% · 코스타리카 20% true 건과일, 캐러멜, 당밀, 유자청 드립·에스프레소·라떼 겸용 바디 중 · 산미 약~중 · 단맛 중강 구성은 컬리 상품정보고시 기준(가공 허니·세미워시드·워시드·내추럴 혼합). 2020년 유통 표기는 코스타리카 30%·에티오피아 20%·과테말라 30%·인도 20%로 지금과 비율이 달라, 연도·로트에 따라 배합이 바뀌는 것으로 보임(공식 공지 미확인). 공식 문구 '은은한 산미와 달콤한 풍미'."
+      "search_text": "프릳츠 (fritz coffee company) 미디엄 잘 되어 가시나 (everything good) 미디엄 (중배전) 과테말라 30% · 인도 30% · 에티오피아 20% · 코스타리카 20% true 건과일, 캐러멜, 당밀, 유자청 드립·에스프레소·라떼 겸용 바디 중 · 산미 약~중 · 단맛 중강 구성은 컬리 상품정보고시 기준(가공 허니·세미워시드·워시드·내추럴 혼합). 2020년 유통 표기는 코스타리카 30%·에티오피아 20%·과테말라 30%·인도 20%로 지금과 비율이 달라, 연도·로트에 따라 배합이 바뀌는 것으로 보임(공식 공지 미확인). 공식 문구 '은은한 산미와 달콤한 풍미'.",
+      "components": [
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "fritz-seoul-cinema",
@@ -600,7 +677,28 @@
       "body_acidity_balance": "바디 약 · 산미 강 · 단맛 중",
       "official_url": "https://fritz.co.kr/product/detail.html?product_no=93",
       "notes": "구성·약배전 표기는 컬리·로스팅뷰(로스터리 카탈로그 인용) 기준. 프릳츠 공식 문구 '밝은 산미가 가장 돋보이는 산뜻한 블렌드', 영문 페이지 콘셉트 'Coffee is fruit'. 200g 17,000원.",
-      "search_text": "프릳츠 (fritz coffee company) 라이트 서울 시네마 (seoul cinema) 약배전 (라이트) 에티오피아 70% · 코스타리카 30% true 자두, 라즈베리, 레몬 필, 아쌈 티, 설탕 필터(핸드드립)·에스프레소 모두 바디 약 · 산미 강 · 단맛 중 구성·약배전 표기는 컬리·로스팅뷰(로스터리 카탈로그 인용) 기준. 프릳츠 공식 문구 '밝은 산미가 가장 돋보이는 산뜻한 블렌드', 영문 페이지 콘셉트 'coffee is fruit'. 200g 17,000원."
+      "search_text": "프릳츠 (fritz coffee company) 라이트 서울 시네마 (seoul cinema) 약배전 (라이트) 에티오피아 70% · 코스타리카 30% true 자두, 라즈베리, 레몬 필, 아쌈 티, 설탕 필터(핸드드립)·에스프레소 모두 바디 약 · 산미 강 · 단맛 중 구성·약배전 표기는 컬리·로스팅뷰(로스터리 카탈로그 인용) 기준. 프릳츠 공식 문구 '밝은 산미가 가장 돋보이는 산뜻한 블렌드', 영문 페이지 콘셉트 'coffee is fruit'. 200g 17,000원.",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 70.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "momos-s-chocolat",
@@ -617,7 +715,9 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 중강",
       "official_url": "https://momos.co.kr/best/?idx=2486",
       "notes": "모모스커피 공식 판매 페이지의 노트 문장 그대로. 구성(산지·비율)과 배전도는 현재 공식 페이지에 표기가 없어 미확인. 판매 연도별 표기가 크게 달라 참고로만 기록하면 2020년 코스타리카 40·브라질 40·콜롬비아 20 / 2022년 코스타리카 50·브라질 35·과테말라 15 / 2023년 브라질 25·콜롬비아 25·코스타리카 20·엘살바도르 20 외 — 로트·연도별 배합 변동이 큼. 200g/500g/1kg, 200g 15,000원. 리뷰 5,690건(2026-12).",
-      "search_text": "모모스커피 (momos coffee) 미확인 에스 쇼콜라 (s chocolat) false 다크 초콜릿, 묵직함, 깨끗한 단맛, 크림 같은 부드러운 질감 에스프레소·라떼 중심 바디 강 · 산미 낮음 · 단맛 중강 모모스커피 공식 판매 페이지의 노트 문장 그대로. 구성(산지·비율)과 배전도는 현재 공식 페이지에 표기가 없어 미확인. 판매 연도별 표기가 크게 달라 참고로만 기록하면 2020년 코스타리카 40·브라질 40·콜롬비아 20 / 2022년 코스타리카 50·브라질 35·과테말라 15 / 2023년 브라질 25·콜롬비아 25·코스타리카 20·엘살바도르 20 외 — 로트·연도별 배합 변동이 큼. 200g/500g/1kg, 200g 15,000원. 리뷰 5,690건(2026-12)."
+      "search_text": "모모스커피 (momos coffee) 미확인 에스 쇼콜라 (s chocolat) false 다크 초콜릿, 묵직함, 깨끗한 단맛, 크림 같은 부드러운 질감 에스프레소·라떼 중심 바디 강 · 산미 낮음 · 단맛 중강 모모스커피 공식 판매 페이지의 노트 문장 그대로. 구성(산지·비율)과 배전도는 현재 공식 페이지에 표기가 없어 미확인. 판매 연도별 표기가 크게 달라 참고로만 기록하면 2020년 코스타리카 40·브라질 40·콜롬비아 20 / 2022년 코스타리카 50·브라질 35·과테말라 15 / 2023년 브라질 25·콜롬비아 25·코스타리카 20·엘살바도르 20 외 — 로트·연도별 배합 변동이 큼. 200g/500g/1kg, 200g 15,000원. 리뷰 5,690건(2026-12).",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "momos-fruity-bonbon",
@@ -634,7 +734,9 @@
       "body_acidity_balance": "바디 중 · 산미 강 · 단맛 중",
       "official_url": "https://momos.co.kr/best/?idx=2487",
       "notes": "공식 문구 '과일맛 사탕을 연상시키는 새콤달콤함과 쥬시함으로 청량하게 즐길 수 있는 커피'. 구성·배전도 미표기(미확인). 200g/500g/1kg, 200g 15,000원.",
-      "search_text": "모모스커피 (momos coffee) 미확인 프루티 봉봉 (fruity bonbon) false 과일 캔디, 감귤류, 핵과류, 쥬시함 드립·아이스 아메리카노 바디 중 · 산미 강 · 단맛 중 공식 문구 '과일맛 사탕을 연상시키는 새콤달콤함과 쥬시함으로 청량하게 즐길 수 있는 커피'. 구성·배전도 미표기(미확인). 200g/500g/1kg, 200g 15,000원."
+      "search_text": "모모스커피 (momos coffee) 미확인 프루티 봉봉 (fruity bonbon) false 과일 캔디, 감귤류, 핵과류, 쥬시함 드립·아이스 아메리카노 바디 중 · 산미 강 · 단맛 중 공식 문구 '과일맛 사탕을 연상시키는 새콤달콤함과 쥬시함으로 청량하게 즐길 수 있는 커피'. 구성·배전도 미표기(미확인). 200g/500g/1kg, 200g 15,000원.",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "momos-busan",
@@ -651,7 +753,9 @@
       "body_acidity_balance": "바디 중강 · 산미 약 · 단맛 중강",
       "official_url": "https://momos.co.kr/best/?idx=3058",
       "notes": "공식 문구 '구운 견과류의 고소함과 캐러멜의 단향, 건과일의 은은한 산미와 허브 향의 여운이 어우러진 밀도 있는 질감'. 구성·배전도 미표기(미확인). 200g/500g/1kg, 200g 15,000원.",
-      "search_text": "모모스커피 (momos coffee) 미확인 부산 (busan) false 로스티드 넛, 캐러멜, 건과일류, 허브 에스프레소·라떼 바디 중강 · 산미 약 · 단맛 중강 공식 문구 '구운 견과류의 고소함과 캐러멜의 단향, 건과일의 은은한 산미와 허브 향의 여운이 어우러진 밀도 있는 질감'. 구성·배전도 미표기(미확인). 200g/500g/1kg, 200g 15,000원."
+      "search_text": "모모스커피 (momos coffee) 미확인 부산 (busan) false 로스티드 넛, 캐러멜, 건과일류, 허브 에스프레소·라떼 바디 중강 · 산미 약 · 단맛 중강 공식 문구 '구운 견과류의 고소함과 캐러멜의 단향, 건과일의 은은한 산미와 허브 향의 여운이 어우러진 밀도 있는 질감'. 구성·배전도 미표기(미확인). 200g/500g/1kg, 200g 15,000원.",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "libre-bad-blood",
@@ -668,7 +772,37 @@
       "body_acidity_balance": "바디 중 · 산미 강(공식 신맛 4/5) · 단맛 중(3/5)",
       "official_url": "https://coffeelibre.kr/product/detail.html?cate_no=96&display_group=1&product_no=500",
       "notes": "구성·배전도·신맛/단맛 5점 표기는 커피리브레 공식 상품 페이지 기준. 이름은 아르튀르 랭보의 시 「나쁜 피」에서. 200g 14,000원 / 1kg 55,000원(대용량은 홀빈만). 매장 에스프레소용 시그니처 블렌드.",
-      "search_text": "커피리브레 (coffee libre) 미디엄라이트 배드 블러드 (bad blood) 중약배전 에티오피아 30% · 니카라과 30% · 코스타리카 40% true 화사한 산미, 과일 시럽 같은 단맛, 복합적인 과일 풍미 에스프레소(카페 시그니처)·라떼 바디 중 · 산미 강(공식 신맛 4/5) · 단맛 중(3/5) 구성·배전도·신맛/단맛 5점 표기는 커피리브레 공식 상품 페이지 기준. 이름은 아르튀르 랭보의 시 「나쁜 피」에서. 200g 14,000원 / 1kg 55,000원(대용량은 홀빈만). 매장 에스프레소용 시그니처 블렌드."
+      "search_text": "커피리브레 (coffee libre) 미디엄라이트 배드 블러드 (bad blood) 중약배전 에티오피아 30% · 니카라과 30% · 코스타리카 40% true 화사한 산미, 과일 시럽 같은 단맛, 복합적인 과일 풍미 에스프레소(카페 시그니처)·라떼 바디 중 · 산미 강(공식 신맛 4/5) · 단맛 중(3/5) 구성·배전도·신맛/단맛 5점 표기는 커피리브레 공식 상품 페이지 기준. 이름은 아르튀르 랭보의 시 「나쁜 피」에서. 200g 14,000원 / 1kg 55,000원(대용량은 홀빈만). 매장 에스프레소용 시그니처 블렌드.",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "니카라과",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "libre-no-surprises",
@@ -685,7 +819,37 @@
       "body_acidity_balance": "바디 중 · 산미 중(공식 신맛 3/5) · 단맛 중(3/5)",
       "official_url": "https://coffeelibre.kr/product/detail.html?product_no=7326",
       "notes": "국문 1kg 페이지(중배전, 50,000원)와 영문 상세(Medium, India 40%·Honduras 40%·Ethiopia 20%) 기준. 영문 원재료 표기의 'Ethiopia 10%'는 오기로 보이며 국문·영문 상세의 20%가 맞음. Radiohead 곡명에서 이름. 커피리브레 상시 블렌드는 배드블러드·노서프라이즈·베르티고·다크리브레 4종(공식 FAQ).",
-      "search_text": "커피리브레 (coffee libre) 미디엄 노 서프라이즈 (no surprises) 중배전 인도 40% · 온두라스 40% · 에티오피아 20% true 시럽으로 감싼 농익은 과일, 달콤한 초콜릿, 균형 잡힌 맛 에스프레소·라떼 바디 중 · 산미 중(공식 신맛 3/5) · 단맛 중(3/5) 국문 1kg 페이지(중배전, 50,000원)와 영문 상세(medium, india 40%·honduras 40%·ethiopia 20%) 기준. 영문 원재료 표기의 'ethiopia 10%'는 오기로 보이며 국문·영문 상세의 20%가 맞음. radiohead 곡명에서 이름. 커피리브레 상시 블렌드는 배드블러드·노서프라이즈·베르티고·다크리브레 4종(공식 faq)."
+      "search_text": "커피리브레 (coffee libre) 미디엄 노 서프라이즈 (no surprises) 중배전 인도 40% · 온두라스 40% · 에티오피아 20% true 시럽으로 감싼 농익은 과일, 달콤한 초콜릿, 균형 잡힌 맛 에스프레소·라떼 바디 중 · 산미 중(공식 신맛 3/5) · 단맛 중(3/5) 국문 1kg 페이지(중배전, 50,000원)와 영문 상세(medium, india 40%·honduras 40%·ethiopia 20%) 기준. 영문 원재료 표기의 'ethiopia 10%'는 오기로 보이며 국문·영문 상세의 20%가 맞음. radiohead 곡명에서 이름. 커피리브레 상시 블렌드는 배드블러드·노서프라이즈·베르티고·다크리브레 4종(공식 faq).",
+      "components": [
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "온두라스",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "terarosa-all-day",
@@ -702,7 +866,37 @@
       "body_acidity_balance": "바디 중강 · 산미 약~중 · 단맛 강",
       "official_url": "https://www.costco.co.kr/Foods/CoffeeTeaDrink/Whole-BeansGround-Coffee/Terarosa-All-Day-Blend-113kg/p/598439",
       "notes": "코스트코 전용 1.13kg 상품의 제조사(테라로사) 상품정보 기준 — 구성·미디엄 로스팅·에스프레소&드립 겸용. 테라로사 자사몰에는 1.13kg 올데이 블렌드가 없고 250g/1kg 블렌드 라인이 따로 있음. 과거 표기는 에티오피아 30%·브라질 25%·그 외 45%로 배합이 달라짐.",
-      "search_text": "테라로사 (terarosa) 미디엄 올데이 블렌드 (all day blend) 브라질 27% · 온두라스 25% · 그 외(아프리카 등) 48% true 진한 초콜릿, 오렌지 톤의 산미, 농후한 단맛, 부드러운 목넘김 에스프레소·드립 겸용 바디 중강 · 산미 약~중 · 단맛 강 코스트코 전용 1.13kg 상품의 제조사(테라로사) 상품정보 기준 — 구성·미디엄 로스팅·에스프레소&드립 겸용. 테라로사 자사몰에는 1.13kg 올데이 블렌드가 없고 250g/1kg 블렌드 라인이 따로 있음. 과거 표기는 에티오피아 30%·브라질 25%·그 외 45%로 배합이 달라짐."
+      "search_text": "테라로사 (terarosa) 미디엄 올데이 블렌드 (all day blend) 브라질 27% · 온두라스 25% · 그 외(아프리카 등) 48% true 진한 초콜릿, 오렌지 톤의 산미, 농후한 단맛, 부드러운 목넘김 에스프레소·드립 겸용 바디 중강 · 산미 약~중 · 단맛 강 코스트코 전용 1.13kg 상품의 제조사(테라로사) 상품정보 기준 — 구성·미디엄 로스팅·에스프레소&드립 겸용. 테라로사 자사몰에는 1.13kg 올데이 블렌드가 없고 250g/1kg 블렌드 라인이 따로 있음. 과거 표기는 에티오피아 30%·브라질 25%·그 외 45%로 배합이 달라짐.",
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 27.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "온두라스",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 25.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 48.0,
+          "labelRaw": "그 외(아프리카 등)",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "partial_other"
     },
     {
       "id": "terarosa-espresso",
@@ -719,7 +913,9 @@
       "body_acidity_balance": "바디 강 · 산미 약 · 단맛 중강",
       "official_url": "https://terarosa.com/product/detail/?ItemCode=100017",
       "notes": "자사몰 1kg 48,000원. 공식 상세 페이지는 '다크초콜릿과 부드러운 질감'만 제공하고 구성·배전도를 적지 않아 미확인. 브리프에 있던 '클래식 에스프레소 블렌드'는 2026-12 자사몰 라인업에 없음(에스프레소 블렌드로 대체된 것으로 보이나 공지 미확인).",
-      "search_text": "테라로사 (terarosa) 미확인 에스프레소 블렌드 (espresso blend) false 다크 초콜릿, 부드러운 질감 에스프레소·라떼 바디 강 · 산미 약 · 단맛 중강 자사몰 1kg 48,000원. 공식 상세 페이지는 '다크초콜릿과 부드러운 질감'만 제공하고 구성·배전도를 적지 않아 미확인. 브리프에 있던 '클래식 에스프레소 블렌드'는 2026-12 자사몰 라인업에 없음(에스프레소 블렌드로 대체된 것으로 보이나 공지 미확인)."
+      "search_text": "테라로사 (terarosa) 미확인 에스프레소 블렌드 (espresso blend) false 다크 초콜릿, 부드러운 질감 에스프레소·라떼 바디 강 · 산미 약 · 단맛 중강 자사몰 1kg 48,000원. 공식 상세 페이지는 '다크초콜릿과 부드러운 질감'만 제공하고 구성·배전도를 적지 않아 미확인. 브리프에 있던 '클래식 에스프레소 블렌드'는 2026-12 자사몰 라인업에 없음(에스프레소 블렌드로 대체된 것으로 보이나 공지 미확인).",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "terarosa-new-year",
@@ -736,7 +932,9 @@
       "body_acidity_balance": "단맛 중심 · 산미·바디 미확인",
       "official_url": "https://terarosa.com/product/detail/?ItemCode=100820",
       "notes": "2026-12 판매 중인 2027년 신년 시즌 블렌드(250g/500g/1kg, 27,000원). 구성·배전도 미표기(미확인). 시즌 한정이라 판매 종료될 수 있음.",
-      "search_text": "테라로사 (terarosa) 미확인 안녕 새해 블렌드 (hello, 2027 new year blend) false 캔디드 프루트, 토피의 단맛 드립·에스프레소 겸용 단맛 중심 · 산미·바디 미확인 2026-12 판매 중인 2027년 신년 시즌 블렌드(250g/500g/1kg, 27,000원). 구성·배전도 미표기(미확인). 시즌 한정이라 판매 종료될 수 있음."
+      "search_text": "테라로사 (terarosa) 미확인 안녕 새해 블렌드 (hello, 2027 new year blend) false 캔디드 프루트, 토피의 단맛 드립·에스프레소 겸용 단맛 중심 · 산미·바디 미확인 2026-12 판매 중인 2027년 신년 시즌 블렌드(250g/500g/1kg, 27,000원). 구성·배전도 미표기(미확인). 시즌 한정이라 판매 종료될 수 있음.",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "anthracite-butter-fat-trio",
@@ -753,7 +951,55 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 강",
       "official_url": "https://anthracitecoffee.com/20/?idx=71",
       "notes": "공식 페이지의 구성(5개국)·로스팅 레벨(Medium Dark)·플레이버 그대로. 국가별 비율은 공개하지 않아 미확인. 200g 15,000원. 앤트러사이트 블렌드 중 산미가 가장 낮은 축.",
-      "search_text": "앤트러사이트 (anthracite coffee) 미디엄다크 버터 팻 트리오 (butter fat trio) 미디엄 다크 브라질 · 에티오피아 · 콜롬비아 · 과테말라 · 인도네시아 (비율 미공개) true 볶은 견과, 스파이시, 다크 초콜릿 에스프레소·라떼, 드립 가능 바디 강 · 산미 낮음 · 단맛 강 공식 페이지의 구성(5개국)·로스팅 레벨(medium dark)·플레이버 그대로. 국가별 비율은 공개하지 않아 미확인. 200g 15,000원. 앤트러사이트 블렌드 중 산미가 가장 낮은 축."
+      "search_text": "앤트러사이트 (anthracite coffee) 미디엄다크 버터 팻 트리오 (butter fat trio) 미디엄 다크 브라질 · 에티오피아 · 콜롬비아 · 과테말라 · 인도네시아 (비율 미공개) true 볶은 견과, 스파이시, 다크 초콜릿 에스프레소·라떼, 드립 가능 바디 강 · 산미 낮음 · 단맛 강 공식 페이지의 구성(5개국)·로스팅 레벨(medium dark)·플레이버 그대로. 국가별 비율은 공개하지 않아 미확인. 200g 15,000원. 앤트러사이트 블렌드 중 산미가 가장 낮은 축.",
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "인도네시아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "anthracite-air-dreams",
@@ -770,7 +1016,37 @@
       "body_acidity_balance": "바디 약 · 산미 강 · 단맛 중",
       "official_url": "https://anthracitecoffee.com/20/?idx=72",
       "notes": "앤트러사이트 첫 번째 블렌드. 공식 페이지 구성·Medium Light·플레이버 기준, 케냐 베이스. 비율 미공개(미확인).",
-      "search_text": "앤트러사이트 (anthracite coffee) 미디엄라이트 공기와 꿈 (l'air et les songes) 미디엄 라이트 케냐 · 과테말라 · 에티오피아 (비율 미공개) true 복합적인 플로럴, 레드커런트, 자몽, 캐슈넛, 누가캔디 단맛 필터 중심, 에스프레소 가능 바디 약 · 산미 강 · 단맛 중 앤트러사이트 첫 번째 블렌드. 공식 페이지 구성·medium light·플레이버 기준, 케냐 베이스. 비율 미공개(미확인)."
+      "search_text": "앤트러사이트 (anthracite coffee) 미디엄라이트 공기와 꿈 (l'air et les songes) 미디엄 라이트 케냐 · 과테말라 · 에티오피아 (비율 미공개) true 복합적인 플로럴, 레드커런트, 자몽, 캐슈넛, 누가캔디 단맛 필터 중심, 에스프레소 가능 바디 약 · 산미 강 · 단맛 중 앤트러사이트 첫 번째 블렌드. 공식 페이지 구성·medium light·플레이버 기준, 케냐 베이스. 비율 미공개(미확인).",
+      "components": [
+        {
+          "country": "케냐",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "anthracite-natsume-soseki",
@@ -787,7 +1063,37 @@
       "body_acidity_balance": "바디 중 · 산미 중 · 단맛 중강",
       "official_url": "https://anthracitecoffee.com/20/?idx=75",
       "notes": "'앤트러사이트의 가장 유명한 블렌드'로 공식 소개. 구성·Medium·플레이버는 공식 페이지 기준. 200g 16,000원. 비율 미공개(미확인).",
-      "search_text": "앤트러사이트 (anthracite coffee) 미디엄 나쓰메 소세키 (夏目漱石) 에티오피아 · 콜롬비아 · 과테말라 (비율 미공개) true 시트러스, 아몬드, 밀크초콜릿, 밀크티 같은 여운 드립·에스프레소 겸용 바디 중 · 산미 중 · 단맛 중강 '앤트러사이트의 가장 유명한 블렌드'로 공식 소개. 구성·medium·플레이버는 공식 페이지 기준. 200g 16,000원. 비율 미공개(미확인)."
+      "search_text": "앤트러사이트 (anthracite coffee) 미디엄 나쓰메 소세키 (夏目漱石) 에티오피아 · 콜롬비아 · 과테말라 (비율 미공개) true 시트러스, 아몬드, 밀크초콜릿, 밀크티 같은 여운 드립·에스프레소 겸용 바디 중 · 산미 중 · 단맛 중강 '앤트러사이트의 가장 유명한 블렌드'로 공식 소개. 구성·medium·플레이버는 공식 페이지 기준. 200g 16,000원. 비율 미공개(미확인).",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "anthracite-william-blake",
@@ -804,7 +1110,37 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 강",
       "official_url": "https://anthracitecoffee.com/20/?idx=76",
       "notes": "공식 페이지 구성·Dark·플레이버 기준. 200g 17,000원. 콜드브루 제품도 같은 블렌드로 판매. 비율 미공개(미확인).",
-      "search_text": "앤트러사이트 (anthracite coffee) 다크 윌리엄 블레이크 (william blake) 케냐 · 과테말라 · 에티오피아 (비율 미공개) true 대추야자, 블랙커런트, 카카오닙 에스프레소·라떼, 콜드브루 바디 강 · 산미 낮음 · 단맛 강 공식 페이지 구성·dark·플레이버 기준. 200g 17,000원. 콜드브루 제품도 같은 블렌드로 판매. 비율 미공개(미확인)."
+      "search_text": "앤트러사이트 (anthracite coffee) 다크 윌리엄 블레이크 (william blake) 케냐 · 과테말라 · 에티오피아 (비율 미공개) true 대추야자, 블랙커런트, 카카오닙 에스프레소·라떼, 콜드브루 바디 강 · 산미 낮음 · 단맛 강 공식 페이지 구성·dark·플레이버 기준. 200g 17,000원. 콜드브루 제품도 같은 블렌드로 판매. 비율 미공개(미확인).",
+      "components": [
+        {
+          "country": "케냐",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "namusairo-rite-of-spring",
@@ -821,7 +1157,19 @@
       "body_acidity_balance": "바디 중 · 산미 강 · 단맛 중",
       "official_url": "https://namusairo.com/product/detail.html?product_no=484",
       "notes": "단일 국가(에티오피아) 안에서 여러 농장·로트를 해마다 바꿔 조합하는 블렌드로, 공식 페이지에 산지·품종·가공법·볶음도(Medium)·향미가 모두 공개됨. 200g 18,000원. 같은 해라도 배합 로트가 달라질 수 있음.",
-      "search_text": "나무사이로 (namusairo) 미디엄 봄의 제전 (rite of spring) 미디엄 (medium) 에티오피아 100% (벤티넨카·게뎁 등 복수 로트 블렌드) true 블루베리, 라즈베리, 장미, 향기로운 과일 향 필터(핸드드립)·에스프레소 바디 중 · 산미 강 · 단맛 중 단일 국가(에티오피아) 안에서 여러 농장·로트를 해마다 바꿔 조합하는 블렌드로, 공식 페이지에 산지·품종·가공법·볶음도(medium)·향미가 모두 공개됨. 200g 18,000원. 같은 해라도 배합 로트가 달라질 수 있음."
+      "search_text": "나무사이로 (namusairo) 미디엄 봄의 제전 (rite of spring) 미디엄 (medium) 에티오피아 100% (벤티넨카·게뎁 등 복수 로트 블렌드) true 블루베리, 라즈베리, 장미, 향기로운 과일 향 필터(핸드드립)·에스프레소 바디 중 · 산미 강 · 단맛 중 단일 국가(에티오피아) 안에서 여러 농장·로트를 해마다 바꿔 조합하는 블렌드로, 공식 페이지에 산지·품종·가공법·볶음도(medium)·향미가 모두 공개됨. 200g 18,000원. 같은 해라도 배합 로트가 달라질 수 있음.",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 100.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "namusairo-dark-wood",
@@ -838,7 +1186,28 @@
       "body_acidity_balance": "바디 강 · 산미 약 · 단맛 강",
       "official_url": "https://namusairo.com/product/%EC%8B%A4%EC%86%8D%ED%98%95%EB%8B%A4%ED%81%AC%EC%9A%B0%EB%93%9C/26/",
       "notes": "공식 상품 페이지의 원산지·볶음도(Dark)·향미 기준. 200g 15,000원 / 1kg 48,000원(실속형). 데이비드 달링의 곡 'Dark Wood'에서 이름.",
-      "search_text": "나무사이로 (namusairo) 다크 다크우드 (darkwood) 다크 (dark) 에티오피아 · 과테말라 (비율 미공개) true 베리, 초콜릿, 농밀한 단맛, 감칠맛 에스프레소 중심, 드립 가능 바디 강 · 산미 약 · 단맛 강 공식 상품 페이지의 원산지·볶음도(dark)·향미 기준. 200g 15,000원 / 1kg 48,000원(실속형). 데이비드 달링의 곡 'dark wood'에서 이름."
+      "search_text": "나무사이로 (namusairo) 다크 다크우드 (darkwood) 다크 (dark) 에티오피아 · 과테말라 (비율 미공개) true 베리, 초콜릿, 농밀한 단맛, 감칠맛 에스프레소 중심, 드립 가능 바디 강 · 산미 약 · 단맛 강 공식 상품 페이지의 원산지·볶음도(dark)·향미 기준. 200g 15,000원 / 1kg 48,000원(실속형). 데이비드 달링의 곡 'dark wood'에서 이름.",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "namusairo-land-of-plenty",
@@ -855,7 +1224,37 @@
       "body_acidity_balance": "바디 중강 · 산미 낮음 · 단맛 강",
       "official_url": "https://namusairo.com/product/%EC%8B%A4%EC%86%8D%ED%98%95%ED%92%8D%EC%9A%94%EB%A1%9C%EC%9A%B4-%EB%95%85/33/",
       "notes": "나무사이로 베스트셀러 블렌드. 공식 영문 설명 'low acidity, refreshing finish — easy to brew with any types of equipment'. 200g 13,500원.",
-      "search_text": "나무사이로 (namusairo) 다크 풍요로운 땅 (land of plenty) 다크 (dark) 브라질 · 콜롬비아 · 과테말라 (비율 미공개) true 밀크초콜릿, 땅콩카라멜, 오렌지, 향신료, 흑설탕 에스프레소·라떼·드립 모두 바디 중강 · 산미 낮음 · 단맛 강 나무사이로 베스트셀러 블렌드. 공식 영문 설명 'low acidity, refreshing finish — easy to brew with any types of equipment'. 200g 13,500원."
+      "search_text": "나무사이로 (namusairo) 다크 풍요로운 땅 (land of plenty) 다크 (dark) 브라질 · 콜롬비아 · 과테말라 (비율 미공개) true 밀크초콜릿, 땅콩카라멜, 오렌지, 향신료, 흑설탕 에스프레소·라떼·드립 모두 바디 중강 · 산미 낮음 · 단맛 강 나무사이로 베스트셀러 블렌드. 공식 영문 설명 'low acidity, refreshing finish — easy to brew with any types of equipment'. 200g 13,500원.",
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "namusairo-french",
@@ -872,7 +1271,46 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 강",
       "official_url": "https://namusairo.com/product/%EC%8B%A4%EC%86%8D%ED%98%95%ED%94%84%EB%A0%8C%EC%B9%98/601/",
       "notes": "공식 표기 '볶음도 French'. 손님이 많은 커피바에서 긴 시간 안정적으로 내리도록 만든 블렌드라고 공식 페이지에 설명. 200g 13,000원.",
-      "search_text": "나무사이로 (namusairo) 다크 프렌치 (french) 프렌치 (다크) 과테말라 · 인도 · 니카라과 · 에티오피아 (비율 미공개) true 다크초콜릿, 초코브라우니, 볶은 아몬드, 흑당, 버터처럼 부드러움 에스프레소·라떼(매장 대량 추출) 바디 강 · 산미 낮음 · 단맛 강 공식 표기 '볶음도 french'. 손님이 많은 커피바에서 긴 시간 안정적으로 내리도록 만든 블렌드라고 공식 페이지에 설명. 200g 13,000원."
+      "search_text": "나무사이로 (namusairo) 다크 프렌치 (french) 프렌치 (다크) 과테말라 · 인도 · 니카라과 · 에티오피아 (비율 미공개) true 다크초콜릿, 초코브라우니, 볶은 아몬드, 흑당, 버터처럼 부드러움 에스프레소·라떼(매장 대량 추출) 바디 강 · 산미 낮음 · 단맛 강 공식 표기 '볶음도 french'. 손님이 많은 커피바에서 긴 시간 안정적으로 내리도록 만든 블렌드라고 공식 페이지에 설명. 200g 13,000원.",
+      "components": [
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "니카라과",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "felt-seasonal-espresso",
@@ -889,7 +1327,46 @@
       "body_acidity_balance": "바디 중 · 산미 중 · 단맛 중강",
       "official_url": "https://www.wconcept.co.kr/Product/301868750",
       "notes": "농장·가공까지 공개한 구성은 펠트 공식 브랜드스토어(W컨셉) 표기. 로스팅 정도(미디엄 라이트)는 컬리 상품정보 기준 — 펠트 자사몰은 배전도를 문장으로만 안내. 200g 15,000원. 계절마다 구성이 바뀌는 블렌드.",
-      "search_text": "펠트커피 (felt coffee) 미디엄라이트 시즈널 에스프레소 블렌드 (seasonal espresso blend) 미디엄 라이트 온두라스 파라이네마 워시드 40% · 에티오피아 구지 샤키소 테로 내추럴 30% · 코스타리카 에르바수 비야사르치 허니 15% · 파나마 라 산타 카투아이 워시드 15% true 잘 익은 과일, 카라멜 단맛, 실크 같은 질감 에스프레소·우유 베리에이션, 드립 가능 바디 중 · 산미 중 · 단맛 중강 농장·가공까지 공개한 구성은 펠트 공식 브랜드스토어(w컨셉) 표기. 로스팅 정도(미디엄 라이트)는 컬리 상품정보 기준 — 펠트 자사몰은 배전도를 문장으로만 안내. 200g 15,000원. 계절마다 구성이 바뀌는 블렌드."
+      "search_text": "펠트커피 (felt coffee) 미디엄라이트 시즈널 에스프레소 블렌드 (seasonal espresso blend) 미디엄 라이트 온두라스 파라이네마 워시드 40% · 에티오피아 구지 샤키소 테로 내추럴 30% · 코스타리카 에르바수 비야사르치 허니 15% · 파나마 라 산타 카투아이 워시드 15% true 잘 익은 과일, 카라멜 단맛, 실크 같은 질감 에스프레소·우유 베리에이션, 드립 가능 바디 중 · 산미 중 · 단맛 중강 농장·가공까지 공개한 구성은 펠트 공식 브랜드스토어(w컨셉) 표기. 로스팅 정도(미디엄 라이트)는 컬리 상품정보 기준 — 펠트 자사몰은 배전도를 문장으로만 안내. 200g 15,000원. 계절마다 구성이 바뀌는 블렌드.",
+      "components": [
+        {
+          "country": "온두라스",
+          "region": "",
+          "farm": "파라이네마",
+          "process": "워시드",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "구지 샤키소 테로",
+          "process": "내추럴",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "에르바수 비야사르치",
+          "process": "허니",
+          "ratioPct": 15.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "파나마",
+          "region": "",
+          "farm": "라 산타 카투아이",
+          "process": "워시드",
+          "ratioPct": 15.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "felt-classic-espresso",
@@ -899,14 +1376,35 @@
       "roastery": "펠트커피 (FELT Coffee)",
       "blend_name": "클래식 에스프레소 블렌드 (Classic Espresso Blend)",
       "roast_level": "미디엄",
-      "composition": "콜롬비아 50% · 코스타리카 50% (2026-12 29CM 표기) — 과거 표기는 콜롬비아 50%·과테말라 30%·코스타리카 20%",
+      "composition": "콜롬비아 50% · 코스타리카 50% (2026-12 29CM 표기)",
       "composition_disclosed": true,
       "tasting_notes": "밀크초콜릿·다크초콜릿, 은은한 산미, 견과류 고소함",
       "recommended_use": "에스프레소·라떼",
       "body_acidity_balance": "바디 중강 · 산미 약 · 단맛 강",
       "official_url": "https://www.29cm.co.kr/products/1915394",
-      "notes": "같은 상품의 구성 표기가 판매처·시점에 따라 다름 — 29CM(2026-12)은 콜롬비아 50%·코스타리카 50%, W컨셉은 콜롬비아 50%·과테말라 30%·코스타리카 20%. 로트에 따라 배합이 바뀌는 것으로 보이나 공식 공지 미확인. 200g 13,000원. 펠트 공식 설명 'FELT가 생각하는 커피의 클래식'.",
-      "search_text": "펠트커피 (felt coffee) 미디엄 클래식 에스프레소 블렌드 (classic espresso blend) 콜롬비아 50% · 코스타리카 50% (2026-12 29cm 표기) — 과거 표기는 콜롬비아 50%·과테말라 30%·코스타리카 20% true 밀크초콜릿·다크초콜릿, 은은한 산미, 견과류 고소함 에스프레소·라떼 바디 중강 · 산미 약 · 단맛 강 같은 상품의 구성 표기가 판매처·시점에 따라 다름 — 29cm(2026-12)은 콜롬비아 50%·코스타리카 50%, w컨셉은 콜롬비아 50%·과테말라 30%·코스타리카 20%. 로트에 따라 배합이 바뀌는 것으로 보이나 공식 공지 미확인. 200g 13,000원. 펠트 공식 설명 'felt가 생각하는 커피의 클래식'."
+      "notes": "같은 상품의 구성 표기가 판매처·시점에 따라 다름 — 29CM(2026-12)은 콜롬비아 50%·코스타리카 50%, W컨셉은 콜롬비아 50%·과테말라 30%·코스타리카 20%. 로트에 따라 배합이 바뀌는 것으로 보이나 공식 공지 미확인. 200g 13,000원. 펠트 공식 설명 'FELT가 생각하는 커피의 클래식'. · 과거 표기: 콜롬비아 50% · 과테말라 30% · 코스타리카 20%",
+      "search_text": "펠트커피 (felt coffee) 미디엄 클래식 에스프레소 블렌드 (classic espresso blend) 콜롬비아 50% · 코스타리카 50% (2026-12 29cm 표기) — 과거 표기는 콜롬비아 50%·과테말라 30%·코스타리카 20% true 밀크초콜릿·다크초콜릿, 은은한 산미, 견과류 고소함 에스프레소·라떼 바디 중강 · 산미 약 · 단맛 강 같은 상품의 구성 표기가 판매처·시점에 따라 다름 — 29cm(2026-12)은 콜롬비아 50%·코스타리카 50%, w컨셉은 콜롬비아 50%·과테말라 30%·코스타리카 20%. 로트에 따라 배합이 바뀌는 것으로 보이나 공식 공지 미확인. 200g 13,000원. 펠트 공식 설명 'felt가 생각하는 커피의 클래식'.",
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "center-icebreaker",
@@ -923,7 +1421,28 @@
       "body_acidity_balance": "바디 중 · 산미 중 · 단맛 중강",
       "official_url": "https://www.centercoffee.co.kr/coffeewholesale",
       "notes": "구성·농장은 센터커피 공식 도매 안내 페이지 기준. 로스팅 정도는 코피바이미 표기(미디엄)이며 센터커피 공식 페이지에는 배전도 표기가 없음. 210g 17,000원. 2024년 무렵 배합을 리뉴얼.",
-      "search_text": "센터커피 (center coffee) 미디엄 아이스브레이커 (icebreaker blend) 콜롬비아 나리뇨 아폰테 카스티요 허니 50% · 브라질 파젠다 헤크레우 옐로우 버본 내추럴 50% true 빨간 사과, 흑설탕, 마카다미아, 자두, 바닐라 같은 긴 단맛 에스프레소·필터·라떼 바디 중 · 산미 중 · 단맛 중강 구성·농장은 센터커피 공식 도매 안내 페이지 기준. 로스팅 정도는 코피바이미 표기(미디엄)이며 센터커피 공식 페이지에는 배전도 표기가 없음. 210g 17,000원. 2024년 무렵 배합을 리뉴얼."
+      "search_text": "센터커피 (center coffee) 미디엄 아이스브레이커 (icebreaker blend) 콜롬비아 나리뇨 아폰테 카스티요 허니 50% · 브라질 파젠다 헤크레우 옐로우 버본 내추럴 50% true 빨간 사과, 흑설탕, 마카다미아, 자두, 바닐라 같은 긴 단맛 에스프레소·필터·라떼 바디 중 · 산미 중 · 단맛 중강 구성·농장은 센터커피 공식 도매 안내 페이지 기준. 로스팅 정도는 코피바이미 표기(미디엄)이며 센터커피 공식 페이지에는 배전도 표기가 없음. 210g 17,000원. 2024년 무렵 배합을 리뉴얼.",
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "나리뇨 아폰테 카스티요",
+          "process": "허니",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "파젠다 헤크레우 옐로우 버본",
+          "process": "내추럴",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "center-may-day",
@@ -940,7 +1459,37 @@
       "body_acidity_balance": "바디 중강 · 산미 중 · 단맛 중강",
       "official_url": "https://www.centercoffee.co.kr/88/?idx=267",
       "notes": "공식 페이지에 'For Espresso'로 표기. 구성은 공식 도매 안내 기준, 배전도는 공개하지 않아 미확인. 210g 15,000원.",
-      "search_text": "센터커피 (center coffee) 미확인 메이데이 (may day blend) 과테말라 우에우에테낭고 shb ep 워시드 40% · 콜롬비아 시에라 네바다 ep 워시드 30% · 에티오피아 예가체페 아리차 내추럴 30% true 건자두, 캐러멜, 다크초콜릿, 시럽 같은 바디 에스프레소 중심 바디 중강 · 산미 중 · 단맛 중강 공식 페이지에 'for espresso'로 표기. 구성은 공식 도매 안내 기준, 배전도는 공개하지 않아 미확인. 210g 15,000원."
+      "search_text": "센터커피 (center coffee) 미확인 메이데이 (may day blend) 과테말라 우에우에테낭고 shb ep 워시드 40% · 콜롬비아 시에라 네바다 ep 워시드 30% · 에티오피아 예가체페 아리차 내추럴 30% true 건자두, 캐러멜, 다크초콜릿, 시럽 같은 바디 에스프레소 중심 바디 중강 · 산미 중 · 단맛 중강 공식 페이지에 'for espresso'로 표기. 구성은 공식 도매 안내 기준, 배전도는 공개하지 않아 미확인. 210g 15,000원.",
+      "components": [
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "우에우에테낭고 SHB EP",
+          "process": "워시드",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "시에라 네바다 EP",
+          "process": "워시드",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "예가체페 아리차",
+          "process": "내추럴",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "center-friday",
@@ -957,7 +1506,37 @@
       "body_acidity_balance": "바디 중 · 산미 약 · 단맛 중강",
       "official_url": "https://www.centercoffee.co.kr/coffeewholesale",
       "notes": "구성·농장은 공식 도매 안내 기준. 저산미·부드러운 바디 지향으로 소개되며 배전도는 미표기(미확인). 210g/500g.",
-      "search_text": "센터커피 (center coffee) 미확인 프라이데이 (friday blend) 브라질 다스 알마스 버본 펄프드 내추럴 50% · 콜롬비아 라 플라타 카투라 워시드 30% · 에티오피아 예가체페 아리차 내추럴 20% true 블랙베리, 구운 아몬드, 밀크초콜릿, 낮은 산미 에스프레소·라떼·아메리카노 바디 중 · 산미 약 · 단맛 중강 구성·농장은 공식 도매 안내 기준. 저산미·부드러운 바디 지향으로 소개되며 배전도는 미표기(미확인). 210g/500g."
+      "search_text": "센터커피 (center coffee) 미확인 프라이데이 (friday blend) 브라질 다스 알마스 버본 펄프드 내추럴 50% · 콜롬비아 라 플라타 카투라 워시드 30% · 에티오피아 예가체페 아리차 내추럴 20% true 블랙베리, 구운 아몬드, 밀크초콜릿, 낮은 산미 에스프레소·라떼·아메리카노 바디 중 · 산미 약 · 단맛 중강 구성·농장은 공식 도매 안내 기준. 저산미·부드러운 바디 지향으로 소개되며 배전도는 미표기(미확인). 210g/500g.",
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "다스 알마스 버본 펄프드",
+          "process": "내추럴",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "라 플라타 카투라",
+          "process": "워시드",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "예가체페 아리차",
+          "process": "내추럴",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "blackup-nero",
@@ -974,7 +1553,9 @@
       "body_acidity_balance": "바디 중강 · 산미 약 · 단맛 중강",
       "official_url": "https://blackupcoffee.com/product/%EB%84%A4%EB%A1%9C-%EB%B8%94%EB%A0%8C%EB%93%9C/333/category/108/display/1/",
       "notes": "블랙업은 로스팅을 Difluid Omni 색도값으로 표기(값이 높을수록 밝음) — 네로 61/Medium Dark. 산지 구성과 비율은 공개하지 않아 미확인. 200g 15,000원. 부산 로스터리.",
-      "search_text": "블랙업커피 (blackup coffee) 미디엄다크 네로 (nero) 미디엄 다크 (difluid 색도 61) 미확인 false 좋은 밸런스, 초콜릿, 견과류, 달콤한 여운 에스프레소·라떼·드립 모두 바디 중강 · 산미 약 · 단맛 중강 블랙업은 로스팅을 difluid omni 색도값으로 표기(값이 높을수록 밝음) — 네로 61/medium dark. 산지 구성과 비율은 공개하지 않아 미확인. 200g 15,000원. 부산 로스터리."
+      "search_text": "블랙업커피 (blackup coffee) 미디엄다크 네로 (nero) 미디엄 다크 (difluid 색도 61) 미확인 false 좋은 밸런스, 초콜릿, 견과류, 달콤한 여운 에스프레소·라떼·드립 모두 바디 중강 · 산미 약 · 단맛 중강 블랙업은 로스팅을 difluid omni 색도값으로 표기(값이 높을수록 밝음) — 네로 61/medium dark. 산지 구성과 비율은 공개하지 않아 미확인. 200g 15,000원. 부산 로스터리.",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "blackup-mono",
@@ -991,7 +1572,9 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 중강",
       "official_url": "https://blackupcoffee.com/product/%EB%AA%A8%EB%85%B8-%EB%B8%94%EB%A0%8C%EB%93%9C/631/category/108/display/1/",
       "notes": "색도 56/Dark. 네로보다 어둡게 볶은 라인. 구성·비율 미공개(미확인). 200g 15,000원.",
-      "search_text": "블랙업커피 (blackup coffee) 다크 모노 (mono) 다크 (difluid 색도 56) 미확인 false 다크초콜릿, 헤이즐넛, 흑설탕 에스프레소·라떼 바디 강 · 산미 낮음 · 단맛 중강 색도 56/dark. 네로보다 어둡게 볶은 라인. 구성·비율 미공개(미확인). 200g 15,000원."
+      "search_text": "블랙업커피 (blackup coffee) 다크 모노 (mono) 다크 (difluid 색도 56) 미확인 false 다크초콜릿, 헤이즐넛, 흑설탕 에스프레소·라떼 바디 강 · 산미 낮음 · 단맛 중강 색도 56/dark. 네로보다 어둡게 볶은 라인. 구성·비율 미공개(미확인). 200g 15,000원.",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "blackup-seongsu-sway",
@@ -1008,7 +1591,9 @@
       "body_acidity_balance": "바디 중강 · 산미 약 · 단맛 중강",
       "official_url": "https://blackupcoffee.com/product/%EB%B8%94%EB%9E%99%EC%97%85%EC%BB%A4%ED%94%BC-x-%EB%B8%8C%EB%A0%88%EB%B9%8C-%EC%84%B1%EC%88%98%EC%8A%A4%EC%9B%A8%EC%9D%B4-%EB%B8%94%EB%A0%8C%EB%93%9C/1137/category/108/display/1/",
       "notes": "브레빌 협업 블렌드. 색도 61/Medium Dark, 구성·비율 미공개(미확인). 200g 16,000원.",
-      "search_text": "블랙업커피 (blackup coffee) 미디엄다크 성수스웨이 (seongsu sway, 블랙업×브레빌) 미디엄 다크 (difluid 색도 61) 미확인 false 밀크초콜릿, 캐러멜, 베리, 라운드한 밸런스 에스프레소·라떼 바디 중강 · 산미 약 · 단맛 중강 브레빌 협업 블렌드. 색도 61/medium dark, 구성·비율 미공개(미확인). 200g 16,000원."
+      "search_text": "블랙업커피 (blackup coffee) 미디엄다크 성수스웨이 (seongsu sway, 블랙업×브레빌) 미디엄 다크 (difluid 색도 61) 미확인 false 밀크초콜릿, 캐러멜, 베리, 라운드한 밸런스 에스프레소·라떼 바디 중강 · 산미 약 · 단맛 중강 브레빌 협업 블렌드. 색도 61/medium dark, 구성·비율 미공개(미확인). 200g 16,000원.",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "lowkey-blend",
@@ -1025,7 +1610,9 @@
       "body_acidity_balance": "바디 중 · 산미 약~중 · 단맛 중강",
       "official_url": "https://lowkeycoffee.com/company",
       "notes": "로우키 공식 사이트는 '고소하고 부드러운 산미가 감도는 커피'라는 라인업 설명만 제공하고, 상품 상세는 이미지라 구성·배전도 텍스트를 확인하지 못해 미확인. 구매 후기 블로그가 상품 페이지 표기로 브라질 50%·엘살바도르 42.5%·콜롬비아 7.5%, 중약배전을 인용했으나 공식 원문 확인 전이라 값으로 넣지 않음. 200g 16,000원 / 500g 22,000원.",
-      "search_text": "로우키 (lowkey coffee) 미확인 로우키 블렌드 (lowkey blend) false 고소함, 부드러운 산미, 담백한 단맛 에스프레소·드립·라떼 바디 중 · 산미 약~중 · 단맛 중강 로우키 공식 사이트는 '고소하고 부드러운 산미가 감도는 커피'라는 라인업 설명만 제공하고, 상품 상세는 이미지라 구성·배전도 텍스트를 확인하지 못해 미확인. 구매 후기 블로그가 상품 페이지 표기로 브라질 50%·엘살바도르 42.5%·콜롬비아 7.5%, 중약배전을 인용했으나 공식 원문 확인 전이라 값으로 넣지 않음. 200g 16,000원 / 500g 22,000원."
+      "search_text": "로우키 (lowkey coffee) 미확인 로우키 블렌드 (lowkey blend) false 고소함, 부드러운 산미, 담백한 단맛 에스프레소·드립·라떼 바디 중 · 산미 약~중 · 단맛 중강 로우키 공식 사이트는 '고소하고 부드러운 산미가 감도는 커피'라는 라인업 설명만 제공하고, 상품 상세는 이미지라 구성·배전도 텍스트를 확인하지 못해 미확인. 구매 후기 블로그가 상품 페이지 표기로 브라질 50%·엘살바도르 42.5%·콜롬비아 7.5%, 중약배전을 인용했으나 공식 원문 확인 전이라 값으로 넣지 않음. 200g 16,000원 / 500g 22,000원.",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "lowkey-classico",
@@ -1042,7 +1629,9 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 중강",
       "official_url": "https://lowkeycoffee.com/company",
       "notes": "공식 라인업 설명 '다크초콜릿처럼 묵직하고 진한 여운이 남는 커피'. 상품 상세가 이미지라 구성·배전도 미확인. 200g 16,000원 / 500g 22,000원.",
-      "search_text": "로우키 (lowkey coffee) 미확인 클라시코 블렌드 (classico blend) false 다크초콜릿처럼 묵직하고 진한 여운 에스프레소·라떼 바디 강 · 산미 낮음 · 단맛 중강 공식 라인업 설명 '다크초콜릿처럼 묵직하고 진한 여운이 남는 커피'. 상품 상세가 이미지라 구성·배전도 미확인. 200g 16,000원 / 500g 22,000원."
+      "search_text": "로우키 (lowkey coffee) 미확인 클라시코 블렌드 (classico blend) false 다크초콜릿처럼 묵직하고 진한 여운 에스프레소·라떼 바디 강 · 산미 낮음 · 단맛 중강 공식 라인업 설명 '다크초콜릿처럼 묵직하고 진한 여운이 남는 커피'. 상품 상세가 이미지라 구성·배전도 미확인. 200g 16,000원 / 500g 22,000원.",
+      "components": [],
+      "disclosure_level": "undisclosed"
     },
     {
       "id": "bb-black-suit",
@@ -1059,7 +1648,37 @@
       "body_acidity_balance": "바디 중강 · 산미 약 · 단맛 강",
       "official_url": "https://www.beanbrothers.co.kr/info/coffeewiki_detail?cateCd=006008002&goodsNo=1000001116",
       "notes": "빈브라더스 커피위키(공식)의 비율·로스팅 레벨 그대로. Loring S70 열풍식 로스팅. 2013년부터 운영한 대표 블렌드, 200g 17,000원. 로스팅 후 2주 안 섭취 권장.",
-      "search_text": "빈브라더스 (bean brothers) 미디엄다크 블랙수트 (black suit) 미디엄 다크 (중강배전) 브라질 60% · 콜롬비아 25% · 에티오피아 15% true 초콜릿, 구운 견과, 긴 단맛 여운 (sweet·complex·chocolatey) 에스프레소·라떼·아메리카노 바디 중강 · 산미 약 · 단맛 강 빈브라더스 커피위키(공식)의 비율·로스팅 레벨 그대로. loring s70 열풍식 로스팅. 2013년부터 운영한 대표 블렌드, 200g 17,000원. 로스팅 후 2주 안 섭취 권장."
+      "search_text": "빈브라더스 (bean brothers) 미디엄다크 블랙수트 (black suit) 미디엄 다크 (중강배전) 브라질 60% · 콜롬비아 25% · 에티오피아 15% true 초콜릿, 구운 견과, 긴 단맛 여운 (sweet·complex·chocolatey) 에스프레소·라떼·아메리카노 바디 중강 · 산미 약 · 단맛 강 빈브라더스 커피위키(공식)의 비율·로스팅 레벨 그대로. loring s70 열풍식 로스팅. 2013년부터 운영한 대표 블렌드, 200g 17,000원. 로스팅 후 2주 안 섭취 권장.",
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 60.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 25.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 15.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "bb-malt",
@@ -1076,7 +1695,37 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 중강",
       "official_url": "https://www.beanbrothers.co.kr/info/coffeewiki_detail?cateCd=006008002&goodsNo=1000001115",
       "notes": "로부스타 50%를 쓰는 블렌드(2020년 출시). 공식 위키에 블렌드 접근·비율·Loring S70 로스팅까지 공개. 바닐라 시럽을 더하면 곡물 단맛이 강조된다고 안내.",
-      "search_text": "빈브라더스 (bean brothers) 미디엄다크 몰트 (malt) 미디엄 다크 (중강배전) 인도 로부스타 50% · 브라질 35% · 콜롬비아 15% true 구운 맥아, 아몬드, 곡물의 단맛 (malty·balanced·chocolatey) 아메리카노·라떼 바디 강 · 산미 낮음 · 단맛 중강 로부스타 50%를 쓰는 블렌드(2020년 출시). 공식 위키에 블렌드 접근·비율·loring s70 로스팅까지 공개. 바닐라 시럽을 더하면 곡물 단맛이 강조된다고 안내."
+      "search_text": "빈브라더스 (bean brothers) 미디엄다크 몰트 (malt) 미디엄 다크 (중강배전) 인도 로부스타 50% · 브라질 35% · 콜롬비아 15% true 구운 맥아, 아몬드, 곡물의 단맛 (malty·balanced·chocolatey) 아메리카노·라떼 바디 강 · 산미 낮음 · 단맛 중강 로부스타 50%를 쓰는 블렌드(2020년 출시). 공식 위키에 블렌드 접근·비율·loring s70 로스팅까지 공개. 바닐라 시럽을 더하면 곡물 단맛이 강조된다고 안내.",
+      "components": [
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "로부스타",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 35.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 15.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "bb-seventy",
@@ -1093,7 +1742,37 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 중강",
       "official_url": "https://www.beanbrothers.co.kr/goods/goods_view.php?goodsNo=1000000256",
       "notes": "자사 상품 페이지의 FACT SHEET(블렌드 구성·Dark) 그대로. ColorTrack 컬러값 70에서 이름을 땄고 블랙수트보다 묵직·저산미. 200g 16,000원.",
-      "search_text": "빈브라더스 (bean brothers) 다크 세븐티 (seventy) 다크 (colortrack 70) 브라질 피베리 sl1071 50% · 멕시코 라 트리부 30% · 인도 플랜테이션 b 20% true 카카오닙스, 달고나의 달콤 쌉싸름함, 구운 견과 라떼·에스프레소 바디 강 · 산미 낮음 · 단맛 중강 자사 상품 페이지의 fact sheet(블렌드 구성·dark) 그대로. colortrack 컬러값 70에서 이름을 땄고 블랙수트보다 묵직·저산미. 200g 16,000원."
+      "search_text": "빈브라더스 (bean brothers) 다크 세븐티 (seventy) 다크 (colortrack 70) 브라질 피베리 sl1071 50% · 멕시코 라 트리부 30% · 인도 플랜테이션 b 20% true 카카오닙스, 달고나의 달콤 쌉싸름함, 구운 견과 라떼·에스프레소 바디 강 · 산미 낮음 · 단맛 중강 자사 상품 페이지의 fact sheet(블렌드 구성·dark) 그대로. colortrack 컬러값 70에서 이름을 땄고 블랙수트보다 묵직·저산미. 200g 16,000원.",
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "피베리 SL1071",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "멕시코",
+          "region": "",
+          "farm": "라 트리부",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "플랜테이션 B",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "180-chocolate",
@@ -1110,7 +1789,37 @@
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 강",
       "official_url": "https://180coffee.com/product/180%EC%BB%A4%ED%94%BC%EB%A1%9C%EC%8A%A4%ED%84%B0%EC%8A%A4-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%B8%94%EB%A0%8C%EB%93%9C-%EC%BB%A4%ED%94%BC-200g/308/",
       "notes": "구성 비율은 공식 판매처(코케) 상품 표기, 로스팅 포인트(2차 팝 직전)는 180커피로스터스 납품 소개 기준. 200g 15,800원. 시그니처 블렌드 상품에서 '초콜릿' 옵션으로 판매.",
-      "search_text": "180커피로스터스 (180 coffee roasters) 다크 초콜릿 블렌드 (chocolate blend) 다크 (2차 팝 직전 배출) 콜롬비아 50% · 브라질 30% · 인도 20% true 초콜릿, 카카오닙스, 카라멜, 긴 단맛 에스프레소·라떼 바디 강 · 산미 낮음 · 단맛 강 구성 비율은 공식 판매처(코케) 상품 표기, 로스팅 포인트(2차 팝 직전)는 180커피로스터스 납품 소개 기준. 200g 15,800원. 시그니처 블렌드 상품에서 '초콜릿' 옵션으로 판매."
+      "search_text": "180커피로스터스 (180 coffee roasters) 다크 초콜릿 블렌드 (chocolate blend) 다크 (2차 팝 직전 배출) 콜롬비아 50% · 브라질 30% · 인도 20% true 초콜릿, 카카오닙스, 카라멜, 긴 단맛 에스프레소·라떼 바디 강 · 산미 낮음 · 단맛 강 구성 비율은 공식 판매처(코케) 상품 표기, 로스팅 포인트(2차 팝 직전)는 180커피로스터스 납품 소개 기준. 200g 15,800원. 시그니처 블렌드 상품에서 '초콜릿' 옵션으로 판매.",
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "180-ivory",
@@ -1127,7 +1836,28 @@
       "body_acidity_balance": "바디 중강 · 산미 약~중 · 단맛 중강",
       "official_url": "https://180coffee.com/product/180%EC%BB%A4%ED%94%BC%EB%A1%9C%EC%8A%A4%ED%84%B0%EC%8A%A4-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%B8%94%EB%A0%8C%EB%93%9C-%EC%BB%A4%ED%94%BC-200g/308/",
       "notes": "구성·로스팅 포인트는 판매처(코케비즈) 상품 표기(미디엄 다크, 콜롬비아 70%·브라질 30%). 200g 15,800원. 데일리·납품용 라인.",
-      "search_text": "180커피로스터스 (180 coffee roasters) 미디엄다크 아이보리 블렌드 (ivory blend) 미디엄 다크 콜롬비아 70% · 브라질 30% true 아몬드, 구운 견과, 다크초콜릿, 우유와 만났을 때의 단맛 라떼·아메리카노 바디 중강 · 산미 약~중 · 단맛 중강 구성·로스팅 포인트는 판매처(코케비즈) 상품 표기(미디엄 다크, 콜롬비아 70%·브라질 30%). 200g 15,800원. 데일리·납품용 라인."
+      "search_text": "180커피로스터스 (180 coffee roasters) 미디엄다크 아이보리 블렌드 (ivory blend) 미디엄 다크 콜롬비아 70% · 브라질 30% true 아몬드, 구운 견과, 다크초콜릿, 우유와 만났을 때의 단맛 라떼·아메리카노 바디 중강 · 산미 약~중 · 단맛 중강 구성·로스팅 포인트는 판매처(코케비즈) 상품 표기(미디엄 다크, 콜롬비아 70%·브라질 30%). 200g 15,800원. 데일리·납품용 라인.",
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 70.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "180-violet",
@@ -1144,7 +1874,28 @@
       "body_acidity_balance": "바디 약~중 · 산미 강 · 단맛 중",
       "official_url": "https://180coffee.com/product/180%EC%BB%A4%ED%94%BC%EB%A1%9C%EC%8A%A4%ED%84%B0%EC%8A%A4-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EB%B8%94%EB%A0%8C%EB%93%9C-%EC%BB%A4%ED%94%BC-200g/308/",
       "notes": "구성 비율은 공식 판매처(코케) 표기, 로스팅 포인트(1차 팝 종료 전 배출)는 180커피로스터스 납품 소개 기준 — 180의 블렌드 중 가장 밝은 축. 200g 15,800원.",
-      "search_text": "180커피로스터스 (180 coffee roasters) 미디엄라이트 바이올렛 블렌드 (violet blend) 라이트~미디엄 (1차 팝 종료 전 배출) 콜롬비아 60% · 에티오피아 40% true 오렌지, 건포도, 카라멜, 화사한 과일 산미 에스프레소·필터 바디 약~중 · 산미 강 · 단맛 중 구성 비율은 공식 판매처(코케) 표기, 로스팅 포인트(1차 팝 종료 전 배출)는 180커피로스터스 납품 소개 기준 — 180의 블렌드 중 가장 밝은 축. 200g 15,800원."
+      "search_text": "180커피로스터스 (180 coffee roasters) 미디엄라이트 바이올렛 블렌드 (violet blend) 라이트~미디엄 (1차 팝 종료 전 배출) 콜롬비아 60% · 에티오피아 40% true 오렌지, 건포도, 카라멜, 화사한 과일 산미 에스프레소·필터 바디 약~중 · 산미 강 · 단맛 중 구성 비율은 공식 판매처(코케) 표기, 로스팅 포인트(1차 팝 종료 전 배출)는 180커피로스터스 납품 소개 기준 — 180의 블렌드 중 가장 밝은 축. 200g 15,800원.",
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 60.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "502-classic",
@@ -1161,7 +1912,37 @@
       "body_acidity_balance": "산미 1/5 · 단맛 3/5 · 바디 4/5 (제조사 지표)",
       "official_url": "https://502coffee.com/product/classic-%ED%81%B4%EB%9E%98%EC%8B%9D/9/",
       "notes": "공식 설명 '익숙함이 좋은 분들을 위한 블렌드 — 낮은 산미와 견과류의 고소한 향미, 초콜릿의 단맛과 라운드한 질감'. 낮은 산미를 원하는 분께 추천. 14,000원, 로스팅 7일 이내 발송. 2026-12-18 공식 확인.",
-      "search_text": "502커피로스터스 (502 coffee roasters) 미디엄다크 클래식 (classic) 중강배전 브라질, 과테말라, 콜롬비아 (비율 미공개) true 토스트, 구운 견과, 초콜릿 아메리카노·밀크 베이스 음료 (제조사 안내) 산미 1/5 · 단맛 3/5 · 바디 4/5 (제조사 지표) 공식 설명 '익숙함이 좋은 분들을 위한 블렌드 — 낮은 산미와 견과류의 고소한 향미, 초콜릿의 단맛과 라운드한 질감'. 낮은 산미를 원하는 분께 추천. 14,000원, 로스팅 7일 이내 발송. 2026-12-18 공식 확인."
+      "search_text": "502커피로스터스 (502 coffee roasters) 미디엄다크 클래식 (classic) 중강배전 브라질, 과테말라, 콜롬비아 (비율 미공개) true 토스트, 구운 견과, 초콜릿 아메리카노·밀크 베이스 음료 (제조사 안내) 산미 1/5 · 단맛 3/5 · 바디 4/5 (제조사 지표) 공식 설명 '익숙함이 좋은 분들을 위한 블렌드 — 낮은 산미와 견과류의 고소한 향미, 초콜릿의 단맛과 라운드한 질감'. 낮은 산미를 원하는 분께 추천. 14,000원, 로스팅 7일 이내 발송. 2026-12-18 공식 확인.",
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "502-workers",
@@ -1178,7 +1959,37 @@
       "body_acidity_balance": "산미 2/5 · 단맛 4/5 · 바디 4/5 (제조사 지표)",
       "official_url": "https://502coffee.com/product/workers-%EC%9B%8C%EC%BB%A4%EC%8A%A4/10/",
       "notes": "'근로자의 날 기념 스페셜티 강배전 블렌드 공단향(구로공단의 향기)'의 새 이름. 다크 초콜릿의 짙은 단맛·기분 좋은 쓴맛·은은한 과일 산미. 16,000원, 로스팅 7일 이내 발송. 2026-12-18 공식 확인.",
-      "search_text": "502커피로스터스 (502 coffee roasters) 다크 워커스 (workers) 강배전 콜롬비아, 케냐, 에티오피아 (비율 미공개) true 다크 초콜릿, 카카오, 블랙 슈가 미확인 (제조사 추천 추출 용도 별도 표기 없음) 산미 2/5 · 단맛 4/5 · 바디 4/5 (제조사 지표) '근로자의 날 기념 스페셜티 강배전 블렌드 공단향(구로공단의 향기)'의 새 이름. 다크 초콜릿의 짙은 단맛·기분 좋은 쓴맛·은은한 과일 산미. 16,000원, 로스팅 7일 이내 발송. 2026-12-18 공식 확인."
+      "search_text": "502커피로스터스 (502 coffee roasters) 다크 워커스 (workers) 강배전 콜롬비아, 케냐, 에티오피아 (비율 미공개) true 다크 초콜릿, 카카오, 블랙 슈가 미확인 (제조사 추천 추출 용도 별도 표기 없음) 산미 2/5 · 단맛 4/5 · 바디 4/5 (제조사 지표) '근로자의 날 기념 스페셜티 강배전 블렌드 공단향(구로공단의 향기)'의 새 이름. 다크 초콜릿의 짙은 단맛·기분 좋은 쓴맛·은은한 과일 산미. 16,000원, 로스팅 7일 이내 발송. 2026-12-18 공식 확인.",
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "케냐",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "502-blues",
@@ -1195,7 +2006,28 @@
       "body_acidity_balance": "산미 3/5 · 단맛 4/5 · 바디 3/5 (제조사 지표)",
       "official_url": "https://502coffee.com/product/blues-%EB%B8%94%EB%A3%A8%EC%8A%A4/121/",
       "notes": "부담스럽지 않은 산미·풍성한 과일 향미·초콜릿 단맛. 16,000원, 로스팅 7일 이내 발송. 2026-12-18 공식 확인.",
-      "search_text": "502커피로스터스 (502 coffee roasters) 미디엄 블루스 (blues) 중배전 콜롬비아, 에티오피아 (비율 미공개) true 감귤, 베리, 초콜렛 미확인 (제조사: 커피 산미를 처음 즐기는 분께 입문용으로 추천) 산미 3/5 · 단맛 4/5 · 바디 3/5 (제조사 지표) 부담스럽지 않은 산미·풍성한 과일 향미·초콜릿 단맛. 16,000원, 로스팅 7일 이내 발송. 2026-12-18 공식 확인."
+      "search_text": "502커피로스터스 (502 coffee roasters) 미디엄 블루스 (blues) 중배전 콜롬비아, 에티오피아 (비율 미공개) true 감귤, 베리, 초콜렛 미확인 (제조사: 커피 산미를 처음 즐기는 분께 입문용으로 추천) 산미 3/5 · 단맛 4/5 · 바디 3/5 (제조사 지표) 부담스럽지 않은 산미·풍성한 과일 향미·초콜릿 단맛. 16,000원, 로스팅 7일 이내 발송. 2026-12-18 공식 확인.",
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only"
     },
     {
       "id": "montage-holiday-begin-again",
@@ -1212,7 +2044,28 @@
       "body_acidity_balance": "미확인 (베리류 과일+초콜릿 향미, 라운드한 질감 — 공식 설명)",
       "official_url": "https://coffeemontage.com/goods/goods_view.php?goodsNo=1000000218",
       "notes": "100g 15,000원. 2026-12-21(월)부터 2027-01-28(목)까지 매주 월요일 로스팅, 재고 소진 시 화~목 추가 로스팅. 2026-12-18 기준 공식 판매 중.",
-      "search_text": "커피몽타주 (coffee montage) 미확인 2026-2027 홀리데이 블렌드 비긴 어게인 (2026-2027 holiday blend 'begin again') 미확인 (공식 로스팅 포인트 미표기) 에티오피아 예가체프 첼베사 워시드 50% · 에티오피아 시다모 벤사 보데 바샤 베켈레 내추럴 50% (ethiopia yirgacheffe chelbesa washed / ethiopia sidamo bensa bode basha bekele natural) true 라즈베리, 딸기, 얼그레이, 바닐라, 밀크초콜릿, 라운드 (raspberry, strawberry, earl grey, vanilla, milk chocolate, round) 미확인 (성내 매장에서 2026-12-21~2027-01-31 원두·시그니처 메뉴·브루잉 메뉴로 제공) 미확인 (베리류 과일+초콜릿 향미, 라운드한 질감 — 공식 설명) 100g 15,000원. 2026-12-21(월)부터 2027-01-28(목)까지 매주 월요일 로스팅, 재고 소진 시 화~목 추가 로스팅. 2026-12-18 기준 공식 판매 중."
+      "search_text": "커피몽타주 (coffee montage) 미확인 2026-2027 홀리데이 블렌드 비긴 어게인 (2026-2027 holiday blend 'begin again') 미확인 (공식 로스팅 포인트 미표기) 에티오피아 예가체프 첼베사 워시드 50% · 에티오피아 시다모 벤사 보데 바샤 베켈레 내추럴 50% (ethiopia yirgacheffe chelbesa washed / ethiopia sidamo bensa bode basha bekele natural) true 라즈베리, 딸기, 얼그레이, 바닐라, 밀크초콜릿, 라운드 (raspberry, strawberry, earl grey, vanilla, milk chocolate, round) 미확인 (성내 매장에서 2026-12-21~2027-01-31 원두·시그니처 메뉴·브루잉 메뉴로 제공) 미확인 (베리류 과일+초콜릿 향미, 라운드한 질감 — 공식 설명) 100g 15,000원. 2026-12-21(월)부터 2027-01-28(목)까지 매주 월요일 로스팅, 재고 소진 시 화~목 추가 로스팅. 2026-12-18 기준 공식 판매 중.",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "예가체프 첼베사",
+          "process": "워시드",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "시다모 벤사 보데 바샤 베켈레",
+          "process": "내추럴",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "montage-sense-sensibility",
@@ -1229,7 +2082,19 @@
       "body_acidity_balance": "Bright & Sweet — 산미와 단맛의 조화 (제조사 로스팅 포인트 표기 · 바디/단맛 수치 미확인)",
       "official_url": "https://coffeemontage.com/goods/goods_view.php?goodsNo=1000000023",
       "notes": "200g/500g 17,000원. 커피몽타주 1st Seasonal Blend. 공식 도매 안내 Medium Roasting·'#Bright & Sweet'. 2014년 초기 블렌드는 케냐·에티오피아·니카라과 구성이었으나 현행 공식 상품 페이지는 '에티오피아 100%'. 코케 추출 가이드: 에스프레소 18g 바스켓·92~93℃·19~20g→38~40g·약 30초.",
-      "search_text": "커피몽타주 (coffee montage) 미디엄 센스 앤 센서빌리티 (sense & sensibility) 중배전 (medium roasting) 에티오피아 100% (공식 상품 페이지 표기) true 꽃향, 오렌지, 자두, 카라멜, 산미와 단맛의 조화 (코케 홈카페 셀러 페이지) 에스프레소·브루잉 겸용 (제조사: 에스프레소 머신으로 추출해도 맛있고 브루잉을 해도 맛있는 커피를 지향) bright & sweet — 산미와 단맛의 조화 (제조사 로스팅 포인트 표기 · 바디/단맛 수치 미확인) 200g/500g 17,000원. 커피몽타주 1st seasonal blend. 공식 도매 안내 medium roasting·'#bright & sweet'. 2014년 초기 블렌드는 케냐·에티오피아·니카라과 구성이었으나 현행 공식 상품 페이지는 '에티오피아 100%'. 코케 추출 가이드: 에스프레소 18g 바스켓·92~93℃·19~20g→38~40g·약 30초."
+      "search_text": "커피몽타주 (coffee montage) 미디엄 센스 앤 센서빌리티 (sense & sensibility) 중배전 (medium roasting) 에티오피아 100% (공식 상품 페이지 표기) true 꽃향, 오렌지, 자두, 카라멜, 산미와 단맛의 조화 (코케 홈카페 셀러 페이지) 에스프레소·브루잉 겸용 (제조사: 에스프레소 머신으로 추출해도 맛있고 브루잉을 해도 맛있는 커피를 지향) bright & sweet — 산미와 단맛의 조화 (제조사 로스팅 포인트 표기 · 바디/단맛 수치 미확인) 200g/500g 17,000원. 커피몽타주 1st seasonal blend. 공식 도매 안내 medium roasting·'#bright & sweet'. 2014년 초기 블렌드는 케냐·에티오피아·니카라과 구성이었으나 현행 공식 상품 페이지는 '에티오피아 100%'. 코케 추출 가이드: 에스프레소 18g 바스켓·92~93℃·19~20g→38~40g·약 30초.",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 100.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "montage-bittersweet-life-ed1",
@@ -1246,7 +2111,37 @@
       "body_acidity_balance": "Sweet & Balance — 풍부한 바디감, 쌉쌀하면서 달콤한 애프터테이스트 (제조사 설명)",
       "official_url": "https://coffeemontage.com/goods/goods_view.php?goodsNo=1000000021",
       "notes": "200g/500g 13,000원(1kg 44,200원). 커피몽타주의 첫 에스프레소 블렌딩. 도매 안내 Medium Dark Roasting·'#Sweet & Balance'. 2026-12-18 공식 확인.",
-      "search_text": "커피몽타주 (coffee montage) 미디엄다크 비터스윗 라이프 에디션1 (a bittersweet life ed.1) 미디엄 다크 (medium dark roasting) 인도 50% · 콜롬비아 30% · 에티오피아 20% true 카라멜, 황설탕, 밀크초콜릿, 균형감 있는 단맛 (코케 홈카페 셀러 페이지) 에스프레소·우유 베리에이션 (제조사: 우유가 들어간 음료에 강점) sweet & balance — 풍부한 바디감, 쌉쌀하면서 달콤한 애프터테이스트 (제조사 설명) 200g/500g 13,000원(1kg 44,200원). 커피몽타주의 첫 에스프레소 블렌딩. 도매 안내 medium dark roasting·'#sweet & balance'. 2026-12-18 공식 확인."
+      "search_text": "커피몽타주 (coffee montage) 미디엄다크 비터스윗 라이프 에디션1 (a bittersweet life ed.1) 미디엄 다크 (medium dark roasting) 인도 50% · 콜롬비아 30% · 에티오피아 20% true 카라멜, 황설탕, 밀크초콜릿, 균형감 있는 단맛 (코케 홈카페 셀러 페이지) 에스프레소·우유 베리에이션 (제조사: 우유가 들어간 음료에 강점) sweet & balance — 풍부한 바디감, 쌉쌀하면서 달콤한 애프터테이스트 (제조사 설명) 200g/500g 13,000원(1kg 44,200원). 커피몽타주의 첫 에스프레소 블렌딩. 도매 안내 medium dark roasting·'#sweet & balance'. 2026-12-18 공식 확인.",
+      "components": [
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "momos-twentieth-winter",
@@ -1263,7 +2158,46 @@
       "body_acidity_balance": "오렌지 산미 · 자두 단맛 · 다즐링 홍차 여운 · 라운드(모모스 공식; 수치 미공개)",
       "official_url": "https://momos.co.kr/shop_view/?idx=4244",
       "notes": "2007년 부산 창업 이래 20번째 겨울 시즌 블렌드(2026-12). 200g 20,000원(29CM, 2026-12-17 등록·신상품) · 200g/500g/1kg 옵션(momos.co.kr 상품고시). 글로벌 스토어 $16/200g·$32/500g. 모모스 글로벌 스토어 표기: 에티오피아·케냐 중심, 라즈베리·체리·자두·오렌지·다즐링. https://momoscoffee.net/products/seasonal-blend-winter",
-      "search_text": "모모스커피 (momos coffee) 미디엄라이트 스무 번째 겨울 (the twentieth winter) — 시즈널 블렌드 미디엄 라이트 (medium light) 에티오피아 내추럴 70% · 에티오피아 워시드 10% · 케냐 풀리 워시드 15% · 콜롬비아 발효 워시드 5% true 체리, 오렌지, 자두, 다즐링 홍차, 라운드 미확인 (공식 용도 표기 없음) 오렌지 산미 · 자두 단맛 · 다즐링 홍차 여운 · 라운드(모모스 공식; 수치 미공개) 2007년 부산 창업 이래 20번째 겨울 시즌 블렌드(2026-12). 200g 20,000원(29cm, 2026-12-17 등록·신상품) · 200g/500g/1kg 옵션(momos.co.kr 상품고시). 글로벌 스토어 $16/200g·$32/500g. 모모스 글로벌 스토어 표기: 에티오피아·케냐 중심, 라즈베리·체리·자두·오렌지·다즐링. https://momoscoffee.net/products/seasonal-blend-winter"
+      "search_text": "모모스커피 (momos coffee) 미디엄라이트 스무 번째 겨울 (the twentieth winter) — 시즈널 블렌드 미디엄 라이트 (medium light) 에티오피아 내추럴 70% · 에티오피아 워시드 10% · 케냐 풀리 워시드 15% · 콜롬비아 발효 워시드 5% true 체리, 오렌지, 자두, 다즐링 홍차, 라운드 미확인 (공식 용도 표기 없음) 오렌지 산미 · 자두 단맛 · 다즐링 홍차 여운 · 라운드(모모스 공식; 수치 미공개) 2007년 부산 창업 이래 20번째 겨울 시즌 블렌드(2026-12). 200g 20,000원(29cm, 2026-12-17 등록·신상품) · 200g/500g/1kg 옵션(momos.co.kr 상품고시). 글로벌 스토어 $16/200g·$32/500g. 모모스 글로벌 스토어 표기: 에티오피아·케냐 중심, 라즈베리·체리·자두·오렌지·다즐링. https://momoscoffee.net/products/seasonal-blend-winter",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "내추럴",
+          "ratioPct": 70.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "워시드",
+          "ratioPct": 10.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "케냐",
+          "region": "",
+          "farm": "풀리",
+          "process": "워시드",
+          "ratioPct": 15.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "발효",
+          "process": "워시드",
+          "ratioPct": 5.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "lusso-espression",
@@ -1280,7 +2214,46 @@
       "body_acidity_balance": "밀크초콜릿 단맛과 곡물의 고소함 조화(공식) · 코케비즈 5점 척도 바디 4·산미 2·단맛 4·쓴맛 3",
       "official_url": "https://m.lussolab.co.kr/goods/goods_view.php?goodsNo=1000000004",
       "notes": "공식몰 PC(lussolab.co.kr)은 403, 모바일(m.lussolab.co.kr)에서 확인. 200g/500g 24,000원. 공식 에스프레소 가이드(2샷 기준): 원두 18g(±1) · 추출 시간 25s(±3) · 추출량 35g(±3) · 아메리카노 물 250mL. 로스팅 1개월 이내 발송. 같은 루소의 클래식·밸런스·아로마는 공식 상세 텍스트 미확보로 보류(코케비즈 데이터만 확인).",
-      "search_text": "커피루소 (coffee lusso) 미디엄 에스프레션 (espression) 미디엄 (코케비즈 판매 페이지 표기 — 공식 상세 표기 미확인) 콜롬비아 30% · 인도네시아 30% · 에티오피아 20% · 브라질 bsca 20% true 바스마티쌀, 맥아, 조청, 밀크초콜릿 에스프레소·밀크 베이스 (공식 '우유와 잘 어울리는 풍부한 바디감'·'모든 레시피에 어울리는 블렌드') 밀크초콜릿 단맛과 곡물의 고소함 조화(공식) · 코케비즈 5점 척도 바디 4·산미 2·단맛 4·쓴맛 3 공식몰 pc(lussolab.co.kr)은 403, 모바일(m.lussolab.co.kr)에서 확인. 200g/500g 24,000원. 공식 에스프레소 가이드(2샷 기준): 원두 18g(±1) · 추출 시간 25s(±3) · 추출량 35g(±3) · 아메리카노 물 250ml. 로스팅 1개월 이내 발송. 같은 루소의 클래식·밸런스·아로마는 공식 상세 텍스트 미확보로 보류(코케비즈 데이터만 확인)."
+      "search_text": "커피루소 (coffee lusso) 미디엄 에스프레션 (espression) 미디엄 (코케비즈 판매 페이지 표기 — 공식 상세 표기 미확인) 콜롬비아 30% · 인도네시아 30% · 에티오피아 20% · 브라질 bsca 20% true 바스마티쌀, 맥아, 조청, 밀크초콜릿 에스프레소·밀크 베이스 (공식 '우유와 잘 어울리는 풍부한 바디감'·'모든 레시피에 어울리는 블렌드') 밀크초콜릿 단맛과 곡물의 고소함 조화(공식) · 코케비즈 5점 척도 바디 4·산미 2·단맛 4·쓴맛 3 공식몰 pc(lussolab.co.kr)은 403, 모바일(m.lussolab.co.kr)에서 확인. 200g/500g 24,000원. 공식 에스프레소 가이드(2샷 기준): 원두 18g(±1) · 추출 시간 25s(±3) · 추출량 35g(±3) · 아메리카노 물 250ml. 로스팅 1개월 이내 발송. 같은 루소의 클래식·밸런스·아로마는 공식 상세 텍스트 미확보로 보류(코케비즈 데이터만 확인).",
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "인도네시아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "BSCA",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "fritz-christmas-blend-2026",
@@ -1297,7 +2270,46 @@
       "body_acidity_balance": "베리 산미 · 초콜릿 단맛 · 패션프루츠 잼의 화사함 · 로즈힙의 긴 여운 (프릳츠 공식 표현)",
       "official_url": "https://www.kurly.com/goods/1002674008",
       "notes": "2026-11-23 프릳츠 시즌 한정(도화·원서·양재·성산·장충 매장·홈페이지 동시). 원두 200g 22,000원, 드립백 12g×6 13,000원. 공식 홈페이지 상품 페이지 직접 확인 안 됨(fritz.co.kr) — 컬리·every.coffee·specialitycoffee.ca 교차 확인. 컬리: 2026-12-10 이후 제조분 발송 / specialitycoffee.ca: 로스팅일 2026-12-14 표기.",
-      "search_text": "프릳츠 (fritz coffee company) 미확인 크리스마스 블렌드 2026 (christmas blend) 미확인 (공식 로스팅 포인트 미표기) 에티오피아 게데브 랄레사 블랙 허니 30% · 에티오피아 리무 게라 가토 내추럴 30% · 코스타리카 비스타 알 바예 빌라 사르치 옐로 허니 30% · 콜롬비아 엘 디비소 시드라 내추럴 10% (에티오피아 60·코스타리카 30·콜롬비아 10) true 베리, 초콜릿, 패션프루츠 잼, 로즈힙의 긴 여운 미확인 (필터·에스프레소 공통 표기) 베리 산미 · 초콜릿 단맛 · 패션프루츠 잼의 화사함 · 로즈힙의 긴 여운 (프릳츠 공식 표현) 2026-11-23 프릳츠 시즌 한정(도화·원서·양재·성산·장충 매장·홈페이지 동시). 원두 200g 22,000원, 드립백 12g×6 13,000원. 공식 홈페이지 상품 페이지 직접 확인 안 됨(fritz.co.kr) — 컬리·every.coffee·specialitycoffee.ca 교차 확인. 컬리: 2026-12-10 이후 제조분 발송 / specialitycoffee.ca: 로스팅일 2026-12-14 표기."
+      "search_text": "프릳츠 (fritz coffee company) 미확인 크리스마스 블렌드 2026 (christmas blend) 미확인 (공식 로스팅 포인트 미표기) 에티오피아 게데브 랄레사 블랙 허니 30% · 에티오피아 리무 게라 가토 내추럴 30% · 코스타리카 비스타 알 바예 빌라 사르치 옐로 허니 30% · 콜롬비아 엘 디비소 시드라 내추럴 10% (에티오피아 60·코스타리카 30·콜롬비아 10) true 베리, 초콜릿, 패션프루츠 잼, 로즈힙의 긴 여운 미확인 (필터·에스프레소 공통 표기) 베리 산미 · 초콜릿 단맛 · 패션프루츠 잼의 화사함 · 로즈힙의 긴 여운 (프릳츠 공식 표현) 2026-11-23 프릳츠 시즌 한정(도화·원서·양재·성산·장충 매장·홈페이지 동시). 원두 200g 22,000원, 드립백 12g×6 13,000원. 공식 홈페이지 상품 페이지 직접 확인 안 됨(fritz.co.kr) — 컬리·every.coffee·specialitycoffee.ca 교차 확인. 컬리: 2026-12-10 이후 제조분 발송 / specialitycoffee.ca: 로스팅일 2026-12-14 표기.",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "게데브 랄레사 블랙",
+          "process": "허니",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "리무 게라 가토",
+          "process": "내추럴",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "비스타 알 바예 빌라 사르치 옐로",
+          "process": "허니",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "엘 디비소 시드라",
+          "process": "내추럴",
+          "ratioPct": 10.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "lusso-signature-blend",
@@ -1314,7 +2326,37 @@
       "body_acidity_balance": "미확인",
       "official_url": "https://www.lussolab.co.kr/goods/goods_view.php?goodsNo=1000000000",
       "notes": "공식몰 200g/500g, 500g 35,000원. \"커피루소 대표 블렌드\". 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인).",
-      "search_text": "커피루소 (coffee lusso) 미확인 시그니처 블렌드 (signature blend) 에티오피아 40% · 코스타리카 30% · 브라질 bsca 30% true 초콜릿, 견과류, 과일, 스무스 — 다크 초콜릿 풍미, 캐러멜 단맛, 핵과류 산미 에스프레소(공식 가이드 2샷: 20g±1 → 30g±3, 25s±3, 아메리카노 물 250ml) 공식몰 200g/500g, 500g 35,000원. \"커피루소 대표 블렌드\". 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인)."
+      "search_text": "커피루소 (coffee lusso) 미확인 시그니처 블렌드 (signature blend) 에티오피아 40% · 코스타리카 30% · 브라질 bsca 30% true 초콜릿, 견과류, 과일, 스무스 — 다크 초콜릿 풍미, 캐러멜 단맛, 핵과류 산미 에스프레소(공식 가이드 2샷: 20g±1 → 30g±3, 25s±3, 아메리카노 물 250ml) 공식몰 200g/500g, 500g 35,000원. \"커피루소 대표 블렌드\". 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인).",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "BSCA",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "lusso-signature-brewing",
@@ -1331,7 +2373,28 @@
       "body_acidity_balance": "미확인",
       "official_url": "https://m.lussolab.co.kr/goods/goods_view.php?goodsNo=1000000381",
       "notes": "[예약판매] NEW 200g 19,000원(2026-12-21 공식몰 확인). 브루잉 전용 시그니처. 출처: lussolab 공식몰 상품 페이지.",
-      "search_text": "커피루소 (coffee lusso) 미확인 시그니처 브루잉 (signature brewing, new) 에티오피아 70% · 콜롬비아 30% true 자스민, 트로피칼, 우롱티 — 자스민·아카시아의 화사한 플로럴 아로마와 열대과일 풍미 hario v60 — 22g, 1분 55초, 300ml [예약판매] new 200g 19,000원(2026-12-21 공식몰 확인). 브루잉 전용 시그니처. 출처: lussolab 공식몰 상품 페이지."
+      "search_text": "커피루소 (coffee lusso) 미확인 시그니처 브루잉 (signature brewing, new) 에티오피아 70% · 콜롬비아 30% true 자스민, 트로피칼, 우롱티 — 자스민·아카시아의 화사한 플로럴 아로마와 열대과일 풍미 hario v60 — 22g, 1분 55초, 300ml [예약판매] new 200g 19,000원(2026-12-21 공식몰 확인). 브루잉 전용 시그니처. 출처: lussolab 공식몰 상품 페이지.",
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 70.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     },
     {
       "id": "lusso-bittersweet",
@@ -1348,7 +2411,46 @@
       "body_acidity_balance": "미확인",
       "official_url": "https://www.lussolab.co.kr/goods/goods_view.php?goodsNo=1000000061",
       "notes": "공식몰 500g 24,000원. 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인).",
-      "search_text": "커피루소 (coffee lusso) 미확인 비터스윗 (bittersweet) 과테말라 40% · 인도 30% · 인도네시아 20% · 케냐 10% true 카카오, 허브, 스파이스, 호두 — 묵직한 바디감 에스프레소(공식 가이드 2샷: 18.5g±1 → 35g±2, 25s±2, 아메리카노 물 250ml) 공식몰 500g 24,000원. 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인)."
+      "search_text": "커피루소 (coffee lusso) 미확인 비터스윗 (bittersweet) 과테말라 40% · 인도 30% · 인도네시아 20% · 케냐 10% true 카카오, 허브, 스파이스, 호두 — 묵직한 바디감 에스프레소(공식 가이드 2샷: 18.5g±1 → 35g±2, 25s±2, 아메리카노 물 250ml) 공식몰 500g 24,000원. 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인).",
+      "components": [
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "인도네시아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "케냐",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 10.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio"
     }
   ]
 }

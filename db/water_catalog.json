@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "POUR ARCHIVE 물 카탈로그 — 시판 생수 / 가정 정수물 / 조합 기준수",
-    "version": "1.0",
+    "version": "1.1",
     "created": "2026-12-17",
     "generated_by": "db/build_db.py",
     "sources": [
@@ -345,7 +345,7 @@
         "gh_ppm": "13.2~24.4",
         "kh_ppm": "미확인",
         "tds_ppm": "미확인",
-        "ph": "7.8"
+        "ph": 7.8
       },
       "source_type": "단일 수원지",
       "korea_sale": true,
@@ -675,7 +675,7 @@
         "gh_ppm": "42.4~51.7",
         "kh_ppm": "미확인",
         "tds_ppm": "미확인",
-        "ph": "7.8"
+        "ph": 7.8
       },
       "source_type": "다수 수원지(공장별 편차 있음)",
       "korea_sale": true,
@@ -699,17 +699,17 @@
       "brand": "Evian (다논)",
       "origin": "프랑스 에비앙레뱅 카샤 스프링",
       "minerals": {
-        "ca_mg_l": "80",
-        "mg_mg_l": "26",
-        "na_mg_l": "6.5",
-        "k_mg_l": "1",
-        "hco3_mg_l": "360"
+        "ca_mg_l": 80,
+        "mg_mg_l": 26,
+        "na_mg_l": 6.5,
+        "k_mg_l": 1,
+        "hco3_mg_l": 360
       },
       "hardness": {
-        "gh_ppm": "306.8",
-        "kh_ppm": "295.2",
-        "tds_ppm": "345",
-        "ph": "7.2"
+        "gh_ppm": 306.8,
+        "kh_ppm": 295.2,
+        "tds_ppm": 345,
+        "ph": 7.2
       },
       "source_type": "단일 수원지",
       "korea_sale": true,
@@ -765,17 +765,17 @@
       "brand": "Volvic (다논)",
       "origin": "프랑스 오베르뉴 클레르빅 스프링",
       "minerals": {
-        "ca_mg_l": "11.5",
-        "mg_mg_l": "8.0",
-        "na_mg_l": "11.6",
-        "k_mg_l": "6.2",
-        "hco3_mg_l": "71"
+        "ca_mg_l": 11.5,
+        "mg_mg_l": 8,
+        "na_mg_l": 11.6,
+        "k_mg_l": 6.2,
+        "hco3_mg_l": 71
       },
       "hardness": {
-        "gh_ppm": "61.6",
-        "kh_ppm": "58.2",
-        "tds_ppm": "130",
-        "ph": "7.0"
+        "gh_ppm": 61.6,
+        "kh_ppm": 58.2,
+        "tds_ppm": 130,
+        "ph": 7
       },
       "source_type": "단일 수원지",
       "korea_sale": true,
@@ -912,17 +912,17 @@
       "brand": "FIJI Water",
       "origin": "피지 비티레부 야카라 계곡",
       "minerals": {
-        "ca_mg_l": "18",
-        "mg_mg_l": "14",
-        "na_mg_l": "16",
-        "k_mg_l": "4.6",
-        "hco3_mg_l": "125.5"
+        "ca_mg_l": 18,
+        "mg_mg_l": 14,
+        "na_mg_l": 16,
+        "k_mg_l": 4.6,
+        "hco3_mg_l": 125.5
       },
       "hardness": {
-        "gh_ppm": "102.6",
-        "kh_ppm": "102.9",
-        "tds_ppm": "220",
-        "ph": "7.89"
+        "gh_ppm": 102.6,
+        "kh_ppm": 102.9,
+        "tds_ppm": 220,
+        "ph": 7.89
       },
       "source_type": "단일 수원지",
       "korea_sale": true,
@@ -988,7 +988,7 @@
         "gh_ppm": "68.7~190.6",
         "kh_ppm": "미확인",
         "tds_ppm": "미확인",
-        "ph": "7.4"
+        "ph": 7.4
       },
       "source_type": "다수 수원지(공장별 편차 있음)",
       "korea_sale": true,
@@ -1012,17 +1012,17 @@
       "brand": "CG Roxane",
       "origin": "미국 캘리포니아 위드 비간 스프링 (2026 보고서)",
       "minerals": {
-        "ca_mg_l": "5.9",
-        "mg_mg_l": "5.2",
-        "na_mg_l": "11",
-        "k_mg_l": "1.2",
-        "hco3_mg_l": "56"
+        "ca_mg_l": 5.9,
+        "mg_mg_l": 5.2,
+        "na_mg_l": 11,
+        "k_mg_l": 1.2,
+        "hco3_mg_l": 56
       },
       "hardness": {
-        "gh_ppm": "36.1",
-        "kh_ppm": "45.9",
-        "tds_ppm": "100",
-        "ph": "7.4"
+        "gh_ppm": 36.1,
+        "kh_ppm": 45.9,
+        "tds_ppm": 100,
+        "ph": 7.4
       },
       "source_type": "단일 수원지",
       "korea_sale": false,
@@ -1050,17 +1050,17 @@
       "brand": "Sanpellegrino (Nestlé Waters)",
       "origin": "이탈리아 롬바르디아 산 펠레그리노 테르메",
       "minerals": {
-        "ca_mg_l": "160",
-        "mg_mg_l": "47",
-        "na_mg_l": "30",
-        "k_mg_l": "2.1",
-        "hco3_mg_l": "244"
+        "ca_mg_l": 160,
+        "mg_mg_l": 47,
+        "na_mg_l": 30,
+        "k_mg_l": 2.1,
+        "hco3_mg_l": 244
       },
       "hardness": {
-        "gh_ppm": "593.1",
-        "kh_ppm": "200.1",
-        "tds_ppm": "880",
-        "ph": "5.4"
+        "gh_ppm": 593.1,
+        "kh_ppm": 200.1,
+        "tds_ppm": 880,
+        "ph": 5.4
       },
       "source_type": "단일 수원지",
       "korea_sale": true,
@@ -1088,17 +1088,17 @@
       "brand": "Acqua Panna (Nestlé Waters)",
       "origin": "이탈리아 토스카나 스카르페리아 판나 스프링",
       "minerals": {
-        "ca_mg_l": "32",
-        "mg_mg_l": "6.7",
-        "na_mg_l": "7",
-        "k_mg_l": "0.89",
-        "hco3_mg_l": "107"
+        "ca_mg_l": 32,
+        "mg_mg_l": 6.7,
+        "na_mg_l": 7,
+        "k_mg_l": 0.89,
+        "hco3_mg_l": 107
       },
       "hardness": {
-        "gh_ppm": "107.5",
-        "kh_ppm": "87.7",
-        "tds_ppm": "140",
-        "ph": "8.1"
+        "gh_ppm": 107.5,
+        "kh_ppm": 87.7,
+        "tds_ppm": 140,
+        "ph": 8.1
       },
       "source_type": "단일 수원지",
       "korea_sale": true,
@@ -1154,17 +1154,17 @@
       "brand": "Mountain Valley Spring Company",
       "origin": "미국 아칸소 오아치타 산맥 스프링",
       "minerals": {
-        "ca_mg_l": "67",
-        "mg_mg_l": "7.1",
+        "ca_mg_l": 67,
+        "mg_mg_l": 7.1,
         "na_mg_l": "미확인",
-        "k_mg_l": "1.3",
+        "k_mg_l": 1.3,
         "hco3_mg_l": "미확인"
       },
       "hardness": {
-        "gh_ppm": "196.5",
+        "gh_ppm": 196.5,
         "kh_ppm": "미확인",
-        "tds_ppm": "220",
-        "ph": "7.3"
+        "tds_ppm": 220,
+        "ph": 7.3
       },
       "source_type": "단일 수원지",
       "korea_sale": false,
@@ -1258,17 +1258,17 @@
       "brand": "Spa (Spa Monopole, 벨기에)",
       "origin": "벨기에 아르덴 스파(Fagnes de Spa) — Reine 샘",
       "minerals": {
-        "ca_mg_l": "5",
-        "mg_mg_l": "2",
-        "na_mg_l": "3",
-        "k_mg_l": "0.5",
-        "hco3_mg_l": "17"
+        "ca_mg_l": 5,
+        "mg_mg_l": 2,
+        "na_mg_l": 3,
+        "k_mg_l": 0.5,
+        "hco3_mg_l": 17
       },
       "hardness": {
-        "gh_ppm": "20.7",
-        "kh_ppm": "13.9",
-        "tds_ppm": "38",
-        "ph": "6"
+        "gh_ppm": 20.7,
+        "kh_ppm": 13.9,
+        "tds_ppm": 38,
+        "ph": 6
       },
       "source_type": "단일 수원지",
       "korea_sale": true,
@@ -1296,15 +1296,15 @@
       "brand": "Gerolsteiner Brunnen (독일)",
       "origin": "독일 아이펠 화산지대 게롤슈타인(Gerolstein/Vulkaneifel) — Sprudel 샘",
       "minerals": {
-        "ca_mg_l": "348",
-        "mg_mg_l": "108",
-        "na_mg_l": "118",
-        "k_mg_l": "11",
-        "hco3_mg_l": "1816"
+        "ca_mg_l": 348,
+        "mg_mg_l": 108,
+        "na_mg_l": 118,
+        "k_mg_l": 11,
+        "hco3_mg_l": 1816
       },
       "hardness": {
-        "gh_ppm": "1313.7",
-        "kh_ppm": "1488.6",
+        "gh_ppm": 1313.7,
+        "kh_ppm": 1488.6,
         "tds_ppm": "1609 (2018 NSF 실측 계산) · 공식 광물 합계 2479",
         "ph": "5.9~6.7 (공식 FAQ; 실측 6.3)"
       },
@@ -1333,17 +1333,17 @@
       "brand": "Badoit (Danone, 프랑스)",
       "origin": "프랑스 생갈미에(St. Galmier) — 플렌 뒤 포레",
       "minerals": {
-        "ca_mg_l": "153",
-        "mg_mg_l": "85",
-        "na_mg_l": "180",
-        "k_mg_l": "11",
-        "hco3_mg_l": "1250"
+        "ca_mg_l": 153,
+        "mg_mg_l": 85,
+        "na_mg_l": 180,
+        "k_mg_l": 11,
+        "hco3_mg_l": 1250
       },
       "hardness": {
-        "gh_ppm": "732.1",
-        "kh_ppm": "1024.6",
-        "tds_ppm": "1100",
-        "ph": "6"
+        "gh_ppm": 732.1,
+        "kh_ppm": 1024.6,
+        "tds_ppm": 1100,
+        "ph": 6
       },
       "source_type": "단일 수원지(천연 탄산·가스 첨가)",
       "korea_sale": true,
@@ -1371,17 +1371,17 @@
       "brand": "Vittel (Nestlé Waters, 프랑스)",
       "origin": "프랑스 보주(Vosges) — Vittel 대수원",
       "minerals": {
-        "ca_mg_l": "240",
-        "mg_mg_l": "42",
-        "na_mg_l": "5.2",
-        "k_mg_l": "1.9",
-        "hco3_mg_l": "384"
+        "ca_mg_l": 240,
+        "mg_mg_l": 42,
+        "na_mg_l": 5.2,
+        "k_mg_l": 1.9,
+        "hco3_mg_l": 384
       },
       "hardness": {
-        "gh_ppm": "772.2",
-        "kh_ppm": "314.8",
-        "tds_ppm": "1084",
-        "ph": "7.6"
+        "gh_ppm": 772.2,
+        "kh_ppm": 314.8,
+        "tds_ppm": 1084,
+        "ph": 7.6
       },
       "source_type": "단일 수원지",
       "korea_sale": true,
@@ -1443,16 +1443,16 @@
       "brand": "—",
       "origin": "—",
       "minerals": {
-        "ca_mg_l": "0",
-        "mg_mg_l": "0",
-        "na_mg_l": "0",
-        "k_mg_l": "0",
-        "hco3_mg_l": "0"
+        "ca_mg_l": 0,
+        "mg_mg_l": 0,
+        "na_mg_l": 0,
+        "k_mg_l": 0,
+        "hco3_mg_l": 0
       },
       "hardness": {
-        "gh_ppm": "0",
-        "kh_ppm": "0",
-        "tds_ppm": "0",
+        "gh_ppm": 0,
+        "kh_ppm": 0,
+        "tds_ppm": 0,
         "ph": "7 (이론)"
       },
       "source_type": "—",

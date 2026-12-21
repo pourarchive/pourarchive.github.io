@@ -170,7 +170,7 @@ ol,ul{margin:0;padding:0;list-style:none}
   display:flex;flex-direction:column;align-items:stretch;gap:7px;min-width:0;
   background:none;border:0;padding:0;text-align:left;color:var(--txt-strong);
 }
-.tile-title{font-size:clamp(11px, 3.2vw, 15.5px);font-weight:500;letter-spacing:.01em;padding-left:2px;color:var(--txt-strong);white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.tile-title{font-size:clamp(11px, 3.2vw, 15.5px);font-weight:500;letter-spacing:.01em;padding-left:2px;color:var(--txt-strong);white-space:normal;overflow-wrap:anywhere;word-break:keep-all;max-width:100%}
 .tile-box{
   aspect-ratio:1 / 1;width:100%;display:flex;align-items:center;justify-content:center;
   border:1px solid var(--edge);border-radius:5px;background:var(--surface);
@@ -190,7 +190,7 @@ ol,ul{margin:0;padding:0;list-style:none}
 .home-recipe-btn{
   --hb-icon:72px;--hb-gap:14px;--hb-badge:40px;
   margin-top:18px;width:100%;min-height:92px;
-  display:grid;grid-template-columns:var(--hb-icon) 12.1em var(--hb-badge);
+  display:grid;grid-template-columns:var(--hb-icon) minmax(0,12.1em) var(--hb-badge);
   column-gap:var(--hb-gap);align-items:center;justify-content:center;
   font-size:clamp(15px,4.2vw,23px);
   background:var(--surface);border:1px solid var(--edge);border-radius:5px;color:var(--txt-strong);
@@ -200,7 +200,7 @@ ol,ul{margin:0;padding:0;list-style:none}
 .home-recipe-btn:hover{border-color:#52525B}
 .home-recipe-btn .book-img{width:var(--hb-icon);height:var(--hb-icon);flex:none;display:flex;align-items:center;justify-content:center;justify-self:start}
 .home-recipe-btn .book-img img{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none;user-select:none;-webkit-user-drag:none}
-.recipe-btn-label{font-size:inherit;font-weight:400;letter-spacing:-.01em;white-space:nowrap;justify-self:start;text-align:left}
+.recipe-btn-label{font-size:inherit;font-weight:400;letter-spacing:-.01em;white-space:normal;overflow-wrap:anywhere;word-break:keep-all;min-width:0;justify-self:start;text-align:left}
 /* 홈 — 레시피북 바로 아래 '추출 관리' · 위 버튼과 같은 한 줄 표기 '추출관리(Brewing control)' */
 .home-logs-btn{position:relative}
 .home-logs-btn .book-img img{object-fit:contain}
@@ -219,6 +219,25 @@ html[data-layout="tablet"] .home-wrap{max-width:820px}
 html[data-layout="tablet"] .tile-title{font-size:18px}
 html[data-layout="tablet"] .home-recipe-btn{--hb-icon:96px;--hb-gap:18px;--hb-badge:48px;min-height:112px;font-size:28px}
 html[data-layout="mobile"] .home-wrap{max-width:560px}
+/* v46 (2026-12-21) — '태블릿' 화면 모드를 폰 폭(≤640px)에서 켰을 때 홈 카드가 좌우로 넘치던 문제 수정
+   · 아이콘·간격·배지·글자 크기를 폭에 비례해 줄여 카드 안에 들어오게 한다.
+   · '추출관리' 배지는 absolute 대신 예약된 3번째 칸에 넣어 제목과 절대 겹치지 않게 한다.
+   · 2×2 카드 제목은 폭에 맞춰 줄이고, 그래도 넘치면 말줄임 대신 줄바꿈(기본 .tile-title)으로 처리한다. */
+@media (max-width:640px){
+  html[data-layout="tablet"] .tile-title{font-size:clamp(10px, calc(4.1vw - 2.9px), 18px)}
+  html[data-layout="tablet"] .home-recipe-btn{
+    --hb-icon:clamp(48px, 15vw, 96px);
+    --hb-gap:clamp(8px, 2.2vw, 18px);
+    --hb-badge:clamp(34px, 9.7vw, 48px);
+    grid-template-columns:var(--hb-icon) minmax(0,12.6em) var(--hb-badge);
+    min-height:clamp(92px, 13.7vw, 112px);
+    font-size:clamp(13px, 3.5vw, 28px);
+  }
+  html[data-layout="tablet"] .home-logs-btn .logs-badge{
+    position:static;transform:none;right:auto;top:auto;justify-self:center;align-self:center;
+    font-size:clamp(11.5px, 3.2vw, 14px);
+  }
+}
 
 /* ============ shared legacy pieces ============ */
 .card{
@@ -761,6 +780,29 @@ html[data-layout="mobile"] .app{max-width:600px}
   .splash-symbol,.splash-pour,.splash-archive{transition:none}
 }
 
+
+/* v47 — 저장 용량 게이지 · 저장 실패 경고 · 손상 복원 안내 (P0-3/P0-4) */
+.storage-gauge{margin-top:10px;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--el-bg-2)}
+.sg-head{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted)}
+.sg-head b{color:var(--txt-strong)}
+.sg-bar{height:6px;border-radius:999px;background:var(--line-soft);overflow:hidden;margin-top:6px}
+.sg-bar i{display:block;height:100%;width:0%;background:var(--green);transition:width .2s}
+.sg-bar.warn i{background:#F59E0B}
+.sg-bar.bad i{background:#EF4444}
+.sg-note{font-size:11px;color:var(--dim);margin-top:5px;line-height:1.4}
+.sg-note.warn{color:#FCD34D}
+#storageAlert{position:fixed;left:12px;right:12px;bottom:calc(16px + var(--safe-b));z-index:97;padding:10px 14px;border-radius:12px;background:rgba(127,29,29,.96);border:1px solid #FCA5A5;color:#FEE2E2;font-size:12.5px;font-weight:700;line-height:1.45;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#corruptDbNotice{position:fixed;left:12px;right:12px;top:calc(12px + var(--safe-t,0px));z-index:98;padding:11px 14px;border-radius:12px;background:rgba(120,53,15,.97);border:1px solid #FBBF24;color:#FEF3C7;font-size:12.5px;font-weight:700;line-height:1.5;box-shadow:0 10px 30px rgba(0,0,0,.55);word-break:break-all}
+
+/* v47 — 그라인더 분쇄도 성향(%) 보정 UI */
+.gd-adj{margin-top:8px}
+.gda-ctrl{display:flex;align-items:center;gap:8px;margin-top:4px}
+.gda-ctrl input[type="range"]{flex:1;accent-color:var(--green);height:24px}
+.gda-presets{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.gda-p{padding:3px 8px!important;font-size:11px!important;min-height:0}
+.gda-p[aria-pressed="true"]{background:var(--green)!important;color:var(--point-ink)!important;border-color:var(--green)!important;font-weight:800}
+.gda-val{margin-top:6px;font-size:12px;font-weight:800;color:var(--green)}
+.gd-adj-note{margin-top:6px;line-height:1.45}
 </style>
 </head>
 <body>
@@ -1877,6 +1919,17 @@ body.expert-dash #view-espresso .brew-main{display:none}
   transform:translate(-50%,-50%) rotate(90deg);transform-origin:center center;
 }
 body.landscape-rotate{overflow:hidden}
+/* P1-4 — 회전 폴백(강제 가로)에서는 완료 카드·모달도 계기판과 같은 방향(90°)으로 돌린다 */
+body.landscape-rotate #cutOverlay,
+body.landscape-rotate .modal.open{
+  position:fixed;inset:auto;top:50%;left:50%;
+  width:100vh;height:100vw;width:100dvh;height:100dvw;
+  transform:translate(-50%,-50%) rotate(90deg);transform-origin:center center;
+  padding:10px 16px;
+}
+body.landscape-rotate #cutOverlay{align-items:center;overflow-y:auto}
+body.landscape-rotate .modal.open{align-items:center;justify-content:center;overflow-y:auto}
+body.landscape-rotate .modal.open .sheet{max-height:calc(100dvw - 20px);width:100%;max-width:600px;border-radius:18px}
 @media (max-height:340px){ .ed-hint{display:none} }
 @media (max-height:300px){ .ed-topnote{display:none} }
 
@@ -4041,7 +4094,8 @@ html[data-theme="amber-terminal"] .logo .lo-archive{color:#FF8C1A;font-family:"N
 html[data-theme="amber-terminal"] .home-logs-btn .logs-badge{background:rgba(10,7,5,.82);border:1.5px solid #2EE66B;color:#2EE66B;box-shadow:0 0 10px rgba(46,230,107,.36),inset 0 0 8px rgba(46,230,107,.08)}
 
 /* ---------- 홈 타일 · 카드 · 시트 · 모달 (레이저 오렌지 1px + 글로우) ---------- */
-html[data-theme="amber-terminal"] .home-wrap .tile-title{color:#FF8C1A;font-family:var(--font-sans);font-weight:500;letter-spacing:.01em;font-size:clamp(12px,3.7vw,15.5px);text-shadow:var(--am-glow-text)}
+html[data-theme="amber-terminal"] .home-wrap .tile-title{color:#FF8C1A;font-family:var(--font-sans);font-weight:500;letter-spacing:.01em;font-size:clamp(11px,3.5vw,15.5px);text-shadow:var(--am-glow-text)}
+html[data-theme="amber-terminal"][data-layout="tablet"] .home-wrap .tile-title{font-size:clamp(10px, calc(4.1vw - 2.9px), 15.5px)}
 html[data-theme="amber-terminal"] .tile-box,html[data-theme="amber-terminal"] .home-recipe-btn{
   border:1.5px solid #FF8C1A;border-radius:18px;background:var(--am-card);box-shadow:var(--am-shadow);
   position:relative;isolation:isolate;
@@ -7305,7 +7359,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
             <input class="input" id="rPiSec" type="number" inputmode="decimal" step="0.1" placeholder="예: 8.5">
             <label class="chk-line" id="rPiIncludeWrap" for="rPiInclude" style="margin-top:6px">
               <input type="checkbox" id="rPiInclude" checked>
-              <span>프리인퓨전 초를 총 추출시간에 포함 <span class="hint">체크 해제하면 PI 초를 빼고 추출시간·수율을 판정합니다</span></span>
+              <span>프리인퓨전 PI 초를 판정 시간에 더하기 <span class="hint">켜면 판정 시간 = 타이머 + PI 초 · 끄면 판정 시간 = 타이머 − PI 초 (수율·시간 판정에 적용)</span></span>
             </label>
           </div>
         </div>
@@ -7738,14 +7792,6 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
         <button id="toggleAutoTare" class="switch on" type="button" role="switch" aria-checked="true" aria-label="자동 영점 켜기/끄기"><i></i></button>
       </div>
 
-      <div class="setting-row">
-        <div>
-          <div class="setting-name">에스프레소 자동 시작 (첫 방울)</div>
-          <div class="setting-sub">에스프레소 화면에서 저울 유량이 0.8 g/s 이상으로 1.5초 이어지면 샷을 자동 시작합니다. 브루잉은 수동 시작 그대로예요.</div>
-        </div>
-        <button id="toggleEspAuto" class="switch on" type="button" role="switch" aria-checked="true" aria-label="에스프레소 자동 시작 켜기/끄기"><i></i></button>
-      </div>
-
       <div class="setting-block">
         <div class="setting-label">블루투스 저울</div>
         <div class="ble-status" id="bleStatusText">저울 없음</div>
@@ -7787,6 +7833,11 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
           <button class="btn small" id="btnSettingsImport" type="button">백업 가져오기</button>
           <input type="file" id="importFileSettings" accept="application/json,.json" class="hidden">
         </div>
+        <div class="storage-gauge" id="storageGauge">
+          <div class="sg-head"><b>저장 용량</b><span id="storageGaugeText">—</span></div>
+          <div class="sg-bar" aria-hidden="true"><i id="storageGaugeFill"></i></div>
+          <div class="sg-note" id="storageGaugeNote"></div>
+        </div>
       </div>
     </div>
   </div>
@@ -7817,6 +7868,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
 <datalist id="grinderList"></datalist>
 <datalist id="machineList"></datalist>
 <datalist id="basketList"></datalist>
+<div id="storageAlert" class="hidden" role="alert"></div>
 <div id="toast"></div>
 
 <script>
@@ -7968,28 +8020,60 @@ function defaultPrefs(){
   return {
     flow:4, flowPour:4, flowEsp:1.4, virtual:true, parseMode:'auto',
     beanId:null, recipeId:null, pourRecipeId:null, espRecipeId:null, mode:'pour',
-    layout:'auto', sound:true, autoTare:true, espAutoStart:true, waterName:'', waterTds:'',
+    layout:'auto', sound:true, autoTare:true, espAutoStart:false, waterName:'', waterTds:'',
     espFreeDose:18.5,
     landscapeSkin:'expert',
     theme:'racing-green',
-    seedClearedV1:false, immersionGearV1:false, blendComponentsV1:false
+    seedClearedV1:false, immersionGearV1:false, blendComponentsV1:false, logsInIdb:false
   };
 }
 
-function normalizeDB(raw){
-  const out = { beans:[], waters:[], gear:[], recipes:[], logs:[], prefs: defaultPrefs() };
-  if (!raw || typeof raw !== 'object') return out;
-  if (Array.isArray(raw.beans)) out.beans = raw.beans.filter(function(b){ return b && b.name; });
-  if (Array.isArray(raw.waters)) out.waters = raw.waters.filter(function(w){ return w && w.name; });
-  if (Array.isArray(raw.gear)) out.gear = raw.gear.filter(function(g){ return g && g.name; });
-  if (Array.isArray(raw.recipes)) out.recipes = raw.recipes.filter(function(r){ return r && r.name && Array.isArray(r.steps); });
-  if (Array.isArray(raw.logs)) out.logs = raw.logs.filter(function(l){ return l && l.id; });
-  if (raw.prefs && typeof raw.prefs === 'object') {
-    out.prefs = Object.assign(defaultPrefs(), raw.prefs);
-  }
+function normalizePrefs(raw){
+  const out = defaultPrefs();
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+  Object.keys(raw).forEach(function(k){
+    const v = raw[k];
+    if (v === undefined) return;
+    if (k === 'personalGrind' || k === 'scaleDiag'){ out[k] = v; return; }
+    const d = out[k];
+    if (typeof d === 'boolean'){ if (typeof v === 'boolean') out[k] = v; return; }
+    if (typeof d === 'number'){ if (typeof v === 'number' && isFinite(v)) out[k] = v; return; }
+    if (typeof d === 'string' || d === null || d === undefined){ if (v === null || typeof v === 'string' || typeof v === 'number') out[k] = v; return; }
+    out[k] = v;
+  });
   return out;
 }
-
+/* P1-5 — normalizeDB 타입 검증: 배열/객체/문자열 타입이 어긋난 항목은 버리고, 수치 필드는 숫자만 남긴다 */
+function normalizeDB(raw){
+  const out = { beans:[], waters:[], gear:[], recipes:[], logs:[], prefs: defaultPrefs() };
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+  const str = function(v){ return (v == null) ? '' : (typeof v === 'string' ? v : (typeof v === 'number' ? String(v) : '')); };
+  if (Array.isArray(raw.beans)) out.beans = raw.beans.filter(function(b){ return b && typeof b === 'object' && !Array.isArray(b) && str(b.name).trim(); })
+    .map(function(b){ if (b.id != null && typeof b.id !== 'string') b.id = str(b.id); return b; });
+  if (Array.isArray(raw.waters)) out.waters = raw.waters.filter(function(w){ return w && typeof w === 'object' && !Array.isArray(w) && str(w.name).trim(); });
+  if (Array.isArray(raw.gear)) out.gear = raw.gear.filter(function(g){ return g && typeof g === 'object' && !Array.isArray(g) && str(g.name).trim(); });
+  if (Array.isArray(raw.recipes)) out.recipes = raw.recipes.filter(function(r){ return r && typeof r === 'object' && !Array.isArray(r) && str(r.name).trim() && Array.isArray(r.steps); })
+    .map(function(r){ r.steps = r.steps.filter(function(st){ return st && typeof st === 'object' && !Array.isArray(st); }); return r; });
+  if (Array.isArray(raw.logs)) out.logs = raw.logs.filter(function(l){ return l && typeof l === 'object' && !Array.isArray(l) && typeof l.id === 'string' && l.id; })
+    .map(function(l){ if (Array.isArray(l.points)) l.points = l.points.filter(function(pt){ return pt && typeof pt === 'object'; }); return l; });
+  out.prefs = normalizePrefs(raw.prefs);
+  if (raw._rev != null && isFinite(Number(raw._rev))) out._rev = Number(raw._rev);
+  if (raw._savedAt != null && isFinite(Number(raw._savedAt))) out._savedAt = Number(raw._savedAt);
+  return out;
+}
+/* v45 로그 확장 필드·불필요한 복사본 정리 — stepCheckpoints 안의 points 복사본은 기록 본문 points 와 중복이라 뺀다 */
+function stripLogCopies(log){
+  if (!log || typeof log !== 'object') return log;
+  if (Array.isArray(log.stepCheckpoints)){
+    log.stepCheckpoints = log.stepCheckpoints.map(function(cp){
+      if (!cp || typeof cp !== 'object') return cp;
+      const c = Object.assign({}, cp);
+      delete c.points;   /* P0-4 — 중복 복사본 제거(메타만 유지) */
+      return c;
+    });
+  }
+  return log;
+}
 /* 예전 버전이 기본으로 심어 둔 샘플 레시피를 저장본에서 한 번만 걷어낸다. */
 function clearLegacySampleRecipes(){
   if (DB.prefs.seedClearedV1) return 0;
@@ -8123,27 +8207,305 @@ function migrateLegacyCopyRecipes(){
   return fixed;
 }
 
+const LS_CORRUPT_PREFIX = LS_KEY + '.corrupt.';
+const LS_CORRUPT_LAST = LS_KEY + '.corrupt.last';
+const STORAGE_LIMIT_CHARS = 5 * 1024 * 1024;   /* localStorage 통상 한도 약 5MB(문자 기준) */
+const STORAGE_WARN_RATIO = 0.8;
+const TAB_ID = Math.random().toString(36).slice(2, 8);
 let storageOK = true;
+let storageLastSize = 0;
+let storageLastError = '';
+let storageWarnedAt = 0;
+let logIdbTimer = null;
+
+/* =====================================================================
+   P1-5 — 추출 기록(logs) IndexedDB 분리
+   · localStorage 는 앱 설정·원두·레시피만 담고, 기록은 IndexedDB 'pour-archive-logs' 에 둔다.
+   · 마이그레이션: 기존 localStorage 기록을 IDB 에 쓰고 개수까지 확인한 뒤에만 LS 에서 뺀다.
+     실패하면 IDB 부분분을 지우고 원본 LS 기록을 그대로 둔다(롤백).
+   · IndexedDB 가 없는 환경(jsdom·구형 브라우저)은 기존처럼 localStorage 에 기록을 둔다.
+   ===================================================================== */
+const LogIDB = {
+  dbName: 'pour-archive-logs', store: 'logs', version: 1, _open: null,
+  available: function(){ return (typeof indexedDB !== 'undefined') && !!indexedDB; },
+  open: function(){
+    if (this._open) return this._open;
+    const self = this;
+    this._open = new Promise(function(resolve, reject){
+      let req;
+      try { req = indexedDB.open(self.dbName, self.version); } catch (e){ reject(e); return; }
+      req.onupgradeneeded = function(ev){
+        const db = req.result;
+        if (!db.objectStoreNames.contains(self.store)) db.createObjectStore(self.store, { keyPath: 'id' });
+      };
+      req.onsuccess = function(){ resolve(req.result); };
+      req.onerror = function(){ reject(req.error || new Error('idb open error')); };
+    });
+    this._open.catch(function(){ self._open = null; });
+    return this._open;
+  },
+  adapter: function(){
+    const self = this;
+    return {
+      replaceAll: function(logs){
+        return self.open().then(function(db){
+          return new Promise(function(resolve, reject){
+            const tx = db.transaction(self.store, 'readwrite');
+            const st = tx.objectStore(self.store);
+            try { st.clear(); } catch (e){}
+            (logs || []).forEach(function(l){ if (l && l.id) st.put(l); });
+            tx.oncomplete = function(){ resolve(true); };
+            tx.onerror = function(){ reject(tx.error || new Error('idb tx error')); };
+            tx.onabort = function(){ reject(tx.error || new Error('idb tx abort')); };
+          });
+        });
+      },
+      count: function(){
+        return self.open().then(function(db){
+          return new Promise(function(resolve, reject){
+            const tx = db.transaction(self.store, 'readonly');
+            const rq = tx.objectStore(self.store).count();
+            rq.onsuccess = function(){ resolve(rq.result); };
+            rq.onerror = function(){ reject(rq.error || new Error('idb count error')); };
+          });
+        });
+      },
+      clear: function(){
+        return self.open().then(function(db){
+          return new Promise(function(resolve, reject){
+            const tx = db.transaction(self.store, 'readwrite');
+            try { tx.objectStore(self.store).clear(); } catch (e){}
+            tx.oncomplete = function(){ resolve(true); };
+            tx.onerror = function(){ reject(tx.error || new Error('idb clear error')); };
+          });
+        });
+      },
+      getAll: function(){
+        return self.open().then(function(db){
+          return new Promise(function(resolve, reject){
+            const tx = db.transaction(self.store, 'readonly');
+            const rq = tx.objectStore(self.store).getAll();
+            rq.onsuccess = function(){ resolve(Array.isArray(rq.result) ? rq.result : []); };
+            rq.onerror = function(){ reject(rq.error || new Error('idb getall error')); };
+          });
+        });
+      }
+    };
+  }
+};
+/* 마이그레이션 핵심 — 어댑터 주입 가능(스모크 테스트에서 가짜 IDB 로 왕복·롤백 검증) */
+async function logsMigrateToIdbWith(adapter, snapshot){
+  const logs = Array.isArray(snapshot) ? clone(snapshot) : clone(DB.logs || []);
+  if (!adapter || typeof adapter.replaceAll !== 'function') return { ok:false, reason:'no-adapter', count:0 };
+  if (!logs.length) return { ok:false, reason:'empty', count:0 };
+  try {
+    await adapter.replaceAll(logs);
+    let count = logs.length;
+    if (typeof adapter.count === 'function') count = await adapter.count();
+    if (count !== logs.length) throw new Error('IDB 개수 확인 불일치 ' + count + '/' + logs.length);
+    return { ok:true, count:count };
+  } catch (e){
+    /* 실패 시 IDB 에 쓰다 만 부분을 지우고, 원본 LS 기록은 건드리지 않는다(롤백) */
+    try { if (typeof adapter.clear === 'function') await adapter.clear(); } catch (e2){}
+    return { ok:false, reason:String((e && e.message) || e), count:0 };
+  }
+}
+async function logsMigrateToIdb(){
+  if (!DB.prefs || DB.prefs.logsInIdb) return false;
+  if (!LogIDB.available() || !(DB.logs && DB.logs.length)) return false;
+  if (window.__logsMigrating) return false;
+  window.__logsMigrating = true;
+  const r = await logsMigrateToIdbWith(LogIDB.adapter(), DB.logs);
+  window.__logsMigrating = false;
+  if (r.ok){
+    DB.prefs.logsInIdb = true;     /* 확인이 끝난 뒤에만 LS 에서 기록을 뺀다 */
+    saveDB();
+    if (typeof toast === 'function') toast('추출 기록 ' + r.count + '건을 IndexedDB 로 옮겼습니다', 1600);
+    return true;
+  }
+  return false;
+}
+async function logsLoadFromIdb(){
+  if (!LogIDB.available()) return false;
+  try {
+    const list = await LogIDB.adapter().getAll();
+    if (Array.isArray(list) && list.length){
+      const seen = {};
+      (list || []).forEach(function(l){ if (l && l.id) seen[l.id] = 1; });
+      (DB.logs || []).forEach(function(l){ if (l && l.id && !seen[l.id]) list.push(l); });
+      list.sort(function(a, b){ return (b.createdAt || b.savedAt || 0) - (a.createdAt || a.savedAt || 0); });
+      DB.logs = list.map(stripLogCopies);
+      if (typeof renderHistory === 'function') renderHistory();
+      if (typeof renderLogs === 'function') renderLogs();
+    }
+    return true;
+  } catch (e){
+    return false;
+  }
+}
+/* 명시적 롤백 — 기록을 다시 localStorage 로 되돌리고 IDB 분리를 해제한다 */
+function logsRollbackToLocal(){
+  DB.prefs.logsInIdb = false;
+  saveDB();
+  return true;
+}
+function scheduleLogsIdbWrite(){
+  if (!DB.prefs || !DB.prefs.logsInIdb || !LogIDB.available()) return;
+  if (logIdbTimer) clearTimeout(logIdbTimer);
+  logIdbTimer = setTimeout(function(){
+    logIdbTimer = null;
+    try { LogIDB.adapter().replaceAll(DB.logs || []).catch(function(){}); } catch (e){}
+  }, 150);
+}
+
+/* ---------------- 저장 용량 게이지 · 실패 알림 ---------------- */
+function storageInfo(){
+  let chars = 0, keys = 0, logsInLS = 0, corrupt = 0;
+  try {
+    for (let i = 0; i < localStorage.length; i++){
+      const k = localStorage.key(i);
+      if (!k || k.indexOf('pourstudio') !== 0) continue;
+      const v = localStorage.getItem(k) || '';
+      chars += k.length + v.length; keys++;
+      if (k.indexOf(LS_CORRUPT_PREFIX) === 0) corrupt++;
+      if (k === LS_KEY){
+        try { const o = JSON.parse(v); if (o && Array.isArray(o.logs)) logsInLS = o.logs.length; } catch (e){}
+      }
+    }
+  } catch (e){}
+  const ratio = chars / STORAGE_LIMIT_CHARS;
+  return { chars: chars, kb: Math.round(chars / 1024), keys: keys, logsInLS: logsInLS, corrupt: corrupt,
+    limit: STORAGE_LIMIT_CHARS, ratio: ratio, pct: Math.round(ratio * 1000) / 10,
+    warn: ratio >= STORAGE_WARN_RATIO, bad: ratio >= 0.95 || !storageOK, ok: storageOK };
+}
+function updateStorageGauge(){
+  const wrap = $('#storageGauge');
+  if (!wrap) return;
+  const info = storageInfo();
+  const txt = $('#storageGaugeText'), fill = $('#storageGaugeFill'), note = $('#storageGaugeNote'), bar = wrap.querySelector('.sg-bar');
+  if (txt) txt.textContent = info.ok ? (info.kb + ' KB / ' + Math.round(info.limit / 1024) + ' KB · ' + info.pct + '%') : ('저장 실패 · 메모리 모드 (' + info.kb + ' KB)');
+  if (fill) fill.style.width = Math.max(0, Math.min(100, info.pct)) + '%';
+  if (bar){ bar.classList.toggle('warn', info.warn && !info.bad); bar.classList.toggle('bad', info.bad); }
+  if (note){
+    note.className = 'sg-note' + (info.warn || info.bad ? ' warn' : '');
+    if (!info.ok) note.textContent = '저장 실패 — 지금은 메모리 모드입니다. 새로고침하면 사라지니 JSON으로 내보내 주세요 (기록 ' + DB.logs.length + '건 · 레시피 ' + DB.recipes.length + '개 메모리 보관 중)';
+    else if (info.bad) note.textContent = '한도 임박 — 백업 후 오래된 기록을 정리하세요.';
+    else if (info.warn) note.textContent = '저장 한도 80% 이상 — 백업(내보내기)을 권장합니다.';
+    else note.textContent = '기록 ' + DB.logs.length + '건' + (DB.prefs && DB.prefs.logsInIdb ? ' · IndexedDB 보관 중' : '') + (info.corrupt ? ' · 손상 격리본 ' + info.corrupt + '개' : '');
+  }
+}
+function setStorageAlert(text){
+  let el = $('#storageAlert');
+  if (!el && typeof document !== 'undefined' && document.body){
+    el = document.createElement('div'); el.id = 'storageAlert'; el.className = 'hidden'; el.setAttribute('role', 'alert');
+    document.body.appendChild(el);
+  }
+  if (!el) return;
+  if (!text){ el.classList.add('hidden'); el.textContent = ''; return; }
+  el.textContent = text;
+  el.classList.remove('hidden');
+}
+function notifyStorageFailure(e){
+  storageLastError = String((e && e.message) || e || 'quota');
+  const msg = '저장 실패 — 지금은 메모리에만 남아 있습니다 (기록 ' + DB.logs.length + '건 · 레시피 ' + DB.recipes.length + '개 · 새로고침하면 사라짐). JSON으로 내보내 주세요.';
+  setStorageAlert(msg);
+  if (typeof toast === 'function') toast(msg, 3500);
+  updateStorageGauge();
+}
+function quarantineCorruptDB(raw, err){
+  const key = LS_CORRUPT_PREFIX + new Date().toISOString().replace(/[:.]/g, '-');
+  let saved = false;
+  try { localStorage.setItem(key, raw); localStorage.setItem(LS_CORRUPT_LAST, key); saved = true; } catch (e){}
+  try {
+    window.__corruptQuarantineKey = saved ? key : '';
+    window.__corruptRawSize = String(raw || '').length;
+  } catch (e){}
+  if (typeof document !== 'undefined' && document.body){
+    let el = document.getElementById('corruptDbNotice');
+    if (!el){ el = document.createElement('div'); el.id = 'corruptDbNotice'; el.setAttribute('role', 'alert'); document.body.appendChild(el); }
+    el.textContent = '저장 데이터를 읽지 못했습니다 (' + String((err && err.message) || err || 'JSON 오류') + '). ' +
+      (saved ? ('손상본을 별도 키에 격리했습니다: ' + key + ' — 기본값으로 새로 시작합니다. 복원하려면 이 원본을 JSON 가져오기로 불러오세요.')
+             : '손상본을 별도 키에 보관하지 못했습니다(용량 부족). 원본을 덮어쓰지 않도록 저장을 중단했습니다.');
+    el.classList.remove('hidden');
+  }
+  if (typeof toast === 'function') toast('저장 데이터가 손상되어 격리했습니다 — 기본값으로 시작합니다', 4000);
+  return saved ? key : '';
+}
+/* P1-5 — 다중 탭 동시 저장: 저장 직전 LS 의 버전을 보고, 다른 탭이 먼저 저장했으면
+   그쪽 항목 중 내 메모리에 없는 것을 합쳐서 덮어쓰기를 막는다. */
+function mergeStoredIntoDB(stored){
+  if (!stored || typeof stored !== 'object') return 0;
+  let added = 0;
+  ['beans', 'waters', 'gear', 'recipes', 'logs'].forEach(function(k){
+    const other = Array.isArray(stored[k]) ? stored[k] : [];
+    const mine = DB[k];
+    if (!Array.isArray(mine)) return;
+    const ids = {};
+    mine.forEach(function(x){ if (x && x.id) ids[x.id] = 1; });
+    other.forEach(function(x){ if (x && x.id && !ids[x.id]){ mine.push(x); ids[x.id] = 1; added++; } });
+  });
+  if (added && Array.isArray(DB.logs)) DB.logs.sort(function(a, b){ return (b.createdAt || b.savedAt || 0) - (a.createdAt || a.savedAt || 0); });
+  return added;
+}
 function saveDB(){
   try {
-    localStorage.setItem(LS_KEY, JSON.stringify(DB));
+    /* 다른 탭이 더 새 버전을 썼으면 그 항목을 합친 뒤 저장한다 */
+    let cur = null;
+    try { const raw = localStorage.getItem(LS_KEY); if (raw) cur = JSON.parse(raw); } catch (e){}
+    let rev = Math.max(num(DB._rev, 0), cur ? num(cur._rev, 0) : 0);
+    if (cur && num(cur._rev, 0) > num(DB._rev, 0)){
+      if (DB.prefs && DB.prefs.logsInIdb && Array.isArray(cur.logs) && cur.logs.length) mergeStoredIntoDB({ logs: cur.logs });
+      else mergeStoredIntoDB(cur);
+      rev = num(cur._rev, 0);
+      if (typeof toast === 'function') toast('다른 탭에서 바뀐 내용을 합쳤습니다', 1600);
+    }
+    DB._rev = rev + 1;
+    DB._savedAt = Date.now();
+    DB._savedBy = TAB_ID;
+    const payload = (DB.prefs && DB.prefs.logsInIdb) ? Object.assign({}, DB, { logs: [] }) : DB;
+    const str = JSON.stringify(payload);
+    localStorage.setItem(LS_KEY, str);
     storageOK = true;
+    storageLastError = '';
+    storageLastSize = str.length;
+    setStorageAlert('');
+    scheduleLogsIdbWrite();
   } catch (e) {
     storageOK = false;
-    if (typeof toast === 'function') toast('저장 공간이 부족합니다 — 기록을 JSON으로 내보내 주세요');
+    notifyStorageFailure(e);
   }
+  updateStorageGauge();
+  try {
+    const info = storageInfo();
+    if (info.warn && storageOK && Date.now() - storageWarnedAt > 60000){
+      storageWarnedAt = Date.now();
+      if (typeof toast === 'function') toast('저장 용량이 한도에 가깝습니다 — 백업 후 정리를 권장합니다', 2600);
+    }
+  } catch (e){}
 }
 
 function loadDB(){
   let raw = null;
   try { raw = localStorage.getItem(LS_KEY); } catch (e) { storageOK = false; }
   if (!raw){ seedDB(); return; }
+  let obj = null;
+  try { obj = JSON.parse(raw); } catch (e){
+    /* P0-3 — 손상 JSON: 별도 키에 격리하고 복원 안내를 띄운 뒤에만 seed */
+    const kept = quarantineCorruptDB(raw, e);
+    seedDB(kept ? false : true);   /* 격리 못 하면 원본을 덮지 않는다 */
+    return;
+  }
   try {
-    const parsed = normalizeDB(JSON.parse(raw));
+    const parsed = normalizeDB(obj);
     DB.beans = parsed.beans; DB.waters = parsed.waters; DB.gear = parsed.gear; DB.recipes = parsed.recipes;
-    DB.logs = parsed.logs; DB.prefs = parsed.prefs;
+    DB.logs = (parsed.logs || []).map(stripLogCopies); DB.prefs = parsed.prefs;
+    DB._rev = parsed._rev || 0; DB._savedAt = parsed._savedAt || 0;
     normalizeMainGrinder();   /* 옛 데이터: 둘 이상 켜졌으면 하나만, 그라인더 아닌 장비의 isMain 은 지움 */
-  } catch (e){ seedDB(); return; }
+  } catch (e){
+    const kept = quarantineCorruptDB(raw, e);
+    seedDB(kept ? false : true);
+    return;
+  }
   if (!DB.prefs.seedClearedV1){
     clearLegacySampleRecipes();
     saveDB();
@@ -8210,14 +8572,29 @@ function loadDB(){
   if (DB.prefs.layout !== 'mobile' && DB.prefs.layout !== 'tablet' && DB.prefs.layout !== 'auto') DB.prefs.layout = 'auto';
   if (DB.prefs.sound == null) DB.prefs.sound = true;
   if (DB.prefs.autoTare == null) DB.prefs.autoTare = true;
-  if (DB.prefs.espAutoStart == null) DB.prefs.espAutoStart = true;
+  if (DB.prefs.espAutoStart !== true) DB.prefs.espAutoStart = false;
   if (DB.prefs.landscapeSkin !== 'beginner' && DB.prefs.landscapeSkin !== 'expert') DB.prefs.landscapeSkin = 'expert';
   if (!/^(racing-green|mono-black|mono-white|ivory-letterpress|midnight-velvet|neon-tokyo|christmas|amber-terminal|white-paper|aurora-glass|red-sheep-2027)$/.test(DB.prefs.theme || '')) DB.prefs.theme = 'racing-green';
   /* 업데이트 전 복사본의 '대기 · 0g/s' 붓기 단계를 한 번 계산해 고친다 (2026-12-20 v37) */
   if (migrateLegacyCopyRecipes() > 0) saveDB();
+  /* P0-4 — 예전 기록의 stepCheckpoints.points 복사본 정리(한 번) */
+  if (!DB.prefs.logCopiesV1){
+    let stripped = 0;
+    (DB.logs || []).forEach(function(l){ if (l && Array.isArray(l.stepCheckpoints) && l.stepCheckpoints.some(function(cp){ return cp && cp.points; })){ stripLogCopies(l); stripped++; } });
+    DB.prefs.logCopiesV1 = true;
+    if (stripped) saveDB();
+  }
+  /* P1-5 — 기록을 IndexedDB 로 이관(또는 이미 이관됐으면 IDB 에서 읽기) */
+  if (LogIDB.available()){
+    if (DB.prefs.logsInIdb) logsLoadFromIdb();
+    else if (DB.logs && DB.logs.length) logsMigrateToIdb();
+  } else if (DB.prefs.logsInIdb){
+    /* 이 환경에는 IndexedDB 가 없음 — 롤백해서 LS 기록으로 되돌린다 */
+    DB.prefs.logsInIdb = false;
+  }
 }
 
-function seedDB(){
+function seedDB(skipSave){
   DB.beans = clone(DEFAULT_BEANS);
   DB.waters = clone(DEFAULT_WATERS);
   /* 장비는 빈 목록으로 시작 — 사용자가 등록한 것만 보인다 */
@@ -8229,7 +8606,8 @@ function seedDB(){
   DB.prefs.immersionGearV1 = true;
   DB.prefs.immersionSplitV1 = true;
   DB.prefs.blendComponentsV1 = true;
-  saveDB();
+  DB.prefs.logCopiesV1 = true;
+  if (skipSave !== true) saveDB();
 }
 
 function beanById(id){
@@ -8973,7 +9351,9 @@ const BLE = {
   lastPacketAt: 0,
   lastError: '',
   chars: {},
-  heartbeat: null
+  heartbeat: null,
+  weightCharId: '',          /* P1-2① — 무게 스트림을 실제로 보내는 characteristic id */
+  connectTimer: null
 };
 
 /* ---------- bytes ---------- */
@@ -9077,7 +9457,12 @@ function parseTimemore(b){
   if (b.length < 8 || b[0] !== 0xA5 || b[1] !== 0x5A) return null;
   const op = b[2], cmd = b[3];
   const len = (b[4] << 8) | b[5];
-  if (b.length < 6 + len) return null;
+  if (b.length < 6 + len + 2) return null;
+  /* P1-2③ — Timemore 수신 CRC 검증: 깨진 패킷은 무게로 통과시키지 않는다 */
+  const bodyLen = 6 + len;
+  const gotCrc = (b[bodyLen] << 8) | b[bodyLen + 1];
+  const calcCrc = crc16modbus(b.subarray(0, bodyLen));
+  if (gotCrc !== calcCrc) return { w: null, f: null, t: null, proto: 'timemore', note: 'CRC 불일치' };
   const p = b.subarray(6, 6 + len);
   if (op === 0x01 && cmd === 0x01 && len >= 9){
     return {
@@ -9125,11 +9510,14 @@ function parseBookoo(b){
   if (xorBytes(b, 0, 19) !== b[19]) return { w: null, f: null, t: null, proto: 'bookoo', note: '체크섬 불일치' };
   if (b[1] !== 0x0B) return { w: null, f: null, t: null, proto: 'bookoo', note: 'type 0x' + b[1].toString(16) };
   const t = ((b[2] << 16) | (b[3] << 8) | b[4]) / 1000;
-  const w = (((b[7] << 16) | (b[8] << 8) | b[9]) / 100) * (b[6] === 0x2D ? -1 : 1);
-  const f = (((b[11] << 8) | b[12]) / 100) * (b[10] === 0x2D ? -1 : 1);
+  let w = (((b[7] << 16) | (b[8] << 8) | b[9]) / 100) * (b[6] === 0x2D ? -1 : 1);
+  let f = (((b[11] << 8) | b[12]) / 100) * (b[10] === 0x2D ? -1 : 1);
+  /* P1-2④ — oz 상태면 g 으로 변환해 기록한다(1 oz = 28.3495g) */
+  const oz = (b[5] === 2);
+  if (oz){ w *= 28.3495; f *= 28.3495; }
   return {
     w: round(w, 2), f: round(f, 2), t: round(t, 1), proto: 'bookoo',
-    note: (b[5] === 2 ? 'oz 단위' : ''),
+    note: (oz ? 'oz→g 변환' : ''), unit: (oz ? 'oz' : 'g'), convertedFromOz: oz,
     battery: (b[13] >= 0 && b[13] <= 100) ? b[13] : null
   };
 }
@@ -9349,6 +9737,34 @@ function hookScaleDevice(device){
   device.addEventListener('gattserverdisconnected', onScaleDisconnected);
 }
 
+/* P1-2① — 기종별 무게 알림 characteristic 후보. 구독 성공 판정은 이(실제 무게를 받은) characteristic 만 인정한다 */
+function bleWeightCharIds(proto){
+  if (proto === 'timemore') return ['fff1'];
+  if (proto === 'bookoo') return ['ff11'];
+  if (proto === 'decent') return ['fff4'];
+  if (proto === 'felicita') return ['ffe1'];
+  if (proto === 'acaia') return ['8841', '1e4d', '2a80'];
+  if (proto === 'difluid') return ['aa01'];
+  if (proto === 'wss') return ['2a9d', '2a9e'];
+  return [];
+}
+/* P1-2② — connecting 상태 상한: 초과하면 실패로 전이해 다시 시도할 수 있게 한다 */
+const BLE_CONNECT_TIMEOUT_MS = 10000;
+function withConnectTimeout(promise, ms, label){
+  const limit = ms || BLE_CONNECT_TIMEOUT_MS;
+  return new Promise(function(resolve, reject){
+    let done = false;
+    const timer = setTimeout(function(){
+      if (done) return;
+      done = true;
+      const err = new Error((label || '저울 연결') + ' 시간 초과 (' + Math.round(limit / 1000) + '초)');
+      err.name = 'TimeoutError';
+      reject(err);
+    }, limit);
+    Promise.resolve(promise).then(function(v){ if (done) return; done = true; clearTimeout(timer); resolve(v); },
+      function(e){ if (done) return; done = true; clearTimeout(timer); reject(e); });
+  });
+}
 /* 연결된 저울 기기를 계기판·앱에 붙인다 — 서비스/캐릭터리스틱 탐색, 기종 판별, 초기화 명령, 스트림 시작.
    connectScale(기기 선택 창)과 reconnectRememberedScale(기억된 기기로 원터치 재연결)이 함께 쓴다. */
 async function attachScaleDevice(device){
@@ -9386,6 +9802,10 @@ async function attachScaleDevice(device){
     BLE.chars = charMap;
     BLE.protocol = detectScaleProtocol(charMap, device);
     BLE.writeChar = pickWriteChar(BLE.protocol, charMap, writeCandidate);
+    /* P1-2① — 무게 char 후보를 먼저 잡아 둔다(실제 무게 패킷을 받으면 onScaleNotification 이 확정) */
+    BLE.weightCharId = '';
+    const wIds = bleWeightCharIds(BLE.protocol);
+    for (let wi = 0; wi < wIds.length; wi++){ if (charMap[wIds[wi]]){ BLE.weightCharId = wIds[wi]; break; } }
 
     /* 장치 정보 (있으면 모델명·펌웨어를 읽어 저울 종류 판단에 쓴다) */
     try {
@@ -9457,11 +9877,12 @@ async function connectScale(opts){
     BLE.device = device;
     BLE.name = device.name || '(이름 없음)';
 
-    await attachScaleDevice(device);
+    await withConnectTimeout(attachScaleDevice(device), BLE_CONNECT_TIMEOUT_MS, '저울 연결');
   } catch (e){
     stopScaleHeartbeat();
     BLE.connecting = false;
     BLE.connected = false;
+    BLE.weightCharId = '';
     BLE.lastError = (e && e.name) ? e.name : 'error';
     /* 기억된 저울 확인(await getDevices) 뒤 브라우저가 사용자 제스처를 소진해 기기 선택 창이 막힌 경우.
        한 번 더 누르면(제스처가 살아 있는 새 클릭) 곧바로 기기 선택 창을 다시 연다. */
@@ -9475,6 +9896,7 @@ async function connectScale(opts){
     const msg = (e && e.name === 'NotFoundError')
       ? (opts.allDevices ? '저울 선택이 취소되었습니다' : '목록에 내 저울이 없거나 선택이 취소되었습니다 — [전체 기기에서 찾기]로 다시 시도해 보세요')
       : (e && e.name === 'SecurityError') ? '블루투스 권한이 거부되었습니다'
+      : (e && e.name === 'TimeoutError') ? '연결 시간 초과 — 저울을 다시 켜고 재시도하세요'
       : '연결 실패: ' + ((e && e.message) || e);
     toast(msg);
     if (e && e.name === 'NotFoundError' && !opts.allDevices) showBleFilterHelp();
@@ -9564,11 +9986,12 @@ async function tryConnectRememberedScale(devices){
       BLE.device = d;
       BLE.name = d.name || BLE.name || '(이름 없음)';
       BLE.connecting = true;
-      await attachScaleDevice(d);
+      await withConnectTimeout(attachScaleDevice(d), BLE_CONNECT_TIMEOUT_MS, '저울 연결');
       return true;
     } catch (e){
       BLE.connecting = false;
       BLE.connected = false;
+      BLE.weightCharId = '';
       BLE.lastError = (e && e.name) ? e.name : 'error';
       try { if (d.gatt && d.gatt.connected) d.gatt.disconnect(); } catch (e2){}
     }
@@ -9674,6 +10097,7 @@ function onScaleNotification(event){
         if (decoded.f != null) scaleDiag.lastDecodedF = decoded.f;
       }
       BLE.latest = { w: decoded.w, f: decoded.f, t: decoded.t, at: nowMs };
+      BLE.weightCharId = id;   /* P1-2① — 실제 무게를 보낸 characteristic 을 기억 */
       if (decoded.proto && PROTO_LABELS[decoded.proto]) BLE.protocol = decoded.proto;
       if (typeof onScaleSample === 'function') onScaleSample(decoded);
     } else if (diagOn){
@@ -9741,7 +10165,9 @@ async function sendScaleTare(){
   }
   if (BLE.protocol === 'acaia') return writeBytes(ACAIA_TARE);
   if (BLE.protocol === 'difluid') return writeBytes(difluidFrame(0x03, 0x02, [0x01]));
-  return writeBytes(buildFrame(0x03, 0x0D, []));
+  if (BLE.protocol === 'timemore') return writeBytes(buildFrame(0x03, 0x0D, []));
+  /* P1-2⑤ — unknown(기종 미확정)에는 Timemore 영점 프레임을 보내지 않는다 */
+  return false;
 }
 function sendScaleTimerStart(){
   if (!BLE.connected || !BLE.writeChar) return;
@@ -9936,6 +10362,7 @@ const autoTareState = {
      화면에 '무게 수신 중단' 을 표시하고 안전한 복구(기준점 재설정 → 재구독)를 시도한다.
    ===================================================================== */
 const SCALE_DIAG_MAX = 100;
+const SCALE_SAMPLE_MAX = 100;
 const SCALE_DIAG_LS_KEY = 'pourstudio.scaleDiag.v1';
 const scaleDiag = {
   notifyCount: 0, weightNotifyCount: 0, parseFailCount: 0,
@@ -9944,7 +10371,8 @@ const scaleDiag = {
   lastFlowInput: null,
   autoTareCount: 0, lastAutoTare: null,
   stallCount: 0, lastStall: null, recoveryCount: 0,
-  events: []
+  events: [],     /* P1-2⑥ — 핵심 이벤트 전용 버퍼(연결·영점·먹통·재연결). 샘플에 밀려 사라지지 않는다 */
+  samples: []     /* 무게 샘플 전용 버퍼 */
 };
 const scaleWatch = {
   lastSampleAt: 0, lastRaw: null, lastRawChangeAt: 0,
@@ -9970,7 +10398,8 @@ function scaleDiagPersist(){
       lastNotifyAt: scaleDiag.lastNotifyAt, lastWeightAt: scaleDiag.lastWeightAt,
       lastDecodedW: scaleDiag.lastDecodedW, lastDisplayW: scaleDiag.lastDisplayW,
       lastAutoTare: scaleDiag.lastAutoTare, lastStall: scaleDiag.lastStall, lastFlowInput: scaleDiag.lastFlowInput,
-      events: scaleDiag.events.slice(-60)
+      events: scaleDiag.events.slice(-60),
+      samples: (scaleDiag.samples || []).slice(-60)
     };
     localStorage.setItem(SCALE_DIAG_LS_KEY, JSON.stringify(snap));
   } catch (e) {}
@@ -9983,6 +10412,7 @@ function scaleDiagRestore(){
     const snap = JSON.parse(raw);
     if (!snap || !Array.isArray(snap.events)) return false;
     scaleDiag.events = snap.events.slice(-60);
+    scaleDiag.samples = Array.isArray(snap.samples) ? snap.samples.slice(-60) : (snap.events || []).filter(function(e){ return e && e.kind === 'sample'; }).slice(-60);
     scaleDiag.lastAutoTare = snap.lastAutoTare || null;
     scaleDiag.lastStall = snap.lastStall || null;
     scaleDiag.lastFlowInput = snap.lastFlowInput || null;
@@ -9996,9 +10426,14 @@ function scaleDiagRestore(){
 function scaleDiagLog(kind, data){
   const now = Date.now();
   const rec = Object.assign({ t: now, at: scaleDiagFmtTime(now), kind: kind }, data || {});
-  scaleDiag.events.push(rec);
-  if (scaleDiag.events.length > SCALE_DIAG_MAX) scaleDiag.events.shift();
-  if (kind !== 'sample') scaleDiagPersist();
+  if (kind === 'sample'){
+    scaleDiag.samples.push(rec);
+    if (scaleDiag.samples.length > SCALE_SAMPLE_MAX) scaleDiag.samples.shift();
+  } else {
+    scaleDiag.events.push(rec);
+    if (scaleDiag.events.length > SCALE_DIAG_MAX) scaleDiag.events.shift();
+    scaleDiagPersist();
+  }
   if (typeof document !== 'undefined'){
     const panel = $('#debugPanel');
     if (panel && !panel.classList.contains('hidden') && typeof renderDebug === 'function') renderDebug();
@@ -10012,6 +10447,7 @@ function resetScaleDiag(){
   scaleDiag.lastFlowInput = null; scaleDiag.autoTareCount = 0; scaleDiag.lastAutoTare = null;
   scaleDiag.stallCount = 0; scaleDiag.lastStall = null; scaleDiag.recoveryCount = 0;
   scaleDiag.events = [];
+  scaleDiag.samples = [];
   try { if (typeof localStorage !== 'undefined') localStorage.removeItem(SCALE_DIAG_LS_KEY); } catch (e) {}
 }
 function scaleDiagEventLine(ev){
@@ -10042,6 +10478,10 @@ function scaleDiagText(){
   if (scaleDiag.lastStall) lines.push('마지막 무게 정지 — ' + scaleDiagFmtTime(scaleDiag.lastStall.at) + ' [' + scaleDiag.lastStall.reason + ']');
   lines.push('--- 이벤트 ' + scaleDiag.events.length + '건 ---');
   scaleDiag.events.slice(-40).forEach(function(ev){ lines.push(scaleDiagEventLine(ev)); });
+  if (scaleDiag.samples && scaleDiag.samples.length){
+    lines.push('--- 샘플 ' + scaleDiag.samples.length + '건(최근 20) ---');
+    scaleDiag.samples.slice(-20).forEach(function(ev){ lines.push(scaleDiagEventLine(ev)); });
+  }
   return lines.join('\n');
 }
 function scaleDiagCopy(){
@@ -10099,19 +10539,23 @@ function rebaseWeightBaseline(reason){
 async function resubscribeScaleWeight(){
   try {
     if (!BLE.chars) return false;
-    const ids = Object.keys(BLE.chars);
-    let any = false;
-    for (let i = 0; i < ids.length; i++){
-      const ch = BLE.chars[ids[i]];
-      if (!ch || typeof ch.startNotifications !== 'function') continue;
-      try {
-        if (typeof ch.removeEventListener === 'function') ch.removeEventListener('characteristicvaluechanged', onScaleNotification);
-        if (typeof ch.addEventListener === 'function') ch.addEventListener('characteristicvaluechanged', onScaleNotification);
-        await ch.startNotifications();
-        any = true;
-      } catch (e) {}
+    /* P1-2① — 무게 characteristic 구독 성공일 때만 복구 성공으로 기록한다.
+       다른 characteristic(배터리 등)의 성공으로 무게 스트림 사망을 가리지 않는다. */
+    let wId = BLE.weightCharId;
+    if (!wId || !BLE.chars[wId]){
+      const ids = bleWeightCharIds(BLE.protocol).filter(function(k){ return !!BLE.chars[k]; });
+      wId = ids.length ? ids[0] : '';
     }
-    return any;
+    if (!wId) return false;
+    const ch = BLE.chars[wId];
+    if (!ch || typeof ch.startNotifications !== 'function') return false;
+    try {
+      if (typeof ch.removeEventListener === 'function') ch.removeEventListener('characteristicvaluechanged', onScaleNotification);
+      if (typeof ch.addEventListener === 'function') ch.addEventListener('characteristicvaluechanged', onScaleNotification);
+      await ch.startNotifications();
+      BLE.weightCharId = wId;
+      return true;
+    } catch (e) { return false; }
   } catch (e){ return false; }
 }
 async function reconnectScaleSilent(){
@@ -10119,10 +10563,11 @@ async function reconnectScaleSilent(){
   try {
     BLE.connecting = true;
     try { if (BLE.device.gatt && BLE.device.gatt.connected) BLE.device.gatt.disconnect(); } catch (e){}
-    await attachScaleDevice(BLE.device);
+    await withConnectTimeout(attachScaleDevice(BLE.device), BLE_CONNECT_TIMEOUT_MS, '저울 재연결');
     return !!BLE.connected;
   } catch (e){
     BLE.connecting = false; BLE.connected = false;
+    BLE.lastError = (e && e.name) ? e.name : 'error';
     return false;
   }
 }
@@ -10878,12 +11323,14 @@ function updateSettingsUI(){
   const a = DB.prefs.autoTare !== false;
   const ta = $('#toggleAutoTare');
   if (ta){ ta.classList.toggle('on', a); ta.setAttribute('aria-checked', a ? 'true' : 'false'); }
-  const ea = DB.prefs.espAutoStart !== false;
+  /* P1-7 대체 확정 — 에스프레소 자동 시작 제거(시작 버튼으로만 시작). 옛 토글이 남아 있어도 꺼 둔다 */
+  const ea = false;
   const te = $('#toggleEspAuto');
-  if (te){ te.classList.toggle('on', ea); te.setAttribute('aria-checked', ea ? 'true' : 'false'); }
+  if (te){ te.classList.toggle('on', ea); te.setAttribute('aria-checked', 'false'); }
   applyLandscapeSkin();
   applyLayout();
   applyTheme();
+  if (typeof updateStorageGauge === 'function') updateStorageGauge();
 }
 function updateConnUI(){
   /* 저울이 연결되면 '저울을 연결해야 시작할 수 있어요' 안내를 즉시 닫는다 (P0) */
@@ -11162,7 +11609,7 @@ function renderDashProfile(force){
       ? ([brewToolShortName(r.machine), brewToolShortName(r.basket)].filter(Boolean).join(' · ') || '—')
       : (recipeToolLabelShort(r) || '—');
     const um = (r.grindUm != null && String(r.grindUm).trim() !== '')
-      ? String(r.grindUm).replace(/\s*μm$/i, '') + 'μm' : '—';
+      ? grindUmRangeLabel(num(String(r.grindUm).replace(/\s*μm$/i, ''), 0)) : '—';
     /* 온도 — 푸어는 지금 단계의 목표 온도(step.tempC 또는 레시피 기본), 에스프레소는 레시피 온도.
        추출 전에는 단계 온도 스테이징 범위(90→70°C)를 보여 준다 (2026-12-20 v37). */
     let tempNum = null;
@@ -11705,10 +12152,10 @@ function selectNoRecipe(silent){
 }
 
 /* ---------------- 브루잉 화면 정보 표시 ---------------- */
-function setMetaField(el, txt){
+function setMetaField(el, txt, full){
   if (!el) return;
-  if (!txt || txt === '—'){ el.textContent = '—'; el.classList.add('dash'); }
-  else { el.textContent = txt; el.classList.remove('dash'); }
+  if (!txt || txt === '—'){ el.textContent = '—'; el.classList.add('dash'); el.removeAttribute('title'); }
+  else { el.textContent = txt; el.classList.remove('dash'); if (full && full !== txt) el.setAttribute('title', full); else el.removeAttribute('title'); }
 }
 /* 추출 화면 전체 단계 목록 — 밸브 상태(🔒 닫힘/🔓 열림)·온도 스테이징·빈 구간('침출 대기') 포함 (2026-12-20 P1-4) */
 function pourTempStageLabel(r){
@@ -11794,10 +12241,31 @@ function recipeToolLabel(r){ return recipeToolParts(r).join(' + ') || '—'; }
        '타임모어 델타 스위치 (Delta Flow Control Base)' → '타임모어 델타 스위치'
    등록·선택 화면(장비 모달·레시피 편집 시트)은 기존 전체 이름을 그대로 쓴다. */
 function brewToolShortName(name){
-  const s = String(name == null ? '' : name).trim();
-  if (!s) return '';
-  if (!/[가-힣]/.test(s)) return s;   /* 한글명이 없으면(OREA Z1 MK2 등) 그대로 */
-  const out = s.replace(/\s*\(([^)]*)\)/g, function(m, inner){ return /[A-Za-z]/.test(inner) ? '' : m; }).replace(/\s{2,}/g, ' ').trim();
+  const s0 = String(name == null ? '' : name).trim();
+  if (!s0) return '';
+  /* P0-5⑦ — 역순 표기 '영문 (한글)' 은 괄호 안 한글명을 쓴다 */
+  const rev = s0.match(/^([^()]*[A-Za-z][^()]*)\(\s*([^()]*[가-힣][^()]*)\s*\)\s*$/);
+  let s = rev ? rev[2].trim() : s0;
+  if (!/[가-힣]/.test(s)) return s;
+  /* 괄호 안 영문명 제거 — 중첩 괄호(이중 괄호)도 짝을 맞춰 통째로 뺀다. 한글 괄호('(스틸)')는 유지 */
+  let out = '', i = 0;
+  while (i < s.length){
+    if (s[i] === '('){
+      let d = 1, j = i + 1;
+      while (j < s.length && d > 0){ if (s[j] === '(') d++; else if (s[j] === ')') d--; j++; }
+      const inner = s.slice(i + 1, j - 1);
+      if (/[A-Za-z]/.test(inner) && !/[가-힣]/.test(inner)){ i = j; continue; }
+      if (/[A-Za-z]/.test(inner) && /[가-힣]/.test(inner)){
+        const reduced = brewToolShortName(inner);
+        if (reduced && reduced !== inner) out += '(' + reduced + ')';
+        else out += s.slice(i, j);
+        i = j; continue;
+      }
+      out += s.slice(i, j); i = j; continue;
+    }
+    out += s[i]; i++;
+  }
+  out = out.replace(/\s{2,}/g, ' ').trim();
   return out || s;
 }
 function recipeToolPartsShort(r){
@@ -11826,8 +12294,8 @@ function renderPourRecipeInfo(){
   }
   const bi = recipeBeanInfo(r);
   setMetaField(metaBean, bi.beanName || '—');
-  setMetaField(metaTool, recipeToolLabelShort(r));
-  const um = (r.grindUm != null && String(r.grindUm).trim() !== '') ? String(r.grindUm).replace(/\s*μm$/i, '') + 'μm' : '';
+  setMetaField(metaTool, recipeToolLabelShort(r), recipeToolLabel(r));
+  const um = (r.grindUm != null && String(r.grindUm).trim() !== '') ? grindUmRangeLabel(num(String(r.grindUm).replace(/\s*μm$/i, ''), 0)) : '';
   /* 2026-12-20 — μm 미표기(제조사 미공개) 레시피도 분쇄도 칸이 '—'로 비지 않게 분쇄도 글자를 보여 준다 */
   const grindTxt = um || r.grindShort || immersionGrindShort(r.grind || '') || (String(r.grind || '').trim()) || '—';
   setMetaField(metaGrind, grindTxt);
@@ -13373,10 +13841,7 @@ function engineFrame(ts){
     } else if (brewMode === 'pour' && (brew.flow < 0.6 || dispWeight() <= 1.2 || DB.prefs.autoTare !== false)){
       scaleStartCandidateSince = 0;
     }
-    /* 에스프레소: 첫 방울 자동 시작 — 유량 0.8 g/s 이상이 1.5초 이어지면 시작 (자동 영점 게이트와 무관) */
-    if (brewMode === 'espresso'){
-      espressoAutoStartTick(now, brew.flow, dispWeight());
-    }
+    /* P1-7 대체 확정 — 에스프레소 무게 감지 자동 시작 제거: 반드시 [샷 시작] 버튼으로만 시작한다 */
   }
 
   /* 일시정지(계기판) 중에는 시간·포인트 기록이 멈춘다 — [계속]을 누르면 이어서 흐른다 */
@@ -13637,7 +14102,8 @@ function finishPourCut(reason){
     targetTotal: brew.targetTotal || null,
     plan: brew.plan.length ? clone(brew.plan) : [],
     points: downsample(trimLiftOffTail(brew.points), 360),
-    stepCheckpoints: clone(brew.stepCheckpoints),
+    /* P0-4 — 단계 체크포인트의 points 복사본은 기록 본문 points 와 중복이라 메타만 남긴다 */
+    stepCheckpoints: clone(brew.stepCheckpoints).map(function(cp){ const c = Object.assign({}, cp); delete c.points; return c; }),
     pressureNote: '',
     flavors: [],
     scores: defaultScores(),
@@ -13660,6 +14126,27 @@ function finishPourCut(reason){
   renderHistory();
   showCutOverlay(log, reason);
 }
+let cutOverlayPrevFocus = null;
+function cutOverlayFocusables(){
+  const overlay = $('#cutOverlay');
+  if (!overlay) return [];
+  return Array.prototype.slice.call(overlay.querySelectorAll('button:not(.hidden):not([disabled]), [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
+    .filter(function(el){ return el && !el.classList.contains('hidden') && !el.disabled; });
+}
+function cutOverlayKeydown(e){
+  const overlay = $('#cutOverlay');
+  if (!overlay || overlay.classList.contains('hidden')) return;
+  if (e.key === 'Tab'){
+    const list = cutOverlayFocusables();
+    if (!list.length) return;
+    const idx = list.indexOf(document.activeElement);
+    const next = e.shiftKey ? (idx <= 0 ? list[list.length - 1] : list[idx - 1]) : (idx < 0 || idx >= list.length - 1 ? list[0] : list[idx + 1]);
+    if (e.preventDefault) e.preventDefault();
+    try { next.focus(); } catch (err){}
+  } else if (e.key === 'Escape'){
+    cutGoHome();
+  }
+}
 function showCutOverlay(log, reason){
   const overlay = $('#cutOverlay');
   if (!overlay) return;
@@ -13673,11 +14160,24 @@ function showCutOverlay(log, reason){
   const cutSaveBtn = $('#btnCutSaveRecipe');
   if (cutSaveBtn) cutSaveBtn.classList.toggle('hidden', !logIsFreestyle(log));
   overlay.classList.remove('hidden');
+  /* P1-4 — aria-modal 완료 오버레이: 열릴 때 포커스를 카드 안으로 옮기고 닫힐 때 원래 자리로 복귀 */
+  if (!cutOverlayPrevFocus || !document.body.contains(cutOverlayPrevFocus)) cutOverlayPrevFocus = document.activeElement;
+  try {
+    const target = $('#btnCutNote') || overlay.querySelector('button');
+    if (target && target.focus) target.focus();
+  } catch (e){}
+  if (typeof document !== 'undefined' && document.addEventListener && !window.__cutFocusBind){
+    window.__cutFocusBind = true;
+    document.addEventListener('keydown', cutOverlayKeydown);
+  }
   updateAutoTareIndicator();
 }
 function closeCutOverlay(){
   const overlay = $('#cutOverlay');
+  const restoreTo = cutOverlayPrevFocus;
+  cutOverlayPrevFocus = null;
   if (overlay) overlay.classList.add('hidden');
+  if (restoreTo && restoreTo.focus && document.body.contains(restoreTo)){ try { restoreTo.focus(); } catch (e){} }
   resetSessionKeepRecipe();
   reloadPlan();
   if (brewMode === 'pour'){
@@ -13710,31 +14210,18 @@ function cutGoHome(){
   goHome();
 }
 
-/* ---------------- 에스프레소 자동 시작 (첫 방울) ----------------
-   에스프레소 화면 · BLE 저울 연결 · 유휴 상태에서
-   유량이 0.8 g/s 이상으로 1.5초 이어지고 그동안 무게가 실제로 꾸준히 늘면 샷을 자동 시작한다.
-   - 컵을 놓는 것 같은 정적 무게 변화(유량 없음)나 짧은 프리인퓨전 방울(유량 0.8 미만)은 시작하지 않는다.
-   - 시작 시 타이머를 유량이 기준을 처음 넘은 순간으로 되돌려 기록 앞부분이 빠지지 않게 한다.
-   - 브루잉의 체중 기반 자동 시작(자동 영점 ON 게이트)과는 별개다. */
-const ESP_AUTO_FLOW_SUSTAIN = 0.8;   /* g/s */
-const ESP_AUTO_HOLD_MS = 1500;       /* ms */
-const ESP_AUTO_STILL_RISE_MS = 350;  /* 이 시간 안에 무게가 더 늘었어야 실제 흐름 */
-const ESP_AUTO_MIN_GAIN = 0.1;       /* g — 유지 구간에서 실제로 늘어난 무게 */
-const ESP_AUTO_ZERO_G = 2.0;         /* g — 후보는 0점 ±2g 에서만 연다 (컵·원두가 올라가 있으면 자동 영점을 기다린다) */
-const ESP_AUTO_MAX_FLOW_GPS = 8.0;   /* g/s — 첫 방울은 0.8~8.0 g/s 의 점진적 증가, 넘으면 컵 올림·손 터치 */
-const ESP_AUTO_MAX_JUMP_G = 8.0;     /* g — 직전 샘플 대비 이보다 크게 튀면 컵 올림·손 터치 */
 /* 목표 접근 신호 기준 (에스프레소) — 저울의 무게·유량 데이터만으로 판단 (압력 센서 미연동) */
 const ESP_SIGNAL_SLOW_RATIO = 0.88;   /* 목표 추출량의 88% (85~90% 사이) 도달 → '바 줄이세요' */
 const ESP_SIGNAL_STOP_REMAIN_G = 0.1; /* 목표까지 0.1g 이내 도달 → '종료' */
+/* ---------------- 에스프레소 자동 시작 제거 (2026-12-21 마스터 확정 · P1-7 대체) ----------------
+   · 무게·유량 감지 자동 시작(수동/자동 구분)을 없앴다 — [샷 시작] 버튼을 눌러야만 샷이 시작된다.
+   · 버튼 뒤 1.5초는 타이머가 0으로 고정되고, 1.5초가 지나면 체크·무게와 무관하게 무조건 시간이 흐른다. */
 const espressoAutoState = {
   candidateSince: 0, candidateW0: null, lastW: null, lastRiseAt: 0,
   lastStartAt: 0, lastTrigger: '', lastBackdateSec: 0, noticeTimer: null, noticeUntil: 0
 };
-function espressoAutoStartEnabled(){ return !(DB.prefs && DB.prefs.espAutoStart === false); }
-function espressoAutoStartEligible(){
-  return !!(brewMode === 'espresso' && currentView === 'espresso' && BLE.connected && brew.source === 'scale'
-    && !brew.running && !brew.pouring && !pourState.cutOpen && espressoAutoStartEnabled());
-}
+function espressoAutoStartEnabled(){ return false; }
+function espressoAutoStartEligible(){ return false; }
 function resetEspressoAutoStart(){
   const st = espressoAutoState;
   st.candidateSince = 0; st.candidateW0 = null; st.lastW = null; st.lastRiseAt = 0; st.lastTrigger = '';
@@ -13750,83 +14237,8 @@ function showEspAutoNotice(msg){
     const cur = $('#espAutoStatus'); if (cur) cur.classList.add('hidden');
   }, 4000);
 }
-function triggerEspressoAutoStart(reason, now){
-  if (brew.running) return false;
-  now = (now == null) ? Date.now() : now;
-  const st = espressoAutoState;
-  const startedAt = st.candidateSince || now;
-  const backSec = Math.max(0, (now - startedAt) / 1000);
-  const w0 = st.candidateW0;
-  st.candidateSince = 0; st.candidateW0 = null; st.lastRiseAt = 0;
-  st.lastStartAt = now;
-  st.lastTrigger = reason || 'flow';
-  st.lastBackdateSec = backSec;
-  startBrew();
-  /* 자동 시작은 이미 첫 방울이 떨어진 뒤다 — 프리인퓨전을 다시 세지 않고 바로 추출로 잡는다.
-     표시 추출량의 0점은 유량이 기준을 넘기 전 무게(w0) → 백데이트한 시간만큼의 샷이 살아 있다 (#8227) */
-  if (brewMode === 'espresso'){
-    espState.baseW = (w0 == null) ? dispWeight() : num(w0, 0);
-    espState.phase = 'extracting';
-    espState.piSec = 0;
-    espState.flowSince = 0;
-    espState.cutShown = false;
-    /* 자동 시작은 이미 첫 방울이 흐른 뒤 — 1.5초 고정 대기를 다시 빼지 않는다 (백데이트 시간 그대로가 타이머) */
-    espState.holdSkipped = true;
-  }
-  if (backSec > 0.05){
-    /* 타이머·기록을 유량이 기준을 처음 넘은 순간으로 되돌린다 */
-    brew.elapsed = backSec;
-    if (brew.points.length && brew.points[0].t === 0){
-      brew.points[0].w = round(w0 == null ? dispWeight() : w0, 1);
-      brew.points[0].f = round(ESP_AUTO_FLOW_SUSTAIN, 2);
-    }
-    brew.lastRec = 0;
-  }
-  if (brewMode === 'espresso'){ renderEspressoAll(); drawEspChart(); }
-  showEspAutoNotice('첫 방울 감지 · 자동 시작');
-  toast('첫 방울 감지 · 자동 시작');
-  return true;
-}
-function espressoAutoStartTick(now, flow, weight){
-  now = (now == null) ? Date.now() : now;
-  const f = (flow == null) ? num(brew.flow, 0) : num(flow, 0);
-  const w = (weight == null) ? dispWeight() : num(weight, 0);
-  const st = espressoAutoState;
-  if (!espressoAutoStartEligible()){
-    st.candidateSince = 0; st.candidateW0 = null; st.lastW = null; st.lastRiseAt = 0;
-    return false;
-  }
-  /* 컵 올림·컵 내림·영점 차단 — 첫 방울은 0.8~8.0 g/s 의 점진적 증가다.
-     한 샘플에서 8g 넘게 튀거나(컵 올림·손 터치) 8g 넘게 빠지면(컵 내림·0점) 기준 무게를 새로 잡고 후보를 버린다 (#8251) */
-  if (st.lastW != null && Math.abs(w - st.lastW) > ESP_AUTO_MAX_JUMP_G){
-    st.candidateSince = 0; st.candidateW0 = null; st.lastRiseAt = 0;
-    st.lastW = w;
-    return false;
-  }
-  if (st.lastW == null) st.lastW = w;
-  if (w - st.lastW >= 0.05){ st.lastRiseAt = now; st.lastW = w; }
-  if (f > ESP_AUTO_MAX_FLOW_GPS){
-    st.candidateSince = 0; st.candidateW0 = null; st.lastRiseAt = 0;
-    return false;
-  }
-  if (f >= ESP_AUTO_FLOW_SUSTAIN){
-    if (!st.candidateSince){
-      /* 0점 게이트: 지금 무게가 0점 부근일 때만 후보를 연다 —
-         컵·원두가 이미 올라가 있으면(!= 0점) 자동 영점이 0점을 맞춘 뒤에야 대기한다 (#8251) */
-      if (Math.abs(w) > ESP_AUTO_ZERO_G) return false;
-      st.candidateSince = now; st.candidateW0 = w; st.lastW = w; st.lastRiseAt = 0;
-    }
-    const elapsed = now - st.candidateSince;
-    const gained = w - (st.candidateW0 == null ? w : st.candidateW0);
-    const stillRising = st.lastRiseAt > 0 && (now - st.lastRiseAt) <= ESP_AUTO_STILL_RISE_MS;
-    if (elapsed >= ESP_AUTO_HOLD_MS && gained >= ESP_AUTO_MIN_GAIN && stillRising){
-      return triggerEspressoAutoStart('flow', now);
-    }
-  } else {
-    st.candidateSince = 0; st.candidateW0 = null; st.lastRiseAt = 0;
-  }
-  return false;
-}
+function triggerEspressoAutoStart(){ return false; }
+function espressoAutoStartTick(){ return false; }
 
 /* ---------------- 에스프레소 샷잔 · 프리인퓨전 → 추출 → CUT (#8227) ----------------
    마스터 확정 타이머 규칙 (2026-12-20 · 통합 지시서 4장-①):
@@ -13860,7 +14272,7 @@ const espState = {
   piSec: 0,
   planPiSec: 0,       /* 이 샷의 프리인퓨전 초 — 시작 순간 레시피 piSec 으로 고정 (타이머 판정 기준) */
   holdDone: false,    /* 시작 뒤 1.5초 고정 대기가 끝났는지 */
-  holdSkipped: false, /* 자동 시작(첫 방울 감지)은 이미 물이 흐른 뒤라 1.5초 고정 대기를 빼지 않는다 */
+  holdSkipped: false, /* P1-7 대체 확정 — 자동 시작 제거로 항상 false(시작 뒤 1.5초 고정) */
   extStartAt: 0,      /* 타이머 시작 시각 = piStartAt + 1.5초 */
   baseW: 0,           /* 프리인퓨전 바닥 무게 — 표시 추출량의 0점 */
   flowSince: 0,
@@ -14103,12 +14515,12 @@ function updateEspClock(total, piSec){
     badge.classList.add('extract');
     badge.textContent = '추출';
     if (tm) tm.textContent = fmtClock(total);
-    if (sub) sub.textContent = '총 ' + fmtDurExact(total) + (piSec > 0 ? ' · PI ' + fmtClock(piSec) + (espPiToggleState() ? ' 포함' : ' 제외') : '');
+    if (sub) sub.textContent = '타이머 ' + fmtDurExact(total) + (piSec > 0 ? ' · 판정 ' + (espPiToggleState() ? '+' : '−') + ' PI ' + fmtClock(piSec) : '');
   } else if (phase === 'done'){
     badge.classList.add('done');
     badge.textContent = '완료';
     if (tm) tm.textContent = fmtClock(total);
-    if (sub) sub.textContent = '총 ' + fmtDurExact(total) + (piSec > 0 ? ' · PI ' + fmtClock(piSec) + (espPiToggleState() ? ' 포함' : ' 제외') : '');
+    if (sub) sub.textContent = '타이머 ' + fmtDurExact(total) + (piSec > 0 ? ' · 판정 ' + (espPiToggleState() ? '+' : '−') + ' PI ' + fmtClock(piSec) : '');
   } else {
     badge.textContent = '대기';
     if (tm) tm.textContent = '0:00';
@@ -14148,7 +14560,7 @@ function setEspPiInclude(on){
   else espFreePiInclude = on;
   renderEspressoMeta();
   updateEspressoBanner();
-  toast('프리인퓨전 PI ' + (on ? '포함 — PI 초를 총 추출시간에 더해 판정' : '제외 — 총 추출시간에서 PI 초를 빼고 판정'));
+  toast('프리인퓨전 PI ' + (on ? '더함 — 판정 시간 = 타이머 + PI 초' : '뺌 — 판정 시간 = 타이머 − PI 초'));
   return on;
 }
 function espPiToggleHtml(r){
@@ -14156,9 +14568,9 @@ function espPiToggleHtml(r){
   const pi = hasRec && r.piSec != null ? Math.max(0, num(r.piSec, 0)) : 0;
   const on = espPiToggleState();
   const label = pi > 0
-    ? ('PI <b>' + fmtTargetWeight(pi) + '초</b> ' + (on ? '포함' : '제외'))
-    : ('프리인퓨전 ' + (on ? '포함' : '제외'));
-  return '<label class="pill esp-pi-pill' + (on ? '' : ' off') + '" for="espPiInclude" title="프리인퓨전 체크박스 — 켜면 레시피의 PI 초를 총 추출시간에 포함, 끄면 빼고 판정합니다">' +
+    ? ('PI <b>' + fmtTargetWeight(pi) + '초</b> ' + (on ? '더함' : '뺌'))
+    : ('프리인퓨전 ' + (on ? '더함' : '뺌'));
+  return '<label class="pill esp-pi-pill' + (on ? '' : ' off') + '" for="espPiInclude" title="프리인퓨전 체크박스 — 켜면 판정 시간 = 타이머 + PI 초, 끄면 판정 시간 = 타이머 − PI 초">' +
     '<input type="checkbox" id="espPiInclude"' + (on ? ' checked' : '') + '><span>' + label + '</span></label>';
 }
 function renderEspressoMeta(){
@@ -14183,7 +14595,8 @@ function renderEspressoMeta(){
     ['비율', ratioStr(r.dose, r.water)],
     ['물온도', (r.temp != null ? r.temp : '—') + '℃'],
     ['목표', fmtClock(dur)],
-    ['분쇄', r.grind || '—']
+    /* P1-6⑤ — 에스프레소 μm 표기도 ±10% 범위로 통일 */
+    ['분쇄', (r.grind || '—') + (r.grindUm != null && String(r.grindUm).trim() !== '' ? ' · ' + grindUmRangeLabel(r.grindUm) : '')]
   ];
   box.innerHTML = items.map(function(it){
     return '<span class="pill">' + it[0] + ' <b>' + escapeHtml(String(it[1])) + '</b></span>';
@@ -14258,7 +14671,7 @@ function updateEspressoBanner(){
       if (sub) sub.textContent = '목표 ' + targetTxt + ' · 1.5초 고정 뒤 타이머 시작 (' + fmtDurExact(Math.max(0, ESP_PI_HOLD_SEC - raw)) + '초 남음)';
     } else {
       if (main) main.textContent = planPi > 0 ? ('프리인퓨전 중입니다 · PI ' + fmtClock(Math.max(0, planPi - total)) + ' 남음') : '프리인퓨전 중입니다';
-      if (sub) sub.textContent = '목표 ' + targetTxt + (planPi > 0 ? ' · PI ' + fmtTargetWeight(planPi) + '초 ' + (espPiToggleState() ? '포함' : '제외') : '') + ' · 타이머 진행 중 · ' + fmtClock(s.tEnd) + ' 계획';
+      if (sub) sub.textContent = '목표 ' + targetTxt + (planPi > 0 ? ' · PI ' + fmtTargetWeight(planPi) + '초 ' + (espPiToggleState() ? '더함' : '뺌') : '') + ' · 타이머 진행 중 · ' + fmtClock(s.tEnd) + ' 계획';
     }
     shortLabel(s.label || '샷', '프리인퓨전');
     return;
@@ -14266,9 +14679,7 @@ function updateEspressoBanner(){
   if (!brew.running && w < 0.6){
     box.classList.add('idle');
     if (tag) tag.textContent = '샷';
-    if (main) main.textContent = (espressoAutoStartEnabled() && BLE.connected)
-      ? '저울에 첫 방울이 떨어지면 샷 자동 시작 · 버튼으로도 시작'
-      : '샷 버튼을 누르거나 저울에 추출하세요';
+    if (main) main.textContent = '[샷 시작] 버튼을 누르면 시작 — 1.5초 고정 대기 뒤 타이머가 흐릅니다';
     if (sub) sub.textContent = '목표 ' + s.target + 'g · ' + ratioStr(currentRecipe() && currentRecipe().dose, s.target) + ' · ' + fmtClock(s.tEnd) + ' 목표';
     shortLabel(s.label || '샷', '대기');
     return;
@@ -14373,8 +14784,8 @@ function renderEspressoAll(){
 }
 function finishEspresso(){
   const lastPtT = brew.points.length ? brew.points[brew.points.length - 1].t : 0;
-  /* 총 추출시간 = 시작~종료 − 앞 1.5초 고정 대기 (마스터 확정 타이머 규칙 · 자동 시작은 이미 흐른 뒤라 빼지 않음) */
-  const holdSec = espState.holdSkipped ? 0 : ESP_PI_HOLD_SEC;
+  /* 총 추출시간 = 시작~종료 − 앞 1.5초 고정 대기 (P1-7 대체 확정: 시작 버튼 뒤 1.5초는 0 고정, 이후 무조건 흐름) */
+  const holdSec = ESP_PI_HOLD_SEC;
   const duration = Math.max(0, Math.max(brew.elapsed, lastPtT) - holdSec);
   if (!brew.points.length || duration < 1){
     toast('추출 기록이 없습니다 — 먼저 샷을 추출하세요');
@@ -14416,6 +14827,7 @@ function finishEspresso(){
     timerElapsedSec: null,            /* 종료 − (시작 + 1.5) 스냅숏 */
     judgmentSec: null,                /* 판정용 총 추출시간 스냅숏 */
     judgedTotalSec: null,             /* 예전 이름 (같은 값) */
+    targetDurationSec: null,          /* P1-6③ — 목표 샷 시간 스냅숏(레시피 수정으로 과거 판정이 바뀌지 않게) */
     targetTotal: brew.targetTotal,
     actualYield: shotYield > 0 ? shotYield : null,
     points: pts,
@@ -14436,6 +14848,12 @@ function finishEspresso(){
   draft.timerElapsedSec = draft.duration;          /* 종료 − (시작 + 1.5) */
   draft.judgmentSec = piSnap.judgeDur;             /* ON: timerElapsedSec + preinfusionSec · OFF: max(0, timerElapsedSec − preinfusionSec) */
   draft.judgedTotalSec = piSnap.judgeDur;
+  /* P1-6③ — 목표 샷 시간도 기록 시점에 고정(레시피를 나중에 고쳐도 과거 판정이 소급 변경되지 않는다) */
+  {
+    const planEnd = brew.plan.length ? num(brew.plan[brew.plan.length - 1].tEnd, 0) : 0;
+    const recDur = (r && recipeKind(r) === 'espresso') ? recipeDuration(r) : 0;
+    draft.targetDurationSec = recDur > 0 ? round(recDur, 1) : (planEnd > 0 ? round(planEnd, 1) : null);
+  }
   renderNote();
   openView('note');
   toast('추출 데이터를 노트로 옮겼습니다');
@@ -14563,7 +14981,11 @@ function noteMetaCells(d){
       ['도징', d.dose != null && d.dose !== '' ? d.dose + 'g' : '—'],
       [same ? '추출량' : '추출량 실제 / 목표', yieldTxt],
       ['비율', ratioStr(d.dose, y)],
-      ['시간', d.duration ? fmtDurExact(d.duration) : '—'],
+      ['시간', (d.duration ? fmtDurExact(d.duration) : '—') + (function(){
+        const jd = espJudgeDuration(d), pi = espPiInfo(d);
+        if (jd > 0 && pi.hasPi && Math.abs(jd - num(d.duration, 0)) >= 0.05) return ' (판정 ' + fmtDurExact(jd) + ')';
+        return '';
+      })()],
       ['예상 TDS', est ? est.tds.toFixed(1) + '% ' + est.judge : '—'],
       ['샷 퀄리티', ev ? (ev.insufficient ? '측정 데이터 부족' : ev.score.toFixed(1) + '점 · ' + ev.grade) : '—']
     ];
@@ -14826,22 +15248,24 @@ function anaTimeBreakdown(d){
 function anaGrindUm(d){
   if (!d) return null;
   const direct = num(d.grindUm, NaN);
-  if (isFinite(direct) && direct > 0) return direct;
+  if (isFinite(direct) && direct > 0) return round(clamp(direct, 40, 2000), 1);
   const txt = String(d.grind || '');
-  const umM = txt.match(/(\d{3,4})\s*(?:μm|µm|um)/i);
-  if (umM) return num(umM[1], null);
+  /* P0-2 — 범위 텍스트('600~700μm')는 첫 숫자가 아니라 두 끝의 중간값으로 파싱하고 clamp 를 건다 */
+  const rangeM = txt.match(/(\d+(?:\.\d+)?)\s*[~\-–]\s*(\d+(?:\.\d+)?)\s*(?:μm|µm|um)/i);
+  if (rangeM){
+    const a = parseFloat(rangeM[1]), b = parseFloat(rangeM[2]);
+    if (isFinite(a) && isFinite(b)) return round(clamp((a + b) / 2, 40, 2000), 1);
+  }
+  const umM = txt.match(/(\d+(?:\.\d+)?)\s*(?:μm|µm|um)/i);
+  if (umM) return round(clamp(num(umM[1], null), 40, 2000), 1);
   const clk = txt.match(/(\d+(?:\.\d+)?)\s*(?:클릭|click)/i);
   if (!clk) return null;
   const units = num(clk[1], NaN);
   if (!isFinite(units)) return null;
-  const s = String(d.grinder || '').toLowerCase();
-  for (let i = 0; i < REC_GRINDER_DB.length; i++){
-    if (REC_GRINDER_DB[i].test.test(s)){
-      const spec = REC_GRINDER_DB[i];
-      return Math.round(spec.refUm + (units - spec.refUnit) * spec.umPerUnit);
-    }
-  }
-  return null;
+  /* 역변환 폴백 — 차단 목록·모델 토큰 일치만 사용(브랜드 단위 오매칭 금지), 하한 0 clamp */
+  const spec = (typeof recGrinderFallbackSpec === 'function') ? recGrinderFallbackSpec(d.grinder) : null;
+  if (!spec) return null;
+  return round(clamp(spec.refUm + (Math.max(0, units) - spec.refUnit) * spec.umPerUnit, 40, 2000), 1);
 }
 function anaRoastKey(d){
   const r = (d && d.recipeId) ? recipeById(d.recipeId) : null;
@@ -14863,18 +15287,19 @@ function espPiInfo(l){
   const measured = Math.max(0, num(l.piSec, 0));
   /* 기록 스냅숏(통합 지시서 1장-4): preinfusionSec · preinfusionIncluded · judgedTotalSec
      (이전 이름 piPlanSec · piInclude 도 계속 읽는다) */
-  let written = 0;
-  if (l.preinfusionSec != null) written = Math.max(0, num(l.preinfusionSec, 0));
-  else if (l.piPlanSec != null) written = Math.max(0, num(l.piPlanSec, 0));
+  let written = 0, writtenExplicit = false;
+  if (l.preinfusionSec != null){ written = Math.max(0, num(l.preinfusionSec, 0)); writtenExplicit = true; }
+  else if (l.piPlanSec != null){ written = Math.max(0, num(l.piPlanSec, 0)); writtenExplicit = true; }
   else if (r && r.piSec != null) written = Math.max(0, num(r.piSec, 0));
   let include;
   if (typeof l.preinfusionIncluded === 'boolean') include = l.preinfusionIncluded;
   else if (typeof l.piInclude === 'boolean') include = l.piInclude;
   else if (r && typeof r.piInclude === 'boolean') include = r.piInclude;
   else include = true;                                  /* 필드가 없는 예전 레시피·기록 — PI가 정해져 있으면 포함 */
-  const hasPi = (written > 0) || (measured > 0);
+  /* P1-6③ — 명시적 PI 0 스냅숏(preinfusionSec:0 / piPlanSec:0)은 측정값(measured)으로 덮지 않는다 */
+  const hasPi = writtenExplicit ? (written > 0) : ((written > 0) || (measured > 0));
   if (!hasPi) include = false;
-  const piSec = written > 0 ? written : measured;        /* 판정에 쓰는 프리인퓨전 초 */
+  const piSec = writtenExplicit ? written : (written > 0 ? written : measured);   /* 판정에 쓰는 프리인퓨전 초 */
   const rawTotal = Math.max(0, num(l.duration, 0));
   /* 마스터 확정 판정식 (2026-12-21): timerElapsedSec = 종료 − (시작 + 1.5) (= duration)
      체크 ON  : judgmentSec = timerElapsedSec + preinfusionSec
@@ -14894,11 +15319,12 @@ function espPiInfo(l){
   return { hasPi: hasPi, include: hasPi ? include : false, written: written, measured: measured,
     piSec: piSec, rawTotal: rawTotal, extractionSec: extractionSec, judgeDur: judgeDur,
     timerElapsedSec: timerElapsed, judgmentSec: judgeDur, judgedTotalSec: judgeDur,
-    source: written > 0 ? 'recipe' : (measured > 0 ? 'measured' : 'none') };
+    source: writtenExplicit ? 'snapshot' : (written > 0 ? 'recipe' : (measured > 0 ? 'measured' : 'none')) };
 }
 function espJudgeDuration(l){
   const info = espPiInfo(l);
-  return info.rawTotal > 0 ? info.judgeDur : 0;
+  /* P1-6③ — duration 이 0 이어도 타이머 스냅숏(timerElapsedSec)이 있으면 그 값으로 판정한다 */
+  return (info.rawTotal > 0 || info.timerElapsedSec > 0 || info.judgmentSec > 0) ? info.judgeDur : 0;
 }
 /* 예상 TDS·EY·농도 점수 — 추정 모델 */
 function anaEstimate(d){
@@ -14922,14 +15348,16 @@ function anaEstimate(d){
     ey += (ratio - 2) * 0.8;                       /* 1:2에서 멀어질수록 */
     ey += (temp - 92) * 0.25;                      /* 물온도 */
     ey += clamp((dur - 28) / 5, -2, 2) * 0.4;      /* 샷 시간 */
-    if (um) ey += clamp((800 - um) / 100, -2, 2) * 0.3;
+    /* P0-2 — 에스프레소 항 분리: 에스프레소 기준 μm(배전도별 220~280) 중심 보정 */
+    if (um){ const espBase = REC_ESP_GRIND_UM[roastKey] || 250; ey += clamp((espBase - um) / 25, -2, 2) * 0.3; }
     ey += roastAdj * 0.5;
   } else {
     ey = 20.0;
     ey += (clamp(ratio, 6, 24) - 16) * 0.45;       /* 물 비율 */
     ey += (temp - 92) * 0.25;                      /* 물온도 */
     ey += clamp((dur > 0 ? dur - 150 : 0) / 10, -4, 4) * 0.25;  /* 총 접촉 시간 */
-    if (um) ey += clamp((800 - um) / 100, -2, 2) * 0.35;        /* 분쇄(굵으면 −) */
+    /* P0-2 — 800μm 고정 중심을 배전도별 기준(중배전 695μm)으로 재조정: 기준점에서 분쇄 항 0 */
+    if (um){ const roastBase = (REC_ROAST_BASE && REC_ROAST_BASE.bands && REC_ROAST_BASE.bands[roastKey]) || 695; ey += clamp((roastBase - um) / 100, -3, 3) * 0.35; }
     ey += roastAdj;
   }
   ey = clamp(ey, 10, 28);
@@ -15073,9 +15501,9 @@ function espLogEstimate(l){
   if (y == null || !(y > 0)) return null;
   const useY = y;
   if (!(num(l.dose, 0) > 0) || !(useY > 0)) return null;
-  const src = { kind:'espresso', dose:l.dose, water:useY, ice:0, temp:l.temp, duration:l.duration,
-    grind:l.grind, grindUm:l.grindUm, grinder:l.grinder, recipeId:l.recipeId, beanId:l.beanId, beanName:l.beanName, roast:l.roast,
-    piSec:l.piSec, piPlanSec:l.piPlanSec, piInclude:l.piInclude };
+  /* P0-5⑤ — 판정 스냅숏(preinfusionSec·preinfusionIncluded·timerElapsedSec·judgmentSec·targetDurationSec)을 통째로 전달해
+     EY 추정과 샷 판정이 같은 시간 기준을 쓰게 한다 */
+  const src = Object.assign({}, l, { kind:'espresso', dose:l.dose, water:useY, ice:0 });
   return anaEstimate(src);
 }
 /* =====================================================================
@@ -15168,7 +15596,10 @@ function espDiagnose(l){
   const dur = espJudgeDuration(l);       /* PI 포함/제외 규칙을 적용한 판정 총 추출시간 */
   const rawDur = num(l.duration, 0);
   const plan = draftPlan(l);
-  const planDur = plan.length ? num(plan[0].tEnd, 0) : 0;
+  /* P1-6③ — 목표 시간 스냅숏(targetDurationSec)이 있으면 레시피·플랜의 현재 값보다 우선한다 */
+  const planDur = (l.targetDurationSec != null && isFinite(Number(l.targetDurationSec)))
+    ? Math.max(0, Number(l.targetDurationSec))
+    : (plan.length ? num(plan[0].tEnd, 0) : 0);
   const flow = espLogFlowStats(l);
   /* 필수 측정값이 없으면 점수·진단을 내리지 않는다 (P0) */
   const missing = logEvalMissing(l);
@@ -15187,7 +15618,7 @@ function espDiagnose(l){
     if (Math.abs(timeDelta) > ESP_EVAL_TIME_TOL_SEC){
       score -= Math.min(3, (Math.abs(timeDelta) - ESP_EVAL_TIME_TOL_SEC) / 2.5);
       const piTag = pi.hasPi
-        ? (' · PI ' + fmtTargetWeight(pi.piSec) + '초 ' + (pi.include ? '포함' : '제외') + ' 판정 ' + fmtDurExact(dur))
+        ? (' · 판정 ' + fmtDurExact(dur) + ' (' + (pi.include ? '+' : '−') + ' PI ' + fmtTargetWeight(pi.piSec) + '초)')
         : '';
       issues.push((timeDelta < 0 ? '빠름 ' : '늦음 ') + fmtTargetWeight(Math.abs(timeDelta)) + '초 (목표 ' + fmtDurExact(planDur) + piTag + ')');
     }
@@ -15286,7 +15717,7 @@ function espShotEvalRowsHtml(l){
   const timeTone = ev.timeDelta == null ? '' : (Math.abs(ev.timeDelta) <= ESP_EVAL_TIME_TOL_SEC ? 'good' : 'warn');
   const pi = ev.pi || espPiInfo(l);
   const piSpan = pi.hasPi
-    ? '<span style="color:var(--dim);font-weight:600"> · PI ' + fmtTargetWeight(pi.piSec) + '초 ' + (pi.include ? '포함' : '제외') + ' → 판정 ' + fmtDurExact(ev.judgeDur) + '</span>'
+    ? '<span style="color:var(--dim);font-weight:600"> · 타이머 ' + fmtDurExact(num(l.timerElapsedSec != null ? l.timerElapsedSec : l.duration, 0)) + (pi.include ? ' + PI ' : ' − PI ') + fmtTargetWeight(pi.piSec) + '초 → 판정 ' + fmtDurExact(ev.judgeDur) + '</span>'
     : '';
   out.push('<div class="ana-row"><span class="k">샷 시간</span><b class="' + timeTone + '">' + fmtDurExact(num(l.duration, 0)) + piSpan +
     (ev.planDur > 0 ? '<span style="color:var(--dim);font-weight:600"> · 목표 ' + fmtDurExact(ev.planDur) + ' (' + timeTxt + ')</span>' : '') + '</b></div>');
@@ -15365,16 +15796,20 @@ function anaTimeHtml(d){
     const pi = espPiInfo(d);
     const jd = espJudgeDuration(d);
     out.push('<div class="ana-row"><span class="k">실제 샷 시간</span><b>' + anaR(t.dur, 1) + '초' +
-      (pi.hasPi ? ' · PI ' + anaR(pi.piSec, 1) + '초 ' + (pi.include ? '포함' : '제외') : '') + '</b></div>');
+      (pi.hasPi ? ' · PI ' + anaR(pi.piSec, 1) + '초 ' + (pi.include ? '더함' : '뺌') : '') + '</b></div>');
     if (pi.hasPi){
+      const timerTxt = anaR(pi.timerElapsedSec != null ? pi.timerElapsedSec : pi.rawTotal, 1);
       const calc = pi.include
-        ? ('타이머 총 ' + anaR(pi.rawTotal, 1) + '초에 PI ' + anaR(pi.piSec, 1) + '초 포함 = ' + anaR(jd, 1) + '초 (본 추출 ' + anaR(pi.extractionSec, 1) + '초 + PI ' + anaR(pi.piSec, 1) + '초)')
-        : ('타이머 총 ' + anaR(pi.rawTotal, 1) + '초 − PI ' + anaR(pi.piSec, 1) + '초 = ' + anaR(jd, 1) + '초');
+        ? ('타이머 ' + timerTxt + '초 + PI ' + anaR(pi.piSec, 1) + '초 = ' + anaR(jd, 1) + '초')
+        : ('타이머 ' + timerTxt + '초 − PI ' + anaR(pi.piSec, 1) + '초 = ' + anaR(jd, 1) + '초');
       out.push('<div class="ana-line">판정 샷 시간 <b>' + anaR(jd, 1) + '초</b> — ' + calc +
-        ' (프리인퓨전 체크 ' + (pi.include ? '켜짐 · 포함' : '꺼짐 · 제외') + ')</div>');
+        ' (프리인퓨전 체크 ' + (pi.include ? '켜짐 · 더함' : '꺼짐 · 뺌') + ')</div>');
     }
     const plan = draftPlan(d);
-    const planDur = plan.length ? num(plan[0].tEnd, 0) : 0;
+    /* P1-6③ — 목표 시간 스냅숏이 있으면 레시피 수정과 무관하게 그 값을 쓴다 */
+    const planDur = (d.targetDurationSec != null && isFinite(Number(d.targetDurationSec)))
+      ? Math.max(0, Number(d.targetDurationSec))
+      : (plan.length ? num(plan[0].tEnd, 0) : 0);
     if (planDur > 0 && jd > 0){
       const delta = anaR(jd - planDur, 1);
       const inTol = Math.abs(delta) <= ESP_EVAL_TIME_TOL_SEC;
@@ -15483,7 +15918,7 @@ function anaEstimateHtml(d){
     const piE = espPiInfo(d);
     const jdE = espJudgeDuration(d);
     if (jdE > 0) out.push('<div class="ana-line" style="color:var(--dim)">수율 판정 샷 시간 <b>' + fmtDurExact(jdE) + '</b>' +
-      (piE.hasPi ? ' · PI ' + fmtTargetWeight(piE.piSec) + '초 ' + (piE.include ? '포함' : '제외') : '') + '</div>');
+      (piE.hasPi ? ' · PI ' + fmtTargetWeight(piE.piSec) + '초 ' + (piE.include ? '더함' : '뺌') : '') + '</div>');
   }
   out.push('<div class="ana-line" style="color:var(--dim)">기준 ' + est.win.label + ' — TDS ' + est.win.tds[0] + '~' + est.win.tds[1] + '% · EY ' + est.win.ey[0] + '~' + est.win.ey[1] + '%</div>');
   if (est.isEsp && evEsp && !evEsp.insufficient){
@@ -15749,6 +16184,11 @@ function noteBeanForDraft(d){
 function renderBeanFlavors(){
   const box = $('#noteBeanFlavors');
   if (!box) return;
+  /* P1-1⑤ — 노트 화면 진입 경로에서도 원두 카탈로그 로드를 보장해 '구성 산지 추정' 칩이 빠지지 않게 한다 */
+  if (typeof BeanDB !== 'undefined' && BeanDB.state === 'idle' && typeof loadBeanCatalog === 'function'){
+    const p = loadBeanCatalog();
+    if (p && p.then) p.then(function(){ if (currentView === 'note') renderBeanFlavors(); });
+  }
   const d = draft || newDraft();
   const bean = noteBeanForDraft(d);
   const chips = bean ? beanExpectedFlavors(bean, anaRoastKey(d)) : [];
@@ -16870,7 +17310,7 @@ function recipeBookMeta(r){
     if (r.dose != null) parts.push(fmtTargetWeight(r.dose) + 'g → ' + (r.water != null ? fmtTargetWeight(r.water) + 'g' : '—'));
     if (r.dose && r.water) parts.push(ratioStr(r.dose, r.water));
     if (r.duration) parts.push(fmtClock(r.duration));
-    if (r.grindUm != null) parts.push(r.grindUm + 'μm');
+    if (r.grindUm != null) parts.push(grindUmRangeLabel(r.grindUm));
     if (r.machine) parts.push(r.machine);
   } else {
     if (r.dose != null) parts.push('원두 ' + fmtTargetWeight(r.dose) + 'g');
@@ -16881,7 +17321,7 @@ function recipeBookMeta(r){
     const tempTxt = recipeTempLabel(r, '℃');
     if (tempTxt) parts.push(tempTxt);
     if (r.dripper) parts.push(r.dripper);
-    if (r.grindUm != null) parts.push(r.grindUm + 'μm');
+    if (r.grindUm != null) parts.push(grindUmRangeLabel(r.grindUm));
   }
   return parts.join(' · ');
 }
@@ -17131,6 +17571,9 @@ function copyLibraryToUserRecipe(id){
     })
   };
   if (entry.grindMixed) copy.grindMixed = true;
+  /* P1-6④ — 라이브러리 복사에도 아이스 정합성 가드 적용 */
+  const iceGuard = recipeIceGuardForRecipe(copy);
+  if (!iceGuard.ok){ toast('복사할 수 없습니다 — ' + iceGuard.reason); return null; }
   DB.recipes.push(copy);
   saveDB();
   recipeBookTab = 'user';
@@ -17286,7 +17729,12 @@ function renderLogs(){
         '<span class="mid"><span class="bean">' + escapeHtml(headTxt) + '</span>' +
           '<span class="sub">' +
             (l.dose != null ? l.dose : '—') + 'g→' + yieldTxt + ' · ' +
-            (l.duration ? fmtDurExact(l.duration) : '—') + (l.kind === 'espresso' ? ' · 샷' : '') + '</span>' +
+            (l.duration ? fmtDurExact(l.duration) : '—') +
+            (l.kind === 'espresso' ? (function(){
+              const jd = espJudgeDuration(l), pi = espPiInfo(l);
+              return (jd > 0 && pi.hasPi && Math.abs(jd - num(l.duration, 0)) >= 0.05) ? (' · 판정 ' + fmtDurExact(jd)) : '';
+            })() : '') +
+            (l.kind === 'espresso' ? ' · 샷' : '') + '</span>' +
           anaLogChipHtml(l) +
           (tags.length ? '<span class="tagrow">' + tags.join('') + '</span>' : '') +
         '</span>' +
@@ -17540,46 +17988,34 @@ function roastStepByAgtron(a){
   }
   return best;
 }
-/* DB의 배전도 문장('약배전~중약배전 (라이트~시티)', '미디엄 다크 (중강배전)' …) → 8단계 중 하나 */
+/* DB의 배전도 문장('약배전~중약배전 (라이트~시티)', '미디엄 다크 (중강배전)' …) → 8단계 칩 하나.
+   P0-1 — 텍스트 파서 recRoastTextParse 와 같은 기준(5밴드 통일·범위 중간값)을 쓰고,
+   판정된 μm 에 가장 가까운 표시용 8단계 칩을 돌려준다(칩 표시·권장 디게싱일 전용). */
+function roastStepFromParsed(p){
+  if (!p) return null;
+  if (p.source === 'text-step' && p.step) return p.step;
+  const band = String(p.band || ''), key = String(p.key || '');
+  if (band.indexOf('약배전') >= 0 && band.indexOf('중약') >= 0) return ROAST_STEPS[2];   /* 약배전~중약배전 → 가운데 #75 */
+  if (band.indexOf('중강') >= 0 || key === '풀시티') return ROAST_STEPS[5];             /* 중강배전/풀시티 → #45 */
+  if (band.indexOf('중약') >= 0) return ROAST_STEPS[2];                               /* 중약배전 → #75 */
+  if (band.indexOf('중배전') >= 0 || key === '미디엄') return ROAST_STEPS[3];           /* 중배전 → #65 */
+  if (band.indexOf('약배전') >= 0 || key === '라이트') return ROAST_STEPS[0];           /* 약배전 → #95 */
+  if (band.indexOf('강배전') >= 0 || key === '다크') return ROAST_STEPS[6];             /* 강배전 → #35 */
+  return null;
+}
 function roastStepForHint(s){
   const t = String(s == null ? '' : s).trim();
   if (!t) return null;
-  const has = function(re){ return re.test(t); };
-  /* '약배전~중약배전 (라이트~시티)' 같은 범위는 기존 규칙 유지 — 가운데 단계(#75 미디엄) */
-  if (/(라이트|약배전)\s*[~\-]\s*(시티|중약)/.test(t)) return ROAST_STEPS[2];
-  /* v45 — 긴 영문 명칭을 먼저(Moderately Light 가 Light 보다 먼저) */
-  if (has(/very\s*light|L-31/i)) return ROAST_STEPS[0];
-  if (has(/very\s*dark/i)) return ROAST_STEPS[7];
-  if (has(/moderately\s*light|medium[\s-]*light/i)) return ROAST_STEPS[2];
-  if (has(/moderately\s*dark|medium[\s-]*dark/i)) return ROAST_STEPS[5];
-  if (has(/light\s*medium/i)) return ROAST_STEPS[3];
-  /* v45 — '중강배전'을 '강배전'보다 먼저, '중약배전'을 '약배전'보다 먼저 (중강배전 오분류 해결) */
-  if (has(/중강배전|풀\s*시티|full\s*city|중강/i)) return ROAST_STEPS[5];
-  if (has(/중약배전|중약/)) return ROAST_STEPS[2];
-  if (has(/중배전/)) return ROAST_STEPS[3];
-  if (has(/약배전/)) return ROAST_STEPS[0];
-  if (has(/강배전/)) return ROAST_STEPS[6];
-  if (has(/very\s*dark|이탈리안|italian/i)) return ROAST_STEPS[7];
-  if (has(/프렌치|french/i)) return ROAST_STEPS[6];
-  if (has(/시나몬|cinnamon/i)) return ROAST_STEPS[1];
-  if (has(/하이(?!브리드)/)) return ROAST_STEPS[3];
-  if (has(/풀\s*시티/)) return ROAST_STEPS[5];
-  if (has(/시티|city/i)) return ROAST_STEPS[4];
-  if (has(/미디엄|medium/i)) return ROAST_STEPS[2];
-  if (has(/라이트|light/i)) return ROAST_STEPS[0];
-  if (has(/강배전|다크|dark/i)) return ROAST_STEPS[6];
-  return null;
+  const p = recRoastTextParse(t);
+  return roastStepFromParsed(p);
 }
-/* 원두 카드·레시피의 배전도 → 8단계 */
+/* 원두 카드·레시피의 배전도 → 8단계 (표시 전용 — 측정 Agtron 이 있을 때만 숫자 Agtron 사용) */
 function roastStepOfBean(b){
   if (!b) return null;
-  const a = parseInt(b.agtron, 10);
-  if (isFinite(a)){ const s = roastStepByAgtron(a); if (s) return s; }
-  if (b.roastName){
-    for (let i = 0; i < ROAST_STEPS.length; i++) if (ROAST_STEPS[i].jp === b.roastName) return ROAST_STEPS[i];
-  }
-  const hint = roastStepForHint(b.roast || '');
-  if (hint) return hint;
+  const a = recRoastAgtronOfBean(b);
+  if (a != null){ const s = roastStepByAgtron(a); if (s) return s; }
+  const p = recRoastTextParse(b.roast || '') || recRoastTextParse(b.roastName || '');
+  if (p) return roastStepFromParsed(p);
   return null;
 }
 /* 카드용 배전도 색 칩 — '중약배전 #75 · 미디엄' */
@@ -17733,11 +18169,14 @@ function beanCompositionLine(b){
     const anyRatio = comps.some(function(c){ return c && c.ratioPct != null && c.ratioPct !== '' && isFinite(Number(c.ratioPct)); });
     const body = beanComponentsSummary(comps);
     txt = anyRatio ? body : (body ? body + ' (비율 비공개)' : '');
+  } else if (String(b.disclosureLevel || '') === 'undisclosed'){
+    /* P1-1② — 사용자가 0행으로 비운 블렌딩은 로스터리 원문을 부활시키지 않는다 */
+    txt = '';
   } else {
     const raw = beanCompValidRaw(b.compositionRaw);
     if (raw) txt = raw;
-    else if (beanIsBlend(b)) txt = '구성 비공개';
   }
+  if (!txt && beanIsBlend(b)) txt = '구성 비공개';
   return txt;
 }
 function beanCompRowHtml(r, i){
@@ -17769,15 +18208,19 @@ function updateBeanCompSum(){
   if (!rows.length){ sumEl.textContent = '구성 0개 — 구성 비공개로 저장됩니다'; return; }
   const vals = [];
   let invalid = false;
-  rows.forEach(function(r){
+  const typoRows = [];
+  rows.forEach(function(r, i){
+    const nm = String(r.countryInput || '').trim();
+    if (nm && !beanCompKnownCountry(nm) && !/^(그\s*외|기타|other)$/i.test(nm)) typoRows.push((i + 1) + '행 ' + nm);
     const s = String(r.ratio == null ? '' : r.ratio).trim();
     if (s === '') return;
     const n = Number(s);
-    if (!isFinite(n) || n < 0){ invalid = true; return; }
+    if (!isFinite(n) || n <= 0){ invalid = true; return; }   /* P1-1⑥ — 0% 행 저장 차단 */
     vals.push(n);
   });
-  if (invalid){ sumEl.textContent = '비율은 0 이상의 숫자로 적어 주세요'; sumEl.className = 'bc-sum bad'; return; }
-  if (!vals.length){ sumEl.textContent = rows.length + '개 구성 · 비율 전부 비움 (비율 비공개)'; return; }
+  const typoWarn = typoRows.length ? (' · ⚠ 국가 목록에 없는 표기: ' + typoRows.join(', ') + ' — 오타 확인(그대로 두면 기타 표기로 저장)') : '';
+  if (invalid){ sumEl.textContent = '비율은 0보다 큰 숫자로 적어 주세요 (0% 행은 저장할 수 없습니다)' + typoWarn; sumEl.className = 'bc-sum bad'; return; }
+  if (!vals.length){ sumEl.textContent = rows.length + '개 구성 · 비율 전부 비움 (비율 비공개)' + typoWarn; if (typoWarn) sumEl.className = 'bc-sum bad'; return; }
   const total = Math.round(vals.reduce(function(a, b){ return a + b; }, 0) * 10) / 10;
   if (vals.length < rows.length){
     sumEl.textContent = '비율 합계 ' + beanFmtNum(total) + '% · 비율을 적은 행 ' + vals.length + '/' + rows.length + ' — 전부 적거나 전부 비워 주세요';
@@ -17786,9 +18229,10 @@ function updateBeanCompSum(){
     sumEl.textContent = '비율 합계 ' + beanFmtNum(total) + '% — 100% OK';
     sumEl.className = 'bc-sum on';
   } else {
-    sumEl.textContent = '비율 합계 ' + beanFmtNum(total) + '% — 100%가 아닙니다';
+    sumEl.textContent = '비율 합계 ' + beanFmtNum(total) + '% — 100%가 아닙니다' + typoWarn;
     sumEl.className = 'bc-sum bad';
   }
+  if (typoWarn && sumEl.className === 'bc-sum on'){ sumEl.textContent += typoWarn; sumEl.className = 'bc-sum bad'; }
 }
 function renderBeanCompSection(keepState){
   if (!keepState) syncBeanCompRowsState();
@@ -17813,6 +18257,7 @@ function collectBeanComponentsFromForm(){
   syncBeanCompRowsState();
   const rows = beanSheet.compRows || [];
   const comps = [];
+  const warnings = [];
   for (let i = 0; i < rows.length; i++){
     const r = rows[i] || {};
     const rawIn = String(r.countryInput || '').trim();
@@ -17827,27 +18272,27 @@ function collectBeanComponentsFromForm(){
     let ratioPct = null;
     if (rs !== ''){
       const n = Number(rs);
-      if (!isFinite(n) || n < 0) return { ok: false, message: '비율은 0 이상의 숫자로 적어 주세요 (' + (i + 1) + '번째 행)' };
+      if (!isFinite(n) || n <= 0) return { ok: false, message: '비율은 0보다 큰 숫자로 적어 주세요 — 0% 행은 저장할 수 없습니다 (' + (i + 1) + '번째 행)' };
       ratioPct = Math.round(n * 10) / 10;
     }
     let ml;
     if (r.matchLevel && (r.fromCatalog || r.matchLevel === 'farm_exact' || r.matchLevel === 'region_rep')) ml = r.matchLevel;
     else ml = labelRaw ? 'other' : (farm ? 'farm_text' : 'country_only');
+    if (!isKnown && !/^(그\s*외|기타|other)$/i.test(rawIn)) warnings.push((i + 1) + '번째 행 나라 표기 "' + rawIn + '"이(가) 국가 목록에 없습니다 — 오타인지 확인하세요(그대로 두면 기타 표기로 저장됩니다)');
     comps.push({ country: country, region: region, farm: farm, process: process, ratioPct: ratioPct, labelRaw: labelRaw, matchLevel: ml });
   }
   const hasOther = comps.some(function(c){ return !!c.labelRaw; });
-  if (!comps.length) return { ok: true, comps: [], disclosureLevel: 'undisclosed', compositionRaw: '', compositionAsOf: todayISO() };
+  const summaryOf = function(){ return beanComponentsSummary(comps); };
+  if (!comps.length) return { ok: true, comps: [], disclosureLevel: 'undisclosed', compositionRaw: '', compositionSummary: '', compositionAsOf: todayISO(), warnings: warnings };
   const filled = comps.filter(function(c){ return c.ratioPct != null; });
   const blank = comps.filter(function(c){ return c.ratioPct == null; });
   const total = Math.round(filled.reduce(function(a, c){ return a + c.ratioPct; }, 0) * 10) / 10;
-  if (!filled.length) return { ok: true, comps: comps, disclosureLevel: 'components_only', compositionRaw: beanComponentsSummary(comps), compositionAsOf: todayISO() };
+  if (!filled.length) return { ok: true, comps: comps, disclosureLevel: 'components_only', compositionRaw: summaryOf(), compositionSummary: summaryOf(), compositionAsOf: todayISO(), warnings: warnings };
   if (!blank.length){
     if (Math.abs(total - 100) > 0.5) return { ok: false, message: '비율 합계가 ' + beanFmtNum(total) + '%입니다 — 합계 100%가 되어야 저장할 수 있습니다 (현재 합계 ' + beanFmtNum(total) + '%)' };
-    return { ok: true, comps: comps, disclosureLevel: hasOther ? 'partial_other' : 'full_ratio', compositionRaw: beanComponentsSummary(comps), compositionAsOf: todayISO() };
+    return { ok: true, comps: comps, disclosureLevel: hasOther ? 'partial_other' : 'full_ratio', compositionRaw: summaryOf(), compositionSummary: summaryOf(), compositionAsOf: todayISO(), warnings: warnings };
   }
-  if (hasOther && Math.abs(total - 100) <= 0.5){
-    return { ok: true, comps: comps, disclosureLevel: 'partial_other', compositionRaw: beanComponentsSummary(comps), compositionAsOf: todayISO() };
-  }
+  /* P1-1① — '그 외' 행이 있어도 비율이 일부만 입력된 행은 차단한다(전부/전무를 '그 외' 포함 전 행에 적용) */
   return { ok: false, message: '비율을 전부 적거나 전부 비워 주세요 — 일부 행에만 비율이 적혀 있습니다 (현재 합계 ' + beanFmtNum(total) + '%)' };
 }
 
@@ -18989,6 +19434,7 @@ function loadBeanCatalog(){
     try {
       if (typeof migrateBlendComponentsFromCatalog === 'function' && migrateBlendComponentsFromCatalog() > 0 && typeof renderBeans === 'function') renderBeans();
     } catch (e){}
+    try { if (typeof renderBeanFlavors === 'function' && (typeof currentView === 'undefined' || currentView === 'note')) renderBeanFlavors(); } catch (e){}
     return BeanDB;
   }).catch(function(e){
     BeanDB.state = 'error';
@@ -19311,7 +19757,10 @@ function applyBeanDbItem(item){
     const opts = $$('#bFlagPick option').map(function(o){ return o.value; });
     $('#bFlagPick').value = opts.indexOf(beanSheet.pick) >= 0 ? beanSheet.pick : 'auto';
   }
+  const rawRoast = String((item.kind === 'blend' ? item.roast_level : item.roast_level_default) || '').trim();
   if (step) selectRoastStep(step.i); else selectRoastStep(0);
+  /* P0-1 — 카탈로그의 범위 표기('약배전~중약배전' 등)를 단계 하나로 접어 저장하지 않도록 원문을 유지한다 */
+  if (rawRoast && $('#bRoast')) $('#bRoast').value = rawRoast;
   beanSheet.roastSource = step ? 'roast_hint' : 'chip';
   renderBeanDesc(item);
   renderBeanCompSection(true);
@@ -19359,6 +19808,8 @@ function openBeanSheet(editId, opt){
     else if (catItem && catItem.kind === 'blend') beanSheet.compRefText = beanCompValidRaw(catItem.composition);
     const step = roastStepOfBean(b);
     if (step) selectRoastStep(step.i, true);
+    /* P0-1 — 저장된 배전도 원문(범위 표기 포함)을 유지한다 */
+    if (b.roast && $('#bRoast')) $('#bRoast').value = String(b.roast);
     beanSheet.roastSource = b.agtronSource || 'chip';
   } else {
     beanSheet.src = (opt && opt.src === 'brand') ? 'brand' : 'origin';
@@ -19441,9 +19892,11 @@ function saveBeanFromForm(){
     if ($('#bName')) $('#bName').value = name;
   }
   const item = beanSheet.itemId ? BeanDB.byId[beanSheet.itemId] : null;
+  const existingBean = beanSheet.editId ? beanById(beanSheet.editId) : null;
   const idn = beanSheetIdentity();
   const step = roastStepByIndex(beanSheet.roastIdx || 0);
-  const roast = step ? step.band : (($('#bRoast') && $('#bRoast').value) || '').trim();
+  const roastRaw = (($('#bRoast') && $('#bRoast').value) || '').trim();
+  const roast = roastRaw || (step ? step.band : '');
   const process = (($('#bProcess') && $('#bProcess').value) || '').trim();
   const typedDays = parseInt(($('#bDegasDays') && $('#bDegasDays').value) || '', 10);
   const days = (isFinite(typedDays) && typedDays >= 0) ? typedDays : defaultDegasDays({ agtron: step ? step.agtron : '', roastName: step ? step.jp : '', roast: roast, process: process, name: name });
@@ -19471,11 +19924,12 @@ function saveBeanFromForm(){
     minor: farmText,
     brand: idn.brand ? idn.brand.label : '',
     brandId: idn.brand ? idn.brand.id : '',
-    catalogId: item ? item.id : '',
-    catalog: item ? item.kind : '',
-    source: item ? 'db' : 'custom'
+    /* P1-1③ — 카탈로그가 아직 로드되지 않은 오프라인 편집에서도 기존 catalogId 연결을 잃지 않는다 */
+    catalogId: item ? item.id : ((existingBean && existingBean.catalogId) ? existingBean.catalogId : ''),
+    catalog: item ? item.kind : ((existingBean && existingBean.catalog) ? existingBean.catalog : ''),
+    source: item ? 'db' : ((existingBean && existingBean.catalogId) ? (existingBean.source || 'db') : 'custom')
   };
-  const existing = beanSheet.editId ? beanById(beanSheet.editId) : null;
+  const existing = existingBean;
   /* 2026-12-21 v43 — 블렌딩 구성요소: 보이는 섹션일 때만 폼에서 읽는다(싱글 원두의 기존 필드는 건드리지 않음) */
   if (beanCompVisible()){
     const compRes = collectBeanComponentsFromForm();
@@ -19485,23 +19939,21 @@ function saveBeanFromForm(){
       toast(compRes.message);
       return;
     }
-    let compRaw = compRes.compositionRaw || '';
-    let compAsOf = compRes.compositionAsOf || todayISO();
-    let compDisc = compRes.disclosureLevel;
-    if (!compRes.comps.length && item && item.kind === 'blend'){
-      /* 카탈로그에 components 가 아직 없는 동안: 구성 원문만 compositionRaw 로 반드시 저장(오프라인에서도 카드에 보임) */
-      const rawCat = beanCompValidRaw(item.composition);
-      if (rawCat){ compRaw = rawCat; compAsOf = todayISO(); if (!compDisc || compDisc === 'undisclosed') compDisc = item.composition_disclosed ? 'components_only' : 'undisclosed'; }
-    }
-    /* 오프라인(카탈로그 차단)에서 원문만 저장된 블렌딩을 편집·저장해도 원문을 잃지 않는다 */
-    if (!compRes.comps.length && existing && !(Array.isArray(existing.components) && existing.components.length)){
-      const exRaw = beanCompValidRaw(existing.compositionRaw);
-      if (!compRaw && exRaw){ compRaw = exRaw; compAsOf = existing.compositionAsOf || compAsOf; if (!compDisc || compDisc === 'undisclosed') compDisc = existing.disclosureLevel || 'components_only'; }
-    }
+    /* P1-1②④ — 구성 행 요약과 로스터리 원문(compositionRaw)을 분리한다.
+       · 행을 고쳐 저장해도 로스터리 원문은 그대로 유지(요약문으로 덮지 않음)
+       · 사용자가 0행으로 비우면 undisclosed 로 저장하고 원문을 되살리지 않는다 */
+    const catRaw = (item && item.kind === 'blend') ? beanCompValidRaw(item.composition) : '';
+    const exRaw = existing ? beanCompValidRaw(existing.compositionRaw) : '';
+    const origRaw = exRaw || catRaw;
+    const compSummary = compRes.compositionSummary != null ? String(compRes.compositionSummary) : ((compRes.comps || []).length ? beanComponentsSummary(compRes.comps) : '');
+    const compAsOf = compRes.compositionAsOf || (existing && existing.compositionAsOf) || todayISO();
+    const compDisc = (compRes.comps || []).length ? compRes.disclosureLevel : 'undisclosed';
     data.components = compRes.comps;
     data.disclosureLevel = compDisc;
-    data.compositionRaw = compRaw;
+    data.compositionRaw = origRaw || compSummary;   /* 로스터리 원문이 있으면 그 원문을 요약문으로 덮지 않는다 · 수동 입력은 행 요약을 원문 자리에 둔다 */
+    data.compositionSummary = compSummary;  /* 내가 고친 구성 행 요약 */
     data.compositionAsOf = compAsOf;
+    if (Array.isArray(compRes.warnings) && compRes.warnings.length) toast('⚠ ' + compRes.warnings[0], 3000);
     /* 스칼라 country/region/minor 는 하위호환용 — 첫 구성요소 값으로 동기화(국기·fillBeanManual 복원용) */
     if (compRes.comps.length){
       const c0 = compRes.comps[0];
@@ -20921,7 +21373,8 @@ const GEAR_DETAIL_STAGES = [
 ];
 const GEAR_DETAIL_FIELD_LABELS = {
   adjust_style:'조절 방식', unit:'단위', step_um:'1클릭/눈금 μm',
-  flow_profile:'드리퍼 특성', compatibility:'호환 스위치', memo:'메모'
+  flow_profile:'드리퍼 특성', compatibility:'호환 스위치', memo:'메모',
+  grindAdjPct:'분쇄도 성향 보정 (%)'
 };
 GEAR_DETAIL_STAGES.forEach(function(s){ GEAR_DETAIL_FIELD_LABELS[s.field] = s.label + ' 분쇄도'; });
 const GEAR_SWITCH_BASE_NAMES = { 'hario-switch-base':'하리오 스위치 베이스', 'timemore-delta':'타임모어 델타 스위치' };
@@ -20955,6 +21408,7 @@ function gearStageUmFromChart(chart, key){
 /* DB 원본값 — 카탈로그(gear_catalog.json)가 기준. 메모는 사용자 몫이라 기본값이 없다. */
 function gearDetailDefault(g, field){
   if (field === 'memo') return '';
+  if (field === 'grindAdjPct') return '0';
   const it = gearDetailCatalogItem(g);
   if (!it) return '';
   const chart = it.grind || null;
@@ -20969,10 +21423,12 @@ function gearDetailDefault(g, field){
   return '';
 }
 function gearDetailHasOverride(g, field){
+  if (field === 'grindAdjPct') return false;   /* % 보정은 overrides(추천 미반영)와 구분되는 별도 필드 */
   return !!(g && g.overrides && Object.prototype.hasOwnProperty.call(g.overrides, field));
 }
 function gearDetailValue(g, field){
   if (field === 'memo') return String((g && g.memo) || '');
+  if (field === 'grindAdjPct') return String(gearGrindAdjPctOf(g));
   if (gearDetailHasOverride(g, field)) return String(g.overrides[field] == null ? '' : g.overrides[field]);
   return gearDetailDefault(g, field);
 }
@@ -20987,6 +21443,16 @@ function gearDetailSetValue(g, field, value, action){
   if (!g) return false;
   const next = String(value == null ? '' : value).trim();
   const before = gearDetailValue(g, field);
+  if (field === 'grindAdjPct'){
+    const pct = clamp(Math.round(num(value, 0)), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX);
+    if (String(pct) === before) return false;
+    g.grindAdjPct = pct;
+    if (!Array.isArray(g.editHistory)) g.editHistory = [];
+    g.editHistory.unshift({ at: Date.now(), field: field, label: gearDetailLabel(field),
+      before: (Number(before) > 0 ? '+' : '') + before + '%', after: (pct > 0 ? '+' : '') + pct + '%', action: action || 'edit' });
+    if (g.editHistory.length > 200) g.editHistory.length = 200;
+    return true;
+  }
   if (next === before) return false;
   if (field === 'memo'){
     g.memo = next;
@@ -21007,7 +21473,7 @@ function gearDetailSetValue(g, field, value, action){
 }
 function gearDetailEditableFields(g){
   const kind = gearDetailKind(g);
-  if (kind === 'grinder') return ['adjust_style', 'unit', 'step_um'].concat(GEAR_DETAIL_STAGES.map(function(s){ return s.field; })).concat(['memo']);
+  if (kind === 'grinder') return ['adjust_style', 'unit', 'step_um', 'grindAdjPct'].concat(GEAR_DETAIL_STAGES.map(function(s){ return s.field; })).concat(['memo']);
   if (kind === 'dripper') return ['flow_profile', 'compatibility', 'memo'];
   return ['memo'];
 }
@@ -21063,12 +21529,14 @@ function gearDetailGrinderHtml(g){
   const unit = gearDetailValue(g, 'unit');
   const step = gearDetailValue(g, 'step_um');
   const range = chart ? String(chart.range_um || '').replace(/\s*–\s*/g, '~').trim() : '';
+  const adjPct = gearGrindAdjPctOf(g);
   let html = '<div class="gd-sec"><div class="gd-sec-t">조절 방식 · 단위</div>' +
     '<div class="gdb-specs">' +
       gdSpecChip('조절 방식', adj, gearDetailMineBadge(g, 'adjust_style') + gearDetailOrigNote(g, 'adjust_style')) +
       gdSpecChip('단위', unit, gearDetailMineBadge(g, 'unit') + gearDetailOrigNote(g, 'unit')) +
       gdSpecChip('1클릭/눈금', step ? (step + (/μm|µm/.test(step) ? '' : 'μm')) : '', gearDetailMineBadge(g, 'step_um') + gearDetailOrigNote(g, 'step_um')) +
       (range ? gdSpecChip('입도 범위', range + (/μm|µm/.test(range) ? '' : 'μm')) : '') +
+      gdSpecChip('분쇄도 성향 보정', gearGrindAdjLabel(adjPct) + (adjPct ? ' <span class="gd-mine">적용 중</span>' : '')) +
     '</div></div>';
   html += '<div class="gd-sec"><div class="gd-sec-t">7단계 분쇄도표</div><div class="gd-grind" id="gdGrindTable">';
   GEAR_DETAIL_STAGES.forEach(function(st){
@@ -21161,6 +21629,17 @@ function gearDetailEditHtml(g){
       '<select class="input" id="gdF_adjust_style" data-gdfield="adjust_style">' +
       opts.map(function(o){ return '<option value="' + escapeHtml(o) + '"' + (o === cur ? ' selected' : '') + '>' + escapeHtml(o || '— 고르세요') + '</option>'; }).join('') +
       '</select></div>';
+    const adjPct = gearGrindAdjPctOf(g);
+    inner += '<div class="gd-f gd-adj"><label class="field" for="gdF_grindAdjPct">분쇄도 성향 보정 <span class="hint">0% = 제조사 기본 · −20% ~ +20%</span></label>' +
+      '<div class="gda-ctrl">' +
+        '<button type="button" class="btn small ghost" data-gda="-5" aria-label="5% 더 곱게">−5%</button>' +
+        '<input type="range" id="gdF_grindAdjPct" data-gdfield="grindAdjPct" min="-20" max="20" step="1" value="' + adjPct + '" aria-label="분쇄도 성향 보정 %">' +
+        '<button type="button" class="btn small ghost" data-gda="5" aria-label="5% 더 굵게">+5%</button>' +
+      '</div>' +
+      '<div class="gda-presets">' + [-20,-15,-10,-5,0,5,10,15,20].map(function(n){ return '<button type="button" class="btn small ghost gda-p" data-gda="' + n + '"' + (n === adjPct ? ' aria-pressed="true"' : '') + '>' + (n > 0 ? '+' : '') + n + '%</button>'; }).join('') + '</div>' +
+      '<div class="gda-val" id="gdGrindAdjVal" aria-live="polite">' + escapeHtml(gearGrindAdjLabel(adjPct)) + '</div>' +
+      '<div class="hint gda-legend">0% = 제조사 기본 · −N% = 더 곱게 갈림 · +N% = 더 굵게 갈림</div>' +
+    '</div>';
     inner += '<div class="gd-edit-grid">' +
       gearDetailInputHtml(g, 'unit', '단위', '예: 클릭 · 다이얼 · 회전') +
       gearDetailInputHtml(g, 'step_um', '1클릭/눈금 μm', '예: 25') +
@@ -21179,6 +21658,7 @@ function gearDetailEditHtml(g){
     inner +
     '<button class="btn primary wide" id="btnGearDetailSave" type="button">내 데이터 저장</button>' +
     '<div class="hint">저장하면 바뀐 항목마다 수정 이력이 남습니다 · 비우면 DB 원본값을 씁니다.</div>' +
+    (kind === 'grinder' ? '<div class="hint gd-adj-note">※ 분쇄도 성향 보정(%)은 스마트 추천·레시피 복사/추출의 클릭·다이얼 환산과 세팅 범위(±10%)에 실제로 적용됩니다. 다른 항목의 <b>내 값(overrides)</b> 수정은 현행대로 추천 환산에는 반영되지 않습니다.</div>' : '') +
   '</div>';
 }
 function gearDetailHistoryHtml(g){
@@ -21226,6 +21706,21 @@ function gearDetailBodyHtml(g){
   html += gearDetailEditHtml(g);
   html += gearDetailHistoryHtml(g);
   return html;
+}
+function updateGearAdjPreview(pct){
+  const p = clamp(Math.round(num(pct, 0)), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX);
+  const el = document.getElementById('gdGrindAdjVal');
+  if (el) el.textContent = gearGrindAdjLabel(p);
+  const wrap = document.getElementById('gdEdit');
+  if (wrap){
+    wrap.querySelectorAll('.gda-p').forEach(function(b){
+      const on = Number(b.getAttribute('data-gda')) === p;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  const slider = document.getElementById('gdF_grindAdjPct');
+  if (slider && Number(slider.value) !== p) slider.value = String(p);
+  return p;
 }
 function renderGearDetailBody(){
   const g = gearDetailGear();
@@ -21807,6 +22302,19 @@ function setRecipeDrinkMode(mode, opts){
   const esp = isEspSheet();
   const water = $('#rWater');
   const cb = $('#rEspChillingBall');
+  /* P0-5② — 같은 모드 재호출 멱등 가드: 이미 그 모드면 다시 나누거나 합치지 않는다 */
+  if (recipeDrinkMode() === want && !(opts && opts.force)){
+    if (want === 'ice' && esp && cb){
+      cb.checked = true;
+      if (ice){ ice.value = '0'; ice.disabled = true; }
+    } else if (want === 'hot' && cb){
+      cb.checked = false;
+    }
+    setRecipeDrinkModeButtons(want);
+    renderEspChillingBall();
+    updateRecipeSummary();
+    return;
+  }
   const wNum = parseNumStrict(water ? water.value : '');
   const iNum = parseNumStrict(ice.value);
   const prevIce = parseNumStrict(ice.dataset.prevIce);
@@ -21822,6 +22330,7 @@ function setRecipeDrinkMode(mode, opts){
     if (!esp && water && isFinite(wNum) && wNum > 0 && curIce > 0){
       const totalUp = round(wNum + curIce, 1);
       water.value = String(totalUp);
+      if (water.dataset) delete water.dataset.iceTotal;
       if (!sheetStepsManual) scaleSheetStepTargets(totalUp);
     }
     setRecipeDrinkModeButtons('hot');
@@ -21838,11 +22347,21 @@ function setRecipeDrinkMode(mode, opts){
       /* 2026-12-21 v42 — 핫→아이스: 기존 총수량을 총액량으로 보고 온수 60% + 얼음 40%로 나눈다.
          힌트 문구와 실제 동작을 일치시키고, 단계 목표도 온수 기준으로 비례 축소한다 (직접 고친 단계는 유지). */
       if (!esp && water && isFinite(wNum) && wNum > 0){
-        const newWater = round(wNum * 0.6, 1);
-        const newIce = round(wNum - newWater, 1);
-        water.value = String(newWater);
-        ice.value = String((isFinite(given) && given > 0) ? given : newIce);
-        if (!sheetStepsManual) scaleSheetStepTargets(newWater);
+        if (water.dataset) water.dataset.iceTotal = String(wNum);   /* 목표 총액량 기준 */
+        /* P1-6④ — 이전에 쓰던 얼음값(prevIce)이 있으면 핫→아이스 왕복에서 보존한다 */
+        const keepIce = (isFinite(given) && given > 0) ? given : ((isFinite(prevIce) && prevIce > 0 && prevIce < wNum) ? prevIce : 0);
+        if (keepIce > 0){
+          const newWater = round(wNum - keepIce, 1);
+          water.value = String(newWater);
+          ice.value = String(keepIce);
+          if (!sheetStepsManual) scaleSheetStepTargets(newWater);
+        } else {
+          const newWater = round(wNum * 0.6, 1);
+          const newIce = round(wNum - newWater, 1);
+          water.value = String(newWater);
+          ice.value = String(newIce);
+          if (!sheetStepsManual) scaleSheetStepTargets(newWater);
+        }
       } else {
         if (isFinite(given) && given > 0) ice.value = String(given);
         else if (isFinite(prevIce) && prevIce > 0){ ice.value = String(prevIce); delete ice.dataset.prevIce; }
@@ -21877,6 +22396,8 @@ function initRecipeDrinkMode(iceVal, opts){
     ice.disabled = false;
     ice.value = String(v);
     setRecipeDrinkModeButtons('ice');
+    const wv = parseNumStrict(water ? water.value : '');
+    if (water && water.dataset && isFinite(wv) && wv > 0) water.dataset.iceTotal = String(round(wv + v, 1));
     if (cb) cb.checked = false;
   } else {
     ice.value = '0';
@@ -21909,6 +22430,59 @@ function syncRecipeDrinkModeFromIce(){
     ice.disabled = false;
     setRecipeDrinkModeButtons('hot');
   }
+}
+/* P1-6④ — 얼음 직접 입력 시 총액량(온수+얼음) 정합성 상태. hot→ice 전환 때 저장한 dataset.iceTotal 이 기준 */
+function recipeIceTotalState(){
+  const wEl = $('#rWater'), iEl = $('#rIce');
+  const w = parseNumStrict(wEl ? wEl.value : ''), iv = parseNumStrict(iEl ? iEl.value : '');
+  const exp = parseNumStrict(wEl && wEl.dataset ? wEl.dataset.iceTotal : '');
+  const total = (isFinite(w) && w > 0 ? w : 0) + (isFinite(iv) && iv > 0 ? iv : 0);
+  const hasExp = isFinite(exp) && exp > 0;
+  return { water: isFinite(w) ? w : null, ice: isFinite(iv) ? iv : null, expect: hasExp ? exp : null,
+    total: total, mismatch: !!(hasExp && Math.abs(total - exp) >= 0.5), diff: hasExp ? round(total - exp, 1) : 0 };
+}
+/* 레시피 객체용 아이스 정합성 가드 — 라이브러리 복사·가져오기에서 온수/단계 목표를 맞춘다.
+   · 얼음이 있는데 온수가 비었으면 단계 합계로 온수를 채운다(그것도 없으면 저장 불가)
+   · 온수와 단계 합계가 다르면 단계 목표를 온수 기준으로 비례 조정한다 */
+function recipeIceGuardForRecipe(r){
+  if (!r || recipeKind(r) !== 'pour') return { ok:true, adjusted:false };
+  const iceN = num(r.ice, 0);
+  if (!(iceN > 0)) return { ok:true, adjusted:false };
+  const steps = Array.isArray(r.steps) ? r.steps : [];
+  let lastTarget = 0;
+  steps.forEach(function(st){ const t = num(st && st.targetCumulativeG, 0); if (t > lastTarget) lastTarget = t; });
+  let water = num(r.water, 0);
+  if (!(water > 0)){
+    if (lastTarget > 0){ water = lastTarget; r.water = water; }
+    else return { ok:false, reason:'온수 양이 없습니다 — 얼음만으로는 저장할 수 없습니다' };
+  }
+  let adjusted = false;
+  if (lastTarget > 0 && Math.abs(lastTarget - water) >= 0.5 && steps.length){
+    const k = water / lastTarget;
+    let prev = 0;
+    let lastPour = null;
+    steps.forEach(function(st){
+      if (!st || typeof st !== 'object') return;
+      const h = normHandling(st.handling || '');
+      if (h === '드로다운'){ st.targetCumulativeG = water; return; }
+      const t = num(st.targetCumulativeG, prev);
+      if (t > 0){ st.targetCumulativeG = Math.round(t * k * 10) / 10; lastPour = st; }
+      prev = Math.max(prev, num(st.targetCumulativeG, 0));
+    });
+    if (lastPour) lastPour.targetCumulativeG = water;
+    /* add(증가분)도 새 목표에 맞춰 다시 계산 */
+    let p = 0;
+    steps.forEach(function(st){
+      if (!st || typeof st !== 'object') return;
+      const h = normHandling(st.handling || '');
+      const t = num(st.targetCumulativeG, p);
+      if (h === '드로다운') st.add = 0;
+      else st.add = Math.max(0, round(t - p, 1));
+      p = Math.max(p, t);
+    });
+    adjusted = true;
+  }
+  return { ok:true, adjusted:adjusted, water:water, total:water + iceN };
 }
 /* 요약 줄 뒤에 붙는 아이스 표시 */
 function recipeDrinkSummary(){
@@ -22154,7 +22728,7 @@ function updateRecipeSummary(){
   if (isEsp){
     const r = readRecipeForm();
     out.innerHTML = '추출량 <b>' + (r.water != null ? r.water : '—') + 'g</b> · 비율 ' + ratioStr(r.dose, r.water) +
-      ' · 목표 ' + (r.duration ? fmtClock(r.duration) : '—') + (r.piSec ? (' · PI ' + r.piSec + '초 ' + (r.piInclude ? '포함' : '제외')) : '') + recipeDrinkSummary();
+      ' · 목표 ' + (r.duration ? fmtClock(r.duration) : '—') + (r.piSec ? (' · PI ' + r.piSec + '초 ' + (r.piInclude ? '더함' : '뺌')) : '') + recipeDrinkSummary();
     const wrapPi = $('#rPiIncludeWrap');
     if (wrapPi) wrapPi.classList.toggle('on', !!r.piInclude && r.piSec != null && r.piSec !== '');
     return;
@@ -22169,11 +22743,16 @@ function updateRecipeSummary(){
   const dose = ($('#rDose') || {}).value;
   const ratio = (dose && target) ? (target / num(dose, 0)) : 0;
   const wNow = parseNumStrict(($('#rWater') || {}).value);
+  const scaleWord = (isFinite(wNow) && wNow > 0 && target > wNow) ? '비례 축소' : '비례 확대';
   const mmSum = (isFinite(wNow) && wNow > 0 && target > 0 && Math.abs(target - wNow) >= 0.5)
-    ? '<span class="rsummary-warn" id="rSummaryWarn">⚠️ 단계 합계 ' + fmtTargetWeight(target) + 'g ≠ 온수 ' + fmtTargetWeight(wNow) + 'g — 저장하면 단계를 온수 기준으로 비례 축소할지 물어봅니다</span>'
+    ? '<span class="rsummary-warn" id="rSummaryWarn">⚠️ 단계 합계 ' + fmtTargetWeight(target) + 'g ≠ 온수 ' + fmtTargetWeight(wNow) + 'g — 저장하면 단계를 온수 기준으로 ' + scaleWord + '할지 물어봅니다</span>'
+    : '';
+  const ics = recipeIceTotalState();
+  const iceWarn = ics.mismatch
+    ? '<span class="rsummary-warn" id="rIceTotalWarn">⚠️ 얼음 직접 입력으로 총액량 ' + fmtTargetWeight(ics.total) + 'g ≠ 목표 총액량 ' + fmtTargetWeight(ics.expect) + 'g — 저장 시 온수 조정을 묻습니다</span>'
     : '';
   out.innerHTML = '합계 <b>' + fmtTargetWeight(target) + 'g</b> · 단계 ' + col.steps.length + '개 · 계획 ' + (dur ? fmtClock(dur) : '—') +
-    (ratio ? ' · 1:' + (Math.round(ratio * 10) / 10) : '') + recipeDrinkSummary() + mmSum;
+    (ratio ? ' · 1:' + (Math.round(ratio * 10) / 10) : '') + recipeDrinkSummary() + mmSum + iceWarn;
 }
 function saveRecipeForm(){
   const isEsp = $('#recipeModal').classList.contains('espresso');
@@ -22195,16 +22774,46 @@ function saveRecipeForm(){
     const col = collectStepRows();
     if (col.errors.length){ toast(col.errors[0]); return; }
     if (!data.steps.length){ toast('푸어 단계를 하나 이상 넣어 주세요'); return; }
+    /* P1-6④ — 아이스에서 온수가 빈칸/0 이면 저장 가드를 우회하지 못하게 막는다 */
+    const icsNow = recipeIceTotalState();
+    if (recipeDrinkMode() === 'ice' && !(data.water > 0)){
+      toast('온수 양이 비어 있습니다 — 0보다 크게 적어 주세요 (얼음만으로는 저장할 수 없습니다)');
+      return;
+    }
+    /* 얼음 직접 입력으로 총액량이 목표와 어긋나면 온수 조정을 확인한다 */
+    if (recipeDrinkMode() === 'ice' && data.ice > 0 && icsNow.mismatch){
+      const totalNow = round(num(data.water, 0) + num(data.ice, 0), 1);
+      const newWater = round(icsNow.expect - data.ice, 1);
+      if (!(newWater > 0)){ toast('얼음이 목표 총액량보다 많습니다 — 얼음 양을 줄여 주세요'); return; }
+      openConfirmModal({
+        kind: 'warn',
+        title: '얼음 양 확인 — 총액량 ' + fmtTargetWeight(totalNow) + 'g ≠ ' + fmtTargetWeight(icsNow.expect) + 'g',
+        message: '얼음만 바꿔 총액량이 목표(' + fmtTargetWeight(icsNow.expect) + 'g)와 다릅니다 — 온수를 ' + fmtTargetWeight(newWater) + 'g으로 맞출까요?',
+        sub: '맞추면 단계 목표도 온수 ' + fmtTargetWeight(newWater) + 'g 기준으로 조정됩니다 · 취소하면 저장하지 않습니다',
+        okText: '온수 조정 후 저장',
+        cancelText: '저장 취소',
+        onOk: function(){
+          const wEl = $('#rWater');
+          if (wEl){ wEl.value = String(newWater); if (wEl.dataset) wEl.dataset.iceTotal = String(icsNow.expect); }
+          if (!sheetStepsManual) scaleSheetStepTargets(newWater);
+          updateRecipeSummary();
+          saveRecipeForm();
+        }
+      });
+      return;
+    }
     /* 2026-12-21 v42 — 단계 합계(실제 추출 목표)와 총수량(온수)이 어긋나면 저장 전에 확인한다.
        핫/아이스 공통: 예: 핫 320g 레시피를 아이스로 바꾸며 얼음 120g만 채우면 단계는 320g 그대로 남는다. */
     if (data.water != null && data.water > 0 && col.totalG > 0 && Math.abs(col.totalG - data.water) >= 0.5){
       const sumTxt = fmtTargetWeight(col.totalG), waterTxt = fmtTargetWeight(data.water);
+      const shrinking = data.water < col.totalG;
+      const scaleWord = shrinking ? '비례 축소' : '비례 확대';
       openConfirmModal({
         kind: 'warn',
         title: '단계 합계 ' + sumTxt + 'g ≠ 온수 ' + waterTxt + 'g',
-        message: '단계 합계 ' + sumTxt + 'g이 총수량 ' + waterTxt + 'g과 다릅니다 — 단계를 ' + waterTxt + 'g 기준으로 비례 축소할까요?',
-        sub: '축소하면 추출 안내 목표가 ' + waterTxt + 'g에서 멈춥니다 · 취소하면 저장하지 않습니다',
-        okText: '비례 축소 후 저장',
+        message: '단계 합계 ' + sumTxt + 'g이 총수량 ' + waterTxt + 'g과 다릅니다 — 단계를 ' + waterTxt + 'g 기준으로 ' + scaleWord + '할까요?',
+        sub: (shrinking ? '축소하면' : '확대하면') + ' 추출 안내 목표가 ' + waterTxt + 'g에 맞춰집니다 · 취소하면 저장하지 않습니다',
+        okText: scaleWord + ' 후 저장',
         cancelText: '저장 취소',
         onOk: function(){
           scaleSheetStepTargets(data.water);
@@ -22345,11 +22954,15 @@ function importJSONText(text){
     DB.gear.push(g);
     added.gear++;
   });
+  let iceSkipped = 0;
   (Array.isArray(data.recipes) ? data.recipes : []).forEach(function(r){
     if (!r || !r.name || !Array.isArray(r.steps)) return;
     if (DB.recipes.some(function(x){ return x.id === r.id || x.name === r.name; })) return;
     if (!r.id) r.id = uid('recipe');
     if (!r.kind) r.kind = 'pour';
+    /* P1-6④ — 가져오기에도 아이스 정합성 가드(온수 없음·얼음만 → 차단, 단계 합계 불일치 → 조정) */
+    const iceGuard = recipeIceGuardForRecipe(r);
+    if (!iceGuard.ok){ iceSkipped++; return; }
     DB.recipes.push(r);
     added.recipes++;
   });
@@ -22359,7 +22972,22 @@ function importJSONText(text){
     DB.logs.push(l);
     added.logs++;
   });
+  DB.logs = DB.logs.map(stripLogCopies);
   DB.logs.sort(function(a, b){ return (b.createdAt || b.savedAt || 0) - (a.createdAt || a.savedAt || 0); });
+  /* P1-5 — 가져오기 시 prefs 까지 복원한다(저장 방식 logsInIdb 와 로컬 전용 personalGrind 는 유지) */
+  if (data.prefs && typeof data.prefs === 'object' && !Array.isArray(data.prefs)){
+    const keepMode = !!DB.prefs.logsInIdb;
+    const keepPg = DB.prefs.personalGrind;
+    const inc = normalizePrefs(data.prefs);
+    DB.prefs = Object.assign(defaultPrefs(), DB.prefs, inc);
+    DB.prefs.logsInIdb = keepMode;
+    if (keepPg) DB.prefs.personalGrind = keepPg;
+    if (DB.prefs.layout !== 'mobile' && DB.prefs.layout !== 'tablet' && DB.prefs.layout !== 'auto') DB.prefs.layout = 'auto';
+    if (!/^(racing-green|mono-black|mono-white|ivory-letterpress|midnight-velvet|neon-tokyo|christmas|amber-terminal|white-paper|aurora-glass|red-sheep-2027)$/.test(DB.prefs.theme || '')) DB.prefs.theme = 'racing-green';
+    if (typeof applyTheme === 'function') applyTheme();
+    if (typeof applyLayout === 'function') applyLayout();
+    if (typeof updateSettingsUI === 'function') updateSettingsUI();
+  }
   /* v45 — 개인 보정은 덮어쓰지 않고 events 만 병합(같은 logId 중복 제거)한 뒤 로그에서 다시 계산한다 */
   try {
     const pg = personalGrindEnsure();
@@ -22382,7 +23010,7 @@ function importJSONText(text){
   renderEspressoSteps();
   syncWaterPrefs();
   renderBeans();
-  toast('가져오기 완료 — 기록 ' + added.logs + ' · 원두 ' + added.beans + ' · 물 ' + added.waters + ' · 레시피 ' + added.recipes);
+  toast('가져오기 완료 — 기록 ' + added.logs + ' · 원두 ' + added.beans + ' · 물 ' + added.waters + ' · 레시피 ' + added.recipes + (iceSkipped ? ' (아이스 온수 누락 ' + iceSkipped + '개 제외)' : ''));
 }
 function addGearFromForm(){
   const name = ($('#gName').value || '').trim();
@@ -22582,7 +23210,7 @@ function recEspressoGrindUm(o){
 function recEspressoGrindRef(grinderName, um){
   const chart = recGrindChart(grinderName);
   if (chart && chart.methods && chart.methods.espresso){
-    const conv = recGrindFromChart(chart, 'espresso', um);
+    const conv = recGrindFromChart(chart, 'espresso', um, { adjPct: gearGrindAdjFor(grinderName) });
     if (conv) return conv;
   }
   return { known:false, fromChart:false, text:'그라인더 에스프레소 분쇄도표 없음 — 목표 ' + um + 'μm에 맞춰 조정',
@@ -22643,8 +23271,8 @@ function recEspressoAdviceHtml(ea){
     (ea.grind.degasAdj ? ' · 디게싱 ' + sign(ea.grind.degasAdj) + 'μm' : '') + '</div>');
   out.push('<div class="rda-line">원두 상태: <b>' + esc(ea.degas.label) + '</b>' + (ea.degasAdj.why ? ' — ' + esc(ea.degasAdj.why) : '') + '</div>');
   out.push('<div class="rda-line">물온도 <b>' + ea.temp + '℃</b> · 도징 ' + ea.dose + 'g → 추출량 ' + ea.water + 'g (1:' + (Math.round(ea.ratio * 10) / 10) + ')' +
-    ' · 목표 <b>' + ea.duration + '초</b> · 프리인퓨전 <b>' + ea.piSec + '초 포함</b>(체크 켜짐)</div>');
-  out.push('<div class="rda-line">에스프레소 판정은 브루잉보다 좁게 — 샷 시간 ±2초 · 비율 1:1.7~2.4 · PI 체크 상태에 따라 총 추출시간을 포함/제외합니다.</div>');
+    ' · 목표 <b>' + ea.duration + '초</b> · 프리인퓨전 <b>' + ea.piSec + '초 더함</b>(체크 켜짐 — 판정 = 타이머 + PI)</div>');
+  out.push('<div class="rda-line">에스프레소 판정은 브루잉보다 좁게 — 샷 시간 ±2초 · 비율 1:1.7~2.4 · 체크 켜짐: 판정 시간 = 타이머 + PI 초 · 체크 꺼짐: 판정 시간 = 타이머 − PI 초.</div>');
   return out.join('');
 }
 /* 2026-12-21 v45 — 배전도 판정: Agtron 우선 + 텍스트 폴백.
@@ -22667,13 +23295,17 @@ function recRoastStepBaseUm(agtron){
   return null;
 }
 function recRoastAgtronOfBean(bean){
+  /* P0-1 — 실제 측정값(agtronSource==='measured')만 Agtron 으로 승격한다.
+     원두 칩·카탈로그 힌트값은 측정값이 아니므로 텍스트 경로(단계 명칭·범위)로 판정한다. */
   if (!bean || typeof bean !== 'object') return null;
+  if (String(bean.agtronSource || '') !== 'measured') return null;
   if (bean.agtronScale && String(bean.agtronScale) !== 'agtron') return null;
   if (bean.agtron === '' || bean.agtron == null) return null;
   const a = Number(bean.agtron);
   if (!isFinite(a) || a < 15 || a > 105) return null;
   return a;
 }
+
 /* Agtron 숫자 → 8단계 표 사이 선형보간 μm (표 범위 밖은 끝값으로 고정) */
 function recRoastBaseForAgtron(ag){
   const a = Number(ag);
@@ -22693,48 +23325,47 @@ function recRoastBaseForAgtron(ag){
   }
   return null;
 }
-/* 텍스트 배전도 → 5밴드 키·기준 μm (v45 순서: 범위 → 5밴드 라벨 → 5밴드 키 → 8단계 고유 명칭 → 영문) */
-function recRoastTextParse(raw){
-  const t = String(raw == null ? '' : raw).trim();
-  if (!t) return null;
-  /* 1) 범위 표기 — 기존 roastStepForHint 규칙(두 끝을 아우르는 단계) */
-  if (/[~～]/.test(t) || /\s[-–]\s/.test(t)){
-    const step = roastStepForHint(t);
-    if (step){
-      const um = recRoastStepBaseUm(step.agtron);
-      if (um != null) return { key: recRoastBandKeyOf(step.band), band: step.band, um: um, step: step, source:'text-range',
-        label: step.band + ' #' + step.agtron + ' · ' + step.jp + ' (범위)' };
-    }
+/* P0-1 — 배전도 명칭 하나를 단일 기준표로 판정한다(칩·텍스트 파서 통합).
+   · 5밴드 라벨(약배전·중약배전·중배전·중강배전·강배전)과 5밴드 키(라이트·시티·미디엄·풀시티·다크)는
+     REC_ROAST_BASE.bands(620/665/695/725/760)로 통일 — 같은 단어가 경로마다 달라지지 않는다.
+   · 8단계 고유 명칭(시나몬·하이·프렌치·이탈리안)과 영문 8단계 명칭만 8단계 기준값을 쓴다. */
+function recRoastBandOfUm(um){
+  let best = REC_ROASTS[0], gap = Infinity;
+  for (let i = 0; i < REC_ROASTS.length; i++){
+    const g = Math.abs(REC_ROASTS[i].um - um);
+    if (g <= gap + 1e-9){ gap = g; best = REC_ROASTS[i]; }
   }
-  /* 2) 5밴드 라벨 — '중강배전'을 '강배전'보다 먼저 본다 (v44 오분류 버그 해결) */
+  return best;
+}
+function recRoastSingleParse(raw){
+  const t = String(raw == null ? '' : raw).replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!t) return null;
   const bandM = t.match(/중강배전|중약배전|중배전|약배전|강배전/);
   if (bandM){
     const band = bandM[0];
     const key = recRoastBandKeyOf(band);
-    return { key: key, band: band, um: REC_ROAST_BASE.bands[key], step: null, source:'text-band', label: band + '(' + key + ')' };
+    return { key:key, band:band, um:REC_ROAST_BASE.bands[key], source:'text-band', jp:'' };
   }
-  /* 3) 5밴드 키 이름 (풀시티를 시티보다 먼저) */
-  if (/미디엄\s*다크/.test(t)) return { key:'풀시티', band:'중강배전', um: REC_ROAST_BASE.bands['풀시티'], step: null, source:'text-band', label:'중강배전(풀시티)' };
+  if (/미디엄\s*다크|풀\s*시티|full\s*city/i.test(t)){
+    return { key:'풀시티', band:'중강배전', um:REC_ROAST_BASE.bands['풀시티'], source:'text-band', jp:'' };
+  }
   const keyM = t.match(/풀시티|시티|라이트|미디엄|다크/);
   if (keyM){
     const k = keyM[0];
-    return { key: k, band: recRoastBandNameOf(k), um: REC_ROAST_BASE.bands[k], step: null, source:'text-band', label: recRoastBandNameOf(k) + '(' + k + ')' };
+    return { key:k, band:recRoastBandNameOf(k), um:REC_ROAST_BASE.bands[k], source:'text-band', jp:'' };
   }
-  /* 4) 8단계 고유 한글 명칭 (라이트·미디엄·시티·풀시티는 5밴드 키와 겹쳐서 제외) */
   const jpUnique = [['이탈리안',25],['프렌치',35],['시나몬',85],['하이',65]];
   for (let i = 0; i < jpUnique.length; i++){
     const nm = jpUnique[i][0];
     if (t.indexOf(nm) >= 0 && !(nm === '하이' && /하이브리드/.test(t))){
       const ag = jpUnique[i][1];
       const st = roastStepByAgtron(ag);
-      return { key: recRoastBandKeyOf(st.band), band: st.band, um: recRoastStepBaseUm(ag), step: st, source:'text-step',
-        label: st.band + ' #' + st.agtron + ' · ' + st.jp };
+      return { key:recRoastBandKeyOf(st.band), band:st.band, um:recRoastStepBaseUm(ag), source:'text-step', step:st, jp:st.jp };
     }
   }
-  /* 5) 영문 8단계 명칭 (긴 문구를 먼저) */
   const enList = [
     [/very\s*light/i, 95], [/very\s*dark/i, 25],
-    [/moderately\s*light|medium[\s-]*light/i, 75], [/moderately\s*dark|medium[\s-]*dark|full\s*city/i, 45],
+    [/moderately\s*light|medium[\s-]*light/i, 75], [/moderately\s*dark|medium[\s-]*dark/i, 45],
     [/light\s*medium/i, 65], [/cinnamon/i, 85], [/french/i, 35], [/italian/i, 25],
     [/light/i, 85], [/medium/i, 55], [/dark/i, 35]
   ];
@@ -22742,16 +23373,43 @@ function recRoastTextParse(raw){
     if (enList[i][0].test(t)){
       const ag = enList[i][1];
       const st = roastStepByAgtron(ag);
-      return { key: recRoastBandKeyOf(st.band), band: st.band, um: recRoastStepBaseUm(ag), step: st, source:'text-step',
-        label: st.band + ' #' + st.agtron + ' · ' + st.jp };
+      return { key:recRoastBandKeyOf(st.band), band:st.band, um:recRoastStepBaseUm(ag), source:'text-step', step:st, jp:st.jp };
     }
   }
-  /* 6) 줄임 표기 */
-  if (/중강/.test(t)) return { key:'풀시티', band:'중강배전', um: REC_ROAST_BASE.bands['풀시티'], step: null, source:'text-band', label:'중강배전(풀시티)' };
-  if (/중약/.test(t)) return { key:'시티', band:'중약배전', um: REC_ROAST_BASE.bands['시티'], step: null, source:'text-band', label:'중약배전(시티)' };
+  if (/중강/.test(t)) return { key:'풀시티', band:'중강배전', um:REC_ROAST_BASE.bands['풀시티'], source:'text-band', jp:'' };
+  if (/중약/.test(t)) return { key:'시티', band:'중약배전', um:REC_ROAST_BASE.bands['시티'], source:'text-band', jp:'' };
   return null;
 }
-/* 브루잉 배전도 판정 — Agtron 우선, 이어서 bean.roastName → bean.roast → roastTxt → 미확인 기본 */
+/* 텍스트 배전도 → 5밴드 키·기준 μm.
+   P0-1 — 범위 표기('약배전~중약배전 (라이트~시티)' 등)는 한 단계로 붕괴시키지 않고 두 끝의 중간값으로 판정한다. */
+function recRoastTextParse(raw){
+  const rawT = String(raw == null ? '' : raw).trim();
+  if (!rawT) return null;
+  const t = rawT.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+  const isRange = /[~～]/.test(t) || /\s[-–]\s/.test(t) || /\bto\b/i.test(t);
+  if (isRange){
+    const parts = t.split(/[~～]|\s[-–]\s|\bto\b/i).map(function(x){ return x.trim(); }).filter(Boolean);
+    if (parts.length >= 2){
+      const a = recRoastSingleParse(parts[0]), b = recRoastSingleParse(parts[parts.length - 1]);
+      if (a && b && a.um != null && b.um != null){
+        const um = Math.round(((a.um + b.um) / 2) * 10) / 10;
+        const keyR = recRoastBandOfUm(um);
+        const bandTxt = (a.band === b.band) ? a.band : (a.band + '~' + b.band);
+        const step = roastStepByAgtron(keyR.um);
+        return { key:keyR.key, band:bandTxt, um:um, step:step, source:'text-range', range:[a.um, b.um],
+          label:bandTxt + ' 중간값 ' + um + 'μm' };
+      }
+    }
+  }
+  const one = recRoastSingleParse(t);
+  if (!one) return null;
+  if (one.source === 'text-step' && one.step){
+    return { key:one.key, band:one.band, um:one.um, step:one.step, source:'text-step',
+      label:one.band + ' #' + one.step.agtron + ' · ' + one.step.jp };
+  }
+  return { key:one.key, band:one.band, um:one.um, step:null, source:'text-band', label:one.band + '(' + one.key + ')' };
+}
+/* 브루잉 배전도 판정 — 측정 Agtron(agtronSource==='measured') 우선, 이어서 텍스트(레시피 입력 → 원두 roast → roastName) → 미확인 기본 */
 function recBrewRoastOf(bean, roastTxt){
   let out = null;
   const ag = recRoastAgtronOfBean(bean);
@@ -22762,25 +23420,17 @@ function recBrewRoastOf(bean, roastTxt){
         label: 'Agtron ' + ag + ' → ' + ab.step.band + ' #' + ab.step.agtron + ' · ' + ab.step.jp };
     }
   }
-  if (!out && bean && bean.roastName){
-    const nm = String(bean.roastName).trim();
-    for (let i = 0; i < ROAST_STEPS.length; i++){
-      if (ROAST_STEPS[i].jp === nm){
-        const st = ROAST_STEPS[i];
-        const um = recRoastStepBaseUm(st.agtron);
-        out = { key: recRoastBandKeyOf(st.band), band: st.band, um: um, agtron: ag, step: st, source:'roastName',
-          label: st.band + ' #' + st.agtron + ' · ' + st.jp + ' (원두 배전도 단계)' };
-        break;
-      }
-    }
-  }
   if (!out){
     const texts = [];
-    if (bean && bean.roast) texts.push({ t:String(bean.roast), src:'bean.roast' });
     if (roastTxt) texts.push({ t:String(roastTxt), src:'roast' });
+    if (bean && bean.roast) texts.push({ t:String(bean.roast), src:'bean.roast' });
+    if (bean && bean.roastName) texts.push({ t:String(bean.roastName), src:'bean.roastName' });
     for (let i = 0; i < texts.length && !out; i++){
       const p = recRoastTextParse(texts[i].t);
-      if (p){ p.agtron = null; out = p; out.source = texts[i].src === 'bean.roast' ? (p.source + '(bean)') : p.source; }
+      if (p){
+        p.agtron = null; out = p;
+        if (texts[i].src !== 'roast') out.source = p.source + '(bean)';
+      }
     }
   }
   if (!out){
@@ -23299,18 +23949,28 @@ function recEffectiveDripper(dripperName, immersionName){
    1순위는 DB(gear_catalog.json)의 7단계 분쇄도표 — 표의 기기 표기 두 끝값 사이를 μm로 보간한다.
    아래 REC_GRINDER_DB는 DB에 분쇄도표가 없는 그라인더(오프라인·미확인 모델)를 위한 내장 보정값이다. */
 const REC_GRINDER_DB = [
-  { name:'타임모어 휘리 01S', memo:'42mm 코니컬 · 브루잉 1.7~2.1', test:/휘리|whirly|타임모어\s*01/, unit:'클릭', umPerUnit:10, refUm:751, refUnit:54, dialName:'휘리', dialRef:1.8, dialPerUnit:1/30 },
-  { name:'코만단테 C40', memo:'39mm 코니컬 · 필터 22~30클릭', test:/코만단테\s*c40|comandante\s*c40|(?<!x)\bc40\b/, unit:'클릭', umPerUnit:30, refUm:750, refUnit:25 },
-  { name:'말코닉 X64 SD', memo:'64mm 플랫 · 싱글도징', test:/x64/, unit:'눈금', umPerUnit:25, refUm:750, refUnit:9.0 },
-  { name:'1Zpresso ZP6', memo:'필터 전용 코니컬', test:/zp6|zp\s*6/, unit:'클릭', umPerUnit:22, refUm:750, refUnit:50, dialName:'다이얼', dialRef:5.5, dialPerUnit:1/9 },
-  { name:'1Zpresso K-Ultra', memo:'다이얼 1회전 90클릭', test:/k-?ultra|k\s*울트라|케이\s*울트라/, unit:'클릭', umPerUnit:22, refUm:750, refUnit:50, dialName:'다이얼', dialRef:5.5, dialPerUnit:1/9 },
-  { name:'바라짜 엔코어 (Baratza Encore)', memo:'40단계 · 필터 12~22', test:/엔코어|encore|바라짜|baratza/, unit:'단계', umPerUnit:25, refUm:750, refUnit:16 },
-  { name:'펠로우 오드 Gen2', memo:'64mm 플랫 · 41단계', test:/오드|ode/, unit:'단계', umPerUnit:35, refUm:750, refUnit:5.0 },
-  { name:'DF64', memo:'64mm 플랫 · 싱글도징', test:/df\s*64/, unit:'눈금', umPerUnit:20, refUm:750, refUnit:62 }
+  /* P0-5⑥ — 브랜드 단위 폴백 금지: 모델 토큰까지 일치할 때만 이 내장 추정식을 쓴다 */
+  { name:'타임모어 휘리 01S', memo:'42mm 코니컬 · 브루잉 1.7~2.1', test:/(휘리|whirly)(\s*01s?)?|타임모어\s*(휘리|01s?)\b/i, unit:'클릭', umPerUnit:10, refUm:751, refUnit:54, dialName:'휘리', dialRef:1.8, dialPerUnit:1/30 },
+  { name:'코만단테 C40', memo:'39mm 코니컬 · 필터 22~30클릭', test:/코만단테\s*(c40|mk\s*[34]|red\s*clix)|comandante\s*(c40|mk\s*[34])/i, unit:'클릭', umPerUnit:30, refUm:750, refUnit:25 },
+  { name:'말코닉 X64 SD', memo:'64mm 플랫 · 싱글도징', test:/\bx64(\s*sd)?\b/i, unit:'눈금', umPerUnit:25, refUm:750, refUnit:9.0 },
+  { name:'1Zpresso ZP6', memo:'필터 전용 코니컬', test:/\bzp\s*6\b/i, unit:'클릭', umPerUnit:22, refUm:750, refUnit:50, dialName:'다이얼', dialRef:5.5, dialPerUnit:1/9 },
+  { name:'1Zpresso K-Ultra', memo:'다이얼 1회전 90클릭', test:/k-?ultra|k\s*울트라|케이\s*울트라/i, unit:'클릭', umPerUnit:22, refUm:750, refUnit:50, dialName:'다이얼', dialRef:5.5, dialPerUnit:1/9 },
+  { name:'바라짜 엔코어 (Baratza Encore)', memo:'40단계 · 필터 12~22', test:/엔코어|\bencore\b/i, unit:'단계', umPerUnit:25, refUm:750, refUnit:16 },
+  { name:'펠로우 오드 Gen2', memo:'64mm 플랫 · 41단계', test:/(펠로우\s*)?오드\s*(gen\s*2|2세대)|(fellow\s*)?\bode\s*(gen\s*2|brew\s*grinder\s*gen\s*2)\b/i, unit:'단계', umPerUnit:35, refUm:750, refUnit:5.0 },
+  { name:'DF64', memo:'64mm 플랫 · 싱글도징', test:/\bdf\s*64\b(?!\s*v)/i, unit:'눈금', umPerUnit:20, refUm:750, refUnit:62 }
 ];
 /* v45 — 분쇄도표가 없는 모델이 내장 폴백의 다른 기기 사양에 잘못 걸리던 5종을 막는다.
    말코닉 E80S GbW·E80S·탄자니아·EK 옴니아 → X64 SD 사양 오매칭, 코만단테 X25 → C40 사양 오매칭. */
 const REC_GRINDER_NO_FALLBACK = /말코닉\s*(e80s|탄자니아|ek\s*옴니아|ek\s*omnia|ek\s*43)|mahlk(?:ö|o)nig\s*(e80s|tanzania|ek\s*omnia|ek43)|코만단테\s*x25|comandante\s*x25/i;
+function recGrinderFallbackSpec(grinderName){
+  const s = String(grinderName || '').trim();
+  if (!s || REC_GRINDER_NO_FALLBACK.test(s)) return null;
+  const sl = s.toLowerCase();
+  for (let i = 0; i < REC_GRINDER_DB.length; i++){
+    if (REC_GRINDER_DB[i].test.test(sl) || REC_GRINDER_DB[i].test.test(s)) return REC_GRINDER_DB[i];
+  }
+  return null;
+}
 /* 분쇄도표 7단계 — gear_catalog.json 의 grind.methods 키와 같다 */
 const REC_GRIND_STAGES = [
   { key:'turkish', label:'터키쉬' },
@@ -23474,6 +24134,13 @@ function recGrindUmRange(c){
   c = clamp(Number(c) || 0, 150, 1500);
   return { center: c, low: recRound5(0.9 * c), high: recRound5(1.1 * c) };
 }
+/* P1-6⑤ — 저장 레시피·브루잉 메타·에스프레소 μm 표기의 공통 범위 표기(±10%) */
+function grindUmRangeLabel(um){
+  const n = num(um, NaN);
+  if (!isFinite(n) || !(n > 0)) return '';
+  const r = recGrindUmRange(n);
+  return n + 'μm (' + r.low + '~' + r.high + 'μm ±10%)';
+}
 /* 차트의 모든 밴드(um·n 이 있는 것) — canonical 7단계 + v60 순서 */
 const REC_GRIND_BAND_ORDER = ['turkish','espresso','moka','aeropress','v60','pourover','french_press','cold_brew'];
 function recGrindBandsOf(chart){
@@ -23515,12 +24182,15 @@ function recPickGrindBand(bands, famKeys, L, H, c){
       return (isFam(b) ? 1 : 0) - (isFam(a) ? 1 : 0) || famOrder(a) - famOrder(b);
     });
   };
+  /* P0-5④ — 계열 밴드가 없는 차트(예: 에스프레소 전용)는 다른 계열로 대충 메우지 않고 known:false 로 답한다.
+     밴드 선택 순서는 P1(계열 덮음) → P3(계열 포함) → P2(전체 덮음) → P4(전체 포함) → P5(가까운 밴드). */
+  if (!famBands.length) return null;
   let hit = famBands.filter(cover)[0];
   if (hit) return { band: hit, rule: 'P1' };
-  let list = bands.filter(cover);
-  if (list.length) return { band: sortNear(list)[0], rule: 'P2' };
   hit = famBands.filter(hasC)[0];
   if (hit) return { band: hit, rule: 'P3' };
+  let list = bands.filter(cover);
+  if (list.length) return { band: sortNear(list)[0], rule: 'P2' };
   list = bands.filter(hasC);
   if (list.length) return { band: sortNear(list)[0], rule: 'P4' };
   const dist = function(b){ return c < b.um0 ? b.um0 - c : (c > b.um1 ? c - b.um1 : 0); };
@@ -23542,31 +24212,78 @@ function recGrindChartStepUm(chart){
 }
 /* 목표 μm(중심) → ±10% 범위를 계열 밴드 우선·전체 7밴드 폴백으로 환산하고
    세팅 범위(rL~rH단위)·표 기울기·스텝 불일치 경고를 함께 돌려준다. 단일값 금지. */
-function recGrindFromChart(chart, methodKey, um){
+/* v47 — 장비 등록 > 그라인더 '% 보정' (개인 성향)
+   · 0% = 제조사 기본 · -N% = 같은 눈금에서 더 곱게 갈림 · +N% = 더 굵게 갈림 (범위 -20% ~ +20%)
+   · 실제 매핑: 표 기준 μm(s) → 실제 μm = μm(s) × (1 + pct/100).
+     목표 T 를 얻으려면 표 기준 T / (1 + pct/100) 를 찾는다. 예) -20% → 표 기준 1.25T (더 굵게 돌려야 같은 굵기) */
+const GRIND_ADJ_PCT_MAX = 20;
+function gearGrindAdjPctOf(g){ return g ? clamp(Math.round(num(g.grindAdjPct, 0)), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX) : 0; }
+function gearGrindAdjFor(grinderName){
+  const s = String(grinderName || '').trim();
+  if (!s || typeof DB === 'undefined' || !DB || !Array.isArray(DB.gear)) return 0;
+  const reg = DB.gear.filter(function(g){ return g && g.cat === '그라인더' && String(g.name || '').trim() === s; })[0];
+  return reg ? gearGrindAdjPctOf(reg) : 0;
+}
+function grindAdjUm(um, pct){
+  const p = clamp(num(pct, 0), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX);
+  return round(num(um, 0) / (1 + p / 100), 1);
+}
+function gearGrindAdjLabel(pct){
+  const p = clamp(Math.round(num(pct, 0)), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX);
+  if (p === 0) return '0% · 제조사 기본';
+  return (p > 0 ? '+' : '') + p + '% · ' + (p < 0 ? '더 곱게 갈림' : '더 굵게 갈림');
+}
+function grindAdjNote(adjPct, lookupCenterUm){
+  const p = clamp(Math.round(num(adjPct, 0)), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX);
+  if (!p) return '';
+  return '그라인더 성향 보정 ' + (p > 0 ? '+' : '') + p + '% (' + (p < 0 ? '더 곱게 갈림' : '더 굵게 갈림') + ') 적용 — 제조사 표 기준 ' + lookupCenterUm + 'μm로 환산';
+}
+function recGrindFromChart(chart, methodKey, um, opts){
   if (!chart || !chart.methods) return null;
   const bands = recGrindBandsOf(chart);
   if (!bands.length) return null;
-  const r = recGrindUmRange(um);
+  const adjPct = (opts && opts.adjPct != null && isFinite(Number(opts.adjPct))) ? clamp(Math.round(Number(opts.adjPct)), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX) : 0;
+  const lookupUm = adjPct ? grindAdjUm(um, adjPct) : um;
+  const r = recGrindUmRange(lookupUm);
   const c = r.center, L = r.low, H = r.high;
   const famKeys = recGrindFamilyKeys(methodKey);
   const pick = recPickGrindBand(bands, famKeys, L, H, c);
+  if (!pick || !pick.band){
+    return { known:false, fromChart:false, reason:'no-family-band', methodKey:String(methodKey || 'pourover'), requestKey:String(methodKey || 'pourover'),
+      centerUm:c, lowUm:L, highUm:H, text:'이 그라인더는 ' + recGrindStageLabel(String(methodKey || 'pourover')) + ' 밴드가 없습니다 — 목표 ' + c + 'μm에 맞춰 조정', recipeText:'', short:'눈금 정보 없음' };
+  }
   const band = pick.band;
-  if (!band) return null;
   const m = band.m;
   const um0 = band.um0, um1 = band.um1, n0 = band.n0, n1 = band.n1;
   const nLo = Math.min(n0, n1), nHi = Math.max(n0, n1);
-  const sOf = function(u){ return n0 + ((u - um0) / (um1 - um0)) * (n1 - n0); };
-  const sC = clamp(sOf(c), nLo, nHi);
-  let sL = clamp(sOf(L), nLo, nHi), sH = clamp(sOf(H), nLo, nHi);
-  if (sH < sL){ const t = sL; sL = sH; sH = t; }
   const notation = m.notation || chart.notation;
   const unit = grindUnitFor(notation, chart.unit);
   const isUm = (notation === 'micron');
   const clicksPerDial = (notation === 'dial' && chart.clicks_per_dial) ? Number(chart.clicks_per_dial) : 0;
+  const singleProvided = (Math.abs(n1 - n0) < 1e-9);
+  const comparable = (notation === 'clicks' || notation === 'notch' || notation === 'dots' || notation === 'rnn' || notation === 'rot' || (notation === 'dial' && clicksPerDial > 0));
+  const stepUm = recGrindChartStepUm(chart);
+  /* P1-6② — 제조사 step_um(숫자)이 있는 기종은 '기울기+기준점' 경로를 분리한다.
+     기울기 = 제조사 step_um(다이얼이면 clicks_per_dial 곱), 기준점 = 선택 밴드의 가운데(nMid, umMid).
+     이 경로에서는 표 기울기와 스텝의 불일치 경고를 내지 않는다. */
+  const stepPath = !!(comparable && !singleProvided && stepUm && stepUm > 0);
+  let sOf, unitSlopeUm, slopePerClick;
+  if (stepPath){
+    const nMid = (n0 + n1) / 2, umMid = (um0 + um1) / 2;
+    unitSlopeUm = clicksPerDial > 0 ? stepUm * clicksPerDial : stepUm;
+    slopePerClick = stepUm;
+    sOf = function(u){ return nMid + (u - umMid) / unitSlopeUm; };
+  } else {
+    sOf = function(u){ return n0 + ((u - um0) / (um1 - um0)) * (n1 - n0); };
+    unitSlopeUm = singleProvided ? 0 : (um1 - um0) / Math.abs(n1 - n0);
+    slopePerClick = singleProvided ? 0 : (clicksPerDial > 0 ? unitSlopeUm / clicksPerDial : unitSlopeUm);
+  }
+  const sC = clamp(sOf(c), nLo, nHi);
+  let sL = clamp(sOf(L), nLo, nHi), sH = clamp(sOf(H), nLo, nHi);
+  if (sH < sL){ const t = sL; sL = sH; sH = t; }
   const rC = recGrindFormatPos(sC, notation);
   const rL = recGrindFormatPos(sL, notation);
   const rH = recGrindFormatPos(sH, notation);
-  const singleProvided = (Math.abs(n1 - n0) < 1e-9);
   const rangeCollapsed = (rL === rH);
   const value = rC;
   let rangeText;
@@ -23583,29 +24300,31 @@ function recGrindFromChart(chart, methodKey, um){
   const outOfBand = (L < um0 || H > um1);
   const umText = um0 + '~' + um1 + 'μm';
   const rangeDisplay = isUm ? umText : (clicksPerDial ? (bandRangeText + ' · ' + umText) : (bandRangeText + ' (' + umText + ')'));
-  /* 변환 오차·표 기울기·제조사 step_um 불일치 */
-  const unitSlopeUm = (um1 - um0) / Math.abs(n1 - n0);                 /* 내부 n 1단위당 μm */
+  /* 변환 오차·기울기·제조사 step_um 불일치(구조적 어긋남 50% 초과일 때만 경고) */
   const inc = (notation === 'clicks' || notation === 'notch' || notation === 'dots' || notation === 'rnn' || notation === 'rot' || notation === 'micron' || notation === 'letter') ? 1 : 0.1;
   const roundUm = Math.round(0.5 * inc * unitSlopeUm);
-  const comparable = (notation === 'clicks' || notation === 'notch' || notation === 'dots' || notation === 'rnn' || notation === 'rot' || (notation === 'dial' && clicksPerDial > 0));
-  const slopePerClick = clicksPerDial > 0 ? unitSlopeUm / clicksPerDial : unitSlopeUm;
-  const stepUm = recGrindChartStepUm(chart);
-  const stepMismatch = !!(comparable && stepUm && Math.abs(slopePerClick - stepUm) / stepUm > 0.25);
+  const stepMismatch = !!(comparable && !singleProvided && !stepPath && stepUm && Math.abs(slopePerClick - stepUm) / stepUm > 0.5);
   const unitWord = (notation === 'clicks' || notation === 'notch' || notation === 'dots') ? unit : (notation === 'rnn' || notation === 'rot' ? '클릭' : (notation === 'dial' ? '다이얼' : (notation === 'plus' || notation === 'letter' ? '눈금' : '단위')));
   let slopeText = '';
-  if (notation === 'micron') slopeText = '';
-  else if (clicksPerDial > 0) slopeText = '표 기준 1다이얼≈' + Math.round(unitSlopeUm) + 'μm(1클릭≈' + (Math.round(slopePerClick * 10) / 10) + 'μm)';
-  else if (notation === 'dial') slopeText = '표 기준 1다이얼≈' + (Math.round(unitSlopeUm * 10) / 10) + 'μm';
-  else if (notation === 'plus' || notation === 'letter') slopeText = '표 기준 1눈금≈' + (Math.round(unitSlopeUm * 10) / 10) + 'μm';
-  else slopeText = '표 기준 1' + unitWord + '≈' + (Math.round(slopePerClick * 10) / 10) + 'μm';
-  const roundText = notation === 'clicks' || notation === 'notch' || notation === 'dots' ? ('반올림 ±0.5' + unit + '(≈±' + roundUm + 'μm)')
-    : (notation === 'dial' ? ('반올림 ±0.1다이얼(≈±' + roundUm + 'μm)') : (notation === 'micron' ? '' : ('반올림 ±' + inc + '/2(≈±' + roundUm + 'μm)')));
+  const slopeBasis = stepPath ? '제조사 스텝 기준 ' : '표 기준 ';
+  if (singleProvided) slopeText = '';   /* P0-5③ — 단일점 행은 기울기 문구 자체를 생략(Infinityμm 방지) */
+  else if (notation === 'micron') slopeText = '';
+  else if (clicksPerDial > 0) slopeText = slopeBasis + '1다이얼≈' + Math.round(unitSlopeUm) + 'μm(1클릭≈' + (Math.round(slopePerClick * 10) / 10) + 'μm)';
+  else if (notation === 'dial') slopeText = slopeBasis + '1다이얼≈' + (Math.round(unitSlopeUm * 10) / 10) + 'μm';
+  else if (notation === 'plus' || notation === 'letter') slopeText = slopeBasis + '1눈금≈' + (Math.round(unitSlopeUm * 10) / 10) + 'μm';
+  else slopeText = slopeBasis + '1' + unitWord + '≈' + (Math.round(slopePerClick * 10) / 10) + 'μm';
+  const roundText = singleProvided ? '' : (notation === 'clicks' || notation === 'notch' || notation === 'dots' ? ('반올림 ±0.5' + unit + '(≈±' + roundUm + 'μm)')
+    : (notation === 'dial' ? ('반올림 ±0.1다이얼(≈±' + roundUm + 'μm)') : (notation === 'micron' ? '' : ('반올림 ±' + inc + '/2(≈±' + roundUm + 'μm)'))));
   const stepUnitWord = (notation === 'clicks' || notation === 'notch' || notation === 'dots') ? unit : (notation === 'dial' ? '클릭' : (notation === 'rnn' || notation === 'rot' ? '클릭' : '단위'));
   const stepDesc = stepUm ? (stepUm + 'μm/' + stepUnitWord) : '';
   const mismatchText = stepMismatch ? '※ 제조사 스텝 ' + stepDesc + ' vs 표 기울기 ' + (Math.round(slopePerClick * 10) / 10) + 'μm/' + stepUnitWord + ' — 표 기준으로 계산했습니다' : '';
-  const bandNote = '표 환산: ' + stageLabel + ' 밴드 ' + umText + ' 기준' + (outOfBand ? (' · ' + L + '~' + H + 'μm가 밴드 밖(값은 끝값 고정)') : '');
+  const bandNote = (stepPath ? ('제조사 스텝 ' + stepUm + 'μm 기준 · ' + stageLabel + ' 밴드 ' + umText + ' 가운데 기준점') : ('표 환산: ' + stageLabel + ' 밴드 ' + umText + ' 기준')) + (outOfBand ? (' · ' + L + '~' + H + 'μm가 밴드 밖(값은 끝값 고정)') : '');
   const rangeNote = singleProvided ? '표가 한 값만 제공 — 범위 없음' : (rangeCollapsed ? '표 밴드 세팅 폭이 좁아 한 값으로 반올림됨' : '');
-  const basisNote = '시작점 ' + c + 'μm · ' + L + '~' + H + 'μm (±10%) · ' + bandNote;
+  const origR = recGrindUmRange(um);
+  const adjNote = grindAdjNote(adjPct, c);
+  const basisNote = adjPct
+    ? ('목표 ' + um + 'μm · ' + origR.low + '~' + origR.high + 'μm (±10%) · ' + adjNote + ' · ' + bandNote)
+    : ('시작점 ' + c + 'μm · ' + L + '~' + H + 'μm (±10%) · ' + bandNote);
   const text = valueText + ' · ' + stageLabel + ' ' + rangeDisplay + (outOfBand ? ' — 표 밴드 ' + umText + ' 밖' : '');
   return {
     known: true, fromChart: true, methodKey: band.key, requestKey: String(methodKey || 'pourover'), selectionRule: pick.rule,
@@ -23615,8 +24334,10 @@ function recGrindFromChart(chart, methodKey, um){
     posL: sL, posH: sH, rangeLText: rL, rangeHText: rH,
     settingRangeText: rangeText, rangeText: bandRangeText, bandRangeText: bandRangeText,
     umText: umText, outOfBand: outOfBand, outOfRange: outOfBand,
-    centerUm: c, lowUm: L, highUm: H, bandKey: band.key, bandRange: [um0, um1], bandN: [n0, n1],
-    unitSlopeUm: unitSlopeUm, slopePerClickUm: slopePerClick, roundUm: roundUm, stepUm: stepUm, stepMismatch: stepMismatch,
+    centerUm: c, lowUm: L, highUm: H, targetUm: um, targetLowUm: origR.low, targetHighUm: origR.high,
+    grindAdjPct: adjPct, adjApplied: adjPct !== 0, adjNote: adjNote,
+    bandKey: band.key, bandRange: [um0, um1], bandN: [n0, n1],
+    unitSlopeUm: unitSlopeUm, slopePerClickUm: slopePerClick, roundUm: roundUm, stepUm: stepUm, stepMismatch: stepMismatch, stepPath: stepPath,
     slopeText: slopeText, roundText: roundText, mismatchText: mismatchText, bandNote: bandNote, rangeNote: rangeNote, basisNote: basisNote,
     singleProvided: singleProvided, rangeCollapsed: rangeCollapsed,
     text: text, recipeText: rangeText, short: rangeText,
@@ -23626,23 +24347,21 @@ function recGrindFromChart(chart, methodKey, um){
 function recGrindRef(grinderName, um, methodKey){
   const method = methodKey || 'pourover';
   const chart = recGrindChart(grinderName);
+  const adjPct = gearGrindAdjFor(grinderName);
   if (chart){
-    const conv = recGrindFromChart(chart, method, um);
+    const conv = recGrindFromChart(chart, method, um, { adjPct: adjPct });
     if (conv) return conv;
   }
   const s = String(grinderName || '').trim();
-  const sl = s.toLowerCase();
-  /* v45 — 표 없는 모델이 다른 기기 사양으로 오매칭되지 않게 먼저 막는다 */
-  let spec = null;
-  if (!REC_GRINDER_NO_FALLBACK.test(s)){
-    for (let i = 0; i < REC_GRINDER_DB.length; i++){
-      if (REC_GRINDER_DB[i].test.test(sl)){ spec = REC_GRINDER_DB[i]; break; }
-    }
-  }
+  /* P0-5⑥ — 브랜드 단위 폴백 금지, 모델 토큰까지 일치할 때만 내장 추정식 사용 */
+  const spec = recGrinderFallbackSpec(s);
   if (!spec) return { known:false, text:'등록된 그라인더 눈금 정보 없음 — 목표 μm에 맞춰 조정', recipeText:'', short:'눈금 참고' };
-  const r = recGrindUmRange(um);
+  const lookupUm = adjPct ? grindAdjUm(um, adjPct) : um;
+  const r = recGrindUmRange(lookupUm);
+  const adjNote = grindAdjNote(adjPct, r.center);
   const unitAt = function(v){
     let u = spec.refUnit + (v - spec.refUm) / spec.umPerUnit;
+    u = Math.max(0, u);   /* 하한 clamp — 음수 클릭·다이얼 방지 */
     return (spec.unit === '눈금' || spec.unit === '단계') ? Math.round(u * 10) / 10 : Math.round(u);
   };
   const uC = unitAt(r.center), uL = unitAt(r.low), uH = unitAt(r.high);
@@ -23657,9 +24376,9 @@ function recGrindRef(grinderName, um, methodKey){
     const f1 = function(v){ return (Math.round(v * 10) / 10).toFixed(1); };
     dial = spec.dialName + ' ' + (f1(dL) === f1(dH) ? f1(dL) : (f1(dL) + '~' + f1(dH)));
   }
-  const text = (dial ? dial + ' · ' : '') + main;
+  const text = '내장 추정식 · ' + (dial ? dial + ' · ' : '') + main;
   const recipeText = dial ? (dial + ' (' + main + ')') : main;
-  return { known:true, fromChart:false, units:uC, unit:spec.unit, value:fmt(uC), dial:dial, text:text, recipeText:recipeText, short:recipeText, spec:spec };
+  return { known:true, fromChart:false, estimated:true, sourceLabel:'내장 추정식', units:uC, unit:spec.unit, value:fmt(uC), dial:dial, text:text + (adjNote ? ' · ' + adjNote : ''), recipeText:recipeText, short:recipeText, spec:spec, grindAdjPct:adjPct, adjApplied:adjPct !== 0, adjNote:adjNote };
 }
 /* 추천에 쓸 단계 — 침출형은 프렌치프레스, 원뿔(60°)은 V60, 플랫·밸브형은 푸어오버 */
 function recGrindMethodKey(dripper, input){
@@ -23695,7 +24414,7 @@ function recGrindTableRows(chart){
 
 /* =====================================================================
    추천 엔진 전용 프로파일 DB — db/recommended_profiles.json (2026-12-19 연결)
-   · 브루잉 5종(각 badge · library_id) · 에스프레소 샷 프로파일 5종
+   · 브루잉 7종(각 badge · library_id) · 에스프레소 샷 프로파일 5종
    · 스마트 추천이 이 파일을 읽어 조건에 가장 가까운 프로파일을 골라
      근거·출처 배지(예: 'WBrC 2024 우승 기반', 'CERA+ 공식 10초 PI')를 표시하고,
      에스프레소는 매칭된 샷 프로파일의 도징·수율·온도·PI·목표 시간을 채운다.
@@ -23922,7 +24641,7 @@ function grindStageNotation(grinderName, stageKey){
     || rows.filter(function(r){ return r.known; })[0];
   if (!m || !row) return null;
   const midUm = Math.round((m.um[0] + m.um[1]) / 2);
-  const conv = recGrindFromChart(chart, key, midUm);
+  const conv = recGrindFromChart(chart, key, midUm, { adjPct: gearGrindAdjFor(grinderName) });
   const unit = row.unit || grindUnitFor(chart.notation, chart.unit);
   return {
     unit: unit,
@@ -24219,6 +24938,11 @@ function personalGrindRebuild(){
 }
 /* 추천 중심 c 에 적용할 개인 보정 찾기 — 깊은 키(L1→L4) 하나만 사용 */
 function personalGrindLookup(opt){
+  /* P1-7 대체 확정(2026-12-21 마스터) — 추출 기록 자동 학습 보정 제거.
+     기록 확장 필드(personalGrindLogFields)는 추후 데이터 축적용으로만 남기고 추천 μm 를 자동으로 흔들지 않는다. */
+  return null;
+}
+function personalGrindLookupLegacy(opt){
   opt = opt || {};
   const pg = (DB.prefs && DB.prefs.personalGrind) ? DB.prefs.personalGrind : null;
   if (!pg || !pg.store) return null;
@@ -24296,12 +25020,29 @@ function recGrindExplainHtml(rec){
     if (g.slopeText) errBits.push(esc(g.slopeText));
     if (g.roundText) errBits.push(esc(g.roundText));
     if (errBits.length) out.push('<div class="rda-line">' + errBits.join(' · ') + '</div>');
+    if (g.adjNote || g.adjApplied) out.push('<div class="rda-line"><b>' + esc(g.adjNote || ('그라인더 성향 보정 ' + (g.grindAdjPct > 0 ? '+' : '') + g.grindAdjPct + '%')) + '</b></div>');
     if (g.mismatchText) out.push('<div class="rda-line">⚠️ ' + esc(g.mismatchText) + '</div>');
     if (g.rangeNote) out.push('<div class="rda-line">' + esc(g.rangeNote) + '</div>');
   } else if (rec.grinderName){
     out.push('<div class="rda-line">그라인더 <b>' + esc(rec.grinderName) + '</b> — ' + esc((g && g.text) ? g.text : '눈금 정보 없음') + '</div>');
   }
-  out.push('<div class="rda-line" style="opacity:.82">기준값 출처: ' + esc(REC_ROAST_BASE.sourcePolicy) + ' · ' + esc(REC_ROAST_BASE.steps[0].source) + ' 등 8단계 · 교차확인 SCA 310-2021 원뿔 425~850 / 플랫 589~1168μm · Mahlkönig 500~800μm</div>');
+  /* P1-6⑤ — 출처 범위(행별 range·source)와 crossChecks 전체를 화면에 노출 */
+  let srcStep = null;
+  const baseUm = (rec.roast && (rec.roast.baseUm != null ? rec.roast.baseUm : rec.roast.um));
+  if (rec.roast && rec.roast.agtron != null && rec.roast.step){
+    for (let si = 0; si < REC_ROAST_BASE.steps.length; si++) if (REC_ROAST_BASE.steps[si].agtron === rec.roast.step.agtron) srcStep = REC_ROAST_BASE.steps[si];
+  }
+  if (!srcStep && baseUm != null){
+    let best = null, gap = Infinity;
+    REC_ROAST_BASE.steps.forEach(function(st){ const g = Math.abs(st.um - num(baseUm, 0)); if (g < gap){ gap = g; best = st; } });
+    srcStep = best;
+  }
+  if (srcStep){
+    out.push('<div class="rda-line">출처 범위: <b>' + esc(srcStep.range[0] + '~' + srcStep.range[1] + 'μm') + '</b> · ' + esc(srcStep.source) + ' (' + esc(srcStep.sourceKind) + ') · Agtron #' + esc(String(srcStep.agtron)) + ' 기준값 ' + esc(String(srcStep.um)) + 'μm</div>');
+  }
+  out.push('<div class="rda-line" style="opacity:.82">기준값 출처: ' + esc(REC_ROAST_BASE.sourcePolicy) + ' · ' + esc(REC_ROAST_BASE.steps[0].source) + ' 등 8단계</div>');
+  out.push('<div class="rda-line" style="opacity:.82">교차확인: ' + (REC_ROAST_BASE.crossChecks || []).map(function(c){ return esc(c.name + ' — ' + c.note); }).join(' · ') + '</div>');
+  if (rec.process && rec.process.umSource) out.push('<div class="rda-line" style="opacity:.82">가공 보정 출처: ' + esc(rec.process.key + ' ' + rec.process.umSource) + '</div>');
   return out.join('');
 }
 
@@ -24327,18 +25068,10 @@ function buildRecommendation(input){
   const tempBase = roast.temp;
   const temp = Math.round(clamp(tempBase + tempProcAdj + tempModeAdj, 80, 97));
   const dripperPick = recDripperPick(roast);
-  /* v45 — 전역 시작점(기준값 + 가공 + 드리퍼) → 개인 보정(있다면) → ±10% 범위.
-     rec.um 은 설계대로 '전역 시작점'으로 두고, 화면·레시피 저장에는 startUm(개인 보정 포함)을 쓴다. */
+  /* v47 — 추출 기록 자동 보정(personalGrind) 제거: 전역 시작점(배전도 기준 + 가공 + 드리퍼)이 곧 추천 중심이다.
+     그라인더 개인의 분쇄도 성향은 장비 등록 > 그라인더의 '% 보정'이 클릭·다이얼 환산에서 담당한다. */
   const globalUm = recRound5(clamp(roast.um + proc.umAdj + dripper.umAdj, 150, 1500));
-  const pBean = input.bean || null;
-  const personal = personalGrindLookup({
-    centerUm: globalUm,
-    beanId: pBean && pBean.id ? pBean.id : '',
-    beanFingerprint: pBean ? String(pBean.country || pBean.brand || '').trim() : '',
-    grinder: input.grinder || '', processKey: proc.key, roastKey: roast.key,
-    agtron: roast.agtron, dripperShape: dripper.type || 'cone'
-  });
-  const centerUm = personal ? recRound5(globalUm + personal.deltaUm) : globalUm;
+  const centerUm = globalUm;
   const umRange = recGrindUmRange(centerUm);
   const um = globalUm;
   const startUm = centerUm;
@@ -24453,7 +25186,7 @@ function buildRecommendation(input){
     mode: iceMode ? 'ice' : 'hot', dose:dose, tempBase:tempBase, tempProcAdj:tempProcAdj,
     tempModeAdj:tempModeAdj, temp:temp, um:um, globalUm:um, startUm:startUm, umLow:umRange.low, umHigh:umRange.high,
     umRange: { center: startUm, low: umRange.low, high: umRange.high, text: startUm + 'μm (' + umRange.low + '~' + umRange.high + 'μm ±10%)' },
-    personal: personal, personalDeltaUm: personal ? personal.deltaUm : 0, personalCenterUm: personal ? startUm : null,
+    personal: null, personalDeltaUm: 0, personalCenterUm: null,
     roastSource: roast.source, roastSourceLabel: roast.sourceLabel, roastUnknown: !!roast.unknown,
     processStatus: proc.umStatus || '', processSource: proc.umSource || '',
     flow:flow,
@@ -24491,7 +25224,8 @@ function recCurrentRecipeSync(){
     immersion: String(cur.immersionGear || '').trim(),
     grinder: String(cur.grinder || '').trim(),
     dose: (doseN > 0) ? doseN : null,
-    mode: (cur.mode === 'ice') ? 'ice' : 'hot'
+    /* P0-5① — 레시피에 mode 필드가 없어도 얼음이 있으면 아이스로 판정 */
+    mode: (cur.mode === 'ice' || num(cur.ice, 0) > 0) ? 'ice' : 'hot'
   };
 }
 /* ✨ 레시피 추천 — 2026-12-18 마스터 지시로 '새 레시피'(#recipeModal) 화면 하나로 통합.
@@ -24989,13 +25723,13 @@ function bindEvents(){
     updateAutoTareIndicator();
     toast('추출 전 자동 영점 ' + (DB.prefs.autoTare ? 'ON' : 'OFF'));
   });
-  $('#toggleEspAuto').addEventListener('click', function(){
-    DB.prefs.espAutoStart = !(DB.prefs.espAutoStart !== false);
-    if (!DB.prefs.espAutoStart) resetEspressoAutoStart();
+  if ($('#toggleEspAuto')) $('#toggleEspAuto').addEventListener('click', function(){
+    /* P1-7 대체 확정 — 자동 시작은 없앴다 */
+    DB.prefs.espAutoStart = false;
+    resetEspressoAutoStart();
     updateSettingsUI();
     saveDB();
-    if (brewMode === 'espresso') updateEspressoBanner();
-    toast('에스프레소 자동 시작 ' + (DB.prefs.espAutoStart ? 'ON — 첫 방울에 시작' : 'OFF — 시작 버튼으로만'));
+    toast('에스프레소는 이제 [샷 시작] 버튼으로만 시작합니다');
   });
   /* 전문가용 가로 계기판 버튼 */
   const edStartBtn = $('#edStart');
@@ -25332,6 +26066,13 @@ function bindEvents(){
   });
   const rIceInput = $('#rIce');
   if (rIceInput) rIceInput.addEventListener('input', syncRecipeDrinkModeFromIce);
+  /* 온수를 직접 바꾸면 그 순간의 온수+얼음을 새 목표 총액량으로 본다(얼음만 바꾼 것과 구분) */
+  const rWaterInput = $('#rWater');
+  if (rWaterInput) rWaterInput.addEventListener('input', function(){
+    if (recipeDrinkMode() !== 'ice' || isEspSheet()) return;
+    const wv = parseNumStrict(rWaterInput.value), iv = parseNumStrict(rIceInput ? rIceInput.value : '');
+    if (rWaterInput.dataset && isFinite(wv) && wv > 0) rWaterInput.dataset.iceTotal = String(round(wv + (isFinite(iv) && iv > 0 ? iv : 0), 1));
+  });
   /* 🧊 칠링볼 — 에스프레소 아이스에서만 동작. 켜면 얼음 0g으로 볼 냉각, 끄면 얼음칸 열림.
      추출량은 켜고 끄는 것과 무관하게 그대로 — 볼은 추출 후 냉각이라 희석이 없다 */
   const rChill = $('#rEspChillingBall');
@@ -25814,12 +26555,28 @@ function bindEvents(){
       toast(wasMain ? '메인 그라인더 해제' : '★ ' + g.name + ' — 현재 메인으로 지정 (새 레시피·스마트 추천 기본값)');
       return;
     }
+    const gda = e.target.closest('[data-gda]');
+    if (gda){
+      e.preventDefault();
+      const slider = $('#gdF_grindAdjPct');
+      if (slider){
+        const isStep = /^[+-]5$/.test(gda.getAttribute('data-gda')) && !gda.classList.contains('gda-p');
+        const cur = clamp(Math.round(num(slider.value, 0)), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX);
+        const next = isStep ? clamp(cur + num(gda.getAttribute('data-gda'), 0), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX) : clamp(num(gda.getAttribute('data-gda'), 0), -GRIND_ADJ_PCT_MAX, GRIND_ADJ_PCT_MAX);
+        slider.value = String(next);
+        if (typeof updateGearAdjPreview === 'function') updateGearAdjPreview(next);
+      }
+      return;
+    }
     if (e.target.closest('#btnGearDetailSave')){ gearDetailSaveForm(); return; }
     const undo = e.target.closest('[data-gdundo]');
     if (undo){ gearDetailUndo(Number(undo.getAttribute('data-gdundo')) || 0); return; }
     const restore = e.target.closest('[data-gdrestore]');
     if (restore){ gearDetailRestoreField(restore.getAttribute('data-gdrestore')); return; }
     if (e.target.closest('[data-gdexport]')){ gearDetailCopyHistory(); return; }
+  });
+  if (gdModal) gdModal.addEventListener('input', function(e){
+    if (e.target && e.target.id === 'gdF_grindAdjPct'){ updateGearAdjPreview(num(e.target.value, 0)); }
   });
 
   /* 장비 등록 4분류 탭(드리퍼 · 그라인더 · 머신 · 도구) */
@@ -25963,7 +26720,14 @@ function bindEvents(){
   });
   $('#btnRestore').addEventListener('click', restoreDefaults);
 
-  window.addEventListener('resize', function(){ drawLiveChart(); });
+  window.addEventListener('resize', function(){
+    /* P1-4 — resize·회전 시 계기판 회전 폴백·완료 오버레이 방향을 다시 맞춘다 */
+    if (typeof syncExpertDash === 'function') syncExpertDash();
+    drawLiveChart();
+  });
+  window.addEventListener('orientationchange', function(){
+    setTimeout(function(){ if (typeof syncExpertDash === 'function') syncExpertDash(); drawLiveChart(); }, 80);
+  });
   document.addEventListener('visibilitychange', function(){ if (!document.hidden) drawLiveChart(); });
 }
 
