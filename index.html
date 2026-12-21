@@ -963,6 +963,11 @@ select.esp-bean-select{
   font-size:11px;border-radius:8px;
   background-position:calc(100% - 13px) 11px,calc(100% - 8px) 11px;
 }
+/* 2026-12-21 v51 — 에스프레소 상단 원두 셀렉트(#espBeanSelect)는 위 레시피 셀렉트(#espRecipeSelect)와 이름이 중복 노출되고
+   왼쪽 메타 알약(특히 분쇄)을 밀어 잘리게 해서 숨긴다. DOM·값 동기화(renderAllBeanSelects)·이벤트는 그대로 둔다. */
+select.esp-bean-select{display:none !important}
+/* 2026-12-21 v51 — 에스프레소 메타 알약 행은 줄바꿈으로 전부 보이고 가로로 잘리지 않게 한다(분쇄 알약 전체 표시) */
+#espRecipeMeta{flex-wrap:wrap;overflow-x:visible;overflow-y:visible;margin-top:0}
 /* 에스프레소 상단 바의 [⛶ 가로] — 원두 선택 오른쪽 */
 #espBtnLandscapeMode{padding:4px 8px;font-size:11px}
 .dial-corner .v.alert{animation:weightBlink .46s ease-in-out infinite}
@@ -1548,6 +1553,18 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .br-why{margin-top:4px;font-size:10.5px;color:var(--dim);line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .br-foot{margin-top:6px;text-align:right}
 .br-load{font-size:10.5px;font-weight:800;color:var(--teal)}
+/* 2026-12-21 v51 — 추천 블렌딩 사양을 개인 블렌딩 시트(#bCompSection) 안으로 이동 · 1탭 접기/펼치기 */
+.blend-reco.in-sheet{margin:0 0 10px;padding:9px 10px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface2)}
+.blend-reco.in-sheet>div>.bt-head,.blend-reco.in-sheet .bt-head{margin-bottom:0}
+.br-toggle{display:flex;align-items:center;gap:6px;width:100%;padding:0;border:0;background:none;color:inherit;text-align:left;cursor:pointer;flex-wrap:wrap}
+.br-toggle .bt-sub{margin-left:auto;text-align:right}
+.br-toggle-txt{flex:none;font-size:10px;font-weight:800;color:var(--teal);white-space:nowrap}
+.br-body{margin-top:8px}
+.br-body[hidden]{display:none !important}
+.blend-reco.in-sheet .br-card{padding:8px 9px}
+.blend-reco.in-sheet .br-name{font-size:12px}
+.blend-reco.in-sheet .br-parts{gap:2px;margin-top:6px}
+.blend-reco.in-sheet .br-why{-webkit-line-clamp:2}
 /* 2026-12-21 v50 — 로스터리식 평가 카드 (원두 시트 · 블렌딩 탭 카드 공통) */
 .bean-est-sec{margin-top:6px;padding-top:5px;border-top:1px dashed var(--line-soft)}
 .bean-est-k{display:block;font-size:9px;font-weight:900;letter-spacing:.04em;color:var(--teal);margin-bottom:2px}
@@ -7165,14 +7182,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
           </div>
           <div class="rb-tab-note" id="beanTabNote"></div>
 
-          <!-- 블렌딩 탭 — v50 추천 블렌딩 사양 (스마트 추천 방식: 보유 싱글 2종 이상이면 맞춤 3~4종 · 미만이면 기본 대표 4종) -->
-          <div class="blend-tools blend-reco" id="blendPanel" hidden>
-            <div class="bt-head">
-              <span class="bt-title">✨ 추천 블렌딩 사양</span>
-              <span class="bt-sub" id="blendRecoMode"></span>
-            </div>
-            <div class="br-list" id="blendRecoList"></div>
-          </div>
+          <!-- v51 — 추천 블렌딩 사양은 블렌딩 탭이 아니라 원두 시트의 개인 블렌딩(#bCompSection) 안으로 이동했다. 블렌딩 탭에는 블렌딩된 원두만 보인다. -->
 
           <!-- 물 탭 — 일반 정수물 · 시판 생수 · 블렌딩물 비교 추천 -->
           <div class="water-tools" id="waterPanel" hidden>
@@ -7527,6 +7537,19 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
       </div>
       <div class="bc-ref" id="bCompRef" hidden></div>
       <div class="bean-comp" id="bCompSection" hidden>
+        <!-- v51 — 추천 블렌딩 사양 (스마트 추천 · 개인 블렌딩으로 등록 ON 시트 안에서만 노출 · 기본 펼침 / 1탭 접기) -->
+        <div class="blend-reco in-sheet" id="blendPanel" hidden>
+          <div class="bt-head">
+            <button type="button" class="br-toggle" id="btnBlendRecoToggle" aria-expanded="true" aria-controls="blendRecoBody">
+              <span class="bt-title">✨ 추천 블렌딩 사양</span>
+              <span class="bt-sub" id="blendRecoMode"></span>
+              <span class="br-toggle-txt" id="blendRecoToggleTxt">접기 ▴</span>
+            </button>
+          </div>
+          <div class="br-body" id="blendRecoBody">
+            <div class="br-list" id="blendRecoList"></div>
+          </div>
+        </div>
         <div class="bc-head">
           <label class="field"><span id="bCompTitle">블렌딩 구성</span> <span class="hint" id="bCompHint">최대 6개 · 비율은 전부 적거나 전부 비워 두세요 · 0개 = 구성 비공개</span></label>
           <button class="btn small ghost" id="btnCompAdd" type="button">+ 구성 추가</button>
@@ -19239,6 +19262,13 @@ function renderBeanCompSection(keepState){
   const vis = beanCompVisible();
   const sec = $('#bCompSection'), ref = $('#bCompRef'), box = $('#bCompRows'), msg = $('#bCompMsg');
   if (sec) sec.hidden = !vis;
+  /* v51 — 추천 블렌딩 사양은 개인 블렌딩으로 등록 ON인 시트에서만 보인다(블렌딩 탭 미노출) */
+  const recoPanel = $('#blendPanel');
+  if (recoPanel){
+    const recoVis = vis && !!beanSheet.personalBlend;
+    recoPanel.hidden = !recoVis;
+    if (recoVis) renderBlendPanel();
+  }
   const hint = $('#bCompHint'), title = $('#bCompTitle'), addBtn = $('#btnCompAdd');
   if (title) title.textContent = beanSheet.personalBlend ? '블렌딩 원두' : '블렌딩 구성';
   if (addBtn) addBtn.textContent = beanSheet.personalBlend ? '+ 원두 추가' : '+ 구성 추가';
@@ -19375,7 +19405,7 @@ function renderBeanTabs(){
   if (beanTab === '싱글'){
     note.innerHTML = '내가 등록한 <b>싱글오리진</b> — 나라·지역·공장 순서로 찾아 넣고, 카드를 누르면 배전도·디게싱 알람을 바꿉니다. 국기는 나라, 로스터리 원두는 브랜드 마크로 보입니다.';
   } else if (beanTab === '블렌딩'){
-    note.innerHTML = '<b>로스터리 블렌딩</b>은 <b>+ 블렌딩 추가</b>(브랜드 갈래), <b>개인 블렌딩</b>은 원두 시트의 <b>개인 블렌딩으로 등록</b> 토글, 위 <b>추천 블렌딩 사양</b> 카드는 보유 싱글 원두 성향(2종 미만이면 기본 대표 4종)으로 짠 조합을 개인 블렌딩 시트에 바로 불러옵니다.';
+    note.innerHTML = '<b>로스터리 블렌딩</b>은 <b>+ 블렌딩 추가</b>(브랜드 갈래), <b>개인 블렌딩</b>은 원두 시트에서 <b>개인 블렌딩으로 등록</b>을 켜서 구성합니다. 등록한 블렌딩만 이 화면에 표시됩니다.';
   } else {
     note.innerHTML = '내가 등록한 물 — <b>Ca · Mg · KH · GH · TDS · pH</b>와 맛 성향을 카드에서 바로 봅니다. 위 추천은 원두·방식에 맞춘 비교입니다.';
   }
@@ -19595,11 +19625,12 @@ function renderBeans(){
   const tabName = $('#beanTabName');
   if (tabName) tabName.textContent = tab;
   renderBeanTabs();
-  const blendPanel = $('#blendPanel'), waterPanel = $('#waterPanel');
-  if (blendPanel) blendPanel.hidden = tab !== '블렌딩';
+  /* v51 — 블렌딩 탭에는 블렌딩된 원두 카드만 표시한다. 추천 블렌딩 사양(#blendPanel)은 개인 블렌딩 시트(#bCompSection) 안에서만 보인다 */
+  const waterPanel = $('#waterPanel');
   if (waterPanel) waterPanel.hidden = tab !== '물';
   if (tab === '블렌딩'){
-    renderBlendPanel();
+    const bp = $('#blendPanel');
+    if (bp && !($('#beanModal') && $('#beanModal').classList.contains('open'))) bp.hidden = true;
     /* 카탈로그 기반 블렌딩 구성 원문 백필을 위해 블렌딩 탭을 열 때 한 번 불러온다 */
     if (typeof loadBeanCatalog === 'function' && BeanDB.state === 'idle' && !BeanDB.promise) loadBeanCatalog();
   }
@@ -19608,7 +19639,7 @@ function renderBeans(){
     list.innerHTML = tab === '물'
       ? '<div class="empty gear-empty">등록된 물이 없습니다 · <b>+ 물 추가</b>로 마시는 생수·정수물·조합 기준수를 등록해 보세요</div>'
       : (tab === '블렌딩'
-        ? '<div class="empty gear-empty">등록된 블렌딩이 없습니다 · <b>+ 블렌딩 추가</b>는 로스터리 블렌딩, 원두 시트의 <b>개인 블렌딩으로 등록</b> 토글은 개인 블렌딩, 위 <b>추천 블렌딩 사양</b> 카드를 누르면 그 구성이 개인 블렌딩 시트에 불러옵니다</div>'
+        ? '<div class="empty gear-empty">등록된 블렌딩이 없습니다 · <b>+ 블렌딩 추가</b>는 로스터리 블렌딩, 원두 시트의 <b>개인 블렌딩으로 등록</b> 토글은 개인 블렌딩입니다</div>'
         : '<div class="empty gear-empty">등록된 원두가 없습니다 · <b>+ 싱글 추가</b>로 산지(국기)나 로스터리 원두를 등록해 보세요</div>');
     renderDegasBanner();
     return;
@@ -19820,7 +19851,7 @@ function blendRecoCardHtml(r, idx){
     : '';
   const balTxt = ev.balance ? ev.balance.text : '';
   const diagTxt = ev.spreadDiag || '';
-  return '<div class="br-card' + (idx === 0 ? ' top' : '') + '" data-breco="' + idx + '" data-br-kind="' + escapeHtml(r.kind) + '" role="button" tabindex="0" aria-label="' + escapeHtml(r.name) + ' — 개인 블렌딩으로 불러오기">' +
+  return '<div class="br-card' + (idx === 0 ? ' top' : '') + '" data-breco="' + idx + '" data-br-kind="' + escapeHtml(r.kind) + '" role="button" tabindex="0" aria-label="' + escapeHtml(r.name) + ' — 이 구성으로 시트 채우기">' +
     '<div class="br-head"><span class="br-badge">' + (idx === 0 ? '최우선 추천' : '추천') + '</span>' +
       '<b class="br-name">' + escapeHtml(r.name) + '</b>' +
       '<span class="br-tag">' + escapeHtml(r.kind === 'smart' ? '보유 원두 맞춤' : '기본 사양') + '</span></div>' +
@@ -19830,7 +19861,7 @@ function blendRecoCardHtml(r, idx){
     (balTxt ? '<div class="br-bal" data-br-bal="1">' + escapeHtml(balTxt) + '</div>' : '') +
     '<div class="br-use" data-br-use="1"><b>추천 용도</b> ' + escapeHtml(r.use || '') + '</div>' +
     '<div class="br-why" data-br-why="1">' + escapeHtml(r.why || '') + '</div>' +
-    '<div class="br-foot"><span class="br-load">개인 블렌딩으로 불러오기 →</span></div>' +
+    '<div class="br-foot"><span class="br-load">이 구성으로 시트 채우기 →</span></div>' +
   '</div>';
 }
 function renderBlendPanel(){
@@ -19839,15 +19870,12 @@ function renderBlendPanel(){
   const recos = buildBlendRecos();
   const mode = $('#blendRecoMode');
   const smart = !!(recos[0] && recos[0].kind === 'smart');
-  if (mode) mode.textContent = smart ? ('보유 원두 맞춤 ' + recos.length + '종 · 누르면 개인 블렌딩으로 불러옴') : ('기본 대표 ' + recos.length + '종 · 누르면 개인 블렌딩으로 불러옴');
+  if (mode) mode.textContent = smart ? ('보유 원두 맞춤 ' + recos.length + '종 · 누르면 시트에 바로 채워짐') : ('기본 대표 ' + recos.length + '종 · 누르면 시트에 바로 채워짐');
   list.innerHTML = recos.map(blendRecoCardHtml).join('');
 }
-/* 추천 카드 → 개인 블렌딩 원두 시트에 구성 자동 세팅 */
-function openBeanSheetFromBlendReco(reco){
-  if (!reco || !Array.isArray(reco.parts) || !reco.parts.length) return false;
-  openBeanSheet(null);
-  beanSheet.personalBlend = true;
-  beanSheet.compRows = reco.parts.map(function(p){
+/* 추천 구성 → 개인 블렌딩 구성 카드 행 (1~3번 원두: 산지·가공·개별 배전도·비율) */
+function blendRecoRows(reco){
+  return (reco && Array.isArray(reco.parts) ? reco.parts : []).map(function(p){
     const rf = beanCompRoastFields(p.stepIdx);
     let iso = p.flag || '';
     if (!iso && p.country) iso = isoForCountry(p.country) || '';
@@ -19859,6 +19887,15 @@ function openBeanSheetFromBlendReco(reco){
       matchLevel: p.country ? 'country_only' : '', fromCatalog: false, labelRaw: p.country ? '' : (p.name || ''), collapsed: true
     });
   });
+}
+/* v51 — 추천 카드 클릭 → 지금 열려 있는 원두 시트 그대로 구성·비율·개별 배전도·이름·로스터리식 평가 카드를 즉시 채운다 */
+function applyBlendRecoToBeanSheet(reco){
+  if (!reco || !Array.isArray(reco.parts) || !reco.parts.length) return false;
+  const modalOpen = !!($('#beanModal') && $('#beanModal').classList.contains('open'));
+  if (!modalOpen) return openBeanSheetFromBlendReco(reco);
+  syncBeanCompRowsState();
+  beanSheet.personalBlend = true;
+  beanSheet.compRows = blendRecoRows(reco);
   if ($('#bName')) $('#bName').value = reco.name || '';
   if ($('#bNotes')) $('#bNotes').value = '';
   renderBeanPersonalToggle();
@@ -19866,8 +19903,14 @@ function openBeanSheetFromBlendReco(reco){
   renderBeanPeek();
   refreshBeanSheetEstimate();
   if (typeof loadBeanCatalog === 'function' && BeanDB.state === 'idle' && !BeanDB.promise) loadBeanCatalog();
-  toast('추천 사양을 개인 블렌딩 시트에 불러왔습니다 · ' + reco.name);
+  toast('추천 사양을 시트에 채웠습니다 · ' + reco.name);
   return true;
+}
+/* 시트가 닫혀 있을 때 추천으로 바로 열기 (하위 호환) */
+function openBeanSheetFromBlendReco(reco){
+  if (!reco || !Array.isArray(reco.parts) || !reco.parts.length) return false;
+  openBeanSheet(null);
+  return applyBlendRecoToBeanSheet(reco);
 }
 function nextBlendNo(){
   const n = DB.beans.filter(function(b){ return b && b.blend; }).length + 1;
@@ -27609,14 +27652,14 @@ function bindEvents(){
     renderBeans();
   });
 
-  /* 블렌딩 탭 — v50 추천 블렌딩 사양 카드 클릭 → 개인 블렌딩 원두 시트에 구성 자동 세팅 */
+  /* v51 — 개인 블렌딩 시트 안 추천 블렌딩 사양 카드 클릭 → 지금 열린 시트 구성·비율·개별 배전도·이름·평가 카드 즉시 채움 */
   if ($('#blendRecoList')){
     $('#blendRecoList').addEventListener('click', function(e){
       const card = e.target.closest('[data-breco]');
       if (!card) return;
       const reco = buildBlendRecos()[num(card.getAttribute('data-breco'), 0)];
       if (!reco){ renderBlendPanel(); toast('추천 사양을 다시 계산했습니다 — 한 번 더 눌러 주세요'); return; }
-      openBeanSheetFromBlendReco(reco);
+      applyBlendRecoToBeanSheet(reco);
     });
     $('#blendRecoList').addEventListener('keydown', function(e){
       if (e.key !== 'Enter' && e.key !== ' ') return;
@@ -27626,6 +27669,15 @@ function bindEvents(){
       card.click();
     });
   }
+  /* v51 — 추천 블렌딩 사양 1탭 접기/펼치기 */
+  if ($('#btnBlendRecoToggle')) $('#btnBlendRecoToggle').addEventListener('click', function(){
+    const body = $('#blendRecoBody');
+    if (!body) return;
+    const open = body.hidden;
+    body.hidden = !open;
+    this.setAttribute('aria-expanded', open ? 'true' : 'false');
+    const t = $('#blendRecoToggleTxt'); if (t) t.textContent = open ? '접기 ▴' : '펼치기 ▾';
+  });
   if ($('#btnBlendClose')) $('#btnBlendClose').addEventListener('click', function(){ closeModal('blendModal'); });
   if ($('#blendModal')) $('#blendModal').addEventListener('click', function(e){ if (e.target === this) closeModal('blendModal'); });
   if ($('#btnBlendSave')) $('#btnBlendSave').addEventListener('click', saveBlendFromForm);
