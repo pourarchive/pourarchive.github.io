@@ -13,11 +13,12 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 44,
+      "total": 47,
       "by_major": {
         "나무사이로 (Namusairo)": 4,
         "모모스커피 (Momos Coffee)": 4,
         "앤트러사이트 (Anthracite Coffee)": 4,
+        "커피루소 (Coffee Lusso)": 4,
         "프릳츠 (Fritz Coffee Company)": 4,
         "180커피로스터스 (180 Coffee Roasters)": 3,
         "502커피로스터스 (502 Coffee Roasters)": 3,
@@ -28,8 +29,7 @@
         "테라로사 (TERAROSA)": 3,
         "로우키 (Lowkey Coffee)": 2,
         "커피리브레 (Coffee Libre)": 2,
-        "펠트커피 (FELT Coffee)": 2,
-        "커피루소 (Coffee Lusso)": 1
+        "펠트커피 (FELT Coffee)": 2
       },
       "by_roast_group": {
         "라이트": 1,
@@ -37,9 +37,9 @@
         "미디엄": 10,
         "미디엄다크": 9,
         "다크": 8,
-        "미확인": 11
+        "미확인": 14
       },
-      "composition_disclosed": 34
+      "composition_disclosed": 37
     },
     "fields": {
       "roast_level": "로스터리 표기 원문(예: '미디엄 다크 (Difluid 색도 61)') — 정규화 값은 medium(roast_group)",
@@ -164,6 +164,40 @@
             {
               "minor": "공기와 꿈 (L'air et les songes)",
               "id": "anthracite-air-dreams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "커피루소 (Coffee Lusso)",
+      "count": 4,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "시그니처 블렌드 (Signature Blend)",
+              "id": "lusso-signature-blend"
+            },
+            {
+              "minor": "시그니처 브루잉 (Signature Brewing, NEW)",
+              "id": "lusso-signature-brewing"
+            },
+            {
+              "minor": "비터스윗 (Bittersweet)",
+              "id": "lusso-bittersweet"
+            }
+          ]
+        },
+        {
+          "medium": "미디엄",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "에스프레션 (Espression)",
+              "id": "lusso-espression"
             }
           ]
         }
@@ -510,22 +544,6 @@
             {
               "minor": "시즈널 에스프레소 블렌드 (Seasonal Espresso Blend)",
               "id": "felt-seasonal-espresso"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "커피루소 (Coffee Lusso)",
-      "count": 1,
-      "mediums": [
-        {
-          "medium": "미디엄",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "에스프레션 (Espression)",
-              "id": "lusso-espression"
             }
           ]
         }
@@ -1280,6 +1298,57 @@
       "official_url": "https://www.kurly.com/goods/1002674008",
       "notes": "2026-11-23 프릳츠 시즌 한정(도화·원서·양재·성산·장충 매장·홈페이지 동시). 원두 200g 22,000원, 드립백 12g×6 13,000원. 공식 홈페이지 상품 페이지 직접 확인 안 됨(fritz.co.kr) — 컬리·every.coffee·specialitycoffee.ca 교차 확인. 컬리: 2026-12-10 이후 제조분 발송 / specialitycoffee.ca: 로스팅일 2026-12-14 표기.",
       "search_text": "프릳츠 (fritz coffee company) 미확인 크리스마스 블렌드 2026 (christmas blend) 미확인 (공식 로스팅 포인트 미표기) 에티오피아 게데브 랄레사 블랙 허니 30% · 에티오피아 리무 게라 가토 내추럴 30% · 코스타리카 비스타 알 바예 빌라 사르치 옐로 허니 30% · 콜롬비아 엘 디비소 시드라 내추럴 10% (에티오피아 60·코스타리카 30·콜롬비아 10) true 베리, 초콜릿, 패션프루츠 잼, 로즈힙의 긴 여운 미확인 (필터·에스프레소 공통 표기) 베리 산미 · 초콜릿 단맛 · 패션프루츠 잼의 화사함 · 로즈힙의 긴 여운 (프릳츠 공식 표현) 2026-11-23 프릳츠 시즌 한정(도화·원서·양재·성산·장충 매장·홈페이지 동시). 원두 200g 22,000원, 드립백 12g×6 13,000원. 공식 홈페이지 상품 페이지 직접 확인 안 됨(fritz.co.kr) — 컬리·every.coffee·specialitycoffee.ca 교차 확인. 컬리: 2026-12-10 이후 제조분 발송 / specialitycoffee.ca: 로스팅일 2026-12-14 표기."
+    },
+    {
+      "id": "lusso-signature-blend",
+      "major": "커피루소 (Coffee Lusso)",
+      "medium": "미확인",
+      "minor": "시그니처 블렌드 (Signature Blend)",
+      "roastery": "커피루소 (Coffee Lusso)",
+      "blend_name": "시그니처 블렌드 (Signature Blend)",
+      "roast_level": "미확인",
+      "composition": "에티오피아 40% · 코스타리카 30% · 브라질 BSCA 30%",
+      "composition_disclosed": true,
+      "tasting_notes": "초콜릿, 견과류, 과일, 스무스 — 다크 초콜릿 풍미, 캐러멜 단맛, 핵과류 산미",
+      "recommended_use": "에스프레소(공식 가이드 2샷: 20g±1 → 30g±3, 25s±3, 아메리카노 물 250ml)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.lussolab.co.kr/goods/goods_view.php?goodsNo=1000000000",
+      "notes": "공식몰 200g/500g, 500g 35,000원. \"커피루소 대표 블렌드\". 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인).",
+      "search_text": "커피루소 (coffee lusso) 미확인 시그니처 블렌드 (signature blend) 에티오피아 40% · 코스타리카 30% · 브라질 bsca 30% true 초콜릿, 견과류, 과일, 스무스 — 다크 초콜릿 풍미, 캐러멜 단맛, 핵과류 산미 에스프레소(공식 가이드 2샷: 20g±1 → 30g±3, 25s±3, 아메리카노 물 250ml) 공식몰 200g/500g, 500g 35,000원. \"커피루소 대표 블렌드\". 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인)."
+    },
+    {
+      "id": "lusso-signature-brewing",
+      "major": "커피루소 (Coffee Lusso)",
+      "medium": "미확인",
+      "minor": "시그니처 브루잉 (Signature Brewing, NEW)",
+      "roastery": "커피루소 (Coffee Lusso)",
+      "blend_name": "시그니처 브루잉 (Signature Brewing, NEW)",
+      "roast_level": "미확인",
+      "composition": "에티오피아 70% · 콜롬비아 30%",
+      "composition_disclosed": true,
+      "tasting_notes": "자스민, 트로피칼, 우롱티 — 자스민·아카시아의 화사한 플로럴 아로마와 열대과일 풍미",
+      "recommended_use": "Hario V60 — 22g, 1분 55초, 300ml",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://m.lussolab.co.kr/goods/goods_view.php?goodsNo=1000000381",
+      "notes": "[예약판매] NEW 200g 19,000원(2026-12-21 공식몰 확인). 브루잉 전용 시그니처. 출처: lussolab 공식몰 상품 페이지.",
+      "search_text": "커피루소 (coffee lusso) 미확인 시그니처 브루잉 (signature brewing, new) 에티오피아 70% · 콜롬비아 30% true 자스민, 트로피칼, 우롱티 — 자스민·아카시아의 화사한 플로럴 아로마와 열대과일 풍미 hario v60 — 22g, 1분 55초, 300ml [예약판매] new 200g 19,000원(2026-12-21 공식몰 확인). 브루잉 전용 시그니처. 출처: lussolab 공식몰 상품 페이지."
+    },
+    {
+      "id": "lusso-bittersweet",
+      "major": "커피루소 (Coffee Lusso)",
+      "medium": "미확인",
+      "minor": "비터스윗 (Bittersweet)",
+      "roastery": "커피루소 (Coffee Lusso)",
+      "blend_name": "비터스윗 (Bittersweet)",
+      "roast_level": "미확인",
+      "composition": "과테말라 40% · 인도 30% · 인도네시아 20% · 케냐 10%",
+      "composition_disclosed": true,
+      "tasting_notes": "카카오, 허브, 스파이스, 호두 — 묵직한 바디감",
+      "recommended_use": "에스프레소(공식 가이드 2샷: 18.5g±1 → 35g±2, 25s±2, 아메리카노 물 250ml)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.lussolab.co.kr/goods/goods_view.php?goodsNo=1000000061",
+      "notes": "공식몰 500g 24,000원. 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인).",
+      "search_text": "커피루소 (coffee lusso) 미확인 비터스윗 (bittersweet) 과테말라 40% · 인도 30% · 인도네시아 20% · 케냐 10% true 카카오, 허브, 스파이스, 호두 — 묵직한 바디감 에스프레소(공식 가이드 2샷: 18.5g±1 → 35g±2, 25s±2, 아메리카노 물 250ml) 공식몰 500g 24,000원. 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인)."
     }
   ]
 }

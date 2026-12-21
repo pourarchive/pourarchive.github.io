@@ -14,9 +14,9 @@
       "minor": "소분류 — name(제품명)"
     },
     "counts": {
-      "total": 21,
+      "total": 25,
       "by_major": {
-        "시판 생수": 16,
+        "시판 생수": 20,
         "가정 정수물": 1,
         "조합 기준수": 4
       }
@@ -70,7 +70,7 @@
   "taxonomy": [
     {
       "major": "시판 생수",
-      "count": 16,
+      "count": 20,
       "mediums": [
         {
           "medium": "(주)아워홈 (제조원: (주)화인바이오)",
@@ -89,6 +89,16 @@
             {
               "minor": "아쿠아 판나 (Acqua Panna)",
               "id": "acquapanna"
+            }
+          ]
+        },
+        {
+          "medium": "Badoit (Danone, 프랑스)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "바두아 (Badoit)",
+              "id": "badoit"
             }
           ]
         },
@@ -123,6 +133,16 @@
           ]
         },
         {
+          "medium": "Gerolsteiner Brunnen (독일)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "게롤슈타이너 (Gerolsteiner Sprudel)",
+              "id": "gerolsteiner"
+            }
+          ]
+        },
+        {
           "medium": "LG생활건강 · 코카콜라음료 (생산: ㈜울릉샘물)",
           "count": 1,
           "minors": [
@@ -149,6 +169,26 @@
             {
               "minor": "산펠레그리노 (S.Pellegrino)",
               "id": "sanpellegrino"
+            }
+          ]
+        },
+        {
+          "medium": "Spa (Spa Monopole, 벨기에)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "스파 레인 (Spa Reine)",
+              "id": "spa-reine"
+            }
+          ]
+        },
+        {
+          "medium": "Vittel (Nestlé Waters, 프랑스)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "비텔 (Vittel)",
+              "id": "vittel"
             }
           ]
         },
@@ -1208,6 +1248,157 @@
       },
       "notes": "제조사 공식(천안 수원지) 무기물질 범위. 불소 0.0~1.1. 물디비 기준 수원지별 차이 큼(울산 Ca 8.5~44.8, 공주 7.7~28.7). HCO3·TDS 미표기.",
       "search_text": "시판 생수 스파클(주) 스파클 (sparkle) 충남 천안시 동남구 성남면 (대정) 등 위탁 수원지 20.6~63.2 3.7~13.8 5.7~14.8 0.7~2.7 미확인 66.7~214.6 미확인 미확인 6.8~7.2 다수 수원지(공장별 편차 있음) true water_blending_formulas.json gh_from_ca_mg mixing_weighted_average 제조사 공식(천안 수원지) 무기물질 범위. 불소 0.0~1.1. 물디비 기준 수원지별 차이 큼(울산 ca 8.5~44.8, 공주 7.7~28.7). hco3·tds 미표기."
+    },
+    {
+      "id": "spa-reine",
+      "major": "시판 생수",
+      "medium": "Spa (Spa Monopole, 벨기에)",
+      "minor": "스파 레인 (Spa Reine)",
+      "name": "스파 레인 (Spa Reine)",
+      "brand": "Spa (Spa Monopole, 벨기에)",
+      "origin": "벨기에 아르덴 스파(Fagnes de Spa) — Reine 샘",
+      "minerals": {
+        "ca_mg_l": "5",
+        "mg_mg_l": "2",
+        "na_mg_l": "3",
+        "k_mg_l": "0.5",
+        "hco3_mg_l": "17"
+      },
+      "hardness": {
+        "gh_ppm": "20.7",
+        "kh_ppm": "13.9",
+        "tds_ppm": "38",
+        "ph": "6"
+      },
+      "source_type": "단일 수원지",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average",
+          "target_ratio",
+          "tds_mix"
+        ],
+        "presets": []
+      },
+      "notes": "2023-06 생산자 제품 스펙(PS in foodservice DB): Ca 5·Mg 2·Na 3·K 0.5·Cl 5·SO4 4·NO3 1.5·HCO3 17·SiO2 7·pH 6·건조잔류 38mg/L. 구 분석(Waterphile·bottledwaterweb·geo.uu.nl)은 Ca 4.5·Mg 1.3·HCO3 11.1·잔류 33.3로 차이(→ conflicts). GH·KH는 Ca·Mg·HCO3로 계산. 유럽 최저 미네랄급 생수.",
+      "search_text": "시판 생수 spa (spa monopole, 벨기에) 스파 레인 (spa reine) 벨기에 아르덴 스파(fagnes de spa) — reine 샘 5 2 3 0.5 17 20.7 13.9 38 6 단일 수원지 true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average target_ratio tds_mix 2023-06 생산자 제품 스펙(ps in foodservice db): ca 5·mg 2·na 3·k 0.5·cl 5·so4 4·no3 1.5·hco3 17·sio2 7·ph 6·건조잔류 38mg/l. 구 분석(waterphile·bottledwaterweb·geo.uu.nl)은 ca 4.5·mg 1.3·hco3 11.1·잔류 33.3로 차이(→ conflicts). gh·kh는 ca·mg·hco3로 계산. 유럽 최저 미네랄급 생수."
+    },
+    {
+      "id": "gerolsteiner",
+      "major": "시판 생수",
+      "medium": "Gerolsteiner Brunnen (독일)",
+      "minor": "게롤슈타이너 (Gerolsteiner Sprudel)",
+      "name": "게롤슈타이너 (Gerolsteiner Sprudel)",
+      "brand": "Gerolsteiner Brunnen (독일)",
+      "origin": "독일 아이펠 화산지대 게롤슈타인(Gerolstein/Vulkaneifel) — Sprudel 샘",
+      "minerals": {
+        "ca_mg_l": "348",
+        "mg_mg_l": "108",
+        "na_mg_l": "118",
+        "k_mg_l": "11",
+        "hco3_mg_l": "1816"
+      },
+      "hardness": {
+        "gh_ppm": "1313.7",
+        "kh_ppm": "1488.6",
+        "tds_ppm": "1609 (2018 NSF 실측 계산) · 공식 광물 합계 2479",
+        "ph": "5.9~6.7 (공식 FAQ; 실측 6.3)"
+      },
+      "source_type": "단일 수원지(자연 탄산·가스 첨가)",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average",
+          "target_ratio"
+        ],
+        "presets": []
+      },
+      "notes": "제조사 Sprudel 분석표(Institut Fresenius): Ca 348·Mg 108·Na 118·K 11·HCO3 1816·SO4 38·Cl 40·광물 합계 2479mg/L. 미국 품질보고서(1986 분석): Na 118·K 10.8·Mg 108·Ca 348·Cl 39.7·SO4 38.3·HCO3 1816·총광물 2487.8. 2018 NSF Erdmann 실험실 분석: Ca 374·Mg 107·Na 120·K 14.8·HCO3 1823·TDS 계산 1609·pH 6.3. 매우 높은 미네랄(탄산수). GH·KH는 공식 분석표 값으로 계산.",
+      "search_text": "시판 생수 gerolsteiner brunnen (독일) 게롤슈타이너 (gerolsteiner sprudel) 독일 아이펠 화산지대 게롤슈타인(gerolstein/vulkaneifel) — sprudel 샘 348 108 118 11 1816 1313.7 1488.6 1609 (2018 nsf 실측 계산) · 공식 광물 합계 2479 5.9~6.7 (공식 faq; 실측 6.3) 단일 수원지(자연 탄산·가스 첨가) true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average target_ratio 제조사 sprudel 분석표(institut fresenius): ca 348·mg 108·na 118·k 11·hco3 1816·so4 38·cl 40·광물 합계 2479mg/l. 미국 품질보고서(1986 분석): na 118·k 10.8·mg 108·ca 348·cl 39.7·so4 38.3·hco3 1816·총광물 2487.8. 2018 nsf erdmann 실험실 분석: ca 374·mg 107·na 120·k 14.8·hco3 1823·tds 계산 1609·ph 6.3. 매우 높은 미네랄(탄산수). gh·kh는 공식 분석표 값으로 계산."
+    },
+    {
+      "id": "badoit",
+      "major": "시판 생수",
+      "medium": "Badoit (Danone, 프랑스)",
+      "minor": "바두아 (Badoit)",
+      "name": "바두아 (Badoit)",
+      "brand": "Badoit (Danone, 프랑스)",
+      "origin": "프랑스 생갈미에(St. Galmier) — 플렌 뒤 포레",
+      "minerals": {
+        "ca_mg_l": "153",
+        "mg_mg_l": "85",
+        "na_mg_l": "180",
+        "k_mg_l": "11",
+        "hco3_mg_l": "1250"
+      },
+      "hardness": {
+        "gh_ppm": "732.1",
+        "kh_ppm": "1024.6",
+        "tds_ppm": "1100",
+        "ph": "6"
+      },
+      "source_type": "단일 수원지(천연 탄산·가스 첨가)",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average",
+          "target_ratio",
+          "tds_mix"
+        ],
+        "presets": []
+      },
+      "notes": "프랑스 유통 라벨(2014)·2015 NSF 보고서·fr.wikipedia: Ca 153·Mg 85·Na 180·K 11·HCO3 1250·SO4 35·Cl 54·F 1.2·SiO2 27·건조잔류 1100·pH 6. NSF 2015: Ca 150·Mg 95·Na 180·K 5.7·HCO3 1200·TDS 1200·경도 770. 다른 표기: Mg 80·Na 165(waters.wiki) → conflicts. GH·KH는 라벨 값으로 계산. 탄산수.",
+      "search_text": "시판 생수 badoit (danone, 프랑스) 바두아 (badoit) 프랑스 생갈미에(st. galmier) — 플렌 뒤 포레 153 85 180 11 1250 732.1 1024.6 1100 6 단일 수원지(천연 탄산·가스 첨가) true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average target_ratio tds_mix 프랑스 유통 라벨(2014)·2015 nsf 보고서·fr.wikipedia: ca 153·mg 85·na 180·k 11·hco3 1250·so4 35·cl 54·f 1.2·sio2 27·건조잔류 1100·ph 6. nsf 2015: ca 150·mg 95·na 180·k 5.7·hco3 1200·tds 1200·경도 770. 다른 표기: mg 80·na 165(waters.wiki) → conflicts. gh·kh는 라벨 값으로 계산. 탄산수."
+    },
+    {
+      "id": "vittel",
+      "major": "시판 생수",
+      "medium": "Vittel (Nestlé Waters, 프랑스)",
+      "minor": "비텔 (Vittel)",
+      "name": "비텔 (Vittel)",
+      "brand": "Vittel (Nestlé Waters, 프랑스)",
+      "origin": "프랑스 보주(Vosges) — Vittel 대수원",
+      "minerals": {
+        "ca_mg_l": "240",
+        "mg_mg_l": "42",
+        "na_mg_l": "5.2",
+        "k_mg_l": "1.9",
+        "hco3_mg_l": "384"
+      },
+      "hardness": {
+        "gh_ppm": "772.2",
+        "kh_ppm": "314.8",
+        "tds_ppm": "1084",
+        "ph": "7.6"
+      },
+      "source_type": "단일 수원지",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average",
+          "target_ratio",
+          "tds_mix"
+        ],
+        "presets": []
+      },
+      "notes": "프랑스 라벨(Colruyt 제품정보·ODEU 테크시트, 2025): Ca 240·Mg 42·Na 5.2·SO4 400·NO3 4.4·HCO3 384·건조잔류 1084mg/L. K 1.9·pH 7.6은 2016 프랑스 생수 비교표(2차) 값으로 공식 라벨 미표기 → 출처 등급 하. K는 라벨 미표기이므로 참고값. GH·KH는 라벨 Ca·Mg·HCO3로 계산.",
+      "search_text": "시판 생수 vittel (nestlé waters, 프랑스) 비텔 (vittel) 프랑스 보주(vosges) — vittel 대수원 240 42 5.2 1.9 384 772.2 314.8 1084 7.6 단일 수원지 true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average target_ratio tds_mix 프랑스 라벨(colruyt 제품정보·odeu 테크시트, 2025): ca 240·mg 42·na 5.2·so4 400·no3 4.4·hco3 384·건조잔류 1084mg/l. k 1.9·ph 7.6은 2016 프랑스 생수 비교표(2차) 값으로 공식 라벨 미표기 → 출처 등급 하. k는 라벨 미표기이므로 참고값. gh·kh는 라벨 ca·mg·hco3로 계산."
     },
     {
       "id": "home-purifier",

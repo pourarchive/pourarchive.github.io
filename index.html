@@ -559,13 +559,13 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 .step-badge.flash{animation:badgeFlash .5s ease}
 @keyframes badgeFlash{0%{color:var(--green);text-shadow:0 0 12px rgba(34,197,94,.7)}100%{color:var(--txt-2);text-shadow:none}}
 .meta-row{
-  display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:6px;
-  padding:4px 4px 4px;border-top:1px solid #141416;border-bottom:1px solid #141416;
-  margin-top:clamp(8px,1.6dvh,14px);
+  display:grid;grid-template-columns:1.05fr 1.45fr .9fr;gap:5px;
+  padding:2px 2px 2px;border-top:1px solid #141416;border-bottom:1px solid #141416;
+  margin-top:clamp(4px,.8dvh,8px);
 }
-.meta-item{display:flex;flex-direction:column;gap:1px;min-width:0;text-align:center}
-.meta-item span{font-size:10px;color:var(--dim);letter-spacing:.02em}
-.meta-item b{font-size:11px;color:var(--txt-2);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta-item{display:flex;flex-direction:column;gap:0;min-width:0;text-align:center}
+.meta-item span{font-size:9.5px;line-height:1.15;color:var(--dim);letter-spacing:.02em}
+.meta-item b{font-size:10.5px;line-height:1.18;color:var(--txt-2);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta-item b.dash{color:#9494A0;font-weight:500}   /* 2026-12-20 — 어두운 스킨(레이싱 그린·모노 블랙)에서 #52525B 대비 2.72:1 → #9494A0(약 6.5:1)로 읽기 좋게 보강 */
 html[data-theme="mono-white"] .meta-item b.dash{color:#52525B}
 
@@ -6348,7 +6348,8 @@ html[data-theme="mono-white"] #toast{color:#111110}
   .scale-pill{padding:3px 8px;font-size:10.5px;gap:4px}
   .brew-statusline .auto-tare-status{font-size:9.5px;margin-left:4px}
 }
-.meta-row .meta-item b{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.25;word-break:keep-all;overflow-wrap:anywhere}
+/* v45 — 추출 화면 메타: 도구명(한글명만 · 1~2줄)이 그래프 공간을 먹지 않게 2줄 상한 */
+.meta-row .meta-item b{white-space:normal!important;overflow:hidden!important;text-overflow:clip!important;line-height:1.18;word-break:keep-all;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;max-height:2.36em}
 #recipeSelect,#espRecipeSelect{text-overflow:ellipsis}
 
 /* ---------- P2-7 디게싱 D-1 알약 자동 확장 ---------- */
@@ -11158,8 +11159,8 @@ function renderDashProfile(force){
   } else {
     const bi = recipeBeanInfo(r);
     const tool = esp
-      ? ([r.machine, r.basket].filter(Boolean).join(' · ') || '—')
-      : (recipeToolLabel(r) || '—');
+      ? ([brewToolShortName(r.machine), brewToolShortName(r.basket)].filter(Boolean).join(' · ') || '—')
+      : (recipeToolLabelShort(r) || '—');
     const um = (r.grindUm != null && String(r.grindUm).trim() !== '')
       ? String(r.grindUm).replace(/\s*μm$/i, '') + 'μm' : '—';
     /* 온도 — 푸어는 지금 단계의 목표 온도(step.tempC 또는 레시피 기본), 에스프레소는 레시피 온도.
@@ -11788,6 +11789,21 @@ function recipeToolParts(r){
   return out;
 }
 function recipeToolLabel(r){ return recipeToolParts(r).join(' + ') || '—'; }
+/* v45 (2026-12-21 지시서) — 추출 화면 표기용: 한글명이 있으면 괄호 안 영문명을 뺀다.
+   예: '타임모어 백터 01 (TIMEMORE × Matt Winton Crystal Eye Vector)' → '타임모어 백터 01'
+       '타임모어 델타 스위치 (Delta Flow Control Base)' → '타임모어 델타 스위치'
+   등록·선택 화면(장비 모달·레시피 편집 시트)은 기존 전체 이름을 그대로 쓴다. */
+function brewToolShortName(name){
+  const s = String(name == null ? '' : name).trim();
+  if (!s) return '';
+  if (!/[가-힣]/.test(s)) return s;   /* 한글명이 없으면(OREA Z1 MK2 등) 그대로 */
+  const out = s.replace(/\s*\(([^)]*)\)/g, function(m, inner){ return /[A-Za-z]/.test(inner) ? '' : m; }).replace(/\s{2,}/g, ' ').trim();
+  return out || s;
+}
+function recipeToolPartsShort(r){
+  return recipeToolParts(r).map(brewToolShortName).filter(Boolean);
+}
+function recipeToolLabelShort(r){ return recipeToolPartsShort(r).join(' + ') || '—'; }
 function renderPourRecipeInfo(){
   const r = currentPourRecipe();
   const metaBean = $('#metaBean'), metaTool = $('#metaTool'), metaGrind = $('#metaGrind');
@@ -11810,7 +11826,7 @@ function renderPourRecipeInfo(){
   }
   const bi = recipeBeanInfo(r);
   setMetaField(metaBean, bi.beanName || '—');
-  setMetaField(metaTool, recipeToolLabel(r));
+  setMetaField(metaTool, recipeToolLabelShort(r));
   const um = (r.grindUm != null && String(r.grindUm).trim() !== '') ? String(r.grindUm).replace(/\s*μm$/i, '') + 'μm' : '';
   /* 2026-12-20 — μm 미표기(제조사 미공개) 레시피도 분쇄도 칸이 '—'로 비지 않게 분쇄도 글자를 보여 준다 */
   const grindTxt = um || r.grindShort || immersionGrindShort(r.grind || '') || (String(r.grind || '').trim()) || '—';
@@ -13629,9 +13645,15 @@ function finishPourCut(reason){
     /* v37 — 워치독이 '무게 수신 중단'을 감지한 세션은 측정 데이터 부족으로 표시한다 */
     weightStalled: !!brew.weightStall,
     weightStallAt: brew.weightStall ? (brew.weightStallAt || null) : null,
-    weightStallCount: brew.weightStallCount || 0
+    weightStallCount: brew.weightStallCount || 0,
+    /* v45 — 개인 보정 전제 스냅숏 필드 */
+    targetTimeSec: (r && r.targetTimeSec != null && isFinite(Number(r.targetTimeSec))) ? Number(r.targetTimeSec) : null,
+    grindUm: null, centerUm: null, personalDeltaUm: null, grindSource: '', grindBand: '',
+    agtron: '', roastKey: '', processKey: '', dripperShape: '', beanFingerprint: '', grinderSettingNum: null, noteEditedAt: null
   };
+  try { personalGrindLogFields(log, r); } catch (e){}
   DB.logs.unshift(clone(log));
+  try { personalGrindRebuild(); } catch (e){}
   pourState.lastLogId = log.id;
   pourState.cutOpen = true;
   saveDB();
@@ -14168,9 +14190,9 @@ function renderEspressoMeta(){
   }).join('') + espPiToggleHtml(r);
   const hint = $('#espSub');
   if (hint){
-    hint.innerHTML = '<span>' + escapeHtml(r.machine || '머신 미지정') + '</span><span class="sep">·</span><span>' +
-      escapeHtml(r.basket || '바스켓 미지정') + '</span><span class="sep">·</span><span>' +
-      escapeHtml(r.grinder || '') + '</span><span class="sep">·</span><span>압력은 기록 안 함</span>';
+    hint.innerHTML = '<span>' + escapeHtml(brewToolShortName(r.machine) || '머신 미지정') + '</span><span class="sep">·</span><span>' +
+      escapeHtml(brewToolShortName(r.basket) || '바스켓 미지정') + '</span><span class="sep">·</span><span>' +
+      escapeHtml(brewToolShortName(r.grinder) || '') + '</span><span class="sep">·</span><span>압력은 기록 안 함</span>';
   }
 }
 function renderEspressoSteps(){
@@ -15779,6 +15801,7 @@ function renderSelFlavors(){
 }
 function toggleFlavor(name, group){
   if (!draft) draft = newDraft();
+  draft.noteEditedAt = Date.now();
   const idx = draft.flavors.findIndex(function(f){ return f.name === name; });
   if (idx >= 0) draft.flavors.splice(idx, 1);
   else draft.flavors.push({ name: name, group: group || flavorGroupOf(name), intensity: 3 });
@@ -15836,6 +15859,7 @@ function saveNote(){
     const src = (draft.recipeId && recipeById(draft.recipeId)) || currentRecipe();
     draft.plan = src ? planSteps(src).map(function(s){ return clone(s); }) : [];
   }
+  try { if (draft.kind === 'pour') personalGrindLogFields(draft, draft.recipeId ? recipeById(draft.recipeId) : null); } catch (e){}
   const existing = draft.id ? DB.logs.findIndex(function(l){ return l.id === draft.id; }) : -1;
   if (existing >= 0){
     DB.logs[existing] = clone(draft);
@@ -15846,6 +15870,7 @@ function saveNote(){
     DB.logs.unshift(clone(draft));
     openLogs[draft.id] = true;
   }
+  try { personalGrindRebuild(); } catch (e){}
   saveDB();
   renderHistory();
   openView('logs');
@@ -16284,12 +16309,18 @@ function logBodyHtml(l){
      `바로 추출`은 메모리에서만 올리고, `내 레시피에 복사`를 누를 때만 사용자 레시피로 복제한다.
    · steps = [시작초, 종료초, 누적 목표 g, 핸들링, (라벨)] — 원문이 붓기 방식을 적지 않은
      스탠다드 단계는 앱 기본값 써클 푸어(원두까지)로 두었다.
+   · v44 (2026-12-21) 기본 분쇄도 μm 정비 — grindUm 은 고정값이 아니라 사용자 그라인더로
+     클릭·다이얼을 환산할 때 쓰는 레시피 기본값이다.
+       - 원문에 C40(코만단테) 클릭이 있으면 공식 30μm/클릭으로 환산한다 (예: 28클릭=840μm, 40~45클릭≈1200μm).
+       - 원문에 다른 그라인더 눈금이 있으면 DB 분쇄도표의 해당 밴드 보간값을 쓴다 (ZP6 5.2 → 약 850μm).
+       - 혼합 분쇄(grindMixed:true · 셔리 쉬 2022)나 정성 표현만 있는 레시피(medium·medium-fine)는
+         단일 μm 기준이 없으므로 grindUm:null 로 두고 자동 환산하지 않는다(원문 grind 텍스트 유지).
    ===================================================================== */
 const RECIPE_LIBRARY = [
   /* -------- 스페셜 : * 챔피언 · 인플루언서 (참조용) -------- */
   {
     id:'lib-kasuya-46', tab:'special', name:'테츠 카스야 4:6 메소드', source:'2016 WBrC 챔피언',
-    dripper:'하리오 V60', filterType:'cone', dose:20, water:300, temp:92, grind:'코어스 (약 950μm)', grindUm:950, totalTime:210,
+    dripper:'하리오 V60', filterType:'cone', dose:20, water:300, temp:92, grind:'코어스 (약 1200μm · C40 40~45클릭)', grindUm:1200, totalTime:210,
     memo:'첫 40%(120g)가 단맛·산미 밸런스, 뒤 60%(180g) 분할 횟수가 농도를 결정 · ※ 윈튼 5-푸어와 같은 20g/300g·60g×5 골격이지만 45초 간격·앞 40% 비율 조절(4:6)이 다름',
     steps:[
       [0,8,50,'센터 푸어'],[8,45,50,'뜸들이기'],
@@ -16334,7 +16365,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-dujianing-2019', tab:'special', name:'두지아닝 (Du Jianing) 오리가미 3단 펄스', source:'2019 WBrC 챔피언',
-    dripper:'오리가미 드리퍼 M', filterType:'flat', dose:16, water:240, temp:94, grind:'중간 분쇄 (C40 28클릭 · 이중 분쇄)', grindUm:null, totalTime:100,
+    dripper:'오리가미 드리퍼 M', filterType:'flat', dose:16, water:240, temp:94, grind:'중간 분쇄 (C40 28클릭 · 이중 분쇄)', grindUm:840, totalTime:100,   /* v44 — C40 28클릭 × 30μm = 840μm. 이중 분쇄는 체프 제거용 1차 굵게 후 목표(28클릭)로 다시 가는 것이라 최종 입도는 단일 */
     memo:'2019 WBrC — 오리가미 · 16g/240g · 94℃ · 1:40. 3단 펄스(50 → 150 → 240g).',
     steps:[
       [0,30,50,'센터 푸어','1차 펄스 50g',false,94],
@@ -16345,7 +16376,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-sherry-2022', tab:'special', name:'셔리 쉬 (Sherry Hsu) 저온 블룸 · 고온 추출 (70→95℃)', source:'2022 WBrC 챔피언',
-    dripper:'오레아 V3 / 칼리타 185', filterType:'flat', dose:14, water:200, temp:70, tempRange:'70→95', grind:'혼합 분쇄 (약 1000μm 75% + 약 800μm 25%)', grindUm:null, totalTime:120,
+    dripper:'오레아 V3 / 칼리타 185', filterType:'flat', dose:14, water:200, temp:70, tempRange:'70→95', grind:'혼합 분쇄 (약 1000μm 75% + 약 800μm 25%)', grindUm:null, grindMixed:true, totalTime:120,   /* v44 — 혼합 분쇄(1000μm 75% + 800μm 25%)는 단일 입도가 아니라 grindUm 없음 · 자동 환산 제외하고 원문 grind 유지 */
     memo:'2022 WBrC — 70℃로 뜸을 들인 뒤 95℃로 올려 뽑는 온도 스테이징 레시피(밸브 침출이 아님). 14g/200g · 2:00 · 50g씩 4회.',
     steps:[
       [0,30,50,'센터 푸어','70℃ 50g',false,70],
@@ -16356,7 +16387,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-carlos-2023', tab:'special', name:'카를로스 메디나 (Carlos Medina) 5회 푸어', source:'2023 WBrC 챔피언',
-    dripper:'오리가미 에어', filterType:'cone', dose:15.5, water:250, temp:91, grind:'중굵은 분쇄 (ZP6 5.2 · 중간~굵게)', grindUm:null, totalTime:160,
+    dripper:'오리가미 에어', filterType:'cone', dose:15.5, water:250, temp:91, grind:'중굵은 분쇄 (ZP6 5.2 · 중간~굵게)', grindUm:850, totalTime:160,   /* v44 — ZP6 5.2를 DB 푸어오버 밴드(3.5~5.5 = 410~930μm)로 보간한 852μm를 5μm 단위로 반올림 */
     memo:'2023 WBrC — 오리가미 에어 · 15.5g/250g · 91℃ · 2:40. 50g씩 5회, 30초 간격.',
     steps:[
       [0,30,50,'센터 푸어','1차 50g',false,91],
@@ -16409,7 +16440,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-hoffmann-1cup', tab:'special', name:'제임스 호프만 1잔 V60 베터 테크닉', source:'유튜버 (James Hoffmann · Better 1 Cup V60)',
-    dripper:'하리오 V60', filterType:'cone', dose:15, water:250, temp:100, grind:'중세분쇄 (medium-fine)', grindUm:null, totalTime:180,
+    dripper:'하리오 V60', filterType:'cone', dose:15, water:250, temp:100, grind:'중세분쇄 (medium-fine)', grindUm:null, totalTime:180,   /* v44 — 정성 표현(medium-fine)만 있어 μm 기준 없음 · 자동 환산 제외(원문 grind 유지) */
     memo:'15g:250g(1:16.7) · 100℃(라이트 중심) · 3:00 — 50g(20%) 다섯 블록, 뜸 45초 뒤 10초 붓기·10초 쉼 반복. 원저자: 2:50 전에 끝나면 가늘게, 4:10 넘으면 굵게',
     steps:[
       [0,10,50,'써클 푸어 (원두까지)','뜸 50g'],[10,45,50,'뜸들이기','가볍게 스월 · 45초까지'],
@@ -16422,7 +16453,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-april-2019', tab:'special', name:'파트리크 롤프 April 브루어 3푸어 (WBrC 2019 파이널)', source:'2019 WBrC 준우승 (April Coffee)',
-    dripper:'April 브루어', filterType:'flat', dose:12, water:200, temp:92, grind:'중굵은 분쇄 (C40 30~34클릭)', grindUm:null, totalTime:160,
+    dripper:'April 브루어', filterType:'flat', dose:12, water:200, temp:92, grind:'중굵은 분쇄 (C40 30~34클릭)', grindUm:960, totalTime:160,   /* v44 — C40 30~34클릭의 중간(32클릭) × 30μm = 960μm */
     memo:'12g:200g(1:16.7) · 92℃ · 2:40 — 원형 50g → 0:30 센터 100g → 1:20 원형 50g. 플랫바텀 · 얇고 깨끗한 티 라이크 컵',
     steps:[
       [0,9,50,'써클 푸어 (원두까지)','1차 원형 50g'],[9,30,50,'뜸들이기'],
@@ -16444,7 +16475,7 @@ const RECIPE_LIBRARY = [
   },
   {
     id:'lib-std-v60official', tab:'standard', name:'하리오 V60 · 공식 기본 (15g/210g)', source:'하리오 공식',
-    dripper:'하리오 V60', filterType:'cone', dose:15, water:210, temp:92, tempRange:'92~96', grind:'중간 분쇄 (medium)', grindUm:null, totalTime:180,
+    dripper:'하리오 V60', filterType:'cone', dose:15, water:210, temp:92, tempRange:'92~96', grind:'중간 분쇄 (medium)', grindUm:null, totalTime:180,   /* v44 — 정성 표현(medium)만 있어 μm 기준 없음(제조사 μm 미표기) · 자동 환산 제외 */
     memo:'15g:210g(1:14) · 3:00 이내 — 뜸은 커피의 2배(30g) 30초 → 커피의 4배(60g)씩 3회 나선으로. 제조사 원문 온도·μm 미표기(Hario UK 가이드 92~96℃ — 안내 계산은 92℃ 기준)',
     steps:[
       [0,10,30,'써클 푸어 (원두까지)','뜸 30g'],[10,30,30,'뜸들이기','30초 대기'],
@@ -16550,7 +16581,7 @@ function libraryToRecipe(entry){
   });
   return {
     id: entry.id, kind:'pour', library: entry.tab, source: entry.source,
-    name: entry.name, dripper: entry.dripper, immersionGear: entry.immersionGear || '', grind: entry.grind, grindShort: entry.grindShort || immersionGrindShort(entry.grind || ''), grindUm: entry.grindUm,
+    name: entry.name, dripper: entry.dripper, immersionGear: entry.immersionGear || '', grind: entry.grind, grindShort: entry.grindShort || immersionGrindShort(entry.grind || ''), grindUm: entry.grindUm, grindMixed: !!entry.grindMixed,
     temp: entry.temp, tempRange: entry.tempRange || '', dose: entry.dose, water: entry.water, ice: entry.ice || 0,
     targetTimeSec: Math.max(entry.totalTime || 0, steps.length ? steps[steps.length - 1].endTimeSec : 0),
     drawdownSec: 0, noBean: true, memo: entry.memo, steps: steps
@@ -16559,6 +16590,48 @@ function libraryToRecipe(entry){
 function libraryRecipe(id){
   if (!LIB_RECIPE_CACHE[id]) LIB_RECIPE_CACHE[id] = libraryToRecipe(libraryById(id));
   return LIB_RECIPE_CACHE[id];
+}
+/* =====================================================================
+   v44 (2026-12-21) 스페셜·스탠다드 기본 분쇄도 → 사용자 그라인더 클릭·다이얼 자동 환산
+   · 레시피의 grindUm(기본값)을 그라인더 분쇄도표(DB)에 대고 기존 recGrindRef() 로 보간한다.
+   · 결과는 저장용 ‘기본값’이다 — 복사본/바로 추출의 grinder·grind 에 넣고 사용자가 얼마든지 고친다.
+   · 메인 그라인더가 없으면 grinder 는 빈칸, grind 는 레시피 원문 그대로.
+   · 레시피에 환산 기준 μm 가 없거나(혼합 분쇄·정성 표현만), 그라인더 분쇄도표/환산 정보가 없으면
+     grinder 는 메인 그라인더 이름을 두고 grind 는 레시피 원문 텍스트를 유지한다.
+   · 분쇄도표 범위를 벗어나는 μm 는 기존 함수가 끝값으로 고정하므로(conv.outOfRange)
+     표 범위 밖임을 함께 적어 사용자가 속지 않게 한다.
+   ===================================================================== */
+function recipeGrindMethodKeyFor(src){
+  const dripper = String((src && src.dripper) || '');
+  const immersion = String((src && src.immersionGear) || '');
+  return recGrindMethodKey(recDripperProfile(dripper), { dripper: dripper, immersion: immersion });
+}
+function grindConvertForGrinder(grinderName, um, methodKey){
+  const name = String(grinderName || '').trim();
+  const umNum = (um != null && String(um).trim() !== '' && isFinite(Number(um))) ? Number(um) : null;
+  if (!name || umNum == null || !(umNum > 0)) return null;
+  const conv = recGrindRef(name, umNum, methodKey || 'pourover');
+  return (conv && conv.known && conv.recipeText) ? conv : null;
+}
+function grindDefaultTextOfConv(conv){
+  if (!conv || !conv.known || !conv.recipeText) return '';
+  return conv.recipeText + (conv.outOfBand ? ' · 표 밴드 밖' : '');
+}
+function libraryGrindDefaults(entry){
+  const baseGrind = String((entry && entry.grind) || '').trim();
+  const mg = (typeof mainGrinder === 'function') ? mainGrinder() : null;
+  const grinder = mg ? String(mg.name || '').trim() : '';
+  if (!grinder) return { grinder:'', grind: baseGrind, converted:false };
+  if (!entry || entry.grindUm == null || String(entry.grindUm).trim() === '' || entry.grindMixed){
+    return { grinder: grinder, grind: baseGrind, converted:false };
+  }
+  /* 분쇄도표(장비 DB)가 아직 안 불러왔으면 미리 시작해 둔다 — 다음 동작부터는 DB 표로 정확히 계산된다 */
+  if (typeof GearDB !== 'undefined' && GearDB.state === 'idle' && typeof loadGearCatalog === 'function'){
+    try { loadGearCatalog(); } catch (e) {}
+  }
+  const conv = grindConvertForGrinder(grinder, entry.grindUm, recipeGrindMethodKeyFor(entry));
+  if (!conv) return { grinder: grinder, grind: baseGrind, converted:false };
+  return { grinder: grinder, grind: grindDefaultTextOfConv(conv), converted: true, conv: conv };
 }
 /* 카드·헤더용 물온도 표기 — 단계별 온도가 바뀌면 '90→70℃'처럼 범위로 보여 스테이징이 숨지 않게 한다 (2026-12-20) */
 function libraryTempLabel(entry){
@@ -16583,6 +16656,7 @@ function libraryMeta(entry){
   if (tempTxt) parts.push(tempTxt);
   const grindTxt = entry.grindShort || entry.grind || (entry.grindUm != null ? entry.grindUm + 'μm' : '');
   if (grindTxt) parts.push(grindTxt);
+  if (entry.grindUm != null && REC_PROFILE_LIB_GRIND_NOTE[entry.id]) parts.push('참고치 차이 있음');
   if (entry.totalTime) parts.push(fmtClock(entry.totalTime));
   return parts.filter(Boolean).join(' · ');
 }
@@ -16637,6 +16711,31 @@ function immersionGrindShort(text){
   if (/미디엄|medium/i.test(s)) return '중간 분쇄';
   return '';
 }
+/* v44 (2026-12-21) 침출 DB의 grind_um 정규화 — db/immersion_recipes.json 은 건드리지 않고 앱에서 읽을 때 해석한다.
+   · 숫자/숫자 문자열 — 그대로
+   · 범위('800-1000' · '800~1000') — 중간값을 환산 기준 기본값으로
+   · '미확인'이어도 원문 grind_text 에 C40(코만단테) 클릭이 명시돼 있으면 공식 30μm/클릭으로 환산
+     (카스야 4:6 1200μm = C40 40~45클릭 · RECIPE_LIBRARY 와 같은 규칙)
+   · 정성 표현만 있으면 null — 자동 환산하지 않고 원문 grind 텍스트를 유지 */
+function immersionGrindUmOf(item){
+  if (!item) return null;
+  const raw = item.grind_um;
+  if (typeof raw === 'number' && isFinite(raw)) return raw;
+  const s = String(raw == null ? '' : raw).trim();
+  if (/^\d+(\.\d+)?$/.test(s)) return num(s, null);
+  const range = s.match(/^(\d+(?:\.\d+)?)\s*[-~–—]\s*(\d+(?:\.\d+)?)$/);
+  if (range){
+    const a = num(range[1], null), b = num(range[2], null);
+    if (a != null && b != null) return Math.round((a + b) / 2);
+  }
+  const txt = String(item.grind_text || '');
+  const c40 = txt.match(/(?:C40|코만단테(?:\s*C40)?|comandante(?:\s*C40)?)[^\d]{0,16}(\d+(?:\.\d+)?)\s*클릭/i);
+  if (c40){
+    const clicks = num(c40[1], null);
+    if (clicks != null && clicks > 0) return Math.round(clicks * 30);
+  }
+  return null;
+}
 function immersionEntryFromItem(item){
   const style = immersionStyleForItem(item);
   const why = String(item.why || '');
@@ -16659,7 +16758,7 @@ function immersionEntryFromItem(item){
     temp: (item.temp_start_c != null ? num(item.temp_start_c, null) : null),
     tempRange: String(item.temp_c || ''),
     grind: String(item.grind_text || ''), grindShort: immersionGrindShort(item.grind_text),
-    grindUm: (typeof item.grind_um === 'number') ? item.grind_um : (/^\d+(\.\d+)?$/.test(String(item.grind_um == null ? '' : item.grind_um).trim()) ? num(item.grind_um, null) : null),
+    grindUm: immersionGrindUmOf(item),
     totalTime: num(item.total_sec, 0),
     filterType: /노바이패스/.test(String(item.gear_type || '')) ? 'zero' : 'immersion',
     style: style, valveMode: String(item.valve_mode || ''),
@@ -16907,6 +17006,8 @@ function renderLibraryList(tab){
   /* DB(db/immersion_recipes.json)는 탭을 열 때 한 번만 불러온다. 소스가 바뀌어도 카드가 옛 목록을
      보여 주지 않도록 서비스워커는 db/*.json 을 Network-First 로 처리한다. */
   if (ImmersionDB.state === 'idle') loadImmersionCatalog();
+  /* v44 — 라이브러리 카드를 여는 순간 장비 DB(분쇄도표)도 미리 불러 둔다 — 복사·바로 추출 때 클릭·다이얼 환산에 쓴다 */
+  if (typeof GearDB !== 'undefined' && GearDB.state === 'idle' && typeof loadGearCatalog === 'function') loadGearCatalog();
   const list = RECIPE_LIBRARY.filter(function(e){
       return e.tab === tab && (recipeBookShape === 'all' || libraryEntryShape(e) === recipeBookShape);
     })
@@ -16984,7 +17085,9 @@ function renderRecipeBook(){
 function brewLibraryRecipe(id){
   const entry = libraryById(id);
   if (!entry) return;
-  LIB_RUNTIME[id] = libraryRecipe(id);
+  /* v44 — 바로 추출도 메인 그라인더 + 클릭·다이얼 환산을 기본값으로 올린다(저장 안 함 · 편집하면 내 레시피로 복제) */
+  const gd = libraryGrindDefaults(entry);
+  LIB_RUNTIME[id] = Object.assign({}, libraryRecipe(id), { grinder: gd.grinder, grind: gd.grind });
   if (brewMode !== 'pour') setMode('pour', true);
   currentRecipeId = id;
   resetSessionKeepRecipe();
@@ -17005,6 +17108,8 @@ function copyLibraryToUserRecipe(id){
   const entry = libraryById(id);
   if (!entry) return null;
   const src = libraryRecipe(id);
+  /* v44 — 메인 그라인더가 있으면 연결하고, 레시피 기본 μm 가 환산되면 클릭·다이얼 값을 기본값으로 넣는다 */
+  const gd = libraryGrindDefaults(entry);
   const taken = function(n){ return DB.recipes.some(function(r){ return r && r.name === n; }); };
   let name = entry.name;
   if (taken(name)) name = entry.name + ' (복사)';
@@ -17013,7 +17118,7 @@ function copyLibraryToUserRecipe(id){
   const copy = {
     id: uid('recipe'), kind: 'pour', createdAt: Date.now(),
     name: name, beanId: null, beanNo: null, noBean: true, beanName: '', roast: '',
-    dripper: entry.dripper, immersionGear: entry.immersionGear || '', grinder: '', grind: entry.grind, grindUm: entry.grindUm,
+    dripper: entry.dripper, immersionGear: entry.immersionGear || '', grinder: gd.grinder, grind: gd.grind, grindUm: entry.grindUm,
     filterType: libraryEntryShape(entry),
     temp: entry.temp, dose: entry.dose, water: entry.water, ice: entry.ice || 0,
     targetTimeSec: src.targetTimeSec, drawdownSec: 0,
@@ -17025,6 +17130,7 @@ function copyLibraryToUserRecipe(id){
         targetCumulativeG:s.targetCumulativeG, startTimeSec:s.startTimeSec, endTimeSec:s.endTimeSec };
     })
   };
+  if (entry.grindMixed) copy.grindMixed = true;
   DB.recipes.push(copy);
   saveDB();
   recipeBookTab = 'user';
@@ -17436,25 +17542,32 @@ function roastStepByAgtron(a){
 }
 /* DB의 배전도 문장('약배전~중약배전 (라이트~시티)', '미디엄 다크 (중강배전)' …) → 8단계 중 하나 */
 function roastStepForHint(s){
-  const t = String(s == null ? '' : s);
+  const t = String(s == null ? '' : s).trim();
   if (!t) return null;
   const has = function(re){ return re.test(t); };
-  /* '약배전~중약배전 (라이트~시티)' 같은 범위는 가운데 단계(#75 미디엄)로 제안 */
+  /* '약배전~중약배전 (라이트~시티)' 같은 범위는 기존 규칙 유지 — 가운데 단계(#75 미디엄) */
   if (/(라이트|약배전)\s*[~\-]\s*(시티|중약)/.test(t)) return ROAST_STEPS[2];
+  /* v45 — 긴 영문 명칭을 먼저(Moderately Light 가 Light 보다 먼저) */
   if (has(/very\s*light|L-31/i)) return ROAST_STEPS[0];
+  if (has(/very\s*dark/i)) return ROAST_STEPS[7];
+  if (has(/moderately\s*light|medium[\s-]*light/i)) return ROAST_STEPS[2];
+  if (has(/moderately\s*dark|medium[\s-]*dark/i)) return ROAST_STEPS[5];
+  if (has(/light\s*medium/i)) return ROAST_STEPS[3];
+  /* v45 — '중강배전'을 '강배전'보다 먼저, '중약배전'을 '약배전'보다 먼저 (중강배전 오분류 해결) */
+  if (has(/중강배전|풀\s*시티|full\s*city|중강/i)) return ROAST_STEPS[5];
+  if (has(/중약배전|중약/)) return ROAST_STEPS[2];
+  if (has(/중배전/)) return ROAST_STEPS[3];
+  if (has(/약배전/)) return ROAST_STEPS[0];
+  if (has(/강배전/)) return ROAST_STEPS[6];
   if (has(/very\s*dark|이탈리안|italian/i)) return ROAST_STEPS[7];
   if (has(/프렌치|french/i)) return ROAST_STEPS[6];
-  if (has(/풀\s*시티|full\s*city|moderately\s*dark|중강/i)) return ROAST_STEPS[5];
-  if (has(/시티|city/i)) return ROAST_STEPS[4];
-  if (has(/하이|light\s*medium/i)) return ROAST_STEPS[3];
   if (has(/시나몬|cinnamon/i)) return ROAST_STEPS[1];
+  if (has(/하이(?!브리드)/)) return ROAST_STEPS[3];
+  if (has(/풀\s*시티/)) return ROAST_STEPS[5];
+  if (has(/시티|city/i)) return ROAST_STEPS[4];
   if (has(/미디엄|medium/i)) return ROAST_STEPS[2];
   if (has(/라이트|light/i)) return ROAST_STEPS[0];
   if (has(/강배전|다크|dark/i)) return ROAST_STEPS[6];
-  if (has(/중강/)) return ROAST_STEPS[5];
-  if (has(/중약/)) return ROAST_STEPS[2];
-  if (has(/중배전/)) return ROAST_STEPS[3];
-  if (has(/약배전/)) return ROAST_STEPS[0];
   return null;
 }
 /* 원두 카드·레시피의 배전도 → 8단계 */
@@ -18176,7 +18289,7 @@ function createBlendBean(opt){
     id: uid('blend'), no: nextBlendNo(),
     name: String(opt.name || '').trim() || parts.map(function(p){ return blendBeanShort(beanById(p.beanId) || { name:p.name }); }).join(' + '),
     kind: 'pour', blend: true, parts: parts, basisGrams: 1000, doseGrams: dose,
-    roast: domBean.roast || '', agtron: domBean.agtron || '', roastName: domBean.roastName || '',
+    roast: domBean.roast || '', agtron: domBean.agtron || '', agtronSource: domBean.agtronSource || '', roastName: domBean.roastName || '',
     roastEn: domBean.roastEn || '', roastLevel: domBean.roastLevel || '',
     process: '내 블렌딩',
     notes: String(opt.notes || '').trim() || ('1kg ' + parts.map(function(p){ return p.pct + '%'; }).join(' · ')),
@@ -19199,6 +19312,7 @@ function applyBeanDbItem(item){
     $('#bFlagPick').value = opts.indexOf(beanSheet.pick) >= 0 ? beanSheet.pick : 'auto';
   }
   if (step) selectRoastStep(step.i); else selectRoastStep(0);
+  beanSheet.roastSource = step ? 'roast_hint' : 'chip';
   renderBeanDesc(item);
   renderBeanCompSection(true);
   renderBeanPeek();
@@ -19211,6 +19325,7 @@ function openBeanSheet(editId, opt){
   beanSheet.itemId = null;
   beanSheet.pick = '';
   beanSheet.roastIdx = 0;
+  beanSheet.roastSource = 'chip';
   beanSheet.compRows = [];
   beanSheet.compRefText = '';
   const b = editId ? beanById(editId) : null;
@@ -19244,6 +19359,7 @@ function openBeanSheet(editId, opt){
     else if (catItem && catItem.kind === 'blend') beanSheet.compRefText = beanCompValidRaw(catItem.composition);
     const step = roastStepOfBean(b);
     if (step) selectRoastStep(step.i, true);
+    beanSheet.roastSource = b.agtronSource || 'chip';
   } else {
     beanSheet.src = (opt && opt.src === 'brand') ? 'brand' : 'origin';
     beanSheet.pick = 'auto';
@@ -19338,6 +19454,7 @@ function saveBeanFromForm(){
     name: name,
     roast: roast,
     agtron: step ? step.agtron : '',
+    agtronSource: step ? (beanSheet.roastSource || 'chip') : '',
     roastName: step ? step.jp : '',
     roastEn: step ? step.en : '',
     roastLevel: step ? (step.band + ' #' + step.agtron + ' · ' + step.jp) : '',
@@ -21889,6 +22006,9 @@ function openRecipeSheet(mode, kindOpt, recipeIdOpt, opts){
   if (recExplain){ recExplain.innerHTML = ''; recExplain.classList.add('hidden'); }
   setv('#rGrind', r.grind || '');
   setv('#rGrindUm', r.grindUm != null ? r.grindUm : '');
+  /* 시트를 새로 열 때는 '직접 타이핑' 표시를 지운다 — 여는 것만으로 #rGrind 를 덮어쓰지 않는다 */
+  if ($('#rGrind') && $('#rGrind').dataset){ delete $('#rGrind').dataset.userEdit; delete $('#rGrind').dataset.autoFromUm; }
+  recipeSheetGrindPending = 0;   /* 다른 레시피 시트를 연 뒤 이전 시트의 지연 재환산이 끼어들지 않게 */
   setv('#rTemp', r.temp);
   setv('#rDose', r.dose);
   setv('#rWater', r.water);
@@ -22240,6 +22360,17 @@ function importJSONText(text){
     added.logs++;
   });
   DB.logs.sort(function(a, b){ return (b.createdAt || b.savedAt || 0) - (a.createdAt || a.savedAt || 0); });
+  /* v45 — 개인 보정은 덮어쓰지 않고 events 만 병합(같은 logId 중복 제거)한 뒤 로그에서 다시 계산한다 */
+  try {
+    const pg = personalGrindEnsure();
+    const incoming = (data.prefs && data.prefs.personalGrind && Array.isArray(data.prefs.personalGrind.events)) ? data.prefs.personalGrind.events : [];
+    if (incoming.length){
+      const seen = {}; pg.events.forEach(function(e){ if (e && e.logId) seen[e.logId] = 1; });
+      incoming.forEach(function(e){ if (e && e.logId && !seen[e.logId]){ pg.events.push(e); seen[e.logId] = 1; } });
+      if (pg.events.length > 200) pg.events = pg.events.slice(-200);
+    }
+    personalGrindRebuild();
+  } catch (e){}
   migrateLegacyCopyRecipes();
   saveDB();
   renderAllRecipeSelects();
@@ -22304,13 +22435,61 @@ function restoreDefaults(){
    ====================================================================== */
 /* 배전도별 추출 온도 밴드 (브루잉): 약배전 93~94 · 중약 91~92 · 중배전 90 · 중강 88~89 · 강배전 86~87℃.
    여기에 가공(디카페인 -1℃)과 음용 방식(아이스 -1℃)이 더해져 최종 온도가 된다. */
+/* 2026-12-21 v45 — 재조정안 A(Notchbook 푸어오버 로스트별 표 기반) 5밴드 대표값.
+   8단계 Agtron(600/635/665/695/715/735/750/770μm)의 밴드 평균(round5)이 아래 um 값이다.
+   기준값 표·출처는 바로 아래 REC_ROAST_BASE 에 그대로 기록한다. */
 const REC_ROASTS = [
-  { key:'라이트', label:'약배전(라이트)', short:'약배전', temp:94, um:700, ratio:17,   bloomRatio:3.0, bloomWait:40, drawdown:40, flow:4.5 },
-  { key:'시티',   label:'중약배전(시티)', short:'중약배전', temp:92, um:760, ratio:16,   bloomRatio:2.5, bloomWait:35, drawdown:35, flow:4.3 },
-  { key:'미디엄', label:'중배전(미디엄)', short:'중배전', temp:90, um:800, ratio:15.5, bloomRatio:2.5, bloomWait:35, drawdown:35, flow:4.0 },
-  { key:'풀시티', label:'중강배전(풀시티)', short:'중강배전', temp:89, um:835, ratio:15,   bloomRatio:2.5, bloomWait:30, drawdown:30, flow:4.0 },
-  { key:'다크',   label:'강배전(다크)', short:'강배전', temp:87, um:880, ratio:14,   bloomRatio:2.0, bloomWait:25, drawdown:25, flow:3.5 }
+  { key:'라이트', label:'약배전(라이트)', short:'약배전', temp:94, um:620, ratio:17,   bloomRatio:3.0, bloomWait:40, drawdown:40, flow:4.5 },
+  { key:'시티',   label:'중약배전(시티)', short:'중약배전', temp:92, um:665, ratio:16,   bloomRatio:2.5, bloomWait:35, drawdown:35, flow:4.3 },
+  { key:'미디엄', label:'중배전(미디엄)', short:'중배전', temp:90, um:695, ratio:15.5, bloomRatio:2.5, bloomWait:35, drawdown:35, flow:4.0 },
+  { key:'풀시티', label:'중강배전(풀시티)', short:'중강배전', temp:89, um:725, ratio:15,   bloomRatio:2.5, bloomWait:30, drawdown:30, flow:4.0 },
+  { key:'다크',   label:'강배전(다크)', short:'강배전', temp:87, um:760, ratio:14,   bloomRatio:2.0, bloomWait:25, drawdown:25, flow:3.5 }
 ];
+/* ======================================================================
+   v45 (2026-12-21) 분쇄도 기준값 표 — 재조정안 A · 출처 기록
+   ----------------------------------------------------------------------
+   · Agtron(0~100, 높을수록 밝음) 8단계. Notchbook 'Temperature, roast and grind'의
+     푸어오버 로스트별 표(570~810μm)를 앱 8단계 ROAST_STEPS 에 매핑하고, 중간 두 단계
+     (#55·#35)는 인접값 선형보간한 것이다. Notchbook 표는 크리에이터 발언을 반올림한
+     '2차 정리'이고 SCA·Mahlkönig 는 밴드(범위)만 제공하므로, 이 값들은 확정 측정치가
+     아니라 '출처가 있는 시작값'이다. 화면에는 항상 시작점 + ±10% 범위로 보여 준다.
+   · 교차 확인: SCA 310-2021(원뿔 425~850 ≥68% · 플랫 589~1168 ≥65%) ·
+     Mahlkönig(2026-04-06, Pour-Over 500~800 broadstroke) · Batali et al. 2020(배치 드립 770/928/1115).
+   · 가공 보정: 내추럴 +10(Al-Shemmeri 2024 실측) · 디카페인 +10(Al-Shemmeri 2023 실측,
+     같은 설정에서 8~38μm 더 곱게 갈려 보정 방향을 굵게 뒤집음 — 현행 −20 철회) ·
+     허니 +5(가정, 미검증). 품종·밀도·디게싱 브루잉 보정은 근거가 없어 지어내지 않는다.
+   · 드리퍼 umAdj 는 방향(원뿔<플랫)만 SCA 310-2021 과 일치하고 크기 출처는 없어 '미검증'으로 표기한다.
+   ====================================================================== */
+const REC_ROAST_BASE = {
+  version: 'grind-base-2026-12-21',
+  scale: 'Agtron(0~100, 높을수록 밝음) · SCA/Agtron 타일',
+  sourcePolicy: '시작값 — 확정 측정치 아님. 각 행에 출처·성격(1차/2차) 기록',
+  steps: [
+    { agtron:95, band:'약배전', jp:'라이트',     um:600, range:[570,630], source:'Notchbook 푸어오버 로스트별 표 — Ultra light 570~630 중심', sourceKind:'2차 정리' },
+    { agtron:85, band:'약배전', jp:'시나몬',     um:635, range:[600,670], source:'Notchbook — Light 600~670 중심', sourceKind:'2차 정리' },
+    { agtron:75, band:'중약배전', jp:'미디엄',   um:665, range:[630,700], source:'Notchbook — Medium light 630~700 중심', sourceKind:'2차 정리' },
+    { agtron:65, band:'중배전', jp:'하이',       um:695, range:[660,730], source:'Notchbook — Medium 660~730 중심', sourceKind:'2차 정리' },
+    { agtron:55, band:'중강배전', jp:'시티',     um:715, range:[675,755], source:'#65·#45 사이 선형보간', sourceKind:'보간' },
+    { agtron:45, band:'중강배전', jp:'풀시티',   um:735, range:[700,770], source:'Notchbook — Medium dark 700~770 중심', sourceKind:'2차 정리' },
+    { agtron:35, band:'강배전', jp:'프렌치',     um:750, range:[715,785], source:'#45·#25 사이 선형보간', sourceKind:'보간' },
+    { agtron:25, band:'강배전', jp:'이탈리안',   um:770, range:[730,810], source:'Notchbook — Dark 730~810 중심', sourceKind:'2차 정리' }
+  ],
+  bands: { '라이트':620, '시티':665, '미디엄':695, '풀시티':725, '다크':760 },
+  bandNames: { '라이트':'약배전', '시티':'중약배전', '미디엄':'중배전', '풀시티':'중강배전', '다크':'강배전' },
+  bandRule: '8단계 기준값의 밴드 평균(round5) — 텍스트 폴백·요약용',
+  crossChecks: [
+    { name:'SCA Standard 310-2021', note:'원뿔 주밴드 425~850μm(≥68%) · 플랫 589~1168μm(≥65%)' },
+    { name:'Mahlkönig (2026-04-06)', note:'Pour-over 500~800μm (broadstroke)' },
+    { name:'Batali et al. 2020 (Sci Rep)', note:'배치 드립 실측 770/928/1115μm' }
+  ],
+  process: {
+    '워시드': { umAdj:0, source:'기준', status:'기준' },
+    '내추럴': { umAdj:10, source:'Al-Shemmeri 2024 — 같은 설정에서 워시드가 내추럴보다 중앙값 약 10μm 큼', status:'실측 근거' },
+    '허니':   { umAdj:5,  source:'가정(내추럴의 절반) — 직접 측정 자료 없음', status:'미검증' },
+    '디카페인': { umAdj:10, source:'Al-Shemmeri 2023 — 같은 조건·설정에서 디카페인 x50이 8~38μm 더 작음 → 보정 방향은 굵게', status:'실측 근거(현행 −20 철회)' }
+  },
+  dripperStatus: '미검증 — 방향(원뿔<플랫)만 SCA 310-2021과 일치. 크기 출처 없음'
+};
 /* 음용 방식 보정 — 아이스는 얼음이 녹아 희석되므로 1℃ 낮춰 뽑는다 */
 const REC_MODE_TEMP_ADJ = { hot: 0, ice: -1 };
 /* 에스프레소는 짧은 추출이라 브루잉보다 낮게 — 배전도별 88~90℃ */
@@ -22381,7 +22560,7 @@ function recEspressoDegasState(bean){
 /* 도징 g · 배전도 · 가공 · 디게싱 → 목표 분쇄 μm (에스프레소 180~380μm 구간) */
 function recEspressoGrindUm(o){
   o = o || {};
-  const roastKey = recRoastSpec(o.roast).key;
+  const roastKey = recRoastSpec(o.roast, o.bean).key;
   const proc = recProcessSpec(o.process);
   const bean = o.bean || null;
   const dose = num(o.dose, REC_ESP_DOSE_REF_G) > 0 ? num(o.dose, REC_ESP_DOSE_REF_G) : REC_ESP_DOSE_REF_G;
@@ -22412,7 +22591,7 @@ function recEspressoGrindRef(grinderName, um){
 /* 에스프레소 스마트 추천 — 도징·추출량·온도·목표 시간·PI·분쇄(μm·그라인더 눈금)·디게싱 근거 */
 function recEspressoAdvice(input){
   input = input || {};
-  const roast = recRoastSpec(input.roast);
+  const roast = recRoastSpec(input.roast, input.bean);
   const roastKey = roast.key;
   const proc = recProcessSpec(input.process);
   const bean = input.bean || null;
@@ -22468,27 +22647,177 @@ function recEspressoAdviceHtml(ea){
   out.push('<div class="rda-line">에스프레소 판정은 브루잉보다 좁게 — 샷 시간 ±2초 · 비율 1:1.7~2.4 · PI 체크 상태에 따라 총 추출시간을 포함/제외합니다.</div>');
   return out.join('');
 }
-function recRoastSpec(v){
-  const s = String(v == null ? '' : v).trim().toLowerCase();
-  if (!s) return REC_ROASTS[2];
-  if (/다크|강배전|dark/.test(s)) return REC_ROASTS[4];
-  if (/풀시티|중강|full\s*city/.test(s)) return REC_ROASTS[3];
-  if (/중배전|미디엄|medium/.test(s)) return REC_ROASTS[2];
-  if (/시티|중약|city/.test(s)) return REC_ROASTS[1];
-  if (/라이트|약배전|light/.test(s)) return REC_ROASTS[0];
+/* 2026-12-21 v45 — 배전도 판정: Agtron 우선 + 텍스트 폴백.
+   · bean.agtron(15~105)이 있고 agtronScale 이 비어 있거나 'agtron' 이면 8단계 표 사이를 선형보간한다
+     (ColorTrack·Difluid 같은 다른 스케일 값은 절대 Agtron 으로 승격하지 않는다).
+   · 텍스트 폴백은 ROAST_STEPS 순서를 바로잡아 '중강배전'이 '강배전'으로 오분류되던 버그를 없앴다.
+   · 미매칭은 조용히 중배전으로 떨어뜨리지 않고 source:'unknown-default' · unknown:true 로 표시한다. */
+function recRoastBandKeyOf(band){
+  return ({ '약배전':'라이트', '중약배전':'시티', '중배전':'미디엄', '중강배전':'풀시티', '강배전':'다크' })[band] || '미디엄';
+}
+function recRoastBandNameOf(key){
+  return REC_ROAST_BASE.bandNames[key] || '';
+}
+function recRoastEntryOfKey(key){
+  for (let i = 0; i < REC_ROASTS.length; i++) if (REC_ROASTS[i].key === key) return REC_ROASTS[i];
   return REC_ROASTS[2];
 }
+function recRoastStepBaseUm(agtron){
+  for (let i = 0; i < REC_ROAST_BASE.steps.length; i++) if (REC_ROAST_BASE.steps[i].agtron === Number(agtron)) return REC_ROAST_BASE.steps[i].um;
+  return null;
+}
+function recRoastAgtronOfBean(bean){
+  if (!bean || typeof bean !== 'object') return null;
+  if (bean.agtronScale && String(bean.agtronScale) !== 'agtron') return null;
+  if (bean.agtron === '' || bean.agtron == null) return null;
+  const a = Number(bean.agtron);
+  if (!isFinite(a) || a < 15 || a > 105) return null;
+  return a;
+}
+/* Agtron 숫자 → 8단계 표 사이 선형보간 μm (표 범위 밖은 끝값으로 고정) */
+function recRoastBaseForAgtron(ag){
+  const a = Number(ag);
+  if (!isFinite(a) || a < 15 || a > 105) return null;
+  const st = REC_ROAST_BASE.steps;
+  if (a >= st[0].agtron) return { um: st[0].um, step: ROAST_STEPS[0], exact: a === st[0].agtron };
+  const last = st[st.length - 1];
+  if (a <= last.agtron) return { um: last.um, step: ROAST_STEPS[7], exact: a === last.agtron };
+  for (let i = 0; i < st.length - 1; i++){
+    const hi = st[i], lo = st[i + 1];
+    if (a <= hi.agtron && a >= lo.agtron){
+      const t = (hi.agtron - a) / (hi.agtron - lo.agtron);
+      const um = Math.round((hi.um + t * (lo.um - hi.um)) * 10) / 10;
+      const step = roastStepByAgtron(a);
+      return { um: um, step: step, exact: (a === hi.agtron || a === lo.agtron) };
+    }
+  }
+  return null;
+}
+/* 텍스트 배전도 → 5밴드 키·기준 μm (v45 순서: 범위 → 5밴드 라벨 → 5밴드 키 → 8단계 고유 명칭 → 영문) */
+function recRoastTextParse(raw){
+  const t = String(raw == null ? '' : raw).trim();
+  if (!t) return null;
+  /* 1) 범위 표기 — 기존 roastStepForHint 규칙(두 끝을 아우르는 단계) */
+  if (/[~～]/.test(t) || /\s[-–]\s/.test(t)){
+    const step = roastStepForHint(t);
+    if (step){
+      const um = recRoastStepBaseUm(step.agtron);
+      if (um != null) return { key: recRoastBandKeyOf(step.band), band: step.band, um: um, step: step, source:'text-range',
+        label: step.band + ' #' + step.agtron + ' · ' + step.jp + ' (범위)' };
+    }
+  }
+  /* 2) 5밴드 라벨 — '중강배전'을 '강배전'보다 먼저 본다 (v44 오분류 버그 해결) */
+  const bandM = t.match(/중강배전|중약배전|중배전|약배전|강배전/);
+  if (bandM){
+    const band = bandM[0];
+    const key = recRoastBandKeyOf(band);
+    return { key: key, band: band, um: REC_ROAST_BASE.bands[key], step: null, source:'text-band', label: band + '(' + key + ')' };
+  }
+  /* 3) 5밴드 키 이름 (풀시티를 시티보다 먼저) */
+  if (/미디엄\s*다크/.test(t)) return { key:'풀시티', band:'중강배전', um: REC_ROAST_BASE.bands['풀시티'], step: null, source:'text-band', label:'중강배전(풀시티)' };
+  const keyM = t.match(/풀시티|시티|라이트|미디엄|다크/);
+  if (keyM){
+    const k = keyM[0];
+    return { key: k, band: recRoastBandNameOf(k), um: REC_ROAST_BASE.bands[k], step: null, source:'text-band', label: recRoastBandNameOf(k) + '(' + k + ')' };
+  }
+  /* 4) 8단계 고유 한글 명칭 (라이트·미디엄·시티·풀시티는 5밴드 키와 겹쳐서 제외) */
+  const jpUnique = [['이탈리안',25],['프렌치',35],['시나몬',85],['하이',65]];
+  for (let i = 0; i < jpUnique.length; i++){
+    const nm = jpUnique[i][0];
+    if (t.indexOf(nm) >= 0 && !(nm === '하이' && /하이브리드/.test(t))){
+      const ag = jpUnique[i][1];
+      const st = roastStepByAgtron(ag);
+      return { key: recRoastBandKeyOf(st.band), band: st.band, um: recRoastStepBaseUm(ag), step: st, source:'text-step',
+        label: st.band + ' #' + st.agtron + ' · ' + st.jp };
+    }
+  }
+  /* 5) 영문 8단계 명칭 (긴 문구를 먼저) */
+  const enList = [
+    [/very\s*light/i, 95], [/very\s*dark/i, 25],
+    [/moderately\s*light|medium[\s-]*light/i, 75], [/moderately\s*dark|medium[\s-]*dark|full\s*city/i, 45],
+    [/light\s*medium/i, 65], [/cinnamon/i, 85], [/french/i, 35], [/italian/i, 25],
+    [/light/i, 85], [/medium/i, 55], [/dark/i, 35]
+  ];
+  for (let i = 0; i < enList.length; i++){
+    if (enList[i][0].test(t)){
+      const ag = enList[i][1];
+      const st = roastStepByAgtron(ag);
+      return { key: recRoastBandKeyOf(st.band), band: st.band, um: recRoastStepBaseUm(ag), step: st, source:'text-step',
+        label: st.band + ' #' + st.agtron + ' · ' + st.jp };
+    }
+  }
+  /* 6) 줄임 표기 */
+  if (/중강/.test(t)) return { key:'풀시티', band:'중강배전', um: REC_ROAST_BASE.bands['풀시티'], step: null, source:'text-band', label:'중강배전(풀시티)' };
+  if (/중약/.test(t)) return { key:'시티', band:'중약배전', um: REC_ROAST_BASE.bands['시티'], step: null, source:'text-band', label:'중약배전(시티)' };
+  return null;
+}
+/* 브루잉 배전도 판정 — Agtron 우선, 이어서 bean.roastName → bean.roast → roastTxt → 미확인 기본 */
+function recBrewRoastOf(bean, roastTxt){
+  let out = null;
+  const ag = recRoastAgtronOfBean(bean);
+  if (ag != null){
+    const ab = recRoastBaseForAgtron(ag);
+    if (ab && ab.step){
+      out = { key: recRoastBandKeyOf(ab.step.band), band: ab.step.band, um: ab.um, agtron: ag, step: ab.step, source:'agtron',
+        label: 'Agtron ' + ag + ' → ' + ab.step.band + ' #' + ab.step.agtron + ' · ' + ab.step.jp };
+    }
+  }
+  if (!out && bean && bean.roastName){
+    const nm = String(bean.roastName).trim();
+    for (let i = 0; i < ROAST_STEPS.length; i++){
+      if (ROAST_STEPS[i].jp === nm){
+        const st = ROAST_STEPS[i];
+        const um = recRoastStepBaseUm(st.agtron);
+        out = { key: recRoastBandKeyOf(st.band), band: st.band, um: um, agtron: ag, step: st, source:'roastName',
+          label: st.band + ' #' + st.agtron + ' · ' + st.jp + ' (원두 배전도 단계)' };
+        break;
+      }
+    }
+  }
+  if (!out){
+    const texts = [];
+    if (bean && bean.roast) texts.push({ t:String(bean.roast), src:'bean.roast' });
+    if (roastTxt) texts.push({ t:String(roastTxt), src:'roast' });
+    for (let i = 0; i < texts.length && !out; i++){
+      const p = recRoastTextParse(texts[i].t);
+      if (p){ p.agtron = null; out = p; out.source = texts[i].src === 'bean.roast' ? (p.source + '(bean)') : p.source; }
+    }
+  }
+  if (!out){
+    out = { key:'미디엄', band:'중배전', um: REC_ROAST_BASE.bands['미디엄'], agtron: null, step: null, source:'unknown-default', unknown: true,
+      label:'배전도 미확인 — 중배전(695μm) 기준' };
+  }
+  return out;
+}
+function recRoastSpec(v, bean){
+  /* 이미 계산된 추천 스펙 객체는 그대로 돌려준다 */
+  if (v && typeof v === 'object' && v.key && v.baseUm != null && (v.source || v.unknown != null)) return v;
+  if (v && typeof v === 'object' && v.key && !bean){
+    const e = recRoastEntryOfKey(v.key);
+    return Object.assign({}, e, { um: (v.um != null ? v.um : e.um), baseUm: (v.um != null ? v.um : e.um), band: recRoastBandNameOf(e.key),
+      source: v.source || 'key', sourceLabel: v.sourceLabel || e.label, unknown: !!v.unknown, agtron: (v.agtron != null ? v.agtron : null), step: null });
+  }
+  const info = recBrewRoastOf(bean || (v && typeof v === 'object' ? v : null), typeof v === 'string' ? v : (v && typeof v === 'object' ? (v.roast || '') : (v == null ? '' : String(v))));
+  const e = recRoastEntryOfKey(info.key);
+  return Object.assign({}, e, { um: info.um, baseUm: info.um, band: info.band, roastBand: info.band,
+    agtron: info.agtron, step: info.step, source: info.source, sourceLabel: info.label || e.label, unknown: !!info.unknown });
+}
+/* 가공 보정 — v45: 디카페인 −20 → +10 (Al-Shemmeri 2023 실측 방향). 허니 +5 는 미검증 가정. */
 const REC_PROCESSES = [
-  { key:'워시드', umAdj:0,  tempAdj:0,  ratioAdj:0 },
-  { key:'내추럴', umAdj:10, tempAdj:0,  ratioAdj:0 },
-  { key:'허니',   umAdj:5,  tempAdj:0,  ratioAdj:0 },
-  { key:'디카페인', umAdj:-20, tempAdj:-1, ratioAdj:-0.5 }
+  { key:'워시드', umAdj:0,  tempAdj:0,  ratioAdj:0, umStatus:'기준', umSource:'기준 (보정 없음)' },
+  { key:'내추럴', umAdj:10, tempAdj:0,  ratioAdj:0, umStatus:'실측 근거', umSource:'Al-Shemmeri 2024 — 같은 설정에서 워시드가 내추럴보다 중앙값 약 10μm 큼' },
+  { key:'허니',   umAdj:5,  tempAdj:0,  ratioAdj:0, umStatus:'미검증', umSource:'가정(내추럴의 절반) — 직접 측정 자료 없음' },
+  { key:'디카페인', umAdj:10, tempAdj:-1, ratioAdj:-0.5, umStatus:'실측 근거', umSource:'Al-Shemmeri 2023 — 같은 조건·설정에서 디카페인 x50이 8~38μm 더 작음 → 보정 방향은 굵게(+10μm)' }
 ];
+const REC_PROCESS_UNKNOWN = { key:'워시드', umAdj:0, tempAdj:0, ratioAdj:0, umStatus:'미확인', umSource:'가공 방식 미확인(무산소 발효·블렌드 등) — μm 보정 없음' };
 function recProcessSpec(v){
   const s = String(v == null ? '' : v).trim();
+  if (!s) return REC_PROCESSES[0];
   if (/디카페인|decaf/i.test(s)) return REC_PROCESSES[3];
   if (/허니|honey/i.test(s)) return REC_PROCESSES[2];
   if (/내추럴|natural/i.test(s)) return REC_PROCESSES[1];
+  if (/워시드|washed/i.test(s)) return REC_PROCESSES[0];
+  if (/무산소|발효|블렌드|blend|디카페인|decaf/i.test(s)) return REC_PROCESS_UNKNOWN;
   return REC_PROCESSES[0];
 }
 
@@ -22970,15 +23299,18 @@ function recEffectiveDripper(dripperName, immersionName){
    1순위는 DB(gear_catalog.json)의 7단계 분쇄도표 — 표의 기기 표기 두 끝값 사이를 μm로 보간한다.
    아래 REC_GRINDER_DB는 DB에 분쇄도표가 없는 그라인더(오프라인·미확인 모델)를 위한 내장 보정값이다. */
 const REC_GRINDER_DB = [
-  { name:'타임모어 휘리 01S', memo:'42mm 코니컬 · 브루잉 1.7~2.1', test:/휘리|timemore|타임모어/, unit:'클릭', umPerUnit:10, refUm:751, refUnit:54, dialName:'휘리', dialRef:1.8, dialPerUnit:1/30 },
-  { name:'코만단테 C40', memo:'39mm 코니컬 · 필터 22~30클릭', test:/코만단테|comandante|c40/, unit:'클릭', umPerUnit:30, refUm:750, refUnit:25 },
-  { name:'말코닉 X64 SD', memo:'64mm 플랫 · 싱글도징', test:/말코닉|mahlkonig|x64/, unit:'눈금', umPerUnit:25, refUm:750, refUnit:9.0 },
+  { name:'타임모어 휘리 01S', memo:'42mm 코니컬 · 브루잉 1.7~2.1', test:/휘리|whirly|타임모어\s*01/, unit:'클릭', umPerUnit:10, refUm:751, refUnit:54, dialName:'휘리', dialRef:1.8, dialPerUnit:1/30 },
+  { name:'코만단테 C40', memo:'39mm 코니컬 · 필터 22~30클릭', test:/코만단테\s*c40|comandante\s*c40|(?<!x)\bc40\b/, unit:'클릭', umPerUnit:30, refUm:750, refUnit:25 },
+  { name:'말코닉 X64 SD', memo:'64mm 플랫 · 싱글도징', test:/x64/, unit:'눈금', umPerUnit:25, refUm:750, refUnit:9.0 },
   { name:'1Zpresso ZP6', memo:'필터 전용 코니컬', test:/zp6|zp\s*6/, unit:'클릭', umPerUnit:22, refUm:750, refUnit:50, dialName:'다이얼', dialRef:5.5, dialPerUnit:1/9 },
   { name:'1Zpresso K-Ultra', memo:'다이얼 1회전 90클릭', test:/k-?ultra|k\s*울트라|케이\s*울트라/, unit:'클릭', umPerUnit:22, refUm:750, refUnit:50, dialName:'다이얼', dialRef:5.5, dialPerUnit:1/9 },
   { name:'바라짜 엔코어 (Baratza Encore)', memo:'40단계 · 필터 12~22', test:/엔코어|encore|바라짜|baratza/, unit:'단계', umPerUnit:25, refUm:750, refUnit:16 },
   { name:'펠로우 오드 Gen2', memo:'64mm 플랫 · 41단계', test:/오드|ode/, unit:'단계', umPerUnit:35, refUm:750, refUnit:5.0 },
   { name:'DF64', memo:'64mm 플랫 · 싱글도징', test:/df\s*64/, unit:'눈금', umPerUnit:20, refUm:750, refUnit:62 }
 ];
+/* v45 — 분쇄도표가 없는 모델이 내장 폴백의 다른 기기 사양에 잘못 걸리던 5종을 막는다.
+   말코닉 E80S GbW·E80S·탄자니아·EK 옴니아 → X64 SD 사양 오매칭, 코만단테 X25 → C40 사양 오매칭. */
+const REC_GRINDER_NO_FALLBACK = /말코닉\s*(e80s|탄자니아|ek\s*옴니아|ek\s*omnia|ek\s*43)|mahlk(?:ö|o)nig\s*(e80s|tanzania|ek\s*omnia|ek43)|코만단테\s*x25|comandante\s*x25/i;
 /* 분쇄도표 7단계 — gear_catalog.json 의 grind.methods 키와 같다 */
 const REC_GRIND_STAGES = [
   { key:'turkish', label:'터키쉬' },
@@ -23136,41 +23468,158 @@ function recGrindFormatPos(pos, notation){
   if (notation === 'clicks' || notation === 'notch' || notation === 'dots') return String(Math.round(pos));
   return (Math.round(pos * 10) / 10).toFixed(1);
 }
-/* 목표 μm → 분쇄도표 두 끝값 사이 선형 보간. 표 범위를 벗어나면 끝값으로 고정한다. */
+/* 2026-12-21 v45 — μm 범위·전체 7밴드 환산 도우미 */
+function recRound5(v){ return Math.round(Number(v) / 5) * 5; }
+function recGrindUmRange(c){
+  c = clamp(Number(c) || 0, 150, 1500);
+  return { center: c, low: recRound5(0.9 * c), high: recRound5(1.1 * c) };
+}
+/* 차트의 모든 밴드(um·n 이 있는 것) — canonical 7단계 + v60 순서 */
+const REC_GRIND_BAND_ORDER = ['turkish','espresso','moka','aeropress','v60','pourover','french_press','cold_brew'];
+function recGrindBandsOf(chart){
+  const methods = (chart && chart.methods) ? chart.methods : {};
+  const out = [];
+  REC_GRIND_BAND_ORDER.forEach(function(k){
+    const m = methods[k];
+    if (!m || !Array.isArray(m.um) || m.um.length < 2 || !Array.isArray(m.n) || m.n.length < 2) return;
+    let um0 = Number(m.um[0]), um1 = Number(m.um[1]), n0 = Number(m.n[0]), n1 = Number(m.n[1]);
+    if (!isFinite(um0) || !isFinite(um1) || !isFinite(n0) || !isFinite(n1) || um1 === um0) return;
+    if (um0 > um1){ const tu = um0; um0 = um1; um1 = tu; const tn = n0; n0 = n1; n1 = tn; }
+    out.push({ key: k, m: m, um0: um0, um1: um1, n0: n0, n1: n1, center: (um0 + um1) / 2, width: um1 - um0 });
+  });
+  return out;
+}
+/* 드리퍼 계열 후보 밴드 — 원뿔은 v60(차트에 있으면)·푸어오버, 플랫·밸브·기본은 푸어오버, 침출은 프렌치프레스 */
+function recGrindFamilyKeys(methodKey){
+  const mk = String(methodKey || 'pourover');
+  if (mk === 'v60') return ['v60', 'pourover'];
+  if (mk === 'pourover') return ['pourover'];
+  if (mk === 'french_press') return ['french_press'];
+  if (mk === 'cold_brew') return ['cold_brew'];
+  if (mk === 'espresso' || mk === 'turkish' || mk === 'moka' || mk === 'aeropress') return [mk];
+  return ['pourover'];
+}
+/* 밴드 선택 P1~P5 (설계 §3.2-B): 계열 밴드 우선, 전체 밴드 폴백 */
+function recPickGrindBand(bands, famKeys, L, H, c){
+  const isFam = function(b){ return famKeys.indexOf(b.key) >= 0; };
+  const famOrder = function(b){ const i = famKeys.indexOf(b.key); return i < 0 ? 99 : i; };
+  const famBands = [];
+  famKeys.forEach(function(k){ const b = bands.filter(function(x){ return x.key === k; })[0]; if (b) famBands.push(b); });
+  const cover = function(b){ return b.um0 <= L && H <= b.um1; };
+  const hasC = function(b){ return b.um0 <= c && c <= b.um1; };
+  const sortNear = function(list){
+    return list.sort(function(a, b){
+      const da = Math.abs(a.center - c), db = Math.abs(b.center - c);
+      if (Math.abs(da - db) > 1e-6) return da - db;
+      if (Math.abs(a.width - b.width) > 1e-6) return a.width - b.width;
+      return (isFam(b) ? 1 : 0) - (isFam(a) ? 1 : 0) || famOrder(a) - famOrder(b);
+    });
+  };
+  let hit = famBands.filter(cover)[0];
+  if (hit) return { band: hit, rule: 'P1' };
+  let list = bands.filter(cover);
+  if (list.length) return { band: sortNear(list)[0], rule: 'P2' };
+  hit = famBands.filter(hasC)[0];
+  if (hit) return { band: hit, rule: 'P3' };
+  list = bands.filter(hasC);
+  if (list.length) return { band: sortNear(list)[0], rule: 'P4' };
+  const dist = function(b){ return c < b.um0 ? b.um0 - c : (c > b.um1 ? c - b.um1 : 0); };
+  list = bands.slice().sort(function(a, b){
+    const d = dist(a) - dist(b);
+    if (Math.abs(d) > 1e-6) return d;
+    return (isFam(b) ? 1 : 0) - (isFam(a) ? 1 : 0) || a.width - b.width;
+  });
+  return { band: list[0], rule: 'P5' };
+}
+/* 차트의 제조사 step_um(문자열) → 선두 숫자 μm */
+function recGrindChartStepUm(chart){
+  const s = String((chart && chart.step_um) || '').trim();
+  if (!s) return null;
+  const m = s.match(/(\d+(?:\.\d+)?)\s*(?:μm|µm|um)/i) || s.match(/^(\d+(?:\.\d+)?)/);
+  if (!m) return null;
+  const v = parseFloat(m[1]);
+  return (isFinite(v) && v > 0) ? v : null;
+}
+/* 목표 μm(중심) → ±10% 범위를 계열 밴드 우선·전체 7밴드 폴백으로 환산하고
+   세팅 범위(rL~rH단위)·표 기울기·스텝 불일치 경고를 함께 돌려준다. 단일값 금지. */
 function recGrindFromChart(chart, methodKey, um){
   if (!chart || !chart.methods) return null;
-  const methods = chart.methods;
-  let key = methodKey;
-  if (!methods[key]) key = methods.pourover ? 'pourover' : Object.keys(methods)[0];
-  const m = methods[key];
-  if (!m || !m.um || m.um.length < 2) return null;
-  const um0 = m.um[0], um1 = m.um[1];
-  const frac = (um1 === um0) ? 0 : (um - um0) / (um1 - um0);
-  const t = Math.max(0, Math.min(1, frac));
-  const pos = m.n[0] + t * (m.n[1] - m.n[0]);
+  const bands = recGrindBandsOf(chart);
+  if (!bands.length) return null;
+  const r = recGrindUmRange(um);
+  const c = r.center, L = r.low, H = r.high;
+  const famKeys = recGrindFamilyKeys(methodKey);
+  const pick = recPickGrindBand(bands, famKeys, L, H, c);
+  const band = pick.band;
+  if (!band) return null;
+  const m = band.m;
+  const um0 = band.um0, um1 = band.um1, n0 = band.n0, n1 = band.n1;
+  const nLo = Math.min(n0, n1), nHi = Math.max(n0, n1);
+  const sOf = function(u){ return n0 + ((u - um0) / (um1 - um0)) * (n1 - n0); };
+  const sC = clamp(sOf(c), nLo, nHi);
+  let sL = clamp(sOf(L), nLo, nHi), sH = clamp(sOf(H), nLo, nHi);
+  if (sH < sL){ const t = sL; sL = sH; sH = t; }
   const notation = m.notation || chart.notation;
-  const value = recGrindFormatPos(pos, notation);
-  /* 단위는 표의 notation 을 먼저 믿는다 — chart.unit 이 낡았어도(예: rnn 인데 '다이얼')
-     화면에는 기기에서 실제로 읽는 단위가 나간다. */
   const unit = grindUnitFor(notation, chart.unit);
   const isUm = (notation === 'micron');
-  /* 다이얼 표기 그라인더 중 클릭 수를 같이 적는 기종(휘리 01S: 1회전 30클릭)은 값·범위 모두 클릭 수를 덧붙인다 */
   const clicksPerDial = (notation === 'dial' && chart.clicks_per_dial) ? Number(chart.clicks_per_dial) : 0;
-  const valueText = isUm ? (/μm$/.test(value) ? value : value + 'μm') : grindValueText(value, unit, clicksPerDial);
-  const rawRange = (String(m.u[0]) === String(m.u[1])) ? String(m.u[0]) : (m.u[0] + '~' + m.u[1]);
-  const rangeText = grindValueText(rawRange, unit, clicksPerDial);
-  const stageLabel = recGrindStageLabel(key);
-  const outOfRange = (frac < 0 || frac > 1);
+  const rC = recGrindFormatPos(sC, notation);
+  const rL = recGrindFormatPos(sL, notation);
+  const rH = recGrindFormatPos(sH, notation);
+  const singleProvided = (Math.abs(n1 - n0) < 1e-9);
+  const rangeCollapsed = (rL === rH);
+  const value = rC;
+  let rangeText;
+  if (isUm){
+    const rLn = rL.replace(/μm$/, ''), rHn = rH.replace(/μm$/, '');
+    rangeText = (rLn === rHn) ? (rLn + 'μm') : (rLn + '~' + rHn + 'μm');
+  } else {
+    rangeText = grindValueText((rL === rH) ? rL : (rL + '~' + rH), unit, clicksPerDial);
+  }
+  const valueText = rangeText;
+  const rawBandRange = (String(m.u[0]) === String(m.u[1])) ? String(m.u[0]) : (m.u[0] + '~' + m.u[1]);
+  const bandRangeText = grindValueText(rawBandRange, unit, clicksPerDial);
+  const stageLabel = recGrindStageLabel(band.key);
+  const outOfBand = (L < um0 || H > um1);
   const umText = um0 + '~' + um1 + 'μm';
-  const rangeDisplay = isUm ? umText : (clicksPerDial ? (rangeText + ' · ' + umText) : (rangeText + ' (' + umText + ')'));
+  const rangeDisplay = isUm ? umText : (clicksPerDial ? (bandRangeText + ' · ' + umText) : (bandRangeText + ' (' + umText + ')'));
+  /* 변환 오차·표 기울기·제조사 step_um 불일치 */
+  const unitSlopeUm = (um1 - um0) / Math.abs(n1 - n0);                 /* 내부 n 1단위당 μm */
+  const inc = (notation === 'clicks' || notation === 'notch' || notation === 'dots' || notation === 'rnn' || notation === 'rot' || notation === 'micron' || notation === 'letter') ? 1 : 0.1;
+  const roundUm = Math.round(0.5 * inc * unitSlopeUm);
+  const comparable = (notation === 'clicks' || notation === 'notch' || notation === 'dots' || notation === 'rnn' || notation === 'rot' || (notation === 'dial' && clicksPerDial > 0));
+  const slopePerClick = clicksPerDial > 0 ? unitSlopeUm / clicksPerDial : unitSlopeUm;
+  const stepUm = recGrindChartStepUm(chart);
+  const stepMismatch = !!(comparable && stepUm && Math.abs(slopePerClick - stepUm) / stepUm > 0.25);
+  const unitWord = (notation === 'clicks' || notation === 'notch' || notation === 'dots') ? unit : (notation === 'rnn' || notation === 'rot' ? '클릭' : (notation === 'dial' ? '다이얼' : (notation === 'plus' || notation === 'letter' ? '눈금' : '단위')));
+  let slopeText = '';
+  if (notation === 'micron') slopeText = '';
+  else if (clicksPerDial > 0) slopeText = '표 기준 1다이얼≈' + Math.round(unitSlopeUm) + 'μm(1클릭≈' + (Math.round(slopePerClick * 10) / 10) + 'μm)';
+  else if (notation === 'dial') slopeText = '표 기준 1다이얼≈' + (Math.round(unitSlopeUm * 10) / 10) + 'μm';
+  else if (notation === 'plus' || notation === 'letter') slopeText = '표 기준 1눈금≈' + (Math.round(unitSlopeUm * 10) / 10) + 'μm';
+  else slopeText = '표 기준 1' + unitWord + '≈' + (Math.round(slopePerClick * 10) / 10) + 'μm';
+  const roundText = notation === 'clicks' || notation === 'notch' || notation === 'dots' ? ('반올림 ±0.5' + unit + '(≈±' + roundUm + 'μm)')
+    : (notation === 'dial' ? ('반올림 ±0.1다이얼(≈±' + roundUm + 'μm)') : (notation === 'micron' ? '' : ('반올림 ±' + inc + '/2(≈±' + roundUm + 'μm)')));
+  const stepUnitWord = (notation === 'clicks' || notation === 'notch' || notation === 'dots') ? unit : (notation === 'dial' ? '클릭' : (notation === 'rnn' || notation === 'rot' ? '클릭' : '단위'));
+  const stepDesc = stepUm ? (stepUm + 'μm/' + stepUnitWord) : '';
+  const mismatchText = stepMismatch ? '※ 제조사 스텝 ' + stepDesc + ' vs 표 기울기 ' + (Math.round(slopePerClick * 10) / 10) + 'μm/' + stepUnitWord + ' — 표 기준으로 계산했습니다' : '';
+  const bandNote = '표 환산: ' + stageLabel + ' 밴드 ' + umText + ' 기준' + (outOfBand ? (' · ' + L + '~' + H + 'μm가 밴드 밖(값은 끝값 고정)') : '');
+  const rangeNote = singleProvided ? '표가 한 값만 제공 — 범위 없음' : (rangeCollapsed ? '표 밴드 세팅 폭이 좁아 한 값으로 반올림됨' : '');
+  const basisNote = '시작점 ' + c + 'μm · ' + L + '~' + H + 'μm (±10%) · ' + bandNote;
+  const text = valueText + ' · ' + stageLabel + ' ' + rangeDisplay + (outOfBand ? ' — 표 밴드 ' + umText + ' 밖' : '');
   return {
-    known: true, fromChart: true, methodKey: key, stageLabel: stageLabel,
-    units: pos, unit: unit, value: value, valueText: valueText, isUm: isUm,
+    known: true, fromChart: true, methodKey: band.key, requestKey: String(methodKey || 'pourover'), selectionRule: pick.rule,
+    bandFallback: !!(famKeys.indexOf(band.key) < 0), stageLabel: stageLabel,
+    units: sC, unit: unit, value: value, valueText: valueText, isUm: isUm,
     clicksPerDial: clicksPerDial,
-    rangeText: rangeText, umText: umText, outOfRange: outOfRange,
-    text: valueText + ' · ' + stageLabel + ' ' + rangeDisplay + (outOfRange ? ' — 표 범위 밖' : ''),
-    recipeText: valueText,
-    short: valueText,
+    posL: sL, posH: sH, rangeLText: rL, rangeHText: rH,
+    settingRangeText: rangeText, rangeText: bandRangeText, bandRangeText: bandRangeText,
+    umText: umText, outOfBand: outOfBand, outOfRange: outOfBand,
+    centerUm: c, lowUm: L, highUm: H, bandKey: band.key, bandRange: [um0, um1], bandN: [n0, n1],
+    unitSlopeUm: unitSlopeUm, slopePerClickUm: slopePerClick, roundUm: roundUm, stepUm: stepUm, stepMismatch: stepMismatch,
+    slopeText: slopeText, roundText: roundText, mismatchText: mismatchText, bandNote: bandNote, rangeNote: rangeNote, basisNote: basisNote,
+    singleProvided: singleProvided, rangeCollapsed: rangeCollapsed,
+    text: text, recipeText: rangeText, short: rangeText,
     source: chart.source || '', chart: chart
   };
 }
@@ -23181,23 +23630,36 @@ function recGrindRef(grinderName, um, methodKey){
     const conv = recGrindFromChart(chart, method, um);
     if (conv) return conv;
   }
-  const s = String(grinderName || '').toLowerCase();
+  const s = String(grinderName || '').trim();
+  const sl = s.toLowerCase();
+  /* v45 — 표 없는 모델이 다른 기기 사양으로 오매칭되지 않게 먼저 막는다 */
   let spec = null;
-  for (let i = 0; i < REC_GRINDER_DB.length; i++){
-    if (REC_GRINDER_DB[i].test.test(s)){ spec = REC_GRINDER_DB[i]; break; }
+  if (!REC_GRINDER_NO_FALLBACK.test(s)){
+    for (let i = 0; i < REC_GRINDER_DB.length; i++){
+      if (REC_GRINDER_DB[i].test.test(sl)){ spec = REC_GRINDER_DB[i]; break; }
+    }
   }
   if (!spec) return { known:false, text:'등록된 그라인더 눈금 정보 없음 — 목표 μm에 맞춰 조정', recipeText:'', short:'눈금 참고' };
-  let u = spec.refUnit + (um - spec.refUm) / spec.umPerUnit;
-  u = (spec.unit === '눈금') ? Math.round(u * 10) / 10 : Math.round(u);
-  const main = grindValueText((spec.unit === '눈금') ? u.toFixed(1) : String(u), spec.unit);
+  const r = recGrindUmRange(um);
+  const unitAt = function(v){
+    let u = spec.refUnit + (v - spec.refUm) / spec.umPerUnit;
+    return (spec.unit === '눈금' || spec.unit === '단계') ? Math.round(u * 10) / 10 : Math.round(u);
+  };
+  const uC = unitAt(r.center), uL = unitAt(r.low), uH = unitAt(r.high);
+  const fmt = function(u){ return (spec.unit === '눈금' || spec.unit === '단계') ? Number(u).toFixed(1) : String(u); };
+  const rangeStr = (uL === uH) ? fmt(uL) : (fmt(uL) + '~' + fmt(uH));
+  const main = grindValueText(rangeStr, spec.unit);
   let dial = '';
   if (spec.dialName && spec.dialPerUnit){
-    const d = spec.dialRef + (u - spec.refUnit) * spec.dialPerUnit;
-    dial = spec.dialName + ' ' + (Math.round(d * 10) / 10);
+    const dC = spec.dialRef + (uC - spec.refUnit) * spec.dialPerUnit;
+    const dL = spec.dialRef + (uL - spec.refUnit) * spec.dialPerUnit;
+    const dH = spec.dialRef + (uH - spec.refUnit) * spec.dialPerUnit;
+    const f1 = function(v){ return (Math.round(v * 10) / 10).toFixed(1); };
+    dial = spec.dialName + ' ' + (f1(dL) === f1(dH) ? f1(dL) : (f1(dL) + '~' + f1(dH)));
   }
   const text = (dial ? dial + ' · ' : '') + main;
   const recipeText = dial ? (dial + ' (' + main + ')') : main;
-  return { known:true, units:u, unit:spec.unit, dial:dial, text:text, recipeText:recipeText, short:text, spec:spec };
+  return { known:true, fromChart:false, units:uC, unit:spec.unit, value:fmt(uC), dial:dial, text:text, recipeText:recipeText, short:recipeText, spec:spec };
 }
 /* 추천에 쓸 단계 — 침출형은 프렌치프레스, 원뿔(60°)은 V60, 플랫·밸브형은 푸어오버 */
 function recGrindMethodKey(dripper, input){
@@ -23343,6 +23805,18 @@ function recProfileMetaLine(p, kind){
   }
   return bits.join(' · ');
 }
+/* v45 — 추천 프로파일 원문 참고치와 라이브러리 기본 grindUm 이 다른 항목 정리(카스야·April·윈튼).
+   라이브러리 기본값(grindUm)을 환산 기준으로 쓰고, 참고치 차이는 화면에 그대로 밝힌다. */
+const REC_PROFILE_LIB_GRIND_NOTE = {
+  'lib-kasuya-46': '프로파일 원문 참고 C40 약 31클릭(≈930μm) vs 라이브러리 1200μm — 라이브러리 원문(약 1200μm · C40 40~45클릭)을 기본값으로 사용',
+  'lib-april-2019': '프로파일 참고 추정 680~820μm vs 라이브러리 960μm(C40 30~34클릭 중간) — 라이브러리 기본값을 사용',
+  'lib-winton-5pour': '프로파일 Comandante 약 30클릭(≈900μm) — 라이브러리 880μm와 근사(±10% 범위 안)'
+};
+function recProfileGrindNote(match){
+  if (!match) return '';
+  const lid = match.library_id || '';
+  return REC_PROFILE_LIB_GRIND_NOTE[lid] || '';
+}
 function recProfileBasisHtml(match, kind, immersionStyle){
   const esc = escapeHtml;
   const out = [];
@@ -23353,6 +23827,8 @@ function recProfileBasisHtml(match, kind, immersionStyle){
     if (match.source) out.push('<div class="rda-line">출처: ' + esc(String(match.source)) + (match.verified ? ' · 검증 ' + esc(String(match.verified)) : '') + '</div>');
     if (kind === 'brew' && match.library_id){
       out.push('<div class="rda-line">레시피북에 같은 레시피가 <b>' + esc(recLibraryNameOf(match.library_id) || match.library_id) + '</b>(으)로 수록되어 있습니다.</div>');
+      const gnote = recProfileGrindNote(match);
+      if (gnote) out.push('<div class="rda-line">분쇄도 참고치: ' + esc(gnote) + '</div>');
     }
     out.push('<div class="rda-line">' + (kind === 'espresso'
       ? '이 머신에 맞는 공식·검증 샷 프로파일을 기준으로 도징·수율·온도·PI를 채웠습니다.'
@@ -23453,7 +23929,13 @@ function grindStageNotation(grinderName, stageKey){
     stageLabel: row.label || recGrindStageLabel(key),
     rangeText: row.setting,
     example: (conv && conv.known) ? conv.recipeText : '',
-    notation: chart.notation || ''
+    notation: chart.notation || '',
+    slopeText: (conv && conv.slopeText) || '',
+    roundText: (conv && conv.roundText) || '',
+    mismatchText: (conv && conv.mismatchText) || '',
+    bandNote: (conv && conv.bandNote) || '',
+    rangeNote: (conv && conv.rangeNote) || '',
+    basisNote: (conv && conv.basisNote) || ''
   };
 }
 function syncGrindAdjustUI(){
@@ -23484,17 +23966,349 @@ function syncGrindAdjustUI(){
       hint.innerHTML = '이 그라인더 표기 <b>' + escapeHtml(note.unit) + '</b> · ' + escapeHtml(note.stageLabel)
         + ' <span class="gu">' + escapeHtml(note.rangeText) + '</span>'
         + (note.example ? ' — 예: <b>' + escapeHtml(note.example) + '</b>' : '');
+      if (hint.dataset) hint.dataset.baseHtml = hint.innerHTML;
     }
   } else {
     input.setAttribute('placeholder', '1.8 (54클릭)');
-    if (hint) hint.innerHTML = '이 그라인더는 분쇄도표가 없어 <b>' + escapeHtml(style) + '</b> 방식만 표시합니다 — 목표 μm에 맞춰 조절하세요';
+    if (hint){
+      hint.innerHTML = '이 그라인더는 분쇄도표가 없어 <b>' + escapeHtml(style) + '</b> 방식만 표시합니다 — 목표 μm에 맞춰 조절하세요';
+      if (hint.dataset) hint.dataset.baseHtml = hint.innerHTML;
+    }
   }
+}
+/* v45 — μm/그라인더 변경으로 재환산된 범위·표 기준·스텝 불일치를 분쇄도 힌트에 덧붙인다 */
+function grindHintShowConv(conv){
+  const hint = $('#rGrindHint');
+  if (!hint || !conv || !conv.known || !conv.bandNote) return;
+  if (!hint.dataset) return;
+  if (hint.dataset.baseHtml == null) hint.dataset.baseHtml = hint.innerHTML;
+  hint.innerHTML = hint.dataset.baseHtml
+    + '<br><b>' + escapeHtml(conv.recipeText) + '</b> · ' + escapeHtml(conv.basisNote)
+    + (conv.slopeText ? '<br>' + escapeHtml(conv.slopeText) + (conv.roundText ? ' · ' + escapeHtml(conv.roundText) : '') : '')
+    + (conv.mismatchText ? '<br>⚠️ ' + escapeHtml(conv.mismatchText) : '')
+    + (conv.rangeNote ? '<br>' + escapeHtml(conv.rangeNote) : '');
+}
+/* v44 (2026-12-21) 레시피 편집 시트 실시간 재환산 — 그라인더나 μm(#rGrindUm)를 바꿀 때만
+   현재 μm 기준으로 #rGrind 를 새 그라인더의 클릭·다이얼 값으로 자동 채운다.
+   · #rGrind 를 사용자가 직접 타이핑할 때는 이 함수를 부르지 않고, dataset.userEdit 로 표시해 둔다.
+   · 장비 DB(분쇄도표)가 아직 안 불러와졌으면 로드 후 한 번 더 계산한다(그 사이 사용자가 #rGrind 를
+     직접 고쳤으면 덮어쓰지 않는다).
+   · 분쇄도표가 없거나 μm 가 없으면 #rGrind 를 건드리지 않는다. */
+var recipeSheetGrindPending = 0;
+function recipeSheetGrindFromUm(opts){
+  opts = opts || {};
+  const inp = $('#rGrind');
+  if (!inp) return false;
+  if (opts.userEvent && inp.dataset) delete inp.dataset.userEdit;
+  if (!opts.userEvent && inp.dataset && inp.dataset.userEdit === '1') return false;
+  const grinder = String(($('#rGrinder') || {}).value || '').trim();
+  const umRaw = String(($('#rGrindUm') || {}).value || '').trim();
+  if (!grinder || umRaw === '') return false;
+  const um = num(umRaw, null);
+  if (um == null || !isFinite(um) || !(um > 0)) return false;
+  const stageKey = (typeof grindStageKeyForSheet === 'function') ? grindStageKeyForSheet() : 'pourover';
+  const conv = recGrindRef(grinder, um, stageKey);
+  if (typeof GearDB !== 'undefined' && GearDB.state !== 'ready' && typeof loadGearCatalog === 'function' && (!conv || !conv.fromChart)){
+    if (!recipeSheetGrindPending){
+      recipeSheetGrindPending = 1;
+      loadGearCatalog().then(function(){
+        if (!recipeSheetGrindPending) return;   /* 그 사이 시트를 다시 열었거나 닫았으면 생략 */
+        recipeSheetGrindPending = 0;
+        const m = $('#recipeModal');
+        if (m && m.classList.contains('open')) recipeSheetGrindFromUm({ retry:true });
+      });
+    }
+    if (!conv || !conv.known || !conv.recipeText) return false;
+  }
+  if (!conv || !conv.known || !conv.recipeText) return false;
+  inp.value = grindDefaultTextOfConv(conv);
+  if (inp.dataset){ delete inp.dataset.userEdit; inp.dataset.autoFromUm = '1'; }
+  if (typeof grindHintShowConv === 'function') grindHintShowConv(conv);
+  return true;
+}
+
+/* ======================================================================
+   v45 (2026-12-21) 개인 추출 데이터 점진 보정 — DB.prefs.personalGrind (기기 로컬 전용)
+   ----------------------------------------------------------------------
+   · 전역 기준표·차트·레시피는 바꾸지 않는다. 이 구조는 scope:'personal-local' 로만 저장되고
+     백업(exportJSON → prefs)에 자동 포함된다.
+   · 키 계층(깊은 순): L1 bean:원두|grinder  → L2 fp:국가|가공|배전도|드리퍼형태|그라인더
+     → L3 roast:배전도|가공|드리퍼형태|그라인더 → L4 grinder:그라인더.
+   · 로그의 시간(우선)·수율 추정·맛 점수에서 부호를 뽑고(음수=곱게, 양수=굵게) 30일 반감기로
+     감쇄 누적한다. W>=3 · |E/W|>=0.4 · 방향 일치일 때만 deltaUm = clamp(round5(10×E), ±0.10c).
+   · 적용 시에는 항상 '개인 보정 · 전역 기준 아님' 라벨을 붙인다. 전역 승격은 하지 않는다.
+   ====================================================================== */
+const PERSONAL_GRIND_VERSION = 1;
+const PERSONAL_GRIND_BASE_VERSION = REC_ROAST_BASE.version;
+const PERSONAL_GRIND_HALF_LIFE_DAYS = 30;
+function personalIsoDay(ts){
+  const d = new Date(Number(ts) || Date.now());
+  const p = function(n){ return (n < 10 ? '0' : '') + n; };
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+}
+function personalGrindEmpty(){
+  return { version: PERSONAL_GRIND_VERSION, scope: 'personal-local', createdAt: new Date().toISOString(), updatedAt: new Date().toISOString(),
+    baseVersion: PERSONAL_GRIND_BASE_VERSION, store: {}, events: [] };
+}
+function personalGrindEnsure(){
+  if (!DB.prefs || typeof DB.prefs !== 'object') DB.prefs = defaultPrefs();
+  let pg = DB.prefs.personalGrind;
+  if (!pg || typeof pg !== 'object') pg = DB.prefs.personalGrind = personalGrindEmpty();
+  if (!pg.store || typeof pg.store !== 'object') pg.store = {};
+  if (!Array.isArray(pg.events)) pg.events = [];
+  pg.version = PERSONAL_GRIND_VERSION; pg.scope = 'personal-local';
+  if (!pg.baseVersion) pg.baseVersion = PERSONAL_GRIND_BASE_VERSION;
+  return pg;
+}
+function personalGrindReset(key){
+  const pg = personalGrindEnsure();
+  if (key){ delete pg.store[key]; pg.events = pg.events.filter(function(e){ return e && e.key !== key; }); }
+  else { pg.store = {}; pg.events = []; }
+  pg.updatedAt = new Date().toISOString();
+  return true;
+}
+function personalGrindKeysFor(o){
+  o = o || {};
+  const grinder = String(o.grinder || '').trim().replace(/\s+/g, ' ');
+  if (!grinder) return [];
+  const processKey = String(o.processKey || recProcessSpec(o.process || '').key || '');
+  const roastKey = String(o.roastKey || recRoastSpec(o.roast || '').key || '');
+  const hasAg = (o.agtron != null && o.agtron !== '' && isFinite(Number(o.agtron)));
+  const agtronKey = hasAg ? ('#' + Number(o.agtron)) : roastKey;
+  const shape = String(o.dripperShape || 'cone');
+  const fp = String(o.beanFingerprint || '').trim() || '?';
+  const keys = [];
+  if (o.beanId) keys.push({ level:'L1', key:'bean:' + o.beanId + '|grinder:' + grinder });
+  keys.push({ level:'L2', key:'fp:' + fp + '|' + processKey + '|' + agtronKey + '|' + shape + '|' + grinder });
+  keys.push({ level:'L3', key:'roast:' + agtronKey + '|' + processKey + '|' + shape + '|' + grinder });
+  keys.push({ level:'L4', key:'grinder:' + grinder });
+  return keys;
+}
+/* 로그 → 개인 보정에 쓰는 중심 μm. 값이 없으면 억지 추정하지 않고 null(제외). */
+function personalGrindLogCenterUm(log){
+  if (!log) return null;
+  let v = (log.centerUm != null && isFinite(Number(log.centerUm)) && Number(log.centerUm) > 0) ? Number(log.centerUm) : null;
+  if (v == null && log.grindUm != null && isFinite(Number(log.grindUm)) && Number(log.grindUm) > 0) v = Number(log.grindUm);
+  if (v == null && log.recipeId){ const r = recipeById(log.recipeId); if (r && r.grindUm != null && isFinite(Number(r.grindUm)) && Number(r.grindUm) > 0) v = Number(r.grindUm); }
+  return v;
+}
+function personalGrindEdited(log){
+  if (!log) return false;
+  if (log.noteEditedAt) return true;
+  if (Array.isArray(log.flavors) && log.flavors.length) return true;
+  const sc = log.scores || {};
+  const ks = ['sweet','acid','mouth','after','body'];
+  for (let i = 0; i < ks.length; i++){ if (sc[ks[i]] != null && Number(sc[ks[i]]) !== 5) return true; }
+  return false;
+}
+function personalGrindTargetTime(log){
+  if (!log) return null;
+  if (log.targetTimeSec != null && isFinite(Number(log.targetTimeSec)) && Number(log.targetTimeSec) > 0) return Number(log.targetTimeSec);
+  if (Array.isArray(log.plan) && log.plan.length){
+    const last = log.plan[log.plan.length - 1];
+    const end = Number(last && last.endTimeSec);
+    if (isFinite(end) && end > 0) return end;
+  }
+  if (log.recipeId){ const r = recipeById(log.recipeId); if (r && r.targetTimeSec != null && Number(r.targetTimeSec) > 0) return Number(r.targetTimeSec); }
+  return null;
+}
+function personalGrindLogTime(log){
+  const t = Number(log && log.noteEditedAt) || Number(log && log.savedAt) || Number(log && log.createdAt) || Date.now();
+  return t;
+}
+/* 로그 하나 → 신호 s(−1/0/+1)와 가중치 w, 이유 */
+function personalGrindSignal(log){
+  if (!log || log.kind !== 'pour') return { s:0, w:0, why:'푸어 기록 아님' };
+  if (log.weightStalled || (log.weightStallCount && log.weightStallCount > 0)) return { s:0, w:0, why:'무게 수신 중단(가중 0)' };
+  const centerUm = personalGrindLogCenterUm(log);
+  if (!(centerUm > 0)) return { s:0, w:0, why:'μm 없음 — 표본 제외' };
+  const edited = personalGrindEdited(log);
+  const autoSaved = !!log.autoSaved;
+  const blindW = (autoSaved && !edited) ? 0.3 : 0.5;   /* 자동 저장·노트 미수정 0.3 · 기본 0.5 */
+  /* 시간 축(실행 축, 우선) */
+  let sTime = 0, whyTime = '', validTime = false;
+  const dur = Number(log.duration), target = personalGrindTargetTime(log);
+  if (target > 0 && isFinite(dur) && dur > 0){
+    if (dur <= target - 15){ sTime = -1; whyTime = '시간 ' + Math.round(target - dur) + '초 빠름'; }
+    else if (dur >= target + 15){ sTime = 1; whyTime = '시간 ' + Math.round(dur - target) + '초 느림'; }
+    validTime = (dur > 0 && Number(log.finalWeight) > 0 && Array.isArray(log.plan) && log.plan.length > 0);
+  }
+  /* 수율 추정 축 */
+  let sEy = 0, whyEy = '';
+  try {
+    const est = anaEstimate(log);
+    if (est && isFinite(Number(est.ey))){
+      if (est.ey < 18){ sEy = -1; whyEy = '예상 수율 ' + est.ey + '% (연함)'; }
+      else if (est.ey > 22){ sEy = 1; whyEy = '예상 수율 ' + est.ey + '% (진함)'; }
+    }
+  } catch (e){}
+  /* 맛 점수·향미 축 — 사용자가 실제로 수정한 경우만 */
+  let sTaste = 0, whyTaste = '';
+  if (edited){
+    const sc = log.scores || {};
+    const acid = Number(sc.acid), sweet = Number(sc.sweet), body = Number(sc.body), after = Number(sc.after);
+    if (isFinite(acid) && acid >= 7 && ((Number(sweet) + Number(body)) / 2) <= 4){ sTaste = -1; whyTaste = '맛: 시고 묽음'; }
+    const smoky = Array.isArray(log.flavors) && log.flavors.some(function(f){ return f && /탄맛/.test(String(f.name || '')) && Number(f.intensity || 0) >= 3; });
+    if (!sTaste && (smoky || (isFinite(after) && after >= 8 && acid <= 3 && body >= 6))){ sTaste = 1; whyTaste = '맛: 쓰고 떫음'; }
+  }
+  /* 같은 방향만 채택 — 축이 서로 충돌하면 s=0 */
+  const axes = [];
+  if (sTime) axes.push({ s:sTime, axis:'time', why:whyTime });
+  if (sEy) axes.push({ s:sEy, axis:'ey', why:whyEy });
+  if (sTaste) axes.push({ s:sTaste, axis:'taste', why:whyTaste });
+  if (!axes.length) return { s:0, w:0, why:'신호 없음' };
+  for (let i = 1; i < axes.length; i++){
+    if (axes[i].s !== axes[0].s) return { s:0, w:0, why:'축 충돌(' + axes[0].axis + ' ' + axes[0].s + ' vs ' + axes[i].axis + ' ' + axes[i].s + ') — 제외' };
+  }
+  const pri = axes[0];
+  /* 같은 방향으로 모인 축의 가중치를 합산 — 시간 우선(0.5, 자동·미수정 0.3) + 유효 duration/finalWeight 0.2 + 수율 0.3 + 맛 0.3 + noteEditedAt 0.2 */
+  let w = 0;
+  if (sTime) w += ((autoSaved && !edited) ? 0.3 : 0.5) + (validTime ? 0.2 : 0);
+  if (sEy) w += 0.3;
+  if (sTaste) w += 0.3;
+  if (edited) w += 0.2;
+  if (pri.axis === 'ey' && !sTime) w = 0.3 + (edited ? 0.2 : 0);
+  if (pri.axis === 'taste' && !sTime && !sEy) w = 0.3;
+  w = Math.round(w * 100) / 100;
+  return { s: pri.s, w: w, why: axes.map(function(a){ return a.why; }).join(' · '), axis: pri.axis };
+}
+/* 저장된 로그 전체로 개인 보정을 다시 계산(멱등 · 노트 수정·삭제 반영) */
+function personalGrindRebuild(){
+  const pg = personalGrindEnsure();
+  pg.store = {}; pg.events = [];
+  const logs = (DB.logs || []).filter(function(l){ return l && l.kind === 'pour'; });
+  logs.sort(function(a, b){ return personalGrindLogTime(a) - personalGrindLogTime(b); });
+  let prevAt = null;
+  logs.forEach(function(log){
+    const at = personalGrindLogTime(log);
+    if (prevAt != null && at > prevAt){
+      const days = (at - prevAt) / 86400000;
+      const factor = Math.pow(0.5, days / PERSONAL_GRIND_HALF_LIFE_DAYS);
+      if (factor < 0.9999) Object.keys(pg.store).forEach(function(k){ pg.store[k].E *= factor; pg.store[k].W *= factor; });
+    }
+    prevAt = at;
+    const centerUm = personalGrindLogCenterUm(log);
+    const keys = personalGrindKeysFor({
+      beanId: log.beanId, grinder: log.grinder,
+      beanFingerprint: log.beanFingerprint || '',
+      processKey: log.processKey || '', roastKey: log.roastKey || '',
+      agtron: (log.agtron != null && log.agtron !== '') ? log.agtron : null,
+      dripperShape: log.dripperShape || '',
+      process: log.process || '', roast: log.roast || ''
+    });
+    const sig = personalGrindSignal(log);
+    if (!(centerUm > 0) || !keys.length || !sig.s) return;
+    keys.forEach(function(kk){
+      let e = pg.store[kk.key];
+      if (!e) e = pg.store[kk.key] = { level: kk.level, key: kk.key, E: 0, W: 0, n: 0, signAgreement: 0, confidence: '하', deltaUm: 0, lastLogAt: '', lastUpdated: '', evidence: [] };
+      e.level = kk.level;
+      e.E += sig.w * sig.s; e.W += sig.w; e.n += 1;
+      e.signAgreement = e.W > 0 ? Math.round(Math.abs(e.E / e.W) * 100) / 100 : 0;
+      e.confidence = (e.W >= 6 && e.signAgreement >= 0.75) ? '상' : ((e.W >= 3 && e.signAgreement >= 0.6) ? '중' : '하');
+      e.deltaUm = recRound5(10 * e.E);
+      e.lastLogAt = personalIsoDay(at);
+      e.lastUpdated = personalIsoDay(Date.now());
+      e.evidence = (e.evidence || []).concat([log.id]).slice(-8);
+    });
+    pg.events.push({ logId: log.id, at: personalIsoDay(at), key: keys[0].key, centerUm: centerUm, deltaUm: sig.s * 10, signal: sig.s, weight: sig.w, note: sig.why });
+  });
+  if (pg.events.length > 200) pg.events = pg.events.slice(-200);
+  pg.updatedAt = new Date().toISOString();
+  pg.baseVersion = PERSONAL_GRIND_BASE_VERSION;
+  return pg;
+}
+/* 추천 중심 c 에 적용할 개인 보정 찾기 — 깊은 키(L1→L4) 하나만 사용 */
+function personalGrindLookup(opt){
+  opt = opt || {};
+  const pg = (DB.prefs && DB.prefs.personalGrind) ? DB.prefs.personalGrind : null;
+  if (!pg || !pg.store) return null;
+  const c = Number(opt.centerUm);
+  if (!(c > 0)) return null;
+  const keys = personalGrindKeysFor(opt);
+  for (let i = 0; i < keys.length; i++){
+    const e = pg.store[keys[i].key];
+    if (!e || !(e.W >= 3) || Math.abs(e.E / e.W) < 0.4) continue;
+    const raw = recRound5(10 * e.E);
+    const cap = Math.floor((0.10 * c) / 5) * 5;   /* 최대 ±0.10c — 5μm 단위 내림 */
+    const delta = clamp(raw, -cap, cap);
+    if (!delta) continue;
+    return { key: keys[i].key, level: keys[i].level, deltaUm: delta, rawDeltaUm: raw, E: e.E, W: e.W, n: e.n,
+      signAgreement: e.signAgreement, confidence: e.confidence, lastLogAt: e.lastLogAt, evidence: e.evidence || [], scope: 'personal-local',
+      label: '개인 보정 ' + (delta > 0 ? '+' : '') + delta + 'μm (표본 ' + e.n + ' · ' + String(e.lastLogAt || '').slice(5) + ') · 전역 기준 아님' };
+  }
+  return null;
+}
+/* 추출 기록(푸어 로그)에 개인 보정 전제 필드를 채워 넣는다 — 저장 시점 스냅샷 */
+function personalGrindLogFields(log, r){
+  if (!log || log.kind !== 'pour') return log;
+  let bean = null;
+  if (log.beanId){ try { bean = beanById(log.beanId); } catch (e){} }
+  if (!bean && log.beanName){ bean = (DB.beans || []).filter(function(b){ return b && b.name === log.beanName && (typeof beanKind !== 'function' || beanKind(b) !== 'espresso'); })[0] || null; }
+  const roastTxt = (r && typeof recipeRoast === 'function' ? recipeRoast(r) : '') || (bean && bean.roast) || log.roast || '';
+  const rs = recRoastSpec(roastTxt, bean);
+  const ps = recProcessSpec((bean && bean.process) || log.process || '');
+  const prof = recDripperProfile((r && r.dripper) || log.dripper || '');
+  let center = null;
+  if (log.centerUm != null && isFinite(Number(log.centerUm)) && Number(log.centerUm) > 0) center = Number(log.centerUm);
+  else if (log.grindUm != null && isFinite(Number(log.grindUm)) && Number(log.grindUm) > 0) center = Number(log.grindUm);
+  else if (r && r.grindUm != null && isFinite(Number(r.grindUm)) && Number(r.grindUm) > 0) center = Number(r.grindUm);
+  log.centerUm = center;
+  log.grindUm = (log.grindUm != null && isFinite(Number(log.grindUm)) && Number(log.grindUm) > 0) ? Number(log.grindUm) : center;
+  log.grindSource = log.grindSource || (r ? (r.recommended ? 'recommend' : 'recipe') : 'manual');
+  const ag = recRoastAgtronOfBean(bean);
+  log.agtron = (ag != null) ? ag : (log.agtron != null ? log.agtron : '');
+  log.roastKey = rs.key;
+  log.processKey = ps.key;
+  log.dripperShape = prof.type || 'cone';
+  log.beanFingerprint = bean ? String(bean.country || bean.brand || '').trim() : String(log.beanFingerprint || '').trim();
+  const gnum = String((r && r.grind) || log.grind || '').match(/(\d+(?:\.\d+)?)/);
+  log.grinderSettingNum = gnum ? Number(gnum[1]) : null;
+  if (log.targetTimeSec == null){ const tt = personalGrindTargetTime(log); if (tt > 0) log.targetTimeSec = tt; }
+  if (log.grindBand == null || log.grindBand === ''){
+    try {
+      if (log.grinder && center > 0){
+        const conv = recGrindRef(log.grinder, center, recGrindMethodKey(prof, { dripper: (r && r.dripper) || log.dripper || '', immersion: (r && r.immersionGear) || '' }));
+        if (conv && conv.known && conv.bandKey) log.grindBand = conv.bandKey;
+      }
+    } catch (e){}
+  }
+  if (log.grindBand == null) log.grindBand = '';
+  if (log.personalDeltaUm == null) log.personalDeltaUm = 0;
+  if (log.noteEditedAt == null) log.noteEditedAt = null;
+  return log;
+}
+/* 추천 근거 안내에 붙는 분쇄도 기준·범위·출처·오차 경고 HTML */
+function recGrindExplainHtml(rec){
+  if (!rec) return '';
+  const esc = escapeHtml;
+  const out = [];
+  const start = (rec.startUm != null ? rec.startUm : rec.um);
+  out.push('<div class="rda-sub" style="margin-top:8px">📏 분쇄도 기준 (v45 · 재조정안 A)</div>');
+  out.push('<div class="rda-line">시작점 <b>' + start + 'μm</b> · <b>' + rec.umLow + '~' + rec.umHigh + 'μm</b> (±10%) · 배전도 ' + esc(rec.roast.sourceLabel || rec.roast.label || '') + '</div>');
+  out.push('<div class="rda-line">기준 ' + esc(String(rec.roast.baseUm != null ? rec.roast.baseUm : rec.roast.um)) + 'μm + 가공 ' + esc(rec.process.key) + ' ' + (rec.process.umAdj > 0 ? '+' : '') + rec.process.umAdj + 'μm'
+    + (rec.process.umStatus ? ' (' + esc(rec.process.umStatus) + ')' : '') + ' + 드리퍼 ' + esc(rec.dripper.key || 'default') + ' ' + (rec.dripper.umAdj > 0 ? '+' : '') + (rec.dripper.umAdj || 0) + 'μm (드리퍼 보정 미검증)</div>');
+  if (rec.roastUnknown) out.push('<div class="rda-line">⚠️ ' + esc(rec.roast.sourceLabel || '배전도 미확인 — 중배전(695μm) 기준') + '으로 시작했습니다</div>');
+  if (rec.personal) out.push('<div class="rda-line"><b>' + esc(rec.personal.label) + '</b></div>');
+  const g = rec.grinder;
+  if (g && g.known && g.bandNote){
+    out.push('<div class="rda-line">그라인더 <b>' + esc(rec.grinderName || '') + '</b> → <b>' + esc(g.recipeText) + '</b> · ' + esc(g.bandNote) + '</div>');
+    const errBits = [];
+    if (g.slopeText) errBits.push(esc(g.slopeText));
+    if (g.roundText) errBits.push(esc(g.roundText));
+    if (errBits.length) out.push('<div class="rda-line">' + errBits.join(' · ') + '</div>');
+    if (g.mismatchText) out.push('<div class="rda-line">⚠️ ' + esc(g.mismatchText) + '</div>');
+    if (g.rangeNote) out.push('<div class="rda-line">' + esc(g.rangeNote) + '</div>');
+  } else if (rec.grinderName){
+    out.push('<div class="rda-line">그라인더 <b>' + esc(rec.grinderName) + '</b> — ' + esc((g && g.text) ? g.text : '눈금 정보 없음') + '</div>');
+  }
+  out.push('<div class="rda-line" style="opacity:.82">기준값 출처: ' + esc(REC_ROAST_BASE.sourcePolicy) + ' · ' + esc(REC_ROAST_BASE.steps[0].source) + ' 등 8단계 · 교차확인 SCA 310-2021 원뿔 425~850 / 플랫 589~1168μm · Mahlkönig 500~800μm</div>');
+  return out.join('');
 }
 
 /* 추천 계산 ------------------------------------------------------------ */
 function buildRecommendation(input){
   input = input || {};
-  const roast = recRoastSpec(input.roast);
+  const roast = recRoastSpec(input.roast, input.bean);
   const proc = recProcessSpec(input.process);
   const immersionRaw = String(input.immersion || '').trim();
   /* 원뿔 전용 스위치(타임모어 델타 스위치 — 카탈로그: '베이스 없는 V60형 콘 전용')는 플랫바텀·사다리꼴
@@ -23513,14 +24327,28 @@ function buildRecommendation(input){
   const tempBase = roast.temp;
   const temp = Math.round(clamp(tempBase + tempProcAdj + tempModeAdj, 80, 97));
   const dripperPick = recDripperPick(roast);
-  const um = Math.round(clamp(roast.um + proc.umAdj + dripper.umAdj, 500, 1100) / 5) * 5;
+  /* v45 — 전역 시작점(기준값 + 가공 + 드리퍼) → 개인 보정(있다면) → ±10% 범위.
+     rec.um 은 설계대로 '전역 시작점'으로 두고, 화면·레시피 저장에는 startUm(개인 보정 포함)을 쓴다. */
+  const globalUm = recRound5(clamp(roast.um + proc.umAdj + dripper.umAdj, 150, 1500));
+  const pBean = input.bean || null;
+  const personal = personalGrindLookup({
+    centerUm: globalUm,
+    beanId: pBean && pBean.id ? pBean.id : '',
+    beanFingerprint: pBean ? String(pBean.country || pBean.brand || '').trim() : '',
+    grinder: input.grinder || '', processKey: proc.key, roastKey: roast.key,
+    agtron: roast.agtron, dripperShape: dripper.type || 'cone'
+  });
+  const centerUm = personal ? recRound5(globalUm + personal.deltaUm) : globalUm;
+  const umRange = recGrindUmRange(centerUm);
+  const um = globalUm;
+  const startUm = centerUm;
   const flow = Math.round(clamp(roast.flow + dripper.flowAdj, 3.0, 6.0) * 10) / 10;
   const ratio = roast.ratio + proc.ratioAdj;
   const totalLiquid = Math.max(30, Math.round(dose * ratio / 5) * 5);
   const ice = iceMode ? Math.max(0, Math.round(totalLiquid * 0.4 / 5) * 5) : 0;
   const water = totalLiquid - ice; /* 드리퍼에 붓는 온수 */
   const grindMethod = recGrindMethodKey(dripper, input);
-  const grindRef = recGrindRef(input.grinder, um, grindMethod);
+  const grindRef = recGrindRef(input.grinder, startUm, grindMethod);
   let steps, drawdownSec, totalTime;
   let immersionStyle = null;      /* 검증 DB 패턴을 따랐을 때만 채운다 */
   let tempDrop = null;            /* 온도 드롭 하이브리드: {from, to} */
@@ -23623,7 +24451,12 @@ function buildRecommendation(input){
   return {
     roast:roast, process:proc, dripper:dripper, grinder:grindRef, grindMethod:grindMethod, dripperPick:dripperPick,
     mode: iceMode ? 'ice' : 'hot', dose:dose, tempBase:tempBase, tempProcAdj:tempProcAdj,
-    tempModeAdj:tempModeAdj, temp:temp, um:um, flow:flow,
+    tempModeAdj:tempModeAdj, temp:temp, um:um, globalUm:um, startUm:startUm, umLow:umRange.low, umHigh:umRange.high,
+    umRange: { center: startUm, low: umRange.low, high: umRange.high, text: startUm + 'μm (' + umRange.low + '~' + umRange.high + 'μm ±10%)' },
+    personal: personal, personalDeltaUm: personal ? personal.deltaUm : 0, personalCenterUm: personal ? startUm : null,
+    roastSource: roast.source, roastSourceLabel: roast.sourceLabel, roastUnknown: !!roast.unknown,
+    processStatus: proc.umStatus || '', processSource: proc.umSource || '',
+    flow:flow,
     ratio:ratio, totalLiquid:totalLiquid, water:water, ice:ice,
     bypassG: dripper.bypassG || 0, drawdownSec:drawdownSec, totalTime:totalTime, steps:steps,
     immersionStyle: immersionStyle || null, tempDrop: tempDrop || null,
@@ -23830,7 +24663,10 @@ function confirmRoutine(){
 
 function recMemo(rec){
   const parts = [];
-  parts.push(rec.roast.label + ' · ' + rec.process.key + ' → ' + rec.temp + '℃ · ' + rec.um + 'μm · 1:' + (Math.round((rec.totalLiquid / rec.dose) * 10) / 10));
+  const startUm = (rec.startUm != null ? rec.startUm : rec.um);
+  parts.push(rec.roast.label + ' · ' + rec.process.key + ' → ' + rec.temp + '℃ · 시작점 ' + startUm + 'μm (' + rec.umLow + '~' + rec.umHigh + 'μm ±10%) · 1:' + (Math.round((rec.totalLiquid / rec.dose) * 10) / 10));
+  if (rec.personal) parts.push(rec.personal.label);
+  if (rec.roastUnknown) parts.push(rec.roast.sourceLabel || '배전도 미확인 — 중배전(695μm) 기준');
   if (rec.dripperPick) parts.push('추천 드리퍼 ' + rec.dripperPick.text + ' (' + rec.dripperPick.band + ') → ' + rec.dripperPick.reason);
   parts.push('드리퍼 ' + rec.dripperName + ' → ' + rec.dripper.summary);
   if (rec.immersionStyle) parts.push('침지·하이브리드 ' + rec.immersionStyle.label + ' (' + rec.immersionStyle.refName + ')');
@@ -23839,7 +24675,7 @@ function recMemo(rec){
     ? '침출 장비 ' + rec.immersionName + ' (밸브 닫아 ' + (rec.dripper.steepSec || 45) + '초 뜸)'
     : '침출 장비 ' + rec.immersionName + ' → '
       + (rec.dripper.type === 'immersion' ? '전량 담갔다 내림' : '밸브 닫아 ' + (rec.dripper.steepSec || 45) + '초 담갔다 열어 배수'));
-  if (rec.grinder.known) parts.push('그라인더 ' + rec.grinderName + ' ' + rec.grinder.recipeText);
+  if (rec.grinder.known) parts.push('그라인더 ' + rec.grinderName + ' ' + rec.grinder.recipeText + (rec.grinder.outOfBand ? ' (표 밴드 밖)' : '') + (rec.grinder.bandNote ? ' — ' + rec.grinder.bandNote : ''));
   if (rec.profileMatch) parts.push('근거 프로파일 ' + (rec.profileMatch.name_ko || '') + ' (' + recProfileBadgeOf(rec.profileMatch) + ')');
   if (rec.waterAdvice && rec.waterAdvice.pick) parts.push('물 ' + rec.waterAdvice.pick.name + ' (GH ' + rec.waterAdvice.pick.ghText + ' · KH ' + rec.waterAdvice.pick.khText + ')');
   if (rec.mode === 'ice') parts.push('아이스: 온수 ' + rec.water + 'g + 얼음 ' + rec.ice + 'g (총 ' + rec.totalLiquid + 'g)');
@@ -23924,7 +24760,7 @@ function fillRecipeSheetFromRecommendation(dbReady, profReady){
   const setv = function(sel, v){ const el = $(sel); if (el && v != null) el.value = v; };
   const bean = sheetSelectedBean();
   const roastTxt = ($('#rRoast') ? String($('#rRoast').value || '').trim() : '') || (bean && bean.roast) || '';
-  const roastKey = recRoastSpec(roastTxt).key;
+  const roastKey = recRoastSpec(roastTxt, bean).key;
   const processKey = recProcessSpec((bean && bean.process) || '').key;
   const grinder = ($('#rGrinder') ? String($('#rGrinder').value || '').trim() : '');
   const doseNow = parseNumStrict(($('#rDose') || {}).value);
@@ -24058,8 +24894,9 @@ function fillRecipeSheetFromRecommendation(dbReady, profReady){
   setv('#rWater', rec.water);
   setv('#rIce', rec.ice);
   initRecipeDrinkMode(rec.ice);   /* 핫/아이스 토글도 추천 결과에 맞춘다 */
-  setv('#rGrindUm', rec.um);
+  setv('#rGrindUm', (rec.startUm != null ? rec.startUm : rec.um));
   if (rec.grinder.known && rec.grinder.recipeText) setv('#rGrind', rec.grinder.recipeText);
+  if (rec.grinder && rec.grinder.known) grindHintShowConv(rec.grinder);
   const box = $('#rSteps');
   if (box){
     /* 침출(밸브 닫기)·단계 온도까지 스냅숏에 넘겨야 체크박스가 실제로 켜진다.
@@ -24076,11 +24913,12 @@ function fillRecipeSheetFromRecommendation(dbReady, profReady){
   if (explain){
     explain.innerHTML = recDripperAdviceHtml(rec.roast.key, rec.process.key, rec.dripperName,
       { title:'스마트 추천 · 왜 이 드리퍼인가', bestNote:true, immersionName: rec.immersionName,
-        basisHtml: recProfileBasisHtml(rec.profileMatch, 'brew', rec.immersionStyle) });
+        basisHtml: recProfileBasisHtml(rec.profileMatch, 'brew', rec.immersionStyle) })
+      + recGrindExplainHtml(rec);
     explain.classList.toggle('hidden', !explain.innerHTML);
   }
   updateRecipeSummary();
-  toast('추천 레시피를 채웠어요 · ' + rec.temp + '℃ · ' + rec.um + 'μm · ' + fmtClock(rec.totalTime));
+  toast('추천 레시피를 채웠어요 · ' + rec.temp + '℃ · 시작점 ' + (rec.startUm != null ? rec.startUm : rec.um) + 'μm (' + rec.umLow + '~' + rec.umHigh + 'μm ±10%) · ' + fmtClock(rec.totalTime));
 }
 
 
@@ -24458,6 +25296,12 @@ function bindEvents(){
   ['#rName', '#rBeanName', '#rDripper', '#rGrinder', '#rGrind', '#rGrindUm', '#rTemp', '#rDose', '#rWater', '#rIce', '#rDuration', '#rPiSec', '#rMemo'].forEach(function(sel){
     const el = $(sel); if (el) el.addEventListener('input', updateRecipeSummary);
   });
+  /* v44 — 편집 시트에서 μm(#rGrindUm) 변경 시 선택된 그라인더 기준으로 #rGrind 자동 재환산.
+     #rGrind 를 직접 타이핑할 때는 표시만 남기고 자동 계산을 부르지 않는다(입력 방해 금지). */
+  const rGrindUmEl = $('#rGrindUm');
+  if (rGrindUmEl) rGrindUmEl.addEventListener('input', function(){ if (typeof recipeSheetGrindFromUm === 'function') recipeSheetGrindFromUm({ userEvent:true }); });
+  const rGrindEl = $('#rGrind');
+  if (rGrindEl) rGrindEl.addEventListener('input', function(){ if (this.dataset){ delete this.dataset.autoFromUm; this.dataset.userEdit = '1'; } });
   ['#rPiInclude'].forEach(function(sel){
     const el = $(sel); if (el) el.addEventListener('change', updateRecipeSummary);
   });
@@ -24518,6 +25362,10 @@ function bindEvents(){
         recipeSheetFilterTouched = false;
         autoRecipeSheetFilterFromDripper();
       }
+      /* v44 — 그라인더를 바꾸면 현재 레시피 기본 μm 기준으로 #rGrind 클릭·다이얼 자동 재환산 */
+      if (def[0] === '#rGrinderPick' && pick.value && pick.value !== RECIPE_GEAR_CUSTOM && typeof recipeSheetGrindFromUm === 'function'){
+        recipeSheetGrindFromUm({ userEvent:true });
+      }
     });
     const input = $(def[2]);
     if (input) input.addEventListener('input', function(){
@@ -24529,6 +25377,8 @@ function bindEvents(){
         recipeSheetFilterTouched = false;
         autoRecipeSheetFilterFromDripper();
       }
+      /* v44 — 그라인더 직접 입력 변경 시에도 #rGrind 자동 재환산 */
+      if (def[0] === '#rGrinderPick' && typeof recipeSheetGrindFromUm === 'function') recipeSheetGrindFromUm({ userEvent:true });
     });
   });
   /* 배전도를 고치면 현재 레시피에서 넘어온 드리퍼 잠금을 푼다 — 다시 추천할 때 최적 드리퍼를 고르도록 */
@@ -24560,6 +25410,7 @@ function bindEvents(){
   $('#selFlavors').addEventListener('click', function(e){
     const rm = e.target.closest('[data-frm]');
     if (rm){
+      draft.noteEditedAt = Date.now();
       draft.flavors.splice(num(rm.getAttribute('data-frm'), 0), 1);
       renderFlavorGroups();
       renderSelFlavors();
@@ -24569,7 +25420,7 @@ function bindEvents(){
     if (dot){
       const i = num(dot.getAttribute('data-fi'), 0);
       const n = num(dot.getAttribute('data-n'), 3);
-      if (draft.flavors[i]) draft.flavors[i].intensity = n;
+      if (draft.flavors[i]){ draft.flavors[i].intensity = n; draft.noteEditedAt = Date.now(); }
       renderSelFlavors();
     }
   });
@@ -24580,6 +25431,7 @@ function bindEvents(){
     const v = num(r.value, 5);
     if (!draft.scores) draft.scores = defaultScores();
     draft.scores[k] = v;
+    draft.noteEditedAt = Date.now();
     const lab = $('[data-scoreval="' + k + '"]');
     if (lab) lab.textContent = String(v);
   });
@@ -24898,6 +25750,7 @@ function bindEvents(){
   if ($('#bRoastChips')) $('#bRoastChips').addEventListener('click', function(e){
     const b = e.target.closest('[data-roast]');
     if (!b) return;
+    beanSheet.roastSource = 'chip';
     selectRoastStep(parseInt(b.getAttribute('data-roast'), 10));
   });
   if ($('#bDegasChips')) $('#bDegasChips').addEventListener('click', function(e){
