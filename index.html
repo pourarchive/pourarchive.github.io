@@ -115,7 +115,8 @@ ol,ul{margin:0;padding:0;list-style:none}
 .app{max-width:600px;margin:0 auto;padding:0 14px calc(12px + var(--safe-b));min-height:100vh}
 .topbar{
   position:sticky;top:0;z-index:40;
-  display:grid;grid-template-columns:48px 1fr 48px;align-items:center;
+  /* v54 — 왼쪽 칸(뒤로·[⚡ 간소화])과 오른쪽 칸(설정)을 같은 1fr 로 두어 로고는 화면 정중앙 그대로 */
+  display:grid;grid-template-columns:1fr auto 1fr;align-items:center;
   height:calc(72px + env(safe-area-inset-top, 0px));
   padding-top:env(safe-area-inset-top, 0px);
   margin:0 -14px 8px;
@@ -123,8 +124,17 @@ ol,ul{margin:0;padding:0;list-style:none}
   backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
   border-bottom:1px solid var(--line-soft);
 }
-.top-left{display:flex;justify-content:flex-start;padding-left:6px}
-.top-right{display:flex;justify-content:flex-end;padding-right:6px}
+.top-left{display:flex;justify-content:flex-start;align-items:center;gap:6px;min-width:0;padding-left:6px}
+.top-right{display:flex;justify-content:flex-end;align-items:center;padding-right:6px}
+/* v54 — 홈 상단 [⚡ 간소화] 원터치 버튼: 누르면 바로 가로 추출 계기판으로 들어간다(홈에서만 표시) */
+.top-left .top-pill.simple{
+  flex:none;display:inline-flex;align-items:center;gap:3px;height:32px;padding:0 10px;border-radius:999px;
+  border:1px solid var(--green);background:var(--green-soft);color:var(--green);
+  font-size:12.5px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;
+  touch-action:manipulation;-webkit-tap-highlight-color:transparent;
+}
+.top-left .top-pill.simple:active{transform:scale(.97)}
+.top-left .top-pill.simple .bolt{font-size:13px;line-height:1}
 .top-btn{
   width:42px;height:42px;padding:0;border:0;border-radius:12px;background:transparent;
   color:var(--txt-strong);display:flex;align-items:center;justify-content:center;
@@ -858,7 +868,7 @@ html[data-layout="mobile"] .app{max-width:600px}
 </div>
 <div class="app" id="app">
   <header class="topbar">
-    <div class="top-left"><button id="btnBack" class="top-btn back hidden" type="button" aria-label="뒤로">&#8249;</button></div>
+    <div class="top-left"><button id="btnBack" class="top-btn back hidden" type="button" aria-label="뒤로">&#8249;</button><button id="btnSimple" class="top-pill simple hidden" type="button" aria-label="간소화 — 바로 가로 추출 시작"><span class="bolt" aria-hidden="true">⚡</span> 간소화</button></div>
     <button id="logoHome" class="logo" type="button" aria-label="POUR ARCHIVE 홈">
       <span class="logo-lockup">
         <span class="lo-symbol" aria-hidden="true"></span>
@@ -1721,6 +1731,9 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .setting-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line-soft)}
 .setting-name{font-size:13.5px;font-weight:700}
 .setting-sub{font-size:11px;color:var(--dim);margin-top:2px;line-height:1.35}
+/* v54 — 간소화 시작 설정 블록 */
+#simpleStartBlock .setting-row{padding-top:2px;padding-bottom:10px;border-bottom:0}
+#simpleStartBlock .setting-label.sub{margin-top:2px}
 .switch{
   flex:none;width:46px;height:27px;border-radius:999px;border:1px solid var(--line);
   background:var(--surface3);position:relative;padding:0;transition:background .15s,border-color .15s;
@@ -1931,6 +1944,9 @@ body.expert-dash #expertDash{display:flex}
 /* ‹ 세로로 — 한 번에 세로 화면으로 돌아간다 */
 .ed-back{border-color:var(--dash-back-line);background:var(--dash-back-bg);color:var(--dash-back-text);font-weight:900;gap:4px}
 .ed-back .arw{font-size:1.15em;line-height:1;margin-top:-1px}
+/* v54 — [🏠 홈] — 가로 계기판을 깔끔하게 끝내고 홈 메뉴로 한 번에 나간다 */
+.ed-home{border-color:var(--dash-point-line);background:var(--dash-point-soft);color:var(--dash-point);font-weight:900;gap:4px}
+.ed-home .arw{font-size:1.05em;line-height:1}
 
 /* ---- 본문 ---- */
 .ed-main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:calc(var(--edh) * 0.032);overflow:hidden}
@@ -7253,6 +7269,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
     <div class="ed-topright">
       <button class="ed-pill" id="edScale" type="button" aria-label="저울 상태 · 저울 연결"><span class="dot"></span><span id="edScaleTxt">저울 연결</span></button>
       <button class="ed-gear" id="edSettings" type="button" aria-label="설정 열기">⚙</button>
+      <button class="ed-pill ed-home" id="edHome" type="button" aria-label="홈 메뉴로 나가기"><span class="arw" aria-hidden="true">🏠</span>홈</button>
       <button class="ed-pill ed-back" id="edPortrait" type="button" aria-label="세로 화면으로 돌아가기"><span class="arw" aria-hidden="true">‹</span>세로로</button>
     </div>
   </div>
@@ -7897,6 +7914,24 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
         <div class="hint" style="margin-top:6px">전문가는 실시간 그래프와 프로파일 정보를 함께, 초보자는 현재 무게만 화면 절반 크기로 보여 줍니다. 추출 화면의 [가로] 버튼으로 바로 전환할 수 있습니다.</div>
       </div>
 
+      <div class="setting-block" id="simpleStartBlock">
+        <div class="setting-label">간소화 시작 모드 (바로 가로 추출)</div>
+        <div class="setting-row">
+          <div>
+            <div class="setting-name">앱 시작 시 바로 간소화 화면으로 열기</div>
+            <div class="setting-sub">켜면 앱을 열자마자 홈 메뉴를 건너뛰고 바로 가로 추출 화면으로 들어갑니다. 기존 초보자/전문가 계기판 설정이 그대로 적용됩니다.</div>
+          </div>
+          <button id="toggleSimpleStart" class="switch" type="button" role="switch" aria-checked="false" aria-label="앱 시작 시 바로 간소화 화면으로 열기 켜기/끄기"><i></i></button>
+        </div>
+        <div class="setting-label sub">간소화 추출 모드</div>
+        <div class="seg" id="simpleModeToggle" role="group" aria-label="간소화 추출 모드">
+          <button type="button" data-simple="brew" aria-pressed="false">브루잉</button>
+          <button type="button" data-simple="espresso" aria-pressed="false">에스프레소</button>
+          <button type="button" data-simple="last" class="on" aria-pressed="true">마지막 사용</button>
+        </div>
+        <div class="hint" style="margin-top:6px">홈 화면 상단의 [⚡ 간소화] 버튼도 이 설정을 따릅니다. 가로 추출 화면에서는 [🏠 홈] 버튼으로 언제든 홈 메뉴로 나올 수 있습니다.</div>
+      </div>
+
       <div class="setting-block">
         <div class="setting-label">화면 스킨</div>
         <div class="skin-picker" id="themeToggle" role="group" aria-label="화면 스킨">
@@ -8161,6 +8196,7 @@ function defaultPrefs(){
     layout:'auto', sound:true, autoTare:true, espAutoStart:false, waterName:'', waterTds:'',
     espFreeDose:18.5,
     landscapeSkin:'expert',
+    simpleStart:false, simpleMode:'last',
     theme:'racing-green',
     seedClearedV1:false, immersionGearV1:false, immersionSplitV1:false, immersionSplitFixV2:false, blendComponentsV1:false, logsInIdb:false
   };
@@ -8747,6 +8783,9 @@ function loadDB(){
   if (DB.prefs.autoTare == null) DB.prefs.autoTare = true;
   if (DB.prefs.espAutoStart !== true) DB.prefs.espAutoStart = false;
   if (DB.prefs.landscapeSkin !== 'beginner' && DB.prefs.landscapeSkin !== 'expert') DB.prefs.landscapeSkin = 'expert';
+  /* v54 간소화 시작 설정 — 잘못된 값이면 기본(자동 시작 OFF · 마지막 사용)으로 */
+  if (typeof DB.prefs.simpleStart !== 'boolean') DB.prefs.simpleStart = false;
+  if (DB.prefs.simpleMode !== 'brew' && DB.prefs.simpleMode !== 'espresso' && DB.prefs.simpleMode !== 'last') DB.prefs.simpleMode = 'last';
   if (!/^(racing-green|mono-black|mono-white|ivory-letterpress|midnight-velvet|neon-tokyo|christmas|amber-terminal|white-paper|aurora-glass|red-sheep-2027)$/.test(DB.prefs.theme || '')) DB.prefs.theme = 'racing-green';
   /* 업데이트 전 복사본의 '대기 · 0g/s' 붓기 단계를 한 번 계산해 고친다 (2026-12-20 v37) */
   if (migrateLegacyCopyRecipes() > 0) saveDB();
@@ -11208,6 +11247,7 @@ function openView(name, opts){
   updateAutoTareIndicator();
   if (typeof updateCancelButtons === 'function') updateCancelButtons();
   if (typeof syncExpertDash === 'function') syncExpertDash();
+  if (typeof updateHomeSimpleBtn === 'function') updateHomeSimpleBtn();
   try { window.scrollTo(0, 0); } catch (e){}
 }
 function goHome(){
@@ -11222,6 +11262,7 @@ function goHome(){
   updateAutoTareIndicator();
   if (typeof updateCancelButtons === 'function') updateCancelButtons();
   if (typeof syncExpertDash === 'function') syncExpertDash();
+  if (typeof updateHomeSimpleBtn === 'function') updateHomeSimpleBtn();
   try { window.scrollTo(0, 0); } catch (e){}
 }
 function goBack(){
@@ -11505,6 +11546,7 @@ function updateSettingsUI(){
   const te = $('#toggleEspAuto');
   if (te){ te.classList.toggle('on', ea); te.setAttribute('aria-checked', 'false'); }
   applyLandscapeSkin();
+  if (typeof applySimpleModeUI === 'function') applySimpleModeUI();
   applyLayout();
   applyTheme();
   if (typeof updateStorageGauge === 'function') updateStorageGauge();
@@ -11624,7 +11666,8 @@ function requestLandscapeLock(){
     else lockOrientationLandscape();
   } catch (e) { lockOrientationLandscape(); }
 }
-function enterLandscapeMode(){
+function enterLandscapeMode(opts){
+  opts = opts || {};
   if (currentView !== 'brew' && currentView !== 'espresso'){
     if (currentView === 'home') openView('brew');
     else return false;
@@ -11634,7 +11677,7 @@ function enterLandscapeMode(){
   const on = syncExpertDash();
   /* 전체화면 전환·회전이 끝난 뒤 상자 크기를 다시 재서 글자 크기를 맞춘다 */
   setTimeout(function(){ if (landscapeForced) syncExpertDash(); }, 280);
-  toast(on ? ('가로모드 · ' + (landscapeSkin() === 'beginner' ? '초보자' : '전문가')) : '가로모드를 켤 수 없습니다');
+  if (!opts.silent) toast(on ? ('가로모드 · ' + (landscapeSkin() === 'beginner' ? '초보자' : '전문가')) : '가로모드를 켤 수 없습니다');
   return on;
 }
 /* 상단 [‹ 세로로] · 다른 화면 이동 · 전체화면 해제에서 공통으로 쓰는 종료 처리 */
@@ -11661,6 +11704,78 @@ if (typeof document !== 'undefined' && document.addEventListener){
   document.addEventListener('fullscreenchange', function(){
     if (!document.fullscreenElement && landscapeForced) releaseLandscapeMode(false);
   });
+}
+
+/* ---------------- v54 간소화 시작 모드 (바로 가로 추출) ----------------
+   · 설정 모달의 `간소화 시작 모드 (바로 가로 추출)` 블록
+     - `#toggleSimpleStart` → DB.prefs.simpleStart (기본 false)
+     - `#simpleModeToggle`  → DB.prefs.simpleMode ('brew'|'espresso'|'last')
+   · 홈 상단 [⚡ 간소화] 버튼(#btnSimple): 설정이 가리키는 추출 화면을 열고 바로 가로 계기판으로
+     들어간다(그 자체로는 설정을 바꾸지 않는다).
+   · 앱 시작: simpleStart === true 면 init() 이 홈을 건너뛰고 같은 경로로 바로 들어간다.
+     스킨(초보자/전문가)은 DB.prefs.landscapeSkin 을 그대로 따른다. */
+function simpleModePref(){
+  const m = DB.prefs && DB.prefs.simpleMode;
+  return (m === 'brew' || m === 'espresso' || m === 'last') ? m : 'last';
+}
+/* 설정의 간소화 추출 모드 → 실제로 열 추출 화면 이름('brew' | 'espresso') */
+function simpleStartMode(){
+  const m = simpleModePref();
+  if (m === 'brew') return 'brew';
+  if (m === 'espresso') return 'espresso';
+  return (DB.prefs && DB.prefs.mode === 'espresso') ? 'espresso' : 'brew';
+}
+function applySimpleModeUI(){
+  const on = !!(DB.prefs && DB.prefs.simpleStart === true);
+  const t = document.getElementById('toggleSimpleStart');
+  if (t){ t.classList.toggle('on', on); t.setAttribute('aria-checked', on ? 'true' : 'false'); }
+  const m = simpleModePref();
+  $$('#simpleModeToggle button').forEach(function(b){
+    const sel = b.getAttribute('data-simple') === m;
+    b.classList.toggle('on', sel);
+    b.setAttribute('aria-pressed', sel ? 'true' : 'false');
+  });
+}
+/* 홈의 [⚡ 간소화] 버튼은 홈 화면에서만 보인다 */
+function updateHomeSimpleBtn(){
+  const b = document.getElementById('btnSimple');
+  if (b) b.classList.toggle('hidden', currentView !== 'home');
+}
+/* 홈 [⚡ 간소화] · 앱 시작 직행이 함께 쓰는 진입점 — 고른 추출 화면 + 가로 계기판 */
+function enterSimpleMode(opts){
+  opts = opts || {};
+  if (extractionInProgress()){ guardExtractionLeave(function(){ enterSimpleMode(opts); }); return false; }
+  const viewName = simpleStartMode();
+  openView(viewName, { push: false });
+  const on = enterLandscapeMode({ silent: true });
+  if (on && !opts.silent){
+    toast('간소화 · ' + (viewName === 'espresso' ? '에스프레소' : '브루잉') + ' · ' + (landscapeSkin() === 'beginner' ? '초보자' : '전문가'));
+  }
+  return on;
+}
+/* 계기판 [🏠 홈] — 가로모드(강제 가로 · 90° 회전 폴백 · 전체화면)를 끝내고 홈 메뉴로 */
+function exitLandscapeHome(){
+  if (extractionInProgress()){ guardExtractionLeave(function(){ exitLandscapeHome(); }); return; }
+  releaseLandscapeMode(true);
+  goHome();
+  toast('홈으로 나왔습니다');
+}
+/* 앱 시작 직행이 막혀야 하는 예외 — URL 해시 딥링크 · 열린 모달이 있으면 홈으로 시작 */
+function simpleStartAutoAllowed(){
+  if (!(DB.prefs && DB.prefs.simpleStart === true)) return false;
+  try { if (typeof location !== 'undefined' && location.hash && location.hash.length > 1) return false; } catch (e){}
+  try { if (document.querySelector && document.querySelector('.modal.open')) return false; } catch (e){}
+  return true;
+}
+/* 간소화 자동 시작에서는 브랜드 스플래시를 건너뛰고 바로 계기판을 보여 준다 */
+function skipSplashForSimpleStart(){
+  const root = document.getElementById('splashOverlay');
+  SPLASH.shownOnce = true;
+  SPLASH.done = true;
+  if (SPLASH.timers) SPLASH.timers.forEach(function(t){ clearTimeout(t); });
+  SPLASH.timers = [];
+  if (SPLASH.fadeTimer){ clearTimeout(SPLASH.fadeTimer); SPLASH.fadeTimer = 0; }
+  if (root) root.classList.add('hidden');
 }
 /* 지금 단계의 목표 누적 무게 — 시작 전이면 첫 단계, 추출 중이면 현재 단계 */
 function expertPourTargetG(){
@@ -22727,7 +22842,7 @@ function openGearSheet(){
    · 저장은 기존 DB.gear 항목(localStorage)에 overrides·editHistory 필드를 더하는
      방식이라 예전 저장본(필드 없음)은 그대로 읽힌다(마이그레이션 불필요).
    ===================================================================== */
-const GEAR_DETAIL_ADJUST_OPTIONS = ['하단 조절식(클릭)', '상단 조절식', '외부 조절식', '외부 다이얼', '전자식', '미확인'];
+const GEAR_DETAIL_ADJUST_OPTIONS = ['하단 조절식(클릭)', '상단 조절식', '외부 조절식', '외부 다이얼', '전자식', '디스크 교체식', '미확인']; /* 2026-12-22: Orphan Espresso Fixie '디스크 교체식' 추가 */
 const GEAR_DETAIL_STAGES = [
   { key:'turkish', field:'grind_turkish', label:'터키쉬' },
   { key:'espresso', field:'grind_espresso', label:'에스프레소' },
@@ -25963,10 +26078,11 @@ function recImmersionStyleFor(roast, proc){
    그라인더 '분쇄도 조절 방식' 배지 — 레시피 시트 '분쇄도' 글자 옆 (2026-12-18 마스터 요청)
    · gear_catalog.json 의 adjust_style — 2026-12-18 마스터 확정 5분류
      핸드: 하단 조절식(클릭) / 상단 조절식 / 외부 조절식 · 전동: 외부 다이얼 / 전자식 (+미확인)
+     · 2026-12-22: '디스크 교체식' 추가 (Orphan Espresso Fixie — Delrin Fixie Disk 3종 교체)
    · 그라인더를 바꾸면 배지·플레이스홀더·참고 숫자가 그 기종 표기법(클릭/다이얼)으로 함께 바뀐다.
    · 숫자는 DB 7단계 분쇄도표 해당 단계(푸어오버/V60/에스프레소)의 u 범위에서 나온다.
    ===================================================================== */
-const GRIND_ADJUST_LABELS = { '하단 조절식(클릭)':1, '상단 조절식':1, '외부 조절식':1, '외부 다이얼':1, '전자식':1, '미확인':1 };
+const GRIND_ADJUST_LABELS = { '하단 조절식(클릭)':1, '상단 조절식':1, '외부 조절식':1, '외부 다이얼':1, '전자식':1, '디스크 교체식':1, '미확인':1 };
 /* 등록 장비 이름으로 조절 방식을 찾는다 — 장비 DB 우선, 없으면 이름으로 보수적 추정 */
 function grindAdjustStyleOf(grinderName){
   /* 내 장비 상세 시트에서 고친 '내 값'(g.overrides.adjust_style)이 있으면 그것이 우선 */
@@ -27040,6 +27156,9 @@ function bindEvents(){
   });
   $('#logoHome').addEventListener('click', goHome);
   $('#btnBack').addEventListener('click', goBack);
+  /* v54 — 홈 상단 [⚡ 간소화]: 설정이 가리키는 추출 화면 + 가로 계기판으로 바로 진입 */
+  const simpleBtn = $('#btnSimple');
+  if (simpleBtn) simpleBtn.addEventListener('click', function(){ enterSimpleMode(); });
 
   /* 설정 */
   $('#btnSettings').addEventListener('click', function(){ openModal('settingsModal'); updateSettingsUI(); updateAutoTareIndicator(); });
@@ -27116,6 +27235,9 @@ function bindEvents(){
   /* [‹ 세로로] — 계기판에서 한 번에 세로 화면으로 */
   const edPortraitBtn = $('#edPortrait');
   if (edPortraitBtn) edPortraitBtn.addEventListener('click', exitLandscapeMode);
+  /* v54 — [🏠 홈] — 가로 계기판을 깔끔하게 끝내고 홈 메뉴로 나간다 */
+  const edHomeBtn = $('#edHome');
+  if (edHomeBtn) edHomeBtn.addEventListener('click', exitLandscapeHome);
   /* [⛶ 가로] — 전체화면 + 가로 회전 잠금(미지원 기기는 90° 돌린 폴백) */
   const lsBtn = $('#btnLandscapeMode');
   if (lsBtn) lsBtn.addEventListener('click', function(){ enterLandscapeMode(); });
@@ -27133,6 +27255,24 @@ function bindEvents(){
     applyLandscapeSkin();
     if (expertDashVisible()) syncExpertDash();
     toast('가로모드 스타일 · ' + (skin === 'beginner' ? '초보자' : '전문가'));
+  });
+  /* v54 — 설정: 간소화 시작 모드(앱 시작 직행 토글 · 간소화 추출 모드) */
+  const simpleStartToggle = $('#toggleSimpleStart');
+  if (simpleStartToggle) simpleStartToggle.addEventListener('click', function(){
+    DB.prefs.simpleStart = !(DB.prefs.simpleStart === true);
+    saveDB();
+    applySimpleModeUI();
+    toast('간소화 시작 ' + (DB.prefs.simpleStart ? 'ON — 앱을 열면 바로 가로 추출 화면으로 들어갑니다' : 'OFF'));
+  });
+  const simpleModeToggle = $('#simpleModeToggle');
+  if (simpleModeToggle) simpleModeToggle.addEventListener('click', function(ev){
+    const b = ev.target && ev.target.closest ? ev.target.closest('button[data-simple]') : null;
+    if (!b) return;
+    const m = b.getAttribute('data-simple');
+    DB.prefs.simpleMode = (m === 'brew' || m === 'espresso') ? m : 'last';
+    saveDB();
+    applySimpleModeUI();
+    toast('간소화 추출 모드 · ' + (DB.prefs.simpleMode === 'brew' ? '브루잉' : (DB.prefs.simpleMode === 'espresso' ? '에스프레소' : '마지막 사용')));
   });
   /* 저울 */
   function toggleBle(){
@@ -28288,9 +28428,18 @@ function init(){
   $$('.view').forEach(function(v){ v.classList.toggle('active', v.id === 'view-home'); });
   const back = $('#btnBack'); if (back) back.classList.add('hidden');
   updateAutoTareIndicator();
+  updateHomeSimpleBtn();
 
-  /* 스플래시는 앱을 열 때 한 번만 — 홈으로 돌아올 때는 다시 뜨지 않는다 */
-  startSplash();
+  /* v54 — 간소화 시작 모드: 설정이 ON이면 홈 메뉴를 건너뛰고 고른 추출 화면 + 가로 계기판으로 바로 들어간다.
+     URL 해시·열린 모달 같은 예외가 있거나 OFF(기본)이면 기존과 똑같이 홈 + 스플래시로 시작한다. */
+  if (simpleStartAutoAllowed()){
+    skipSplashForSimpleStart();
+    openView(simpleStartMode(), { push: false });
+    enterLandscapeMode({ silent: true });
+  } else {
+    /* 스플래시는 앱을 열 때 한 번만 — 홈으로 돌아올 때는 다시 뜨지 않는다 */
+    startSplash();
+  }
 
   if (window.requestAnimationFrame) requestAnimationFrame(engineFrame);
   if (!BLE.supported) updateConnUI();

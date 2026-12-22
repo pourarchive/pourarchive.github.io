@@ -17,18 +17,18 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 580,
+      "total": 603,
       "by_major": {
-        "드리퍼": 181,
-        "침출장비": 31,
-        "그라인더": 123,
+        "드리퍼": 186,
+        "침출장비": 39,
+        "그라인더": 131,
         "수동머신": 54,
         "바스켓": 40,
         "저울": 16,
         "탬퍼": 36,
         "분배기/WDT": 35,
         "도징/퍽스크린": 32,
-        "포터필터": 6,
+        "포터필터": 8,
         "케틀": 13,
         "기타도구": 13
       }
@@ -273,7 +273,7 @@
   "taxonomy": [
     {
       "major": "드리퍼",
-      "count": 181,
+      "count": 186,
       "mediums": [
         {
           "medium": "HARIO",
@@ -602,6 +602,52 @@
           ]
         },
         {
+          "medium": "Chemex",
+          "count": 10,
+          "minors": [
+            {
+              "minor": "케멕스 펀넥스 (Chemex FunNex, 1인용 이중벽)",
+              "id": "chemex-funnex"
+            },
+            {
+              "minor": "케멕스 클래식 10컵 (Chemex Classic 10 Cup, CM-10A)",
+              "id": "chemex-classic-10cup"
+            },
+            {
+              "minor": "케멕스 클래식 3컵 (Chemex Classic 3 Cup)",
+              "id": "chemex-classic-3cup"
+            },
+            {
+              "minor": "케멕스 클래식 6컵 (Chemex Classic 6 Cup)",
+              "id": "chemex-classic-6cup"
+            },
+            {
+              "minor": "케멕스 클래식 8컵 (Chemex Classic 8 Cup)",
+              "id": "chemex-classic-8cup"
+            },
+            {
+              "minor": "케멕스 글래스 핸들 3컵 (Chemex Glass Handle 3 Cup, CM-1GH)",
+              "id": "chemex-glass-handle-3cup"
+            },
+            {
+              "minor": "케멕스 글래스 핸들 6컵 (Chemex Glass Handle 6 Cup, CM-6GH)",
+              "id": "chemex-glass-handle-6cup"
+            },
+            {
+              "minor": "케멕스 글래스 핸들 8컵 (Chemex Glass Handle 8 Cup, CM-8GH)",
+              "id": "chemex-glass-handle-8cup"
+            },
+            {
+              "minor": "케멕스 글래스 핸들 10컵 (Chemex Glass Handle 10 Cup, CM-10GH)",
+              "id": "chemex-glass-handle-10cup"
+            },
+            {
+              "minor": "케멕스 켐에어 8컵 (Chemex ChemAer 8 Cup, CM-AER8)",
+              "id": "chemex-chemaer-8cup"
+            }
+          ]
+        },
+        {
           "medium": "DragonFly Design Center",
           "count": 9,
           "minors": [
@@ -776,32 +822,6 @@
             {
               "minor": "타임모어 백터 01 (TIMEMORE × Matt Winton Crystal Eye Vector)",
               "id": "timemore-vector-01"
-            }
-          ]
-        },
-        {
-          "medium": "Chemex",
-          "count": 5,
-          "minors": [
-            {
-              "minor": "케멕스 펀넥스 (Chemex FunNex, 1인용 이중벽)",
-              "id": "chemex-funnex"
-            },
-            {
-              "minor": "케멕스 클래식 10컵 (Chemex Classic 10 Cup, CM-10A)",
-              "id": "chemex-classic-10cup"
-            },
-            {
-              "minor": "케멕스 클래식 3컵 (Chemex Classic 3 Cup)",
-              "id": "chemex-classic-3cup"
-            },
-            {
-              "minor": "케멕스 클래식 6컵 (Chemex Classic 6 Cup)",
-              "id": "chemex-classic-6cup"
-            },
-            {
-              "minor": "케멕스 클래식 8컵 (Chemex Classic 8 Cup)",
-              "id": "chemex-classic-8cup"
             }
           ]
         },
@@ -1285,7 +1305,7 @@
     },
     {
       "major": "침출장비",
-      "count": 31,
+      "count": 39,
       "mediums": [
         {
           "medium": "AeroPress",
@@ -1396,6 +1416,24 @@
           ]
         },
         {
+          "medium": "Ratio",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "레이시오 포 (Ratio Four Coffee Machine)",
+              "id": "ratio-four"
+            },
+            {
+              "minor": "레이시오 식스 시리즈 2 (Ratio Six Coffee Machine Series 2)",
+              "id": "ratio-six-series2"
+            },
+            {
+              "minor": "레이시오 에이트 시리즈 2 (Ratio Eight Coffee Machine Series 2)",
+              "id": "ratio-eight-series2"
+            }
+          ]
+        },
+        {
           "medium": "CLEVER / Handybrew",
           "count": 2,
           "minors": [
@@ -1424,6 +1462,30 @@
           ]
         },
         {
+          "medium": "Weber Workshops",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "웨버 워크샵 더 버드 (The BIRD, 피스톤 진공 노바이패스)",
+              "id": "weber-bird-brewer"
+            },
+            {
+              "minor": "웨버 로드러너 (Weber Workshops The RoadRunner)",
+              "id": "weber-roadrunner"
+            }
+          ]
+        },
+        {
+          "medium": "Asobu",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "아소부 콜드브루 커피메이커 (Asobu Cold Brew Coffee Maker)",
+              "id": "asobu-cold-brew-maker"
+            }
+          ]
+        },
+        {
           "medium": "Aurli (陶作坊 / 奧利)",
           "count": 1,
           "minors": [
@@ -1440,6 +1502,36 @@
             {
               "minor": "보나비타 포셀린 침지식 드리퍼 (Bonavita BV4000)",
               "id": "bonavita-bv4000"
+            }
+          ]
+        },
+        {
+          "medium": "Chemex",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "케멕스 오토매틱 2.0 (Chemex Ottomatic 2.0)",
+              "id": "chemex-ottomatic-2"
+            }
+          ]
+        },
+        {
+          "medium": "Espro",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "에스프로 P7 프렌치프레스 (Espro P7 French Press)",
+              "id": "espro-p7"
+            }
+          ]
+        },
+        {
+          "medium": "Fellow",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "펠로우 에이든 프리시전 커피 메이커 (Fellow Aiden Precision Coffee Maker)",
+              "id": "fellow-aiden"
             }
           ]
         },
@@ -1472,22 +1564,12 @@
               "id": "walkure-bayreuth"
             }
           ]
-        },
-        {
-          "medium": "Weber Workshops",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "웨버 워크샵 더 버드 (The BIRD, 피스톤 진공 노바이패스)",
-              "id": "weber-bird-brewer"
-            }
-          ]
         }
       ]
     },
     {
       "major": "그라인더",
-      "count": 123,
+      "count": 131,
       "mediums": [
         {
           "medium": "TIMEMORE",
@@ -1686,6 +1768,36 @@
           ]
         },
         {
+          "medium": "Baratza",
+          "count": 6,
+          "minors": [
+            {
+              "minor": "바라짜 앙코르 ESP (Baratza Encore ESP)",
+              "id": "baratza-encore-esp"
+            },
+            {
+              "minor": "바라짜 세테 270Wi (Baratza Sette 270Wi)",
+              "id": "baratza-sette-270wi"
+            },
+            {
+              "minor": "바라짜 세테 270 (Baratza Sette 270)",
+              "id": "baratza-sette-270"
+            },
+            {
+              "minor": "바라짜 바리오 플러스 (Baratza Vario+)",
+              "id": "baratza-vario-plus"
+            },
+            {
+              "minor": "바라짜 포르테 BG (Baratza Forte BG)",
+              "id": "baratza-forte-bg"
+            },
+            {
+              "minor": "바라짜 앙코르 ESP 프로 (Baratza Encore ESP Pro)",
+              "id": "baratza-encore-esp-pro"
+            }
+          ]
+        },
+        {
           "medium": "Femobook",
           "count": 6,
           "minors": [
@@ -1746,28 +1858,32 @@
           ]
         },
         {
-          "medium": "Baratza",
-          "count": 5,
+          "medium": "Option-O",
+          "count": 6,
           "minors": [
             {
-              "minor": "바라짜 앙코르 ESP (Baratza Encore ESP)",
-              "id": "baratza-encore-esp"
+              "minor": "옵션오 라곰 P64 (Option-O LAGOM P64)",
+              "id": "option-o-lagom-p64"
             },
             {
-              "minor": "바라짜 세테 270Wi (Baratza Sette 270Wi)",
-              "id": "baratza-sette-270wi"
+              "minor": "옵션오 라곰 P100 (Option-O LAGOM P100)",
+              "id": "option-o-lagom-p100"
             },
             {
-              "minor": "바라짜 세테 270 (Baratza Sette 270)",
-              "id": "baratza-sette-270"
+              "minor": "옵션오 라곰 미니 2 (Option-O LAGOM mini 2)",
+              "id": "option-o-lagom-mini-2"
             },
             {
-              "minor": "바라짜 바리오 플러스 (Baratza Vario+)",
-              "id": "baratza-vario-plus"
+              "minor": "옵션오 라곰 카사 (Option-O LAGOM Casa)",
+              "id": "option-o-lagom-casa"
             },
             {
-              "minor": "바라짜 포르테 BG (Baratza Forte BG)",
-              "id": "baratza-forte-bg"
+              "minor": "옵션오 라곰 P80 (Option-O LAGOM P80)",
+              "id": "option-o-lagom-p80"
+            },
+            {
+              "minor": "옵션오 라곰 01 (Option-O LAGOM 01)",
+              "id": "option-o-lagom-01"
             }
           ]
         },
@@ -1864,24 +1980,24 @@
           ]
         },
         {
-          "medium": "Option-O",
+          "medium": "Orphan Espresso",
           "count": 4,
           "minors": [
             {
-              "minor": "옵션오 라곰 P64 (Option-O LAGOM P64)",
-              "id": "option-o-lagom-p64"
+              "minor": "오펀 에스프레소 리도 OG (Orphan Espresso Lido OG 2.0)",
+              "id": "orphan-espresso-lido-og"
             },
             {
-              "minor": "옵션오 라곰 P100 (Option-O LAGOM P100)",
-              "id": "option-o-lagom-p100"
+              "minor": "오펀 에스프레소 OE 리도 베이직 (Orphan Espresso OE LIDO Basic)",
+              "id": "orphan-espresso-lido-basic"
             },
             {
-              "minor": "옵션오 라곰 미니 2 (Option-O LAGOM mini 2)",
-              "id": "option-o-lagom-mini-2"
+              "minor": "오펀 에스프레소 픽시 (Orphan Espresso Fixie)",
+              "id": "orphan-espresso-fixie"
             },
             {
-              "minor": "옵션오 라곰 카사 (Option-O LAGOM Casa)",
-              "id": "option-o-lagom-casa"
+              "minor": "오펀 에스프레소 스몰 (Orphan Espresso Smol)",
+              "id": "orphan-espresso-smol"
             }
           ]
         },
@@ -1954,6 +2070,24 @@
             {
               "minor": "피오렌자토 올그라운드 센스 (Fiorenzato AllGround Sense)",
               "id": "fiorenzato-allground-sense"
+            }
+          ]
+        },
+        {
+          "medium": "Weber Workshops",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "웨버 EG-1 (Weber Workshops EG-1 Mk.3)",
+              "id": "weber-eg-1"
+            },
+            {
+              "minor": "웨버 키 Mk.2 (Weber Workshops Key Mk.2)",
+              "id": "weber-key-mk2"
+            },
+            {
+              "minor": "웨버 HG-2 (Weber Workshops The HG-2 Mk.2)",
+              "id": "weber-hg-2"
             }
           ]
         },
@@ -2052,20 +2186,6 @@
             {
               "minor": "빅토리아 아르두이노 미토스 MY75 (Victoria Arduino Mythos MY75)",
               "id": "victoria-arduino-my75"
-            }
-          ]
-        },
-        {
-          "medium": "Weber Workshops",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "웨버 EG-1 (Weber Workshops EG-1 Mk.3)",
-              "id": "weber-eg-1"
-            },
-            {
-              "minor": "웨버 키 Mk.2 (Weber Workshops Key Mk.2)",
-              "id": "weber-key-mk2"
             }
           ]
         },
@@ -3515,7 +3635,7 @@
     },
     {
       "major": "포터필터",
-      "count": 6,
+      "count": 8,
       "mediums": [
         {
           "medium": "IKAPE",
@@ -3556,6 +3676,20 @@
             {
               "minor": "페사도 하이브리드 포터필터 E61 5mm (Hybrid Portafilter)",
               "id": "pesado-hybrid-portafilter-e61"
+            }
+          ]
+        },
+        {
+          "medium": "Weber Workshops",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "웨버 유니필터 58mm (Weber Workshops Unifilter 58mm)",
+              "id": "weber-unifilter-58"
+            },
+            {
+              "minor": "웨버 유니필터 49mm (Weber Workshops Unifilter 49mm)",
+              "id": "weber-unifilter-49"
             }
           ]
         }
@@ -9877,6 +10011,171 @@
       "search_text": "드리퍼 palatti 팔라티 듄 유니버설 드리퍼 (palatti dune) universal dripper (모듈식) dune 미확인 185 규격(155/185 바스켓 필터) 더화 도자기 (베이스 분리형) 185·155 바스켓형(웨이브) 필터 중간(균형) 플랫 바텀 5홀·웨이브 리브 팔라티 월·베이스 상호 호환(11조합) 팔라티 유니버설 드리퍼 — 벽면(월)과 받침(베이스)을 분리한 모듈식 구조(특허), terra·mist·dune 3종 부품 혼용 시 최대 11조합. 더화(dehua) 도자기 2,372°f 소성, 식기세척기 가능, fda·prop65. 태성무역 2026-10-30 국내 공식 론칭, 2026 서울카페쇼(11-11~14) 체리초이스 new 선정. 3종 세트 소비자가 130,000원·판매가 111,000원(팔라티코리아). 듄: 플랫 바텀 5홀·웨이브 리브, 균형 잡힌 추출. palatti.com 제품 페이지(2026-12-20)."
     },
     {
+      "id": "chemex-glass-handle-3cup",
+      "major": "드리퍼",
+      "medium": "Chemex",
+      "minor": "케멕스 글래스 핸들 3컵 (Chemex Glass Handle 3 Cup, CM-1GH)",
+      "name": "케멕스 글래스 핸들 3컵 (Chemex Glass Handle 3 Cup, CM-1GH)",
+      "category": "드리퍼",
+      "brand": "Chemex",
+      "generation_variant": "Glass Handle · 3컵",
+      "model_code": "CM-1GH",
+      "colors": [
+        "투명 유리(핸들 일체형)"
+      ],
+      "colors_text": "투명 유리(핸들 일체형)",
+      "spec_size": "3컵(15 oz) — H8¼in×Ø3in",
+      "material": "붕규산 유리(핸들 일체형 단일 성형)",
+      "compatible_filters": "Chemex 전용 본디드 필터 (FP-2·FC-100·FS-100·FSU-100 등)",
+      "flow_profile": "느림 — 두꺼운 본디드 필터·일체형 목",
+      "shape": "원뿔(일체형 서버)",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님)",
+      "img_side_slot": "assets/db/drippers/chemex-glass-handle-3cup_side.png",
+      "img_top_slot": "assets/db/drippers/chemex-glass-handle-3cup_top.png",
+      "notes": "Chemex Glass Handle 시리즈 3컵 — 나무 칼라 대신 유리 핸들 일체형. Classic과 기능 차이는 없음(제조사 FAQ). 가격 $44.15(chemexcoffeemaker.com). 5oz 컵 기준 3컵 = 15 oz. 6컵에는 Gold·Sapphire·Twisted Glass Handle 색상판도 있음. 출처: chemexcoffeemaker.com Glass Handle Series 지원 페이지.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/chemex-glass-handle-3cup_side.png",
+        "top": "assets/db/drippers/chemex-glass-handle-3cup_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 chemex 케멕스 글래스 핸들 3컵 (chemex glass handle 3 cup, cm-1gh) glass handle · 3컵 cm-1gh 투명 유리(핸들 일체형) 3컵(15 oz) — h8¼in×ø3in 붕규산 유리(핸들 일체형 단일 성형) chemex 전용 본디드 필터 (fp-2·fc-100·fs-100·fsu-100 등) 느림 — 두꺼운 본디드 필터·일체형 목 원뿔(일체형 서버) 스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님) chemex glass handle 시리즈 3컵 — 나무 칼라 대신 유리 핸들 일체형. classic과 기능 차이는 없음(제조사 faq). 가격 $44.15(chemexcoffeemaker.com). 5oz 컵 기준 3컵 = 15 oz. 6컵에는 gold·sapphire·twisted glass handle 색상판도 있음. 출처: chemexcoffeemaker.com glass handle series 지원 페이지. 미확인"
+    },
+    {
+      "id": "chemex-glass-handle-6cup",
+      "major": "드리퍼",
+      "medium": "Chemex",
+      "minor": "케멕스 글래스 핸들 6컵 (Chemex Glass Handle 6 Cup, CM-6GH)",
+      "name": "케멕스 글래스 핸들 6컵 (Chemex Glass Handle 6 Cup, CM-6GH)",
+      "category": "드리퍼",
+      "brand": "Chemex",
+      "generation_variant": "Glass Handle · 6컵",
+      "model_code": "CM-6GH",
+      "colors": [
+        "투명 유리(핸들 일체형)"
+      ],
+      "colors_text": "투명 유리(핸들 일체형)",
+      "spec_size": "6컵(30 oz) — H8½in×Ø5⅛in",
+      "material": "붕규산 유리(핸들 일체형 단일 성형)",
+      "compatible_filters": "Chemex 전용 본디드 필터 (FP-2·FC-100·FS-100·FSU-100 등)",
+      "flow_profile": "느림 — 두꺼운 본디드 필터·일체형 목",
+      "shape": "원뿔(일체형 서버)",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님)",
+      "img_side_slot": "assets/db/drippers/chemex-glass-handle-6cup_side.png",
+      "img_top_slot": "assets/db/drippers/chemex-glass-handle-6cup_top.png",
+      "notes": "Chemex Glass Handle 시리즈 6컵 — 나무 칼라 대신 유리 핸들 일체형. Classic과 기능 차이는 없음(제조사 FAQ). 가격 $49.50(chemexcoffeemaker.com). 5oz 컵 기준 6컵 = 30 oz. 6컵에는 Gold·Sapphire·Twisted Glass Handle 색상판도 있음. 출처: chemexcoffeemaker.com Glass Handle Series 지원 페이지.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/chemex-glass-handle-6cup_side.png",
+        "top": "assets/db/drippers/chemex-glass-handle-6cup_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 chemex 케멕스 글래스 핸들 6컵 (chemex glass handle 6 cup, cm-6gh) glass handle · 6컵 cm-6gh 투명 유리(핸들 일체형) 6컵(30 oz) — h8½in×ø5⅛in 붕규산 유리(핸들 일체형 단일 성형) chemex 전용 본디드 필터 (fp-2·fc-100·fs-100·fsu-100 등) 느림 — 두꺼운 본디드 필터·일체형 목 원뿔(일체형 서버) 스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님) chemex glass handle 시리즈 6컵 — 나무 칼라 대신 유리 핸들 일체형. classic과 기능 차이는 없음(제조사 faq). 가격 $49.50(chemexcoffeemaker.com). 5oz 컵 기준 6컵 = 30 oz. 6컵에는 gold·sapphire·twisted glass handle 색상판도 있음. 출처: chemexcoffeemaker.com glass handle series 지원 페이지. 미확인"
+    },
+    {
+      "id": "chemex-glass-handle-8cup",
+      "major": "드리퍼",
+      "medium": "Chemex",
+      "minor": "케멕스 글래스 핸들 8컵 (Chemex Glass Handle 8 Cup, CM-8GH)",
+      "name": "케멕스 글래스 핸들 8컵 (Chemex Glass Handle 8 Cup, CM-8GH)",
+      "category": "드리퍼",
+      "brand": "Chemex",
+      "generation_variant": "Glass Handle · 8컵",
+      "model_code": "CM-8GH",
+      "colors": [
+        "투명 유리(핸들 일체형)"
+      ],
+      "colors_text": "투명 유리(핸들 일체형)",
+      "spec_size": "8컵(40 oz) — H9in×Ø5¼in",
+      "material": "붕규산 유리(핸들 일체형 단일 성형)",
+      "compatible_filters": "Chemex 전용 본디드 필터 (FP-2·FC-100·FS-100·FSU-100 등)",
+      "flow_profile": "느림 — 두꺼운 본디드 필터·일체형 목",
+      "shape": "원뿔(일체형 서버)",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님)",
+      "img_side_slot": "assets/db/drippers/chemex-glass-handle-8cup_side.png",
+      "img_top_slot": "assets/db/drippers/chemex-glass-handle-8cup_top.png",
+      "notes": "Chemex Glass Handle 시리즈 8컵 — 나무 칼라 대신 유리 핸들 일체형. Classic과 기능 차이는 없음(제조사 FAQ). 가격 $51.50(chemexcoffeemaker.com). 5oz 컵 기준 8컵 = 40 oz. 6컵에는 Gold·Sapphire·Twisted Glass Handle 색상판도 있음. 출처: chemexcoffeemaker.com Glass Handle Series 지원 페이지.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/chemex-glass-handle-8cup_side.png",
+        "top": "assets/db/drippers/chemex-glass-handle-8cup_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 chemex 케멕스 글래스 핸들 8컵 (chemex glass handle 8 cup, cm-8gh) glass handle · 8컵 cm-8gh 투명 유리(핸들 일체형) 8컵(40 oz) — h9in×ø5¼in 붕규산 유리(핸들 일체형 단일 성형) chemex 전용 본디드 필터 (fp-2·fc-100·fs-100·fsu-100 등) 느림 — 두꺼운 본디드 필터·일체형 목 원뿔(일체형 서버) 스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님) chemex glass handle 시리즈 8컵 — 나무 칼라 대신 유리 핸들 일체형. classic과 기능 차이는 없음(제조사 faq). 가격 $51.50(chemexcoffeemaker.com). 5oz 컵 기준 8컵 = 40 oz. 6컵에는 gold·sapphire·twisted glass handle 색상판도 있음. 출처: chemexcoffeemaker.com glass handle series 지원 페이지. 미확인"
+    },
+    {
+      "id": "chemex-glass-handle-10cup",
+      "major": "드리퍼",
+      "medium": "Chemex",
+      "minor": "케멕스 글래스 핸들 10컵 (Chemex Glass Handle 10 Cup, CM-10GH)",
+      "name": "케멕스 글래스 핸들 10컵 (Chemex Glass Handle 10 Cup, CM-10GH)",
+      "category": "드리퍼",
+      "brand": "Chemex",
+      "generation_variant": "Glass Handle · 10컵",
+      "model_code": "CM-10GH",
+      "colors": [
+        "투명 유리(핸들 일체형)"
+      ],
+      "colors_text": "투명 유리(핸들 일체형)",
+      "spec_size": "10컵(50 oz) — H9¼in×Ø5¼in",
+      "material": "붕규산 유리(핸들 일체형 단일 성형)",
+      "compatible_filters": "Chemex 전용 본디드 필터 (FP-2·FC-100·FS-100·FSU-100 등)",
+      "flow_profile": "느림 — 두꺼운 본디드 필터·일체형 목",
+      "shape": "원뿔(일체형 서버)",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님)",
+      "img_side_slot": "assets/db/drippers/chemex-glass-handle-10cup_side.png",
+      "img_top_slot": "assets/db/drippers/chemex-glass-handle-10cup_top.png",
+      "notes": "Chemex Glass Handle 시리즈 10컵 — 나무 칼라 대신 유리 핸들 일체형. Classic과 기능 차이는 없음(제조사 FAQ). 가격 $53.50(chemexcoffeemaker.com). 5oz 컵 기준 10컵 = 50 oz. 6컵에는 Gold·Sapphire·Twisted Glass Handle 색상판도 있음. 출처: chemexcoffeemaker.com Glass Handle Series 지원 페이지.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/chemex-glass-handle-10cup_side.png",
+        "top": "assets/db/drippers/chemex-glass-handle-10cup_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 chemex 케멕스 글래스 핸들 10컵 (chemex glass handle 10 cup, cm-10gh) glass handle · 10컵 cm-10gh 투명 유리(핸들 일체형) 10컵(50 oz) — h9¼in×ø5¼in 붕규산 유리(핸들 일체형 단일 성형) chemex 전용 본디드 필터 (fp-2·fc-100·fs-100·fsu-100 등) 느림 — 두꺼운 본디드 필터·일체형 목 원뿔(일체형 서버) 스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님) chemex glass handle 시리즈 10컵 — 나무 칼라 대신 유리 핸들 일체형. classic과 기능 차이는 없음(제조사 faq). 가격 $53.50(chemexcoffeemaker.com). 5oz 컵 기준 10컵 = 50 oz. 6컵에는 gold·sapphire·twisted glass handle 색상판도 있음. 출처: chemexcoffeemaker.com glass handle series 지원 페이지. 미확인"
+    },
+    {
+      "id": "chemex-chemaer-8cup",
+      "major": "드리퍼",
+      "medium": "Chemex",
+      "minor": "케멕스 켐에어 8컵 (Chemex ChemAer 8 Cup, CM-AER8)",
+      "name": "케멕스 켐에어 8컵 (Chemex ChemAer 8 Cup, CM-AER8)",
+      "category": "드리퍼",
+      "brand": "Chemex",
+      "generation_variant": "ChemAer · 8컵 (브루어 + 내장 에어레이터)",
+      "model_code": "CM-AER8",
+      "colors": [
+        "투명 유리"
+      ],
+      "colors_text": "투명 유리",
+      "spec_size": "8컵(40 oz = 1,183mL) — H9in×Ø5¼in. 에어레이션 시 10~20 oz 배치 권장",
+      "material": "비다공성 붕규산 유리(내부 패들 일체 성형)",
+      "compatible_filters": "Chemex Bonded FP-1·FC-100·FS-100·FSU-100",
+      "flow_profile": "느림 — 두꺼운 본디드 필터 + 내부 패들로 에어레이션",
+      "shape": "원뿔(일체형 서버)",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님)",
+      "img_side_slot": "assets/db/drippers/chemex-chemaer-8cup_side.png",
+      "img_top_slot": "assets/db/drippers/chemex-chemaer-8cup_top.png",
+      "notes": "2023-02 발표·출시 $60. CHEMEX가 Trendglas(오스트리아 유리) 및 헝가리 바리스타 챔피언 Attila Molnár와 공동 개발. 하부 벨에 일체 성형한 패들 2개가 원형 스월 시 커피를 뒤섞어 산소를 더하고 온도를 낮춰 추출 후 맛을 바꿈(와인 디캔팅처럼). 브루잉 40 oz까지, 에어레이션 10~20 oz, 와인 25.4 oz까지 가능. 세척: 손세척 또는 식세기. 출처: chemexcoffeemaker.com 제품 페이지, Sprudge·Daily Coffee News(2023-02).",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/chemex-chemaer-8cup_side.png",
+        "top": "assets/db/drippers/chemex-chemaer-8cup_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 chemex 케멕스 켐에어 8컵 (chemex chemaer 8 cup, cm-aer8) chemaer · 8컵 (브루어 + 내장 에어레이터) cm-aer8 투명 유리 8컵(40 oz = 1,183ml) — h9in×ø5¼in. 에어레이션 시 10~20 oz 배치 권장 비다공성 붕규산 유리(내부 패들 일체 성형) chemex bonded fp-1·fc-100·fs-100·fsu-100 느림 — 두꺼운 본디드 필터 + 내부 패들로 에어레이션 원뿔(일체형 서버) 스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님) 2023-02 발표·출시 $60. chemex가 trendglas(오스트리아 유리) 및 헝가리 바리스타 챔피언 attila molnár와 공동 개발. 하부 벨에 일체 성형한 패들 2개가 원형 스월 시 커피를 뒤섞어 산소를 더하고 온도를 낮춰 추출 후 맛을 바꿈(와인 디캔팅처럼). 브루잉 40 oz까지, 에어레이션 10~20 oz, 와인 25.4 oz까지 가능. 세척: 손세척 또는 식세기. 출처: chemexcoffeemaker.com 제품 페이지, sprudge·daily coffee news(2023-02). 미확인"
+    },
+    {
       "id": "hario-v60-switch-02-glass",
       "major": "침출장비",
       "medium": "HARIO",
@@ -10933,6 +11232,277 @@
       "owned": false,
       "app_default": false,
       "search_text": "침출장비 sowden (george sowden · 밀라노) 사우든 소프트브루 (sowden softbrew coffee pot) softbrew (oskar/jakob 등 · 2012 발표) 미확인 화이트(오스카) 기타 색상 미확인 화이트(오스카), 기타 색상 미확인 2·4·8·12컵 모델(oskar 약 0.8l 확인) 도자기(포슬린) 포트 + 마이크로에칭 스테인리스 스틸 필터(18/8) 필터 불필요 — 내장 마이크로에칭 스테인리스 필터(최대 16만 구멍, 약 150μm 이상 입자 차단) 침출(스티프) — 플런저 없음, 필터가 원두 거름 포트형(티팟 형태) — 자체 일체형 필터 — 종이 필터·별도 스위치 베이스 없음 이탈리아 밀라노 george sowden(멤피스 그룹 공동창립) 디자인, 2012 발표. 뜨거운 물 붓고 약 4분(지침 4~8분) 침출 후 그대로 따라 마심. 스쿱 가이드: 2컵 2~3 / 4컵 3~5 / 8컵 6~8 / 12컵 10~12스쿱. 분말 조정 자유(중간 분쇄 출발 권장). 전자레인지·식세기 가능. 공식 브랜드몰 sowdenathome.com 2026-12-21 응답 시간 초과(504) → 디자이너 공식 포트폴리오·제조 파트너 페이지·유통 자료 기준(출처 등급 중하). 출처: georgesowden.com, pierrefoulonneau.com(제품 개발 담당), daily extraction."
+    },
+    {
+      "id": "chemex-ottomatic-2",
+      "major": "침출장비",
+      "medium": "Chemex",
+      "minor": "케멕스 오토매틱 2.0 (Chemex Ottomatic 2.0)",
+      "name": "케멕스 오토매틱 2.0 (Chemex Ottomatic 2.0)",
+      "category": "침출장비",
+      "brand": "Chemex",
+      "generation_variant": "Ottomatic 2.0 (자동 푸어오버 베이스 + 케멕스 브루어)",
+      "model_code": "Ottomatic 2.0",
+      "colors": [
+        "블랙 베이스(유리 케멕스 브루어 포함 구성)"
+      ],
+      "colors_text": "블랙 베이스(유리 케멕스 브루어 포함 구성)",
+      "spec_size": "베이스 12½×7½×13in — 물탱크 최대 8컵(약 1.2L, 유통 표기), 6컵(30 oz)·8컵(40 oz) 케멕스 브루어와 세트",
+      "material": "플라스틱 베이스·유리/스테인리스 가열판, 붕규산 유리 케멕스 브루어(6컵 Classic 기본 포함)",
+      "compatible_filters": "Chemex Bonded FP-2·FP2N·FC-100·FS-100·FSU-100",
+      "flow_profile": "자동 — \"Greedy Cup\" 스프레이헤드, 단계별 브루 사이클·맥동 수조(pulsing water bath), 자동 프리인퓨전",
+      "shape": "원뿔(케멕스 브루어 사용)",
+      "angle_deg": "",
+      "compatibility": "자동 베이스 — 스위치 베이스와 무관. 3·6·8컵 Classic/Glass Handle, 3·5컵 Handblown 브루어만 장착(Handblown 8·13컵 비호환)",
+      "img_side_slot": "assets/db/drippers/chemex-ottomatic-2_side.png",
+      "img_top_slot": "assets/db/drippers/chemex-ottomatic-2_top.png",
+      "notes": "물온도 197.6~204.8°F(92~96℃, SCA 기준), 자동 프리인퓨전·접촉시간 관리, 가열판 자동 90분 차단, ICED COFFEE 모드(가열판 OFF). 120V 전용. 가격 $350(6컵 Classic·Glass Handle 세트)·$352(8컵)·$306.50(브루어 없음). 1000W·1.2L 물탱크는 독일 유통(naturbohne) 표기로 2차 — 공식 페이지엔 와트·물탱크 L 미표기. 출처: chemexcoffeemaker.com/products/ottomatic.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/chemex-ottomatic-2_side.png",
+        "top": "assets/db/drippers/chemex-ottomatic-2_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 chemex 케멕스 오토매틱 2.0 (chemex ottomatic 2.0) ottomatic 2.0 (자동 푸어오버 베이스 + 케멕스 브루어) ottomatic 2.0 블랙 베이스(유리 케멕스 브루어 포함 구성) 베이스 12½×7½×13in — 물탱크 최대 8컵(약 1.2l, 유통 표기), 6컵(30 oz)·8컵(40 oz) 케멕스 브루어와 세트 플라스틱 베이스·유리/스테인리스 가열판, 붕규산 유리 케멕스 브루어(6컵 classic 기본 포함) chemex bonded fp-2·fp2n·fc-100·fs-100·fsu-100 자동 — \"greedy cup\" 스프레이헤드, 단계별 브루 사이클·맥동 수조(pulsing water bath), 자동 프리인퓨전 원뿔(케멕스 브루어 사용) 자동 베이스 — 스위치 베이스와 무관. 3·6·8컵 classic/glass handle, 3·5컵 handblown 브루어만 장착(handblown 8·13컵 비호환) 물온도 197.6~204.8°f(92~96℃, sca 기준), 자동 프리인퓨전·접촉시간 관리, 가열판 자동 90분 차단, iced coffee 모드(가열판 off). 120v 전용. 가격 $350(6컵 classic·glass handle 세트)·$352(8컵)·$306.50(브루어 없음). 1000w·1.2l 물탱크는 독일 유통(naturbohne) 표기로 2차 — 공식 페이지엔 와트·물탱크 l 미표기. 출처: chemexcoffeemaker.com/products/ottomatic. 미확인"
+    },
+    {
+      "id": "fellow-aiden",
+      "major": "침출장비",
+      "medium": "Fellow",
+      "minor": "펠로우 에이든 프리시전 커피 메이커 (Fellow Aiden Precision Coffee Maker)",
+      "name": "펠로우 에이든 프리시전 커피 메이커 (Fellow Aiden Precision Coffee Maker)",
+      "category": "침출장비",
+      "brand": "Fellow",
+      "generation_variant": "Aiden (2024 · 싱글서브 + 배치 브루 전환형)",
+      "model_code": "Aiden Precision Coffee Maker",
+      "colors": [
+        "매트 블랙",
+        "매트 화이트(스테인리스 트림)"
+      ],
+      "colors_text": "매트 블랙, 매트 화이트(스테인리스 트림)",
+      "spec_size": "최대 1.5L(10컵까지) — 227×227×304.8mm(8 15/16×8 15/16×12in), 9.6 lb(4.35kg)",
+      "material": "BPA-free 식품용 플라스틱·스테인리스·실리콘, 이중벽 열보존 카라페",
+      "compatible_filters": "Melitta #2 콘 필터(싱글서브, ≤450mL) / Melitta 8~12컵 평바텀 배치 필터(>450mL) — 15장씩 각각 포함",
+      "flow_profile": "자동 — 듀얼 샤워헤드(배치 3점/싱글 1점 선택), 자동 뜸·펄스, ICED/콜드브루 모드",
+      "shape": "원뿔(싱글서브 바스켓) / 플랫바텀(배치 바스켓)",
+      "angle_deg": "",
+      "compatibility": "자동 브루어 — 스위치 베이스 무관. 브루 바스켓 2종 교체(그린=싱글서브 #2 콘, 블루=배치 8~12컵 평바텀)",
+      "img_side_slot": "assets/db/drippers/fellow-aiden_side.png",
+      "img_top_slot": "assets/db/drippers/fellow-aiden_top.png",
+      "notes": "2024 출시. 120V 60Hz 1700W(미국/캐나다; EU 220–240V 1700W). 최대 1.5L·10컵, 싱글서브(≤450mL)는 그린 바스켓 #2 콘·샤워헤드 1점, 450mL 초과는 블루 바스켓 8~12컵 평바텀·3점. 최대 도징 82.5g(일반)·110g(콜드브루). 앱(iOS/Android)으로 예약·브루 프로파일 관리·Fellow Drops 동기화, 컬러 LCD·다이얼, 출수 방지 밸브, 코드 수납. 가격 $399.95. 출처: fellowproducts.com/products/aiden-precision-coffee-maker, 제품 기능 PDF, Seattle Coffee Gear 제품 가이드.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/fellow-aiden_side.png",
+        "top": "assets/db/drippers/fellow-aiden_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 fellow 펠로우 에이든 프리시전 커피 메이커 (fellow aiden precision coffee maker) aiden (2024 · 싱글서브 + 배치 브루 전환형) aiden precision coffee maker 매트 블랙 매트 화이트(스테인리스 트림) 매트 블랙, 매트 화이트(스테인리스 트림) 최대 1.5l(10컵까지) — 227×227×304.8mm(8 15/16×8 15/16×12in), 9.6 lb(4.35kg) bpa-free 식품용 플라스틱·스테인리스·실리콘, 이중벽 열보존 카라페 melitta #2 콘 필터(싱글서브, ≤450ml) / melitta 8~12컵 평바텀 배치 필터(>450ml) — 15장씩 각각 포함 자동 — 듀얼 샤워헤드(배치 3점/싱글 1점 선택), 자동 뜸·펄스, iced/콜드브루 모드 원뿔(싱글서브 바스켓) / 플랫바텀(배치 바스켓) 자동 브루어 — 스위치 베이스 무관. 브루 바스켓 2종 교체(그린=싱글서브 #2 콘, 블루=배치 8~12컵 평바텀) 2024 출시. 120v 60hz 1700w(미국/캐나다; eu 220–240v 1700w). 최대 1.5l·10컵, 싱글서브(≤450ml)는 그린 바스켓 #2 콘·샤워헤드 1점, 450ml 초과는 블루 바스켓 8~12컵 평바텀·3점. 최대 도징 82.5g(일반)·110g(콜드브루). 앱(ios/android)으로 예약·브루 프로파일 관리·fellow drops 동기화, 컬러 lcd·다이얼, 출수 방지 밸브, 코드 수납. 가격 $399.95. 출처: fellowproducts.com/products/aiden-precision-coffee-maker, 제품 기능 pdf, seattle coffee gear 제품 가이드. 미확인"
+    },
+    {
+      "id": "ratio-four",
+      "major": "침출장비",
+      "medium": "Ratio",
+      "minor": "레이시오 포 (Ratio Four Coffee Machine)",
+      "name": "레이시오 포 (Ratio Four Coffee Machine)",
+      "category": "침출장비",
+      "brand": "Ratio",
+      "generation_variant": "Ratio Four (컴팩트 하프 배치)",
+      "model_code": "Ratio Four",
+      "colors": [
+        "Black",
+        "Linen(2색)"
+      ],
+      "colors_text": "Black, Linen(2색)",
+      "spec_size": "최대 22 oz(650mL) — 10.6×7.5×11.5in(L×W×H), 12 lbs(5.4kg)",
+      "material": "무광 폴리머 베이스(금속 내부 구조), BPA-free Tritan 물탱크, 손블로운 붕규산 유리 카라페, 알루미늄 히팅, 실리콘 급수관, 스테인리스 샤워헤드",
+      "compatible_filters": "Ratio Four 평바텀 필터 또는 Melitta 8–12컵 평바텀; 타사 원뿔/플랫 드리퍼로 교체 가능",
+      "flow_profile": "자동 — 프로파일 A(12 oz 이상: 100mL 뜸·30초 휴지·5mL/s 펄스 2분→연속) / 프로파일 B(12 oz 미만: 60mL 뜸)",
+      "shape": "플랫바텀",
+      "angle_deg": "",
+      "compatibility": "자동 브루어 — 스위치 베이스 무관. 드리퍼 바스켓 교체 가능(플라스틱 평바텀 기본)",
+      "img_side_slot": "assets/db/drippers/ratio-four_side.png",
+      "img_top_slot": "assets/db/drippers/ratio-four_top.png",
+      "notes": "미국 오리건주 포틀랜드 Ratio. 120V 1200W 50/60Hz, 22 oz(650mL), 브루 시간 4분 이하. 물탱크 좌·우·뒤 어디에나 배치 가능(탈착). 브루 온도 201°F(약 94℃) 표준, 대체 푸어오버 195°F(약 91℃); 샤워헤드 기준 91~95℃·SCA 기준 충족. 원버튼 + 레시피 토글(2개), 예약 불가. 가격 $299, 5년 보증. 출처: ratiocoffee.com/products/ratio-four, help.ratiocoffee.com/ratio-four, compare-ratio-machines.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/ratio-four_side.png",
+        "top": "assets/db/drippers/ratio-four_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 ratio 레이시오 포 (ratio four coffee machine) ratio four (컴팩트 하프 배치) ratio four black linen(2색) black, linen(2색) 최대 22 oz(650ml) — 10.6×7.5×11.5in(l×w×h), 12 lbs(5.4kg) 무광 폴리머 베이스(금속 내부 구조), bpa-free tritan 물탱크, 손블로운 붕규산 유리 카라페, 알루미늄 히팅, 실리콘 급수관, 스테인리스 샤워헤드 ratio four 평바텀 필터 또는 melitta 8–12컵 평바텀; 타사 원뿔/플랫 드리퍼로 교체 가능 자동 — 프로파일 a(12 oz 이상: 100ml 뜸·30초 휴지·5ml/s 펄스 2분→연속) / 프로파일 b(12 oz 미만: 60ml 뜸) 플랫바텀 자동 브루어 — 스위치 베이스 무관. 드리퍼 바스켓 교체 가능(플라스틱 평바텀 기본) 미국 오리건주 포틀랜드 ratio. 120v 1200w 50/60hz, 22 oz(650ml), 브루 시간 4분 이하. 물탱크 좌·우·뒤 어디에나 배치 가능(탈착). 브루 온도 201°f(약 94℃) 표준, 대체 푸어오버 195°f(약 91℃); 샤워헤드 기준 91~95℃·sca 기준 충족. 원버튼 + 레시피 토글(2개), 예약 불가. 가격 $299, 5년 보증. 출처: ratiocoffee.com/products/ratio-four, help.ratiocoffee.com/ratio-four, compare-ratio-machines. 미확인"
+    },
+    {
+      "id": "ratio-six-series2",
+      "major": "침출장비",
+      "medium": "Ratio",
+      "minor": "레이시오 식스 시리즈 2 (Ratio Six Coffee Machine Series 2)",
+      "name": "레이시오 식스 시리즈 2 (Ratio Six Coffee Machine Series 2)",
+      "category": "침출장비",
+      "brand": "Ratio",
+      "generation_variant": "Ratio Six Series 2",
+      "model_code": "Ratio Six",
+      "colors": [
+        "Matte Black",
+        "Cypress(2색)"
+      ],
+      "colors_text": "Matte Black, Cypress(2색)",
+      "spec_size": "최대 40 oz(1.25L, 8컵) — 13.5×6.75×14.25in(L×W×H), 16 lbs(7.3kg)",
+      "material": "성형 스테인리스 스틸, BPA-free 물탱크, 붕규산 유리 급수관, 이중벽 스테인리스 열보존 카라페 + 스테인리스 필터 홀더(BPA-free 라이너), 실리콘",
+      "compatible_filters": "Ratio Six/Eight S2 바스켓 종이 필터·8–12컵 평바텀·Able Basket 스테인리스 필터",
+      "flow_profile": "자동 — 원버튼 자동 푸어오버(뜸·펄스·온도 관리)",
+      "shape": "플랫바텀",
+      "angle_deg": "",
+      "compatibility": "자동 브루어 — 스위치 베이스 무관",
+      "img_side_slot": "assets/db/drippers/ratio-six-series2_side.png",
+      "img_top_slot": "assets/db/drippers/ratio-six-series2_top.png",
+      "notes": "120V 1400W 50/60Hz, 코드 39in(탈착). 물탱크 44 oz/1.3L까지(2~8컵 눈금), 44 oz 투입 시 약 40 oz 추출(원두 흡수 약 10%). 전원 OFF/ICE/ON 배치. 카라페·드리퍼는 식세기·전자레인지 금지. 가격 $379, 5년 보증. Series 2는 스테인리스 온수 경로·이중벽 스테인리스 카라페. 출처: ratiocoffee.com/products/ratio-six-coffee-machine-series-2, compare-ratio-machines.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/ratio-six-series2_side.png",
+        "top": "assets/db/drippers/ratio-six-series2_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 ratio 레이시오 식스 시리즈 2 (ratio six coffee machine series 2) ratio six series 2 ratio six matte black cypress(2색) matte black, cypress(2색) 최대 40 oz(1.25l, 8컵) — 13.5×6.75×14.25in(l×w×h), 16 lbs(7.3kg) 성형 스테인리스 스틸, bpa-free 물탱크, 붕규산 유리 급수관, 이중벽 스테인리스 열보존 카라페 + 스테인리스 필터 홀더(bpa-free 라이너), 실리콘 ratio six/eight s2 바스켓 종이 필터·8–12컵 평바텀·able basket 스테인리스 필터 자동 — 원버튼 자동 푸어오버(뜸·펄스·온도 관리) 플랫바텀 자동 브루어 — 스위치 베이스 무관 120v 1400w 50/60hz, 코드 39in(탈착). 물탱크 44 oz/1.3l까지(2~8컵 눈금), 44 oz 투입 시 약 40 oz 추출(원두 흡수 약 10%). 전원 off/ice/on 배치. 카라페·드리퍼는 식세기·전자레인지 금지. 가격 $379, 5년 보증. series 2는 스테인리스 온수 경로·이중벽 스테인리스 카라페. 출처: ratiocoffee.com/products/ratio-six-coffee-machine-series-2, compare-ratio-machines. 미확인"
+    },
+    {
+      "id": "ratio-eight-series2",
+      "major": "침출장비",
+      "medium": "Ratio",
+      "minor": "레이시오 에이트 시리즈 2 (Ratio Eight Coffee Machine Series 2)",
+      "name": "레이시오 에이트 시리즈 2 (Ratio Eight Coffee Machine Series 2)",
+      "category": "침출장비",
+      "brand": "Ratio",
+      "generation_variant": "Ratio Eight Series 2 (플래그십)",
+      "model_code": "Ratio Eight Series 2",
+      "colors": [
+        "Matte Black + Linen/Cypress 우드 액센트 (컬렉션 표기: Matte Black, Linen, Cypress)"
+      ],
+      "colors_text": "Matte Black + Linen/Cypress 우드 액센트 (컬렉션 표기: Matte Black, Linen, Cypress)",
+      "spec_size": "최대 40 oz(1.25L, 8컵) — 13.5×9×14in(L×W×H), 무게 14 lbs(컬렉션 페이지) ↔ 9 lbs(비교 페이지) — 상충",
+      "material": "무광 폴리머 베이스(금속 내부 구조), 손블로운 붕규산 유리 급수관, 스테인리스 플랫바텀 드리퍼, 유리/열보존 카라페(옵션)",
+      "compatible_filters": "Ratio Six/Eight S2 바스켓 종이 필터·8–12컵 평바텀·Able Basket 스테인리스 필터",
+      "flow_profile": "자동 — 2개 브루 레시피(배치 크기에 맞춰 펄스 푸어·뜸 시간 조절)",
+      "shape": "플랫바텀",
+      "angle_deg": "",
+      "compatibility": "자동 브루어 — 스위치 베이스 무관. 플라스틱-free 브루 경로(스테인리스 플랫 드리퍼)",
+      "img_side_slot": "assets/db/drippers/ratio-eight-series2_side.png",
+      "img_top_slot": "assets/db/drippers/ratio-eight-series2_top.png",
+      "notes": "Ratio 플래그십. Series 2에서 내부 재설계·2개 브루 사이클·스테인리스 플랫바텀 드리퍼·유리/열보존 카라페 선택. 가격 $699, 5년 보증. ※ 무게: 컬렉션 페이지 14 lbs vs 비교 페이지 9 lbs — 제조사 페이지 간 상충(conflicts). 출처: ratiocoffee.com/collections/machines, compare-ratio-machines, help.ratiocoffee.com.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/ratio-eight-series2_side.png",
+        "top": "assets/db/drippers/ratio-eight-series2_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 ratio 레이시오 에이트 시리즈 2 (ratio eight coffee machine series 2) ratio eight series 2 (플래그십) ratio eight series 2 matte black + linen/cypress 우드 액센트 (컬렉션 표기: matte black, linen, cypress) 최대 40 oz(1.25l, 8컵) — 13.5×9×14in(l×w×h), 무게 14 lbs(컬렉션 페이지) ↔ 9 lbs(비교 페이지) — 상충 무광 폴리머 베이스(금속 내부 구조), 손블로운 붕규산 유리 급수관, 스테인리스 플랫바텀 드리퍼, 유리/열보존 카라페(옵션) ratio six/eight s2 바스켓 종이 필터·8–12컵 평바텀·able basket 스테인리스 필터 자동 — 2개 브루 레시피(배치 크기에 맞춰 펄스 푸어·뜸 시간 조절) 플랫바텀 자동 브루어 — 스위치 베이스 무관. 플라스틱-free 브루 경로(스테인리스 플랫 드리퍼) ratio 플래그십. series 2에서 내부 재설계·2개 브루 사이클·스테인리스 플랫바텀 드리퍼·유리/열보존 카라페 선택. 가격 $699, 5년 보증. ※ 무게: 컬렉션 페이지 14 lbs vs 비교 페이지 9 lbs — 제조사 페이지 간 상충(conflicts). 출처: ratiocoffee.com/collections/machines, compare-ratio-machines, help.ratiocoffee.com. 미확인"
+    },
+    {
+      "id": "espro-p7",
+      "major": "침출장비",
+      "medium": "Espro",
+      "minor": "에스프로 P7 프렌치프레스 (Espro P7 French Press)",
+      "name": "에스프로 P7 프렌치프레스 (Espro P7 French Press)",
+      "category": "침출장비",
+      "brand": "Espro",
+      "generation_variant": "P7 (이중벽 진공 단열 스테인리스 · 18/32 oz)",
+      "model_code": "P7 (1018C2-17BK·1118C2·1132C2 등)",
+      "colors": [
+        "Brushed",
+        "Polished",
+        "Black(외 추가 마감)"
+      ],
+      "colors_text": "Brushed, Polished, Black(외 추가 마감)",
+      "spec_size": "18 oz(532mL): 5.6×3.8×9.1in·1.9 lb / 32 oz(946mL): 6.7×4.6×10.1in·2.6 lb — 최소 브루 15 oz(18)·24 oz(32)",
+      "material": "이중벽 진공 단열 스테인리스 스틸, 폴리프로필렌, 실리콘 씰 (BPA·BPS·프탈레이트 free)",
+      "compatible_filters": "이중 마이크로 필터(스테인리스 2단, 일반 프렌치프레스 필터보다 9~12배 촘촘) + 종이 필터 추가 가능(종이·티 마이크로필터 별매)",
+      "flow_profile": "침출(풀 프레스) — Air Lock Technology로 플런지 후 추출 즉시 정지",
+      "shape": "프렌치프레스(원통)",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스 무관 — 자체 침출 용기",
+      "img_side_slot": "assets/db/drippers/espro-p7_side.png",
+      "img_top_slot": "assets/db/drippers/espro-p7_top.png",
+      "notes": "2024 카탈로그·공식 페이지: 18 oz·32 oz 2종, 이중벽 진공 단열 스테인리스(2시간+ 보온), 4분 추출, 그릿 없는 컵. 종이 필터 호환(푸어오버급 여과). 버전: P3(유리·플라스틱 프레임, 유럽 €34.95(18 oz)/€39.95(32 oz))·P5(유리·스테인리스 케이지, €49.95/€59.95)·P6(32 oz 단일·육각 플라스틱 핸들)·P7(플래그십, €119.95/€149.95). 중국 제조. 가격 US $119.95~149.95(유럽 €119.95~149.95). 주의: 공식 카탈로그 2.7 lb vs 공식 제품 페이지 2.6 lb(32 oz) — 2차 차이. 출처: espro.com/products/coffee-french-press-p7, espro.com/pages/faq, Espro 카탈로그 2024 PDF.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/espro-p7_side.png",
+        "top": "assets/db/drippers/espro-p7_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 espro 에스프로 p7 프렌치프레스 (espro p7 french press) p7 (이중벽 진공 단열 스테인리스 · 18/32 oz) p7 (1018c2-17bk·1118c2·1132c2 등) brushed polished black(외 추가 마감) brushed, polished, black(외 추가 마감) 18 oz(532ml): 5.6×3.8×9.1in·1.9 lb / 32 oz(946ml): 6.7×4.6×10.1in·2.6 lb — 최소 브루 15 oz(18)·24 oz(32) 이중벽 진공 단열 스테인리스 스틸, 폴리프로필렌, 실리콘 씰 (bpa·bps·프탈레이트 free) 이중 마이크로 필터(스테인리스 2단, 일반 프렌치프레스 필터보다 9~12배 촘촘) + 종이 필터 추가 가능(종이·티 마이크로필터 별매) 침출(풀 프레스) — air lock technology로 플런지 후 추출 즉시 정지 프렌치프레스(원통) 스위치 베이스 무관 — 자체 침출 용기 2024 카탈로그·공식 페이지: 18 oz·32 oz 2종, 이중벽 진공 단열 스테인리스(2시간+ 보온), 4분 추출, 그릿 없는 컵. 종이 필터 호환(푸어오버급 여과). 버전: p3(유리·플라스틱 프레임, 유럽 €34.95(18 oz)/€39.95(32 oz))·p5(유리·스테인리스 케이지, €49.95/€59.95)·p6(32 oz 단일·육각 플라스틱 핸들)·p7(플래그십, €119.95/€149.95). 중국 제조. 가격 us $119.95~149.95(유럽 €119.95~149.95). 주의: 공식 카탈로그 2.7 lb vs 공식 제품 페이지 2.6 lb(32 oz) — 2차 차이. 출처: espro.com/products/coffee-french-press-p7, espro.com/pages/faq, espro 카탈로그 2024 pdf. 미확인"
+    },
+    {
+      "id": "asobu-cold-brew-maker",
+      "major": "침출장비",
+      "medium": "Asobu",
+      "minor": "아소부 콜드브루 커피메이커 (Asobu Cold Brew Coffee Maker)",
+      "name": "아소부 콜드브루 커피메이커 (Asobu Cold Brew Coffee Maker)",
+      "category": "침출장비",
+      "brand": "Asobu",
+      "generation_variant": "Cold Brew Coffee Maker (KB900 · 34 oz / 1L)",
+      "model_code": "KB900 (북미) / 618877 (국내 New Cold Brew Maker)",
+      "colors": [
+        "블랙",
+        "코퍼",
+        "실버",
+        "화이트",
+        "내추럴 우드(핸들킷 옵션 국내)"
+      ],
+      "colors_text": "블랙, 코퍼, 실버, 화이트, 내추럴 우드(핸들킷 옵션 국내)",
+      "spec_size": "34 oz(1L, 제조사 캐나다) — 5.39×5.39×14in(13.7×13.7×35.5cm). 국내판 12.5×12.5×33cm·1.1L 표기/코스트코 1L",
+      "material": "상부 추출부 트라이탄, 하부 이중벽 진공 스테인리스 텀블러(내부 동도금), 마이크로파인 스테인리스 메쉬 필터, 실리콘·PP",
+      "compatible_filters": "종이 필터 불필요 — 재사용 마이크로파인 스테인리스 메쉬 스트레이너",
+      "flow_profile": "침출(콜드브루) — 냉장 8~10시간(국내 코스트코 안내 12~24시간)",
+      "shape": "침출 탱크(원통형 텀블러 결합)",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스 무관 — 독립형 콜드브루 침출기",
+      "img_side_slot": "assets/db/drippers/asobu-cold-brew-maker_side.png",
+      "img_top_slot": "assets/db/drippers/asobu-cold-brew-maker_top.png",
+      "notes": "캐나다 Asobu(ASOBU®). 원두를 메쉬 필터에 넣고 물을 채워 냉장 8~10시간(브랜드 안내) 후 하부 진공 텀블러에 보관·휴대. 이중벽 진공 스테인리스+내부 동도금으로 보냉, 누수 방지 리드. 중간 굵기 분쇄 권장. 캐나다 가격 CA$51(세일)/$59.99. 국내 코스트코 59,900원(핸들킷 포함 New 모델, 배송 포함). 주의: 용량 표기 34 oz(캐나다 공식)↔1.1L/32 oz(아시아몰)↔947mL(아시아몰 중국어 페이지) 혼재. 출처: asobubottle.ca/products/black-cold-brew, Adnart(북미 유통) KB900, asobu.co.kr, 코스트코 코리아 상세.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/asobu-cold-brew-maker_side.png",
+        "top": "assets/db/drippers/asobu-cold-brew-maker_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 asobu 아소부 콜드브루 커피메이커 (asobu cold brew coffee maker) cold brew coffee maker (kb900 · 34 oz / 1l) kb900 (북미) / 618877 (국내 new cold brew maker) 블랙 코퍼 실버 화이트 내추럴 우드(핸들킷 옵션 국내) 블랙, 코퍼, 실버, 화이트, 내추럴 우드(핸들킷 옵션 국내) 34 oz(1l, 제조사 캐나다) — 5.39×5.39×14in(13.7×13.7×35.5cm). 국내판 12.5×12.5×33cm·1.1l 표기/코스트코 1l 상부 추출부 트라이탄, 하부 이중벽 진공 스테인리스 텀블러(내부 동도금), 마이크로파인 스테인리스 메쉬 필터, 실리콘·pp 종이 필터 불필요 — 재사용 마이크로파인 스테인리스 메쉬 스트레이너 침출(콜드브루) — 냉장 8~10시간(국내 코스트코 안내 12~24시간) 침출 탱크(원통형 텀블러 결합) 스위치 베이스 무관 — 독립형 콜드브루 침출기 캐나다 asobu(asobu®). 원두를 메쉬 필터에 넣고 물을 채워 냉장 8~10시간(브랜드 안내) 후 하부 진공 텀블러에 보관·휴대. 이중벽 진공 스테인리스+내부 동도금으로 보냉, 누수 방지 리드. 중간 굵기 분쇄 권장. 캐나다 가격 ca$51(세일)/$59.99. 국내 코스트코 59,900원(핸들킷 포함 new 모델, 배송 포함). 주의: 용량 표기 34 oz(캐나다 공식)↔1.1l/32 oz(아시아몰)↔947ml(아시아몰 중국어 페이지) 혼재. 출처: asobubottle.ca/products/black-cold-brew, adnart(북미 유통) kb900, asobu.co.kr, 코스트코 코리아 상세. 미확인"
+    },
+    {
+      "id": "weber-roadrunner",
+      "major": "침출장비",
+      "medium": "Weber Workshops",
+      "minor": "웨버 로드러너 (Weber Workshops The RoadRunner)",
+      "name": "웨버 로드러너 (Weber Workshops The RoadRunner)",
+      "category": "침출장비",
+      "brand": "Weber Workshops",
+      "generation_variant": "The RoadRunner (여행용 BIRD · 노바이패스 진공)",
+      "model_code": "The RoadRunner",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "원두 20~35g, 물 최대 400g 투입 → 커피 최대 350g(350mL). 85mm(카라페 지름)×180mm 높이, 330g(건조)",
+      "material": "버진 트라이탄 카라페, 304 스테인리스 드라이브 샤프트·아지테이터, 실리콘 씰 (BPA·BPS·PFOA·PFOS·프탈레이트 free)",
+      "compatible_filters": "스테인리스 메쉬 재사용 필터 1개 + Cafec Japan 아바카 종이 필터 150장(전용 틴 케이스) 포함",
+      "flow_profile": "노바이패스 진공 여과 — 침출 후 윙너트를 돌려 포드를 올리면 아래 진공으로 커피만 통과(바이패스 없음)",
+      "shape": "원통형 침출 챔버",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스 무관 — 독립형 노바이패스 브루어(웨버 BIRD의 여행용 경량판)",
+      "img_side_slot": "assets/db/drippers/weber-roadrunner_side.png",
+      "img_top_slot": "assets/db/drippers/weber-roadrunner_top.png",
+      "notes": "2026 웨버 워크샵 최초 커피 브루어 BIRD의 여행용 파생. 접이식 양방향(bistable) 핸들, 카라페 안에 수납되는 통합 원두 셀러 3개(각 30g, 편도 밸브), 네오프렌 슬리브, 150장 아바카 필터 포함. 손세척 전용(식세기 불가). 가격 $150. 무게 330g(부속 제외). 출처: weberworkshops.com/products/roadrunner, weberworkshops.com/collections/bestsellers.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/weber-roadrunner_side.png",
+        "top": "assets/db/drippers/weber-roadrunner_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 weber workshops 웨버 로드러너 (weber workshops the roadrunner) the roadrunner (여행용 bird · 노바이패스 진공) the roadrunner 미확인 원두 20~35g, 물 최대 400g 투입 → 커피 최대 350g(350ml). 85mm(카라페 지름)×180mm 높이, 330g(건조) 버진 트라이탄 카라페, 304 스테인리스 드라이브 샤프트·아지테이터, 실리콘 씰 (bpa·bps·pfoa·pfos·프탈레이트 free) 스테인리스 메쉬 재사용 필터 1개 + cafec japan 아바카 종이 필터 150장(전용 틴 케이스) 포함 노바이패스 진공 여과 — 침출 후 윙너트를 돌려 포드를 올리면 아래 진공으로 커피만 통과(바이패스 없음) 원통형 침출 챔버 스위치 베이스 무관 — 독립형 노바이패스 브루어(웨버 bird의 여행용 경량판) 2026 웨버 워크샵 최초 커피 브루어 bird의 여행용 파생. 접이식 양방향(bistable) 핸들, 카라페 안에 수납되는 통합 원두 셀러 3개(각 30g, 편도 밸브), 네오프렌 슬리브, 150장 아바카 필터 포함. 손세척 전용(식세기 불가). 가격 $150. 무게 330g(부속 제외). 출처: weberworkshops.com/products/roadrunner, weberworkshops.com/collections/bestsellers."
     },
     {
       "id": "mahlkonig-x64-sd",
@@ -12974,48 +13544,48 @@
       "material": "알루미늄 다이얼·우드 리드(상위 구성), 하우징 소재 미확인",
       "step_unit": "스텝리스(측면 다이얼)",
       "micron_per_step": "미확인(스텝리스)",
-      "espresso_range": "대응(제조사 표기)",
-      "brew_range": "에스프레소·푸어오버·드립·프렌치프레스·콜드브루",
-      "notes": "버 40→48mm, 스텝 41단→스텝리스로 변경. 싱글도징 100g, 표준+에스프레소 도징컵. 미국 $199.95(우드 리드·메탈 다이얼 버전 $249.95). 조정 단계는 제조사가 48단계로 표기한 자료도 있어 확인 필요.",
+      "espresso_range": "0~2 (제조사 공식 차트, 다이얼 0~10)",
+      "brew_range": "에어로프레스 3~5 / 푸어오버 5~9 / 프렌치프레스·콜드브루 8~10 / 드립(Aiden) 싱글 5~7·배치 7~10 (제조사 공식)",
+      "notes": "버 40→48mm, 스텝 41단→스텝리스로 변경. 싱글도징 100g, 표준+에스프레소 도징컵. 미국 $199.95(우드 리드·메탈 다이얼 버전 $249.95). 조정 단계는 제조사가 48단계로 표기한 자료도 있어 확인 필요. 2026-12-22 마스터 승인으로 Fellow Opus 2 제조사 공식 차트 채택(다이얼 0[미세]~10[굵게], 스텝리스): 에스프레소 0~2 · Prismo 1~3 · 에어로프레스 3~5 · 푸어오버 5~9 · 드립(Aiden) 싱글서브 5~7 / 배치 7~10 · 프렌치프레스 8~10 · 콜드브루 8~10. 모카포트·터키쉬는 제조사 미표기로 미확인. 1세대 Opus(1~11)와 번호 체계가 달라 값 이식 금지. 기존 커뮤니티 값(Coffee Chronicler: 에스프레소 0.5·모카 2·에어로프레스 4·푸어오버 5~7.5·프렌치 7.5~8.5)은 공식 차트로 대체(출처 기록 보존). 추가 스펙: 48mm 스테인리스 코니컬·300W·2.27~2.3kg·206×130×267mm(가이드 266.5×130×202mm — 가로/세로 표기 순서 차), 모델 OP01AANA / OP02AANA(우드 업그레이드).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
       "img_side_slot": "assets/db/grinders/fellow-opus-2_side.png",
       "grind_turkish": "미확인",
-      "grind_espresso": "0.5 (180~380μm)",
-      "grind_moka": "2 (360~660μm)",
-      "grind_aeropress": "4 (320~960μm)",
-      "grind_pourover": "5~7.5 (410~930μm)",
-      "grind_french_press": "7.5~8.5 (690~1300μm)",
-      "grind_cold_brew": "미확인",
+      "grind_espresso": "0~2 (180~380μm)",
+      "grind_moka": "미확인",
+      "grind_aeropress": "3~5 (320~960μm)",
+      "grind_pourover": "5~9 (410~930μm)",
+      "grind_french_press": "8~10 (690~1300μm)",
+      "grind_cold_brew": "8~10 (800~1400μm)",
       "grind_micron_range": "미확인",
       "grind_step_um": "미확인",
-      "grind_source_note": "Coffee Chronicler 그라인더 분쇄도 DB(사용자 제보 집계) — 제조사 확정 도표 미확인 · μm 밴드 = Honest Coffee Guide 표준 밴드",
+      "grind_source_note": "Fellow Opus 2 제조사 공식 차트(GTKYG PDF·제품 페이지 FAQ·Help Center·비교 페이지) — 다이얼 0(미세)~10(굵게), 스텝리스 · 2026-12-22 마스터 승인으로 제조사 공식 차트 채택 — 에스프레소 0~2 · Prismo 1~3 · 에어로프레스 3~5 · 푸어오버 5~9 · 드립(Aiden) 싱글서브 5~7 / 배치 7~10 · 프렌치프레스 8~10 · 콜드브루 8~10. 모카포트·터키쉬는 제조사 미표기(미확인). 1세대 Opus(1~11)와 번호 체계가 달라 값 이식 금지. Fellow FAQ \"48 adjustable settings\" 문구는 스텝리스 다이얼과 병존(제조사 표현 혼재). 기존 커뮤니티 값(Coffee Chronicler: 에스프레소 0.5·모카 2·에어로프레스 4·푸어오버 5~7.5·프렌치 7.5~8.5)은 공식 차트로 대체 — 출처 기록 보존. · μm 밴드 = Honest Coffee Guide 표준 밴드 · https://fellowproducts.com/cdn/shop/files/Fellow_Opus2_GTKYG_789-00283_D.pdf · https://fellowproducts.com/products/opus-2-conical-burr-grinder · https://help.fellowproducts.com/hc/en-us/articles/56643527867035 · https://fellowproducts.com/pages/compare-grinders",
       "correction_confidence": "하",
       "sample_count": 1,
-      "source_url_count": 0,
-      "rejected_sources": "",
-      "is_composite_range": "미확인",
-      "verification_status": "미검증",
-      "verification_note": "",
-      "modified_date": "",
-      "manufacturer_range": {"legacy_columns":{"espresso_range":"대응(제조사 표기)","brew_range":"에스프레소·푸어오버·드립·프렌치프레스·콜드브루"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
+      "source_url_count": 4,
+      "rejected_sources": "기존 커뮤니티 값 Coffee Chronicler(에스프레소 0.5·모카 2·에어로프레스 4·푸어오버 5~7.5·프렌치프레스 7.5~8.5) — 2026-12-22 제조사 공식 차트 채택으로 대체(출처 기록 보존)",
+      "is_composite_range": "아니오",
+      "verification_status": "조건부 통과",
+      "verification_note": "2026-12-22 마스터 승인으로 Fellow Opus 2 제조사 공식 차트 채택(다이얼 0[미세]~10[굵게], 스텝리스): 에스프레소 0~2 · Prismo 1~3 · 에어로프레스 3~5 · 푸어오버 5~9 · 드립(Aiden) 싱글서브 5~7 / 배치 7~10 · 프렌치프레스 8~10 · 콜드브루 8~10. 모카포트·터키쉬는 제조사 미표기 → 미확인. 1세대 Opus(1~11)와 번호 체계가 달라 값 이식 금지. 출처: Fellow Opus 2 GTKYG PDF·제품 페이지·Help Center·비교 페이지. 기존 커뮤니티 값은 공식 차트로 대체했으며 출처 기록을 보존.",
+      "modified_date": "2026-12-22",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"0~2 (제조사 공식 차트, 다이얼 0~10)","brew_range":"에어로프레스 3~5 / 푸어오버 5~9 / 프렌치프레스·콜드브루 8~10 / 드립(Aiden) 싱글 5~7·배치 7~10 (제조사 공식)"},"methods":{"turkish":null,"espresso":{"norm":[0.0,2.0],"u":["0","2"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식","url_confirmed":true},"moka":null,"aeropress":{"norm":[3.0,5.0],"u":["3","5"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식","url_confirmed":true},"pourover":{"norm":[5.0,9.0],"u":["5","9"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식","url_confirmed":true},"french_press":{"norm":[8.0,10.0],"u":["8","10"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식","url_confirmed":true},"cold_brew":{"norm":[8.0,10.0],"u":["8","10"],"unit":"dial","basis":"차트 출처가 제조사 공식·매뉴얼","confidence":"공식","url_confirmed":true},"v60":null},"confirmed_methods":5,"url_confirmed_methods":5,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
-      "recommended_range": {"espresso":{"norm":[0.5,0.5],"unit":"dial","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"moka":{"norm":[2.0,2.0],"unit":"dial","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"aeropress":{"norm":[4.0,4.0],"unit":"dial","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"pourover":{"norm":[5.0,7.5],"unit":"dial","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"french_press":{"norm":[7.5,8.5],"unit":"dial","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"}},
-      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":0.5,"medium":0.5,"dark":0.5,"unit":"dial"},"moka":{"light":2.0,"medium":2.0,"dark":2.0,"unit":"dial"},"aeropress":{"light":4.0,"medium":4.0,"dark":4.0,"unit":"dial"},"pourover":{"light":5.62,"medium":6.25,"dark":6.75,"unit":"dial"},"french_press":{"light":7.75,"medium":8.0,"dark":8.2,"unit":"dial"}}},
+      "recommended_range": {"espresso":{"norm":[0.0,2.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식"},"aeropress":{"norm":[3.0,5.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식"},"pourover":{"norm":[5.0,9.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식"},"french_press":{"norm":[8.0,10.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식"},"cold_brew":{"norm":[8.0,10.0],"unit":"dial","basis":"제조사 기준(보정 없음)","confidence":"공식"}},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{"espresso":{"light":0.8,"medium":1.0,"dark":1.16,"unit":"dial"},"aeropress":{"light":3.5,"medium":4.0,"dark":4.4,"unit":"dial"},"pourover":{"light":6.0,"medium":7.0,"dark":7.8,"unit":"dial"},"french_press":{"light":8.5,"medium":9.0,"dark":9.4,"unit":"dial"},"cold_brew":{"light":8.5,"medium":9.0,"dark":9.4,"unit":"dial"}}},
       "personal_offset": null,
-      "grind_normalization": {"internal_unit":"dial","method_units":{"espresso":"dial","moka":"dial","aeropress":"dial","pourover":"dial","french_press":"dial"},"display_notation":"dial","display_unit":"다이얼","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
-      "source_urls": [],
+      "grind_normalization": {"internal_unit":"dial","method_units":{"espresso":"dial","aeropress":"dial","pourover":"dial","french_press":"dial","cold_brew":"dial"},"display_notation":"dial","display_unit":"다이얼","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://fellowproducts.com/cdn/shop/files/Fellow_Opus2_GTKYG_789-00283_D.pdf","domain":"fellowproducts.com","kind":"제조사 공식","source":"Fellow"},{"url":"https://fellowproducts.com/products/opus-2-conical-burr-grinder","domain":"fellowproducts.com","kind":"제조사 공식","source":"Fellow"},{"url":"https://help.fellowproducts.com/hc/en-us/articles/56643527867035","domain":"help.fellowproducts.com","kind":"제조사 공식","source":"Fellow"},{"url":"https://fellowproducts.com/pages/compare-grinders","domain":"fellowproducts.com","kind":"제조사 공식","source":"Fellow"}],
       "aggregator_paths": [],
-      "independent_sources": [{"name":"Coffee Chronicler","kind":"리뷰·측정","url":null,"via":"mention"}],
-      "manufacturer_claim_no_url": true,
+      "independent_sources": [{"name":"제조사 자료","kind":"제조사","url":"https://fellowproducts.com/cdn/shop/files/Fellow_Opus2_GTKYG_789-00283_D.pdf","via":"url"}],
+      "manufacturer_claim_no_url": false,
       "images": {
         "side": "assets/db/grinders/fellow-opus-2_side.png"
       },
       "owned": false,
       "app_default": false,
-      "grind": {"notation":"dial","unit":"다이얼","range_um":"","step_um":"미확인(스텝리스)","source":"Coffee Chronicler 그라인더 분쇄도 DB(사용자 제보 집계) — 제조사 확정 도표 미확인","url":"","note":"","methods":{"espresso":{"u":["0.5","0.5"],"n":[0.5,0.5],"um":[180,380],"notation":"dial"},"moka":{"u":["2","2"],"n":[2.0,2.0],"um":[360,660],"notation":"dial"},"aeropress":{"u":["4","4"],"n":[4.0,4.0],"um":[320,960],"notation":"dial"},"pourover":{"u":["5","7.5"],"n":[5.0,7.5],"um":[410,930],"notation":"dial"},"french_press":{"u":["7.5","8.5"],"n":[7.5,8.5],"um":[690,1300],"notation":"dial"}}},
-      "search_text": "그라인더 fellow 펠로우 오푸스 2 (opus 2) opus 2 (48mm·스텝리스) opus 2 conical burr grinder 블랙+월넛 몰티드 초콜릿+메이플 세서미+메이플 체리 레드+월넛 우드랜드+월넛 화이트 블랙 마린 블루+월넛 블랙+월넛, 몰티드 초콜릿+메이플, 세서미+메이플, 체리 레드+월넛, 우드랜드+월넛, 화이트, 블랙, 마린 블루+월넛 전동 코니컬 48mm 스테인리스 알루미늄 다이얼·우드 리드(상위 구성), 하우징 소재 미확인 스텝리스(측면 다이얼) 미확인(스텝리스) 대응(제조사 표기) 에스프레소·푸어오버·드립·프렌치프레스·콜드브루 버 40→48mm, 스텝 41단→스텝리스로 변경. 싱글도징 100g, 표준+에스프레소 도징컵. 미국 $199.95(우드 리드·메탈 다이얼 버전 $249.95). 조정 단계는 제조사가 48단계로 표기한 자료도 있어 확인 필요. 외부 다이얼 하 1 0 미확인 미검증 true"
+      "grind": {"notation":"dial","unit":"다이얼","range_um":"","step_um":"미확인(스텝리스)","source":"Fellow Opus 2 제조사 공식 차트(GTKYG PDF·제품 페이지 FAQ·Help Center·비교 페이지) — 다이얼 0(미세)~10(굵게), 스텝리스","url":"https://fellowproducts.com/cdn/shop/files/Fellow_Opus2_GTKYG_789-00283_D.pdf · https://fellowproducts.com/products/opus-2-conical-burr-grinder · https://help.fellowproducts.com/hc/en-us/articles/56643527867035 · https://fellowproducts.com/pages/compare-grinders","note":"2026-12-22 마스터 승인으로 제조사 공식 차트 채택 — 에스프레소 0~2 · Prismo 1~3 · 에어로프레스 3~5 · 푸어오버 5~9 · 드립(Aiden) 싱글서브 5~7 / 배치 7~10 · 프렌치프레스 8~10 · 콜드브루 8~10. 모카포트·터키쉬는 제조사 미표기(미확인). 1세대 Opus(1~11)와 번호 체계가 달라 값 이식 금지. Fellow FAQ \"48 adjustable settings\" 문구는 스텝리스 다이얼과 병존(제조사 표현 혼재). 기존 커뮤니티 값(Coffee Chronicler: 에스프레소 0.5·모카 2·에어로프레스 4·푸어오버 5~7.5·프렌치 7.5~8.5)은 공식 차트로 대체 — 출처 기록 보존.","methods":{"espresso":{"u":["0","2"],"n":[0.0,2.0],"um":[180,380],"notation":"dial"},"aeropress":{"u":["3","5"],"n":[3.0,5.0],"um":[320,960],"notation":"dial"},"pourover":{"u":["5","9"],"n":[5.0,9.0],"um":[410,930],"notation":"dial"},"french_press":{"u":["8","10"],"n":[8.0,10.0],"um":[690,1300],"notation":"dial"},"cold_brew":{"u":["8","10"],"n":[8.0,10.0],"um":[800,1400],"notation":"dial"}}},
+      "search_text": "그라인더 fellow 펠로우 오푸스 2 (opus 2) opus 2 (48mm·스텝리스) opus 2 conical burr grinder 블랙+월넛 몰티드 초콜릿+메이플 세서미+메이플 체리 레드+월넛 우드랜드+월넛 화이트 블랙 마린 블루+월넛 블랙+월넛, 몰티드 초콜릿+메이플, 세서미+메이플, 체리 레드+월넛, 우드랜드+월넛, 화이트, 블랙, 마린 블루+월넛 전동 코니컬 48mm 스테인리스 알루미늄 다이얼·우드 리드(상위 구성), 하우징 소재 미확인 스텝리스(측면 다이얼) 미확인(스텝리스) 0~2 (제조사 공식 차트, 다이얼 0~10) 에어로프레스 3~5 / 푸어오버 5~9 / 프렌치프레스·콜드브루 8~10 / 드립(aiden) 싱글 5~7·배치 7~10 (제조사 공식) 버 40→48mm, 스텝 41단→스텝리스로 변경. 싱글도징 100g, 표준+에스프레소 도징컵. 미국 $199.95(우드 리드·메탈 다이얼 버전 $249.95). 조정 단계는 제조사가 48단계로 표기한 자료도 있어 확인 필요. 2026-12-22 마스터 승인으로 fellow opus 2 제조사 공식 차트 채택(다이얼 0[미세]~10[굵게], 스텝리스): 에스프레소 0~2 · prismo 1~3 · 에어로프레스 3~5 · 푸어오버 5~9 · 드립(aiden) 싱글서브 5~7 / 배치 7~10 · 프렌치프레스 8~10 · 콜드브루 8~10. 모카포트·터키쉬는 제조사 미표기로 미확인. 1세대 opus(1~11)와 번호 체계가 달라 값 이식 금지. 기존 커뮤니티 값(coffee chronicler: 에스프레소 0.5·모카 2·에어로프레스 4·푸어오버 5~7.5·프렌치 7.5~8.5)은 공식 차트로 대체(출처 기록 보존). 추가 스펙: 48mm 스테인리스 코니컬·300w·2.27~2.3kg·206×130×267mm(가이드 266.5×130×202mm — 가로/세로 표기 순서 차), 모델 op01aana / op02aana(우드 업그레이드). 외부 다이얼 하 1 4 기존 커뮤니티 값 coffee chronicler(에스프레소 0.5·모카 2·에어로프레스 4·푸어오버 5~7.5·프렌치프레스 7.5~8.5) — 2026-12-22 제조사 공식 차트 채택으로 대체(출처 기록 보존) 아니오 조건부 통과 2026-12-22 마스터 승인으로 fellow opus 2 제조사 공식 차트 채택(다이얼 0[미세]~10[굵게], 스텝리스): 에스프레소 0~2 · prismo 1~3 · 에어로프레스 3~5 · 푸어오버 5~9 · 드립(aiden) 싱글서브 5~7 / 배치 7~10 · 프렌치프레스 8~10 · 콜드브루 8~10. 모카포트·터키쉬는 제조사 미표기 → 미확인. 1세대 opus(1~11)와 번호 체계가 달라 값 이식 금지. 출처: fellow opus 2 gtkyg pdf·제품 페이지·help center·비교 페이지. 기존 커뮤니티 값은 공식 차트로 대체했으며 출처 기록을 보존. 2026-12-22 false"
     },
     {
       "id": "baratza-encore-esp",
@@ -13039,7 +13609,7 @@
       "micron_per_step": "미확인",
       "espresso_range": "1~20 구간(에스프레소용 미세 스텝)",
       "brew_range": "21~40 구간(필터·프렌치프레스)",
-      "notes": "550rpm, 70W, 호퍼 300g, 약 3.2kg(7lb), 13×15×35cm. 표준 앙코르와 달리 에스프레소 영역 스텝을 세분화한 모델.",
+      "notes": "550rpm, 70W, 호퍼 300g, 약 3.2kg(7lb), 13×15×35cm. 표준 앙코르와 달리 에스프레소 영역 스텝을 세분화한 모델. ※ 2025년 스텝리스 상위 모델 Encore ESP Pro(ZCG595, 40mm M2 코니컬·200g 호퍼·130W·$299.95)가 별도 출시 — 별도 행 등재(baratza-encore-esp-pro).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -13061,7 +13631,7 @@
       "is_composite_range": "예",
       "verification_status": "보류",
       "verification_note": "제조사 구간 1~20/21~40은 매뉴얼 원문 확인. 에스프레소 10~18은 제조사값이 아닌 Notchbook 종합값임을 구분 표기 필요. 출처 간 경계 충돌은 평균 내지 않고 기록 유지.",
-      "modified_date": "2026-12-19",
+      "modified_date": "2026-12-22",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"1~20 구간(에스프레소용 미세 스텝)","brew_range":"21~40 구간(필터·프렌치프레스)"},"methods":{"turkish":null,"espresso":{"norm":[1.0,20.0],"unit":"dial","raw":"제조사 에스프레소 영역 1~20","basis":"실사용 대조 근거 문장의 제조사·공식 인용","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"moka":null,"aeropress":{"norm":[22.0,22.0],"unit":"dial","raw":"제조사·Coffee Chronicler 22","basis":"실사용 대조 근거 문장의 제조사·공식 인용","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"pourover":{"norm":[25.0,30.0],"unit":"dial","raw":"제조사 V60 25","basis":"실사용 대조 근거 문장의 제조사·공식 인용","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"french_press":{"norm":[32.0,32.0],"unit":"dial","raw":"제조사 32","basis":"실사용 대조 근거 문장의 제조사·공식 인용","confidence":"공식 주장(원문 URL 없음)","url_confirmed":false},"cold_brew":null,"v60":null},"confirmed_methods":4,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": {"collected_at":"2026-12-18","methods":{"espresso":{"range":{"u":["10","18"],"n":[10.0,18.0],"norm":[10.0,18.0],"um":[180,380],"unit":"dial"},"confidence":"하","confidence_basis":"method","legacy_confidence":"중","confidence_raw":"medium","sample_count":1,"sources":["Coffee Chronicler"],"aggregator_names":["Notchbook"],"direction":"coarser","delta":{"baseline":"제조사 기준","baseline_norm":[1.0,20.0],"mid_norm":3.5,"endpoints_norm":[9.0,-2.0],"unit":"dial"},"evidence":"제조사 에스프레소 영역 1~20(미디엄 15 권장), Coffee Chronicler 10~14, Notchbook 10~18. 현재 0~13은 0이 무효이고 하단이 너무 피니.","collected_at":"2026-12-18"},"aeropress":{"range":{"u":["22","22"],"n":[22.0,22.0],"norm":[22.0,22.0],"um":[320,960],"unit":"dial"},"confidence":"하","confidence_basis":"method","legacy_confidence":"중","confidence_raw":"medium","sample_count":1,"sources":["Coffee Chronicler"],"aggregator_names":[],"direction":"same","delta":{"baseline":"제조사 기준","baseline_norm":[22.0,22.0],"mid_norm":0.0,"endpoints_norm":[0.0,0.0],"unit":"dial"},"evidence":"제조사·Coffee Chronicler 22.","collected_at":"2026-12-18"},"pourover":{"range":{"u":["25","30"],"n":[25.0,30.0],"norm":[25.0,30.0],"um":[410,930],"unit":"dial"},"confidence":"하","confidence_basis":"method","legacy_confidence":"중","confidence_raw":"medium","sample_count":1,"sources":["Coffee Chronicler"],"aggregator_names":[],"direction":"same","delta":{"baseline":"제조사 기준","baseline_norm":[25.0,30.0],"mid_norm":0.0,"endpoints_norm":[0.0,0.0],"unit":"dial"},"evidence":"제조사 V60 25·드립 28·케멕스 30, Coffee Chronicler 24~28. 현재 16~30은 하단이 모카/에스프레소급.","collected_at":"2026-12-18"},"french_press":{"range":{"u":["30","32"],"n":[30.0,32.0],"norm":[30.0,32.0],"um":[690,1300],"unit":"dial"},"confidence":"하","confidence_basis":"method","legacy_confidence":"중","confidence_raw":"medium","sample_count":1,"sources":["Coffee Chronicler"],"aggregator_names":[],"direction":"finer","delta":{"baseline":"제조사 기준","baseline_norm":[32.0,32.0],"mid_norm":-1.0,"endpoints_norm":[-2.0,0.0],"unit":"dial"},"evidence":"제조사 32, Coffee Chronicler 28~30.","collected_at":"2026-12-18"},"cold_brew":{"range":{"u":["33","40"],"n":[33.0,40.0],"norm":[33.0,40.0],"um":[800,1400],"unit":"dial"},"confidence":"하","confidence_basis":"grinder","legacy_confidence":"중","confidence_raw":"medium","sample_count":1,"sources":[],"aggregator_names":["Notchbook","Honest Coffee Guide"],"direction":null,"delta":null,"evidence":"HCG 27~40, Notchbook 33~40.","collected_at":"2026-12-18"}},"confidence_overall":"중","confidence_rule":"상=독립 출처 4개 이상 일치 · 중=2~3개 · 하=1개 또는 제조사 매뉴얼 단독 · 미확인=0(집계 사이트·URL 없음)","confidence_counts":{"상":0,"중":0,"하":5,"미확인":0},"sample_count":3,"independent_sources":[{"name":"Coffee Chronicler","kind":"리뷰·측정","url":"https://coffeechronicler.com/grind-size-chart/","via":"url"}],"aggregator_paths":[{"name":"Honest Coffee Guide","url":"https://honestcoffeeguide.com/baratza-encore-esp-grind-settings/","via":"url"},{"name":"Notchbook","url":"https://notchbook.coffee/grinders/baratza-encore-esp","via":"url"}],"manufacturer_claim_no_url":true,"source_urls":[{"url":"https://honestcoffeeguide.com/baratza-encore-esp-grind-settings/","domain":"honestcoffeeguide.com","kind":"집계(2차)","source":"Honest Coffee Guide"},{"url":"https://coffeechronicler.com/grind-size-chart/","domain":"coffeechronicler.com","kind":"리뷰·측정","source":"Coffee Chronicler"},{"url":"https://notchbook.coffee/grinders/baratza-encore-esp","domain":"notchbook.coffee","kind":"집계(2차)","source":"Notchbook"}],"url_count":3,"is_composite_range":"예","rejected_sources":"Honest Coffee Guide 에스프레소 0~13 중 0은 실제 다이얼에 없어 무효","verification_status":"보류","verification_note":"제조사 구간 1~20/21~40은 매뉴얼 원문 확인. 에스프레소 10~18은 제조사값이 아닌 Notchbook 종합값임을 구분 표기 필요. 출처 간 경계 충돌은 평균 내지 않고 기록 유지.","modified_date":"2026-12-19","constraints":"2026-12-18","note":"실사용 대조 반영 기록을 방법별로 분리. 출처가 갈리면 평균 내지 않고 근거 원문(evidence)을 그대로 둔다. 2차 집계 사이트(HCG·Notchbook·BrewTuner 등)는 aggregator_paths에만 기록하고 독립 출처 수에서 제외."},
       "recommended_range": {"espresso":{"norm":[9.0,19.0],"unit":"dial","basis":"커뮤니티 보정 중심 ± 여유 폭","confidence":"하"},"moka":{"norm":[12.0,24.0],"unit":"dial","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"aeropress":{"norm":[21.34,22.66],"unit":"dial","basis":"커뮤니티 보정 중심 ± 여유 폭","confidence":"하"},"pourover":{"norm":[24.18,30.82],"unit":"dial","basis":"커뮤니티 보정 중심 ± 여유 폭","confidence":"하"},"french_press":{"norm":[29.07,32.93],"unit":"dial","basis":"커뮤니티 보정 중심 ± 여유 폭","confidence":"하"},"cold_brew":{"norm":[31.91,41.09],"unit":"dial","basis":"커뮤니티 보정 중심 ± 여유 폭","confidence":"하"}},
@@ -13078,7 +13648,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"다이얼","range_um":"230 – 1380","step_um":"미확인","source":"Honest Coffee Guide 'baratza-encore-esp' 분쇄도표 · 2026-12-18 실사용 대조: Coffee Chronicler Grind Size Chart, Notchbook","url":"https://honestcoffeeguide.com/baratza-encore-esp-grind-settings/ · https://coffeechronicler.com/grind-size-chart/ · https://notchbook.coffee/grinders/baratza-encore-esp","note":"2026-12-18 실사용 대조 반영 — 에스프레소 10~18 [medium] 제조사 에스프레소 영역 1~20(미디엄 15 권장), Coffee Chronicler 10~14, Notchbook 10~18. 현재 0~13은 0이 무효이고 하단이 너무 피니. / 에어로프레스 22 [medium] 제조사·Coffee Chronicler 22. / 푸어오버 25~30 [medium] 제조사 V60 25·드립 28·케멕스 30, Coffee Chronicler 24~28. 현재 16~30은 하단이 모카/에스프레소급. / 프렌치프레스 30~32 [medium] 제조사 32, Coffee Chronicler 28~30. / 콜드브루 33~40 [medium] HCG 27~40, Notchbook 33~40.","methods":{"espresso":{"u":["10","18"],"n":[10.0,18.0],"um":[180,380],"notation":"dial"},"moka":{"u":["12","24"],"n":[12.0,24.0],"um":[360,660],"notation":"dial"},"aeropress":{"u":["22","22"],"n":[22.0,22.0],"um":[320,960],"notation":"dial"},"pourover":{"u":["25","30"],"n":[25.0,30.0],"um":[410,930],"notation":"dial"},"french_press":{"u":["30","32"],"n":[30.0,32.0],"um":[690,1300],"notation":"dial"},"cold_brew":{"u":["33","40"],"n":[33.0,40.0],"um":[800,1400],"notation":"dial"}}},
-      "search_text": "그라인더 baratza 바라짜 앙코르 esp (baratza encore esp) esp(에스프레소 개정판) encore esp 블랙 화이트 블랙, 화이트 전동 코니컬 40mm 강철 플라스틱 하우징 스텝 다이얼 + 심(shim) 미세 조정 미확인 1~20 구간(에스프레소용 미세 스텝) 21~40 구간(필터·프렌치프레스) 550rpm, 70w, 호퍼 300g, 약 3.2kg(7lb), 13×15×35cm. 표준 앙코르와 달리 에스프레소 영역 스텝을 세분화한 모델. 외부 다이얼 중 3 honest coffee guide 에스프레소 0~13 중 0은 실제 다이얼에 없어 무효 예 보류 제조사 구간 1~20/21~40은 매뉴얼 원문 확인. 에스프레소 10~18은 제조사값이 아닌 notchbook 종합값임을 구분 표기 필요. 출처 간 경계 충돌은 평균 내지 않고 기록 유지. 2026-12-19 true"
+      "search_text": "그라인더 baratza 바라짜 앙코르 esp (baratza encore esp) esp(에스프레소 개정판) encore esp 블랙 화이트 블랙, 화이트 전동 코니컬 40mm 강철 플라스틱 하우징 스텝 다이얼 + 심(shim) 미세 조정 미확인 1~20 구간(에스프레소용 미세 스텝) 21~40 구간(필터·프렌치프레스) 550rpm, 70w, 호퍼 300g, 약 3.2kg(7lb), 13×15×35cm. 표준 앙코르와 달리 에스프레소 영역 스텝을 세분화한 모델. ※ 2025년 스텝리스 상위 모델 encore esp pro(zcg595, 40mm m2 코니컬·200g 호퍼·130w·$299.95)가 별도 출시 — 별도 행 등재(baratza-encore-esp-pro). 외부 다이얼 중 3 honest coffee guide 에스프레소 0~13 중 0은 실제 다이얼에 없어 무효 예 보류 제조사 구간 1~20/21~40은 매뉴얼 원문 확인. 에스프레소 10~18은 제조사값이 아닌 notchbook 종합값임을 구분 표기 필요. 출처 간 경계 충돌은 평균 내지 않고 기록 유지. 2026-12-22 true"
     },
     {
       "id": "mazzer-philos-i200d",
@@ -14375,7 +14945,7 @@
       "micron_per_step": "5",
       "espresso_range": "CORE 버로 에스프레소~푸어오버",
       "brew_range": "CORE 전 구간 / ULTRA 필터 특화(에스프레소 부적합)",
-      "notes": "315~385W 가변속, 13.5kg, 235×245×459mm, 90~240V. 버 교체·청소 후에도 세팅 유지(자석 챔버), 이오나이저·바이브톤·통합 빈 피더. ULTRA는 미분을 극단적으로 줄인 필터 전용(SSP 제작). 미국 US$4,450.",
+      "notes": "315~385W 가변속, 13.5kg, 235×245×459mm, 90~240V. 버 교체·청소 후에도 세팅 유지(자석 챔버), 이오나이저·바이브톤·통합 빈 피더. ULTRA는 미분을 극단적으로 줄인 필터 전용(SSP 제작). 미국 US$4,450. ※ 2026-12 기준 공식 스토어: EG-1(신형 재설계) $4,450 / EG-1 Mk.3 Renewed $3,600(정가 $3,960) 병행 판매. 라인업: The Key Mk.2 $1,999 · The HG-2 $1,560 · The SG-1 $54,749(Sold Out).",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -14397,7 +14967,7 @@
       "is_composite_range": "미확인",
       "verification_status": "미검증",
       "verification_note": "",
-      "modified_date": "",
+      "modified_date": "2026-12-22",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"CORE 버로 에스프레소~푸어오버","brew_range":"CORE 전 구간 / ULTRA 필터 특화(에스프레소 부적합)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 매뉴얼·공식 자료의 원형 범위 — 커뮤니티 보정이 덮어쓰지 않음. 확인 못 한 방법은 null. 제조사 원문 URL이 없으면 url_confirmed=false·confidence='공식 주장(원문 URL 없음)'으로 표기."},
       "community_correction": null,
       "recommended_range": {"turkish":{"norm":[1,4],"unit":"notch","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"espresso":{"norm":[4,8],"unit":"notch","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"moka":{"norm":[7,13],"unit":"notch","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"aeropress":{"norm":[6,19],"unit":"notch","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"pourover":{"norm":[8,19],"unit":"notch","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"french_press":{"norm":[14,26],"unit":"notch","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"cold_brew":{"norm":[16,28],"unit":"notch","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"},"v60":{"norm":[8,14],"unit":"notch","basis":"차트 기준(보정·제조사 원문 없음)","confidence":"참고"}},
@@ -14414,7 +14984,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"버록 기준 눈금","range_um":"0 – 1400","step_um":"5","source":"Honest Coffee Guide 'weber-eg-1' 분쇄도표","url":"https://honestcoffeeguide.com/weber-workshops-eg-1-grind-settings/","note":"","methods":{"turkish":{"u":["+0.8","+4.4"],"n":[0.8,4.4],"um":[40,220],"notation":"plus"},"espresso":{"u":["+3.6","+7.6"],"n":[3.6,7.6],"um":[180,380],"notation":"plus"},"moka":{"u":["+7.2","+13.2"],"n":[7.2,13.2],"um":[360,660],"notation":"plus"},"aeropress":{"u":["+6.4","+19.2"],"n":[6.4,19.2],"um":[320,960],"notation":"plus"},"pourover":{"u":["+8.2","+18.6"],"n":[8.2,18.6],"um":[410,930],"notation":"plus"},"french_press":{"u":["+13.8","+26"],"n":[13.8,26.0],"um":[690,1300],"notation":"plus"},"cold_brew":{"u":["+16","+28"],"n":[16.0,28.0],"um":[800,1400],"notation":"plus"},"v60":{"u":["+8","+14"],"n":[8.0,14.0],"um":[400,700],"notation":"plus"}}},
-      "search_text": "그라인더 weber workshops 웨버 eg-1 (weber workshops eg-1 mk.3) eg-1 mk.3 (core·ultra 버 선택) eg-1 mk.3 미확인 전동 플랫 80mm (core / ssp ultra, 자석 장착) 알루미늄·스테인리스 하우징 스텝(5µm/스텝, 다이얼) 5 core 버로 에스프레소~푸어오버 core 전 구간 / ultra 필터 특화(에스프레소 부적합) 315~385w 가변속, 13.5kg, 235×245×459mm, 90~240v. 버 교체·청소 후에도 세팅 유지(자석 챔버), 이오나이저·바이브톤·통합 빈 피더. ultra는 미분을 극단적으로 줄인 필터 전용(ssp 제작). 미국 us$4,450. 외부 다이얼 0 1 미검증 false"
+      "search_text": "그라인더 weber workshops 웨버 eg-1 (weber workshops eg-1 mk.3) eg-1 mk.3 (core·ultra 버 선택) eg-1 mk.3 미확인 전동 플랫 80mm (core / ssp ultra, 자석 장착) 알루미늄·스테인리스 하우징 스텝(5µm/스텝, 다이얼) 5 core 버로 에스프레소~푸어오버 core 전 구간 / ultra 필터 특화(에스프레소 부적합) 315~385w 가변속, 13.5kg, 235×245×459mm, 90~240v. 버 교체·청소 후에도 세팅 유지(자석 챔버), 이오나이저·바이브톤·통합 빈 피더. ultra는 미분을 극단적으로 줄인 필터 전용(ssp 제작). 미국 us$4,450. ※ 2026-12 기준 공식 스토어: eg-1(신형 재설계) $4,450 / eg-1 mk.3 renewed $3,600(정가 $3,960) 병행 판매. 라인업: the key mk.2 $1,999 · the hg-2 $1,560 · the sg-1 $54,749(sold out). 외부 다이얼 0 1 미검증 2026-12-22 false"
     },
     {
       "id": "weber-key-mk2",
@@ -18533,6 +19103,491 @@
       "search_text": "그라인더 eureka 유레카 미뇽 제로 (eureka mignon zero) mignon zero (55mm · 싱글도즈) mignon zero 매트 블랙 그레이 화이트 페라리 레드 고메 그린 블루 등(브로슈어) 매트 블랙, 그레이, 화이트, 페라리 레드, 고메 그린, 블루 등(브로슈어) 전동 플랫 55mm 경화강(hardened steel) 미확인 스텝리스 마이크로메트릭(킹사이즈 다이얼·수직 눈금) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음; 생산성 1.8~2.5g/s espresso) 미확인 (생산성 2.5~3.5g/s brew; turkish~french press 권장) 없음 1350rpm, 320w(제품 페이지) ↔ 310w(브로슈어) 상충, 345×120×140mm, 5.6kg, 호퍼 45g, 컵 45g, 싱글도즈 키트(블로우업·도징컵) 포함, 64.5db, 10년 모터 보증(2025-06~). 가격 미확인. 변형: zero 55s(150g 호퍼·king size dial), zero 65 all purpose(65mm, 357×133×215mm, 0.8~1.2g/s espresso), zero 65 speedy(65mm, 2.3~3.0g/s espresso), zero brew(brew 전용). 출처: eureka.co.it mignon zero 페이지·브로슈어 pdf. 0 2 [\"espressomachinespecs(집계)\", \"dipacci(유통사)\"] 아니오 미검증 공식 페이지·브로슈어 확인. 전력 320w↔310w 상충. 분쇄 범위표 없음 → 7단계 미확인. 다이얼 조절 위치·스텝리스 확인. 2026-12-21 false"
     },
     {
+      "id": "baratza-encore-esp-pro",
+      "major": "그라인더",
+      "medium": "Baratza",
+      "minor": "바라짜 앙코르 ESP 프로 (Baratza Encore ESP Pro)",
+      "name": "바라짜 앙코르 ESP 프로 (Baratza Encore ESP Pro)",
+      "category": "그라인더",
+      "brand": "Baratza",
+      "generation_variant": "Encore ESP Pro (2025)",
+      "model_code": "ZCG595",
+      "colors": [
+        "블랙"
+      ],
+      "colors_text": "블랙",
+      "type": "전동",
+      "burr_type_mm": "코니컬 40mm M2 고탄소 스틸 (Etzinger, 리히텐슈타인)",
+      "material": "다이캐스트 아연 + ABS(일부 아노다이즈 메탈), 퀵릴리즈(무공구) 버 마운트",
+      "step_unit": "스텝리스 (Baratza 최초; ESP 대비 에스프레소 구간 해상도 4배·200% 향상)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인 (스텝리스, μm·눈금 수 제조사 미공개)",
+      "espresso_range": "미확인 (제조사 수치표 없음 — \"에스프레소~콜드브루\" 전 구간 대응 표기)",
+      "brew_range": "미확인 (동일, 방법별 수치 없음)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Baratza 공식 제품 페이지·제품 시트 PDF(v1.0)·SCA Best New Product 항목 — 방법별 분쇄 수치표 미공개",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/baratza-encore-esp-pro_side.png",
+      "notes": "2025년 출시(SCA Best New Product 2025-04-24 등재). 40mm M2 코니컬(에칭거), 스텝리스(앙코르 ESP 대비 에스프레소 구간 해상도 4배·200% 향상), 무부하 550rpm, DC 모터, 130W(100–120V·220–240V), 호퍼 200g(호퍼 탈거 시 45g 싱글도즈), 그라운드 빈 120g, 도징컵 40g(54/58mm 포터필터 대응), 3.08kg, 13×34×15cm(시트 표기). 분쇄 속도 1.13~1.49g/s(#20~#50, 플로우 컨트롤 디스크 장착)·1.15~1.64g/s(미장착). 기능: 통합 플로우 컨트롤 디스크, Anti-Static 이온 발생(Baratza 최초), Auto-Stop 싱글도즈·0.1초 타이머 듀얼 모드, LED 조명, 싱글 로터리 노브. 가격 US$299.95. 주의: 유통(Crema Karma) 300g·70W 표기는 공식 시트(200g 호퍼·130W)와 상충 → 기각. 출처: baratza.com/en-us/product/zcg595, 제품 시트 PDF(v1.0), SCA 항목.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 4,
+      "rejected_sources": "[\"cremakarma.com(유통 2차 — 호퍼 300g·70W 표기가 공식 시트와 상충)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "공식 제품 페이지·PDF 시트·SCA 항목 확인. 분쇄 수치표·스텝리스 해상도 수치 미공개 → 7단계 미확인. 호퍼 200g·130W·550rpm은 공식 시트 기준.",
+      "modified_date": "2026-12-22",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 방법별 수치표 없음 — \"에스프레소~콜드브루\" 전 구간 대응만 표기. 스텝리스(μ·눈금 수 미공개)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.baratza.com/en-us/product/zcg595","domain":"baratza.com","kind":"제조사 공식(미국)","source":"Baratza Encore ESP Pro"},{"url":"https://www.cafeunion.com/uploads/documents/product_en_1758637048.pdf","domain":"cafeunion.com","kind":"제조사 제품 시트 PDF(v1.0) 미러","source":"Baratza Encore ESP Pro Product Sheet v1.0"},{"url":"https://www.baratza.com/en-us/landing/encore-esp-pro","domain":"baratza.com","kind":"제조사 공식 랜딩","source":"Baratza Encore ESP Pro — Stepless"},{"url":"https://new.sca.coffee/entries/tthe-encore-esp-pro","domain":"new.sca.coffee","kind":"SCA Best New Product 항목","source":"Baratza | Encore ESP Pro (2025-04-24)"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/baratza-encore-esp-pro_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 baratza 바라짜 앙코르 esp 프로 (baratza encore esp pro) encore esp pro (2025) zcg595 블랙 전동 코니컬 40mm m2 고탄소 스틸 (etzinger, 리히텐슈타인) 다이캐스트 아연 + abs(일부 아노다이즈 메탈), 퀵릴리즈(무공구) 버 마운트 스텝리스 (baratza 최초; esp 대비 에스프레소 구간 해상도 4배·200% 향상) 외부 다이얼 미확인 (스텝리스, μm·눈금 수 제조사 미공개) 미확인 (제조사 수치표 없음 — \"에스프레소~콜드브루\" 전 구간 대응 표기) 미확인 (동일, 방법별 수치 없음) 없음 2025년 출시(sca best new product 2025-04-24 등재). 40mm m2 코니컬(에칭거), 스텝리스(앙코르 esp 대비 에스프레소 구간 해상도 4배·200% 향상), 무부하 550rpm, dc 모터, 130w(100–120v·220–240v), 호퍼 200g(호퍼 탈거 시 45g 싱글도즈), 그라운드 빈 120g, 도징컵 40g(54/58mm 포터필터 대응), 3.08kg, 13×34×15cm(시트 표기). 분쇄 속도 1.13~1.49g/s(#20~#50, 플로우 컨트롤 디스크 장착)·1.15~1.64g/s(미장착). 기능: 통합 플로우 컨트롤 디스크, anti-static 이온 발생(baratza 최초), auto-stop 싱글도즈·0.1초 타이머 듀얼 모드, led 조명, 싱글 로터리 노브. 가격 us$299.95. 주의: 유통(crema karma) 300g·70w 표기는 공식 시트(200g 호퍼·130w)와 상충 → 기각. 출처: baratza.com/en-us/product/zcg595, 제품 시트 pdf(v1.0), sca 항목. 미확인 0 4 [\"cremakarma.com(유통 2차 — 호퍼 300g·70w 표기가 공식 시트와 상충)\"] 아니오 미검증 공식 제품 페이지·pdf 시트·sca 항목 확인. 분쇄 수치표·스텝리스 해상도 수치 미공개 → 7단계 미확인. 호퍼 200g·130w·550rpm은 공식 시트 기준. 2026-12-22 false"
+    },
+    {
+      "id": "orphan-espresso-lido-og",
+      "major": "그라인더",
+      "medium": "Orphan Espresso",
+      "minor": "오펀 에스프레소 리도 OG (Orphan Espresso Lido OG 2.0)",
+      "name": "오펀 에스프레소 리도 OG (Orphan Espresso Lido OG 2.0)",
+      "category": "그라인더",
+      "brand": "Orphan Espresso",
+      "generation_variant": "Lido OG 2.0 (1.0 2021~2026 · 2.0 스키매틱 2026-09-14)",
+      "model_code": "Lido OG 2.0",
+      "colors": [],
+      "colors_text": "미확인 (아노다이즈 알루미늄 호퍼 + 실리콘 슬리브)",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 48mm Etzinger 경화 스틸 (링 버 48mm OD·콘 32mm)",
+      "material": "아노다이즈 알루미늄 호퍼(53mm OD, 실리콘 슬리브), 스테인리스 드라이브트레인·그라운드 자(더블월), NTN 일본 롤러 베어링 2개, 델린 버 캐리어·노브, 브라스 마이크로 디스크",
+      "step_unit": "이중 조절: 매크로 Stepped Disk 100µm/스텝(0~2000µm VBM) + 마이크로 Stepless Disk 5µm 눈금",
+      "adjust_style": "상단 조절식",
+      "micron_per_step": "100 (매크로) / 5 (마이크로 눈금)",
+      "espresso_range": "미확인 (제조사 방법별 범위표 없이 VBM µm 표기; 0~2000µm 작동 범위)",
+      "brew_range": "미확인 (동일)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "100 (매크로) / 5 (마이크로)",
+      "grind_source_note": "Orphan Espresso Lido OG 정보 페이지·매뉴얼(ManualsLib)·공식 유통 문구 — 조절 눈금이 입자 μm가 아닌 VBM(수직 버 이동) µm 표기. 방법별 수치표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/orphan-espresso-lido-og_side.png",
+      "notes": "오펀 에스프레소(미국 아이다호) 10주년 핸드 그라인더. 1.0 2021~2026, 2.0 스키매틱 2026-09-14 공개. 매크로 스텝 디스크 1스텝 100µm(셀프 록킹, 0~2000µm=2mm 범위), 마이크로 디스크는 5µm 단위 눈금·스테인리스 니들 베어링 위에서 회전, 나일론 팁 락핀 고정. 27cm 높이, 1038g(케이스 제외), 용량 50g(53mm OD 호퍼·사이드 포트). 툴 없이 분해·버 정렬 유지 모듈러 구조, 더블월 스테인리스 그라운드 자. 가격 $315(정가)/$295(세일). 주의: 2차(qualitylife 47mm·60g, Robert Asami \"스텝리스\") 표기는 공식(48mm Etzinger, 이중 매크로+마이크로)으로 대체. 출처: orphanespresso.com Lido OG 정보 페이지·핸드그라인더 목록, coffeeinaplace.com(공식 제품 문구), ManualsLib Lido OG 매뉴얼.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 4,
+      "rejected_sources": "[\"gear.qualitylife.coffee(2차 — 47mm·60g·스텝리스 표기)\", \"robertasami.com(개인 집계 — 스텝리스 표기)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 정보 페이지·유통 제품 문구·매뉴얼 미러 확인. 방법별 입도표 없음 → 7단계 미확인. 버 48mm(Etzinger), 매크로 100µm·마이크로 5µm·1038g·27cm·50g 공식/공식 유통 문구 기준.",
+      "modified_date": "2026-12-22",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 방법별 입도 표 없음. 조절 값은 VBM(µm) 표기(매크로 100µm/스텝, 마이크로 5µm 눈금, 0~2000µm)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.orphanespresso.com/lido-og-manual-coffee-grinder-info-page.html","domain":"orphanespresso.com","kind":"제조사 공식 정보 페이지","source":"Lido OG Manual Coffee Grinder Info Page (2.0/1.0)"},{"url":"https://www.orphanespresso.com/orphan-espresso-hand-coffee-grinders","domain":"orphanespresso.com","kind":"제조사 공식 판매 목록","source":"OE Hand Coffee Grinders (5종: Smol·Lido OG 2.0·Fixie·OE LIDO·Apex)"},{"url":"https://www.coffeeinaplace.com/product/orphan-espresso-og/","domain":"coffeeinaplace.com","kind":"공식 유통(제품 문구 인용)","source":"Orphan Espresso Lido OG — 스펙·특징"},{"url":"https://www.manualslib.com/manual/2545111/Orphan-Espresso-Lido-Og.html","domain":"manualslib.com","kind":"제조사 매뉴얼 미러","source":"Orphan Espresso Lido OG Instruction Manual"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/orphan-espresso-lido-og_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 orphan espresso 오펀 에스프레소 리도 og (orphan espresso lido og 2.0) lido og 2.0 (1.0 2021~2026 · 2.0 스키매틱 2026-09-14) lido og 2.0 미확인 (아노다이즈 알루미늄 호퍼 + 실리콘 슬리브) 핸드 코니컬 48mm etzinger 경화 스틸 (링 버 48mm od·콘 32mm) 아노다이즈 알루미늄 호퍼(53mm od, 실리콘 슬리브), 스테인리스 드라이브트레인·그라운드 자(더블월), ntn 일본 롤러 베어링 2개, 델린 버 캐리어·노브, 브라스 마이크로 디스크 이중 조절: 매크로 stepped disk 100µm/스텝(0~2000µm vbm) + 마이크로 stepless disk 5µm 눈금 상단 조절식 100 (매크로) / 5 (마이크로 눈금) 미확인 (제조사 방법별 범위표 없이 vbm µm 표기; 0~2000µm 작동 범위) 미확인 (동일) 없음 오펀 에스프레소(미국 아이다호) 10주년 핸드 그라인더. 1.0 2021~2026, 2.0 스키매틱 2026-09-14 공개. 매크로 스텝 디스크 1스텝 100µm(셀프 록킹, 0~2000µm=2mm 범위), 마이크로 디스크는 5µm 단위 눈금·스테인리스 니들 베어링 위에서 회전, 나일론 팁 락핀 고정. 27cm 높이, 1038g(케이스 제외), 용량 50g(53mm od 호퍼·사이드 포트). 툴 없이 분해·버 정렬 유지 모듈러 구조, 더블월 스테인리스 그라운드 자. 가격 $315(정가)/$295(세일). 주의: 2차(qualitylife 47mm·60g, robert asami \"스텝리스\") 표기는 공식(48mm etzinger, 이중 매크로+마이크로)으로 대체. 출처: orphanespresso.com lido og 정보 페이지·핸드그라인더 목록, coffeeinaplace.com(공식 제품 문구), manualslib lido og 매뉴얼. 미확인 0 4 [\"gear.qualitylife.coffee(2차 — 47mm·60g·스텝리스 표기)\", \"robertasami.com(개인 집계 — 스텝리스 표기)\"] 아니오 미검증 제조사 정보 페이지·유통 제품 문구·매뉴얼 미러 확인. 방법별 입도표 없음 → 7단계 미확인. 버 48mm(etzinger), 매크로 100µm·마이크로 5µm·1038g·27cm·50g 공식/공식 유통 문구 기준. 2026-12-22 false"
+    },
+    {
+      "id": "orphan-espresso-lido-basic",
+      "major": "그라인더",
+      "medium": "Orphan Espresso",
+      "minor": "오펀 에스프레소 OE 리도 베이직 (Orphan Espresso OE LIDO Basic)",
+      "name": "오펀 에스프레소 OE 리도 베이직 (Orphan Espresso OE LIDO Basic)",
+      "category": "그라인더",
+      "brand": "Orphan Espresso",
+      "generation_variant": "OE LIDO (Lido 3 기반 · 외부 조절 링)",
+      "model_code": "OE LIDO",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 48mm Etzinger 경화 스틸",
+      "material": "미확인 (다이캐스트 핸들, BPA-free 호퍼)",
+      "step_unit": "스텝리스 (외부 조절 링 — 노브 풀고 조정 후 잠금)",
+      "adjust_style": "외부 조절식",
+      "micron_per_step": "미확인 (스텝리스)",
+      "espresso_range": "미확인 (제조사 방법별 수치표 없음; 스텝리스·마이크로 조절 없음)",
+      "brew_range": "미확인 (제조사 방법별 수치표 없음; 대용량 드립·에스프레소 전 구간 대응 표기)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Orphan Espresso 제품 페이지·Prima Coffee 제품 개요 — 방법별 수치표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/orphan-espresso-lido-basic_side.png",
+      "notes": "Lido 3 내부 구조 기반, Lido 중 유일하게 외부 그라인드 조절 링을 채택한 모델. 48mm Etzinger 버, 70g BPA-free 호퍼, 다이캐스트 핸들(일체형 퍼널), 듀얼 액슬·롤러 베어링, 고정 핸들(여행 케이스 미호환). 가격 $195(정가)/$150(세일). 대용량(45g Chemex 등)에 적합하고 조절이 쉬움. Prima 안내: 에스프레소는 마이크로 조절이 있는 Lido 3가 유리. 출처: orphanespresso.com OE LIDO 제품 페이지, Prima Coffee 비디오 개요(Lido Basic).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "[\"prima-coffee.com(유통 개요 — 보조 설명으로만)\", \"robertasami.com(개인 집계)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 제품 페이지 확인. 무게·치수·버 지름 외 세부 스펙은 페이지 텍스트 노출 제한 → 미확인 표기.",
+      "modified_date": "2026-12-22",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 방법별 수치표 없음. 외부 조절 링 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.orphanespresso.com/oe-lido-basic-manual-coffee-grinder.html","domain":"orphanespresso.com","kind":"제조사 공식","source":"OE LIDO Manual Coffee Grinder — Full Range Grinder"},{"url":"https://www.orphanespresso.com/orphan-espresso-hand-coffee-grinders","domain":"orphanespresso.com","kind":"제조사 공식 판매 목록","source":"OE Hand Coffee Grinders"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/orphan-espresso-lido-basic_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 orphan espresso 오펀 에스프레소 oe 리도 베이직 (orphan espresso oe lido basic) oe lido (lido 3 기반 · 외부 조절 링) oe lido 미확인 핸드 코니컬 48mm etzinger 경화 스틸 미확인 (다이캐스트 핸들, bpa-free 호퍼) 스텝리스 (외부 조절 링 — 노브 풀고 조정 후 잠금) 외부 조절식 미확인 (스텝리스) 미확인 (제조사 방법별 수치표 없음; 스텝리스·마이크로 조절 없음) 미확인 (제조사 방법별 수치표 없음; 대용량 드립·에스프레소 전 구간 대응 표기) 없음 lido 3 내부 구조 기반, lido 중 유일하게 외부 그라인드 조절 링을 채택한 모델. 48mm etzinger 버, 70g bpa-free 호퍼, 다이캐스트 핸들(일체형 퍼널), 듀얼 액슬·롤러 베어링, 고정 핸들(여행 케이스 미호환). 가격 $195(정가)/$150(세일). 대용량(45g chemex 등)에 적합하고 조절이 쉬움. prima 안내: 에스프레소는 마이크로 조절이 있는 lido 3가 유리. 출처: orphanespresso.com oe lido 제품 페이지, prima coffee 비디오 개요(lido basic). 0 2 [\"prima-coffee.com(유통 개요 — 보조 설명으로만)\", \"robertasami.com(개인 집계)\"] 아니오 미검증 제조사 제품 페이지 확인. 무게·치수·버 지름 외 세부 스펙은 페이지 텍스트 노출 제한 → 미확인 표기. 2026-12-22 false"
+    },
+    {
+      "id": "orphan-espresso-fixie",
+      "major": "그라인더",
+      "medium": "Orphan Espresso",
+      "minor": "오펀 에스프레소 픽시 (Orphan Espresso Fixie)",
+      "name": "오펀 에스프레소 픽시 (Orphan Espresso Fixie)",
+      "category": "그라인더",
+      "brand": "Orphan Espresso",
+      "generation_variant": "Fixie (여행용 · 2020 팬데믹 시기 출시)",
+      "model_code": "OE-F",
+      "colors": [
+        "카본파이버(블랙)"
+      ],
+      "colors_text": "카본파이버(블랙)",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 47mm Etzinger 경화 스틸",
+      "material": "카본파이버 바디, 아노다이즈 알루미늄 베어링 플레이트·구동 디스크·액슬·버 캐리어, 티타늄 그라운드 캐치(40g), 델린 베어링 2개, 실리콘 씰",
+      "step_unit": "디스크 교체식 — Delrin Fixie Disk 3종(미세·중간·굵게) + Teflon 튜너 심 4개(0.1mm×2·0.2mm×2), 0.1mm 단위 19설정(모카포트~콜드브루)",
+      "adjust_style": "디스크 교체식",
+      "micron_per_step": "100 (0.1mm 단위 19설정)",
+      "espresso_range": "미확인 (디스크 3종은 에어로프레스·케멕스·프렌치프레스 대응, 모카포트~콜드브루 19설정)",
+      "brew_range": "모카포트~콜드브루 19설정(0.1mm 단위) — 미세/중간/굵게 디스크 + 심 조합",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "100",
+      "grind_source_note": "Prima Coffee 제품 스펙·설명(제조사 자료 기반), Orphan Espresso 매뉴얼 페이지 — 방법별 수치표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/orphan-espresso-fixie_side.png",
+      "notes": "여행용 소형 핸드 그라인더(2020 팬데믹 시기 소개). 47mm Etzinger 경화 스틸 코니컬, 카본파이버 바디(48mm), 높이 196mm, 무게 330g, 그라운드 캐치 54mm·티타늄 40g, 사이드 필 호퍼(실리콘 플러그). 조절: 표준 기계식 다이얼 대신 Delrin Fixie Disk 3종(미세·중간·굵게, 각각 에어로프레스·케멕스·프렌치프레스 권장) + Teflon 심 4개(0.1mm 2개·0.2mm 2개)로 0.1mm 단위 19설정. 가격 $200(정가)/$175(세일). ※ 조절 방식이 기존 adjust_style enum(외부 다이얼·하단 조절식(클릭)·외부 조절식·상단 조절식·전자식) 외 \"디스크 교체식\" — 신규 값 승인 필요. 출처: Prima Coffee(Fixie), orphanespresso.com 매뉴얼 페이지·판매 목록.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 3,
+      "rejected_sources": "[\"robertasami.com(개인 집계)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 판매 목록·매뉴얼 페이지·유통 상세 확인. 조절 방식은 신규 값 \"디스크 교체식\"(승인 필요). 7단계 미확인.",
+      "modified_date": "2026-12-22",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 방법별 수치표 없음. 디스크 3종 + 심 4개로 0.1mm 단위 19설정(모카포트~콜드브루)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.orphanespresso.com/oe-grinder-manuals-schematics-video-links.html","domain":"orphanespresso.com","kind":"제조사 공식 매뉴얼 목록","source":"OE Grinder Manuals — Fixie"},{"url":"https://www.orphanespresso.com/orphan-espresso-hand-coffee-grinders","domain":"orphanespresso.com","kind":"제조사 공식 판매 목록","source":"OE Hand Coffee Grinders — Fixie $200/$175"},{"url":"https://prima-coffee.com/equipment/orphan-espresso/fixie-or-es-sp","domain":"prima-coffee.com","kind":"공식 유통 상세(제조사 자료 인용)","source":"Orphan Espresso Fixie Hand Grinder"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/orphan-espresso-fixie_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 orphan espresso 오펀 에스프레소 픽시 (orphan espresso fixie) fixie (여행용 · 2020 팬데믹 시기 출시) oe-f 카본파이버(블랙) 핸드 코니컬 47mm etzinger 경화 스틸 카본파이버 바디, 아노다이즈 알루미늄 베어링 플레이트·구동 디스크·액슬·버 캐리어, 티타늄 그라운드 캐치(40g), 델린 베어링 2개, 실리콘 씰 디스크 교체식 — delrin fixie disk 3종(미세·중간·굵게) + teflon 튜너 심 4개(0.1mm×2·0.2mm×2), 0.1mm 단위 19설정(모카포트~콜드브루) 디스크 교체식 100 (0.1mm 단위 19설정) 미확인 (디스크 3종은 에어로프레스·케멕스·프렌치프레스 대응, 모카포트~콜드브루 19설정) 모카포트~콜드브루 19설정(0.1mm 단위) — 미세/중간/굵게 디스크 + 심 조합 없음 여행용 소형 핸드 그라인더(2020 팬데믹 시기 소개). 47mm etzinger 경화 스틸 코니컬, 카본파이버 바디(48mm), 높이 196mm, 무게 330g, 그라운드 캐치 54mm·티타늄 40g, 사이드 필 호퍼(실리콘 플러그). 조절: 표준 기계식 다이얼 대신 delrin fixie disk 3종(미세·중간·굵게, 각각 에어로프레스·케멕스·프렌치프레스 권장) + teflon 심 4개(0.1mm 2개·0.2mm 2개)로 0.1mm 단위 19설정. 가격 $200(정가)/$175(세일). ※ 조절 방식이 기존 adjust_style enum(외부 다이얼·하단 조절식(클릭)·외부 조절식·상단 조절식·전자식) 외 \"디스크 교체식\" — 신규 값 승인 필요. 출처: prima coffee(fixie), orphanespresso.com 매뉴얼 페이지·판매 목록. 미확인 0 3 [\"robertasami.com(개인 집계)\"] 아니오 미검증 제조사 판매 목록·매뉴얼 페이지·유통 상세 확인. 조절 방식은 신규 값 \"디스크 교체식\"(승인 필요). 7단계 미확인. 2026-12-22 false"
+    },
+    {
+      "id": "orphan-espresso-smol",
+      "major": "그라인더",
+      "medium": "Orphan Espresso",
+      "minor": "오펀 에스프레소 스몰 (Orphan Espresso Smol)",
+      "name": "오펀 에스프레소 스몰 (Orphan Espresso Smol)",
+      "category": "그라인더",
+      "brand": "Orphan Espresso",
+      "generation_variant": "Smol (2025-10 발표)",
+      "model_code": "Smol Manual Coffee Grinder-402",
+      "colors": [],
+      "colors_text": "미확인 (아노다이즈 알루미늄 호퍼 + 실리콘 그립 밴드)",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 (지름 미확인 — 제조사 미표기; Etzinger 경화 스틸, Baratza Encore 구형과 동일 계열 버라고 제조사 포럼 언급)",
+      "material": "아노다이즈 알루미늄·스테인리스, 스테인리스 그라운드 자, 솔리드 POM 노브",
+      "step_unit": "스텝리스 (다이얼, 영점 재보정 스티커 도트 제공)",
+      "adjust_style": "미확인",
+      "micron_per_step": "미확인 (제조사 매뉴얼 영상: 표시 3마크 ≈ 30µm → 약 10µm/마크)",
+      "espresso_range": "에스프레소 대략 375~500 (제조사 매뉴얼 영상 구두 안내, 단위 µm로 해석)",
+      "brew_range": "미확인 (에스프레소 이상 전 구간 대응 표기)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Orphan Espresso Smol 제품 페이지·매뉴얼 영상(2025-12-15/16)·Home-Barista 제조사 글 — 방법별 수치표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/orphan-espresso-smol_side.png",
+      "notes": "2025-10 발표. 50mm OD 아노다이즈 알루미늄 호퍼(탈착 실리콘 그립 밴드), 높이 208mm, 스테인리스 그라운드 자 55mm OD 립(58mm 포터필터 직접 도징), 용량 30g, 무게 약 738g(Robert Asami). Etzinger 경화 스틸 버, 스텝리스 다이얼, USB·전자 기능 없음. 제조사: \"에스프레소 375~500\"(매뉴얼 영상, µm 해석), 영점은 버 길들임 후 재보정. 가격 $210(정가)/$195(세일). 카운터 스탠드 별매. 출처: orphanespresso.com Smol 제품 페이지, OE Smol 사용 설명 영상(2025-12), Home-Barista 제조사 글(2025-10-03).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 3,
+      "rejected_sources": "[\"robertasami.com(개인 집계 — 무게 0.738kg, 버 스펙 비공개로 기재)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 판매 페이지·제조사 글·매뉴얼 영상 확인. 버 지름·다이얼 위치·방법별 수치표 미확인.",
+      "modified_date": "2026-12-22",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"에스프레소 대략 375~500 (제조사 매뉴얼 영상 구두 안내, µm 해석)","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 방법별 수치표 없음. 제조사 영상: 에스프레소 375~500, 표시 3마크≈30µm."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.orphanespresso.com/smol-manual-coffee-grinder.html","domain":"orphanespresso.com","kind":"제조사 공식","source":"Smol Manual Coffee Grinder — $210/$195"},{"url":"https://www.home-barista.com/marketplace/new-grinder-from-oe-smol-t101189.html","domain":"home-barista.com","kind":"제조사(Doug Garrott) 포럼 글","source":"New grinder from OE....the smol (2025-10-03)"},{"url":"https://www.youtube.com/watch?v=4wmQPOnL5_A","domain":"youtube.com","kind":"제조사 매뉴얼 영상","source":"OE Smol Coffee Grinder User Manual Video 3 (2025-12-15)"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/orphan-espresso-smol_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 orphan espresso 오펀 에스프레소 스몰 (orphan espresso smol) smol (2025-10 발표) smol manual coffee grinder-402 미확인 (아노다이즈 알루미늄 호퍼 + 실리콘 그립 밴드) 핸드 코니컬 (지름 미확인 — 제조사 미표기; etzinger 경화 스틸, baratza encore 구형과 동일 계열 버라고 제조사 포럼 언급) 아노다이즈 알루미늄·스테인리스, 스테인리스 그라운드 자, 솔리드 pom 노브 스텝리스 (다이얼, 영점 재보정 스티커 도트 제공) 미확인 미확인 (제조사 매뉴얼 영상: 표시 3마크 ≈ 30µm → 약 10µm/마크) 에스프레소 대략 375~500 (제조사 매뉴얼 영상 구두 안내, 단위 µm로 해석) 미확인 (에스프레소 이상 전 구간 대응 표기) 없음 2025-10 발표. 50mm od 아노다이즈 알루미늄 호퍼(탈착 실리콘 그립 밴드), 높이 208mm, 스테인리스 그라운드 자 55mm od 립(58mm 포터필터 직접 도징), 용량 30g, 무게 약 738g(robert asami). etzinger 경화 스틸 버, 스텝리스 다이얼, usb·전자 기능 없음. 제조사: \"에스프레소 375~500\"(매뉴얼 영상, µm 해석), 영점은 버 길들임 후 재보정. 가격 $210(정가)/$195(세일). 카운터 스탠드 별매. 출처: orphanespresso.com smol 제품 페이지, oe smol 사용 설명 영상(2025-12), home-barista 제조사 글(2025-10-03). 0 3 [\"robertasami.com(개인 집계 — 무게 0.738kg, 버 스펙 비공개로 기재)\"] 아니오 미검증 제조사 판매 페이지·제조사 글·매뉴얼 영상 확인. 버 지름·다이얼 위치·방법별 수치표 미확인. 2026-12-22 false"
+    },
+    {
+      "id": "weber-hg-2",
+      "major": "그라인더",
+      "medium": "Weber Workshops",
+      "minor": "웨버 HG-2 (Weber Workshops The HG-2 Mk.2)",
+      "name": "웨버 HG-2 (Weber Workshops The HG-2 Mk.2)",
+      "category": "그라인더",
+      "brand": "Weber Workshops",
+      "generation_variant": "HG-2 Mk.2 (HG-1 후속 · 2024~)",
+      "model_code": "The HG-2",
+      "colors": [
+        "실버",
+        "오닉스(블랙)"
+      ],
+      "colors_text": "실버, 오닉스(블랙)",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 83mm Mazzer (TiN PVD 코팅, 부분 프리시즈닝, 정격 5,000kg+)",
+      "material": "미확인 (알루미늄·스테인리스 구성, 매직 텀블러·레더 베이스매트 포함)",
+      "step_unit": "스텝(5µm/스텝)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "5",
+      "espresso_range": "미확인 (제조사 방법별 수치표 없음)",
+      "brew_range": "미확인 (에스프레소·필터 겸용 표기)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "5",
+      "grind_source_note": "Weber Workshops 공식 제품 페이지 — 5µm 스텝 조절만 표기, 방법별 수치표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/weber-hg-2_side.png",
+      "notes": "83mm Mazzer TiN/PVD 코팅 코니컬 버(5,000kg 정격, 공장 정렬·부분 프리시즈닝), 수동 2단 기어박스(1단=힘 절반, 2단=빠른 분쇄 — 핸드 그라인더 최초 자체 설계), 5µm 스텝 조절, 통합 빈 피더(하부 베어링 내장, 적재량 30% 증가), 매직 텀블러(자동 WDT·58mm 포터필터 대응), 접이식 크랭크, 핸들 내장 브러시. 190.9×215.9×433.5mm, 11kg. 가격 $1,560(실버·오닉스), 국내 유통 2,750,000원(엠아이커피머신, 오닉스 +165,000원). 출처: weberworkshops.com/products/hg-2.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "[\"espressocoffeeshop.com(유통)\", \"coffeecoachingclub.ch(유통)\", \"onehalfcoffee.com(유통)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "공식 제품 페이지 확인. 83mm TiN Mazzer·5µm 스텝·2단 기어박스·11kg·$1,560. 방법별 분쇄 범위표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-22",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 방법별 수치표 없음. 5µm 스텝 조절."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://weberworkshops.com/products/hg-2","domain":"weberworkshops.com","kind":"제조사 공식","source":"Weber Workshops The HG-2"},{"url":"https://weberworkshops.com/collections/coffee-grinders","domain":"weberworkshops.com","kind":"제조사 공식 컬렉션","source":"Weber Workshops Coffee Grinders"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/weber-hg-2_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 weber workshops 웨버 hg-2 (weber workshops the hg-2 mk.2) hg-2 mk.2 (hg-1 후속 · 2024~) the hg-2 실버 오닉스(블랙) 실버, 오닉스(블랙) 핸드 코니컬 83mm mazzer (tin pvd 코팅, 부분 프리시즈닝, 정격 5,000kg+) 미확인 (알루미늄·스테인리스 구성, 매직 텀블러·레더 베이스매트 포함) 스텝(5µm/스텝) 외부 다이얼 5 미확인 (제조사 방법별 수치표 없음) 미확인 (에스프레소·필터 겸용 표기) 없음 83mm mazzer tin/pvd 코팅 코니컬 버(5,000kg 정격, 공장 정렬·부분 프리시즈닝), 수동 2단 기어박스(1단=힘 절반, 2단=빠른 분쇄 — 핸드 그라인더 최초 자체 설계), 5µm 스텝 조절, 통합 빈 피더(하부 베어링 내장, 적재량 30% 증가), 매직 텀블러(자동 wdt·58mm 포터필터 대응), 접이식 크랭크, 핸들 내장 브러시. 190.9×215.9×433.5mm, 11kg. 가격 $1,560(실버·오닉스), 국내 유통 2,750,000원(엠아이커피머신, 오닉스 +165,000원). 출처: weberworkshops.com/products/hg-2. 미확인 0 2 [\"espressocoffeeshop.com(유통)\", \"coffeecoachingclub.ch(유통)\", \"onehalfcoffee.com(유통)\"] 아니오 미검증 공식 제품 페이지 확인. 83mm tin mazzer·5µm 스텝·2단 기어박스·11kg·$1,560. 방법별 분쇄 범위표 없음 → 7단계 미확인. 2026-12-22 false"
+    },
+    {
+      "id": "option-o-lagom-p80",
+      "major": "그라인더",
+      "medium": "Option-O",
+      "minor": "옵션오 라곰 P80 (Option-O LAGOM P80)",
+      "name": "옵션오 라곰 P80 (Option-O LAGOM P80)",
+      "category": "그라인더",
+      "brand": "Option-O",
+      "generation_variant": "LAGOM P80 (2026 말 예약 · 2027-02 발송)",
+      "model_code": "LAGOM P80",
+      "colors": [
+        "블랙",
+        "실버"
+      ],
+      "colors_text": "블랙, 실버",
+      "type": "전동",
+      "burr_type_mm": "플랫 80mm Mizen 80OM 블라인드 (자석 마운트, 통합 크러셔)",
+      "material": "CNC 6061-T6 아노다이즈 알루미늄 + 스테인리스, 핵심 부품 ±0.01mm",
+      "step_unit": "스텝리스 (틱당 10µm, 틱 사이 스텝리스 미세조정)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "10 (틱) / 스텝리스",
+      "espresso_range": "미확인 (제조사 방법별 수치표 없음; 기본 범위 터키시~프렌치프레스, 캘리브레이션 가능)",
+      "brew_range": "미확인 (동일)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "10",
+      "grind_source_note": "Option-O 공식 제품 페이지·판매 페이지·한국 공식 계정 — 방법별 수치표 없이 \"틱당 10µm, 터키시~프렌치프레스\" 표기",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/option-o-lagom-p80_side.png",
+      "notes": "LAGOM P64 폼팩터에 내부를 전면 재설계. 80mm Mizen 80OM 블라인드 버(통합 프리크러셔), 자석 블라인드 버 마운트(3핀 자석·2나사 M6x7 호환), 500W BLDC, 300~1700 RPM 스텝 다이얼, 토크 감지 자동 오프·퍼지 모드, 잔량 <0.1g(노커·퍼지), 24×14×38cm, 8.1kg, 호퍼 45g(연속 투입 가능), 100–120V/220–240V. 가격 US$1,549(정가 $1,599), 2027-02 중순~말 발송 예약. 국내 예약 3,051,000원(정가 3,390,000원, 2026-12 중순 입고 표기 — 유통 정보). ※ 한국 공식 페이지 \"8.1kg 22lbs\" 표기는 단위 환산 오기. 출처: option-o.com/lagom-p80, option-o.com/shop/p/lagom-p80, option-o.kr/lagom-p80.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 3,
+      "rejected_sources": "[\"samba.coffee(가격 집계 사이트)\", \"coffeevessel.co.kr(국내 유통)\", \"option-o.com/lagom-navi 라인업 비교표(치수·무게 표기 혼재 확인용)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "공식 제품 페이지·판매 페이지·한국 공식 계정 확인. 80mm Mizen 80OM·10µm/tick·300~1700rpm·500W·8.1kg·$1,549. 방법별 수치표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-22",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 방법별 수치표 없음. 틱당 10µm·스텝리스, 기본 범위 터키시~프렌치프레스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.option-o.com/lagom-p80","domain":"option-o.com","kind":"제조사 공식","source":"Option-O LAGOM P80"},{"url":"https://www.option-o.com/shop/p/lagom-p80","domain":"option-o.com","kind":"제조사 공식 판매","source":"LAGOM P80 — USD 1,549 (Mid-Late February 2027 dispatch)"},{"url":"http://option-o.kr/lagom-p80","domain":"option-o.kr","kind":"제조사 공식 한국 계정","source":"OPTION-O LAGOM P80 한국어 스펙"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/option-o-lagom-p80_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 option-o 옵션오 라곰 p80 (option-o lagom p80) lagom p80 (2026 말 예약 · 2027-02 발송) lagom p80 블랙 실버 블랙, 실버 전동 플랫 80mm mizen 80om 블라인드 (자석 마운트, 통합 크러셔) cnc 6061-t6 아노다이즈 알루미늄 + 스테인리스, 핵심 부품 ±0.01mm 스텝리스 (틱당 10µm, 틱 사이 스텝리스 미세조정) 외부 다이얼 10 (틱) / 스텝리스 미확인 (제조사 방법별 수치표 없음; 기본 범위 터키시~프렌치프레스, 캘리브레이션 가능) 미확인 (동일) 없음 lagom p64 폼팩터에 내부를 전면 재설계. 80mm mizen 80om 블라인드 버(통합 프리크러셔), 자석 블라인드 버 마운트(3핀 자석·2나사 m6x7 호환), 500w bldc, 300~1700 rpm 스텝 다이얼, 토크 감지 자동 오프·퍼지 모드, 잔량 <0.1g(노커·퍼지), 24×14×38cm, 8.1kg, 호퍼 45g(연속 투입 가능), 100–120v/220–240v. 가격 us$1,549(정가 $1,599), 2027-02 중순~말 발송 예약. 국내 예약 3,051,000원(정가 3,390,000원, 2026-12 중순 입고 표기 — 유통 정보). ※ 한국 공식 페이지 \"8.1kg 22lbs\" 표기는 단위 환산 오기. 출처: option-o.com/lagom-p80, option-o.com/shop/p/lagom-p80, option-o.kr/lagom-p80. 미확인 0 3 [\"samba.coffee(가격 집계 사이트)\", \"coffeevessel.co.kr(국내 유통)\", \"option-o.com/lagom-navi 라인업 비교표(치수·무게 표기 혼재 확인용)\"] 아니오 미검증 공식 제품 페이지·판매 페이지·한국 공식 계정 확인. 80mm mizen 80om·10µm/tick·300~1700rpm·500w·8.1kg·$1,549. 방법별 수치표 없음 → 7단계 미확인. 2026-12-22 false"
+    },
+    {
+      "id": "option-o-lagom-01",
+      "major": "그라인더",
+      "medium": "Option-O",
+      "minor": "옵션오 라곰 01 (Option-O LAGOM 01)",
+      "name": "옵션오 라곰 01 (Option-O LAGOM 01)",
+      "category": "그라인더",
+      "brand": "Option-O",
+      "generation_variant": "LAGOM 01 (102mm 블라인드 버 · 2026–2029 WBrC Qualified)",
+      "model_code": "LAGOM 01",
+      "colors": [
+        "블랙",
+        "실버"
+      ],
+      "colors_text": "블랙, 실버",
+      "type": "전동",
+      "burr_type_mm": "플랫 102mm Mizen 102OM 블라인드 (기본; 98mm 버 캐리어·SSP 102HU·Mizen 98OM 옵션)",
+      "material": "CNC 6061-T6 아노다이즈 알루미늄, 핵심 부품 ±0.01mm",
+      "step_unit": "스텝리스 마이크로틱 (다이얼 0~10, 숫자 사이 10틱, 틱당 7.5µm)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "7.5 (마이크로틱)",
+      "espresso_range": "미확인 (제조사 방법별 수치표 없음; 프렌치프레스~에스프레소)",
+      "brew_range": "미확인 (동일)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "7.5",
+      "grind_source_note": "Option-O 공식 제품 페이지·판매 페이지·WBrC 페이지·한국 공식 계정 — 방법별 수치표 없이 틱당 7.5µm·다이얼 0~10 표기",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/option-o-lagom-01_side.png",
+      "notes": "102mm Mizen 102OM 블라인드 버(기존 98mm 대비 유효 분쇄면 +18%), PCS(Preliminary Crushing System) 프리크러셔(102mm 전용), 200~1700 rpm 가변, 에스프레소 설정 최대 6g/s, 잔량 <0.1g, 17×30×36cm, 16kg(영문 페이지; 한국 계정 15.3kg), 호퍼 300g(연속 투입 가능), 마그네틱 그라인드 컵 약 50g·58mm 포터필터 홀더, 자동 퍼지·자동 전원 차단, 모터 1500W 피크(영문; 한국 계정 1300W). 2026–2029 World Brewers Cup Qualified Filter Grinder(Mizen 102OM). 가격 US$2,650(2027-02 중순~말 발송 예약), 국내 6,200,000원(option-o.kr). 출처: option-o.com/lagom-01, shop/p/lagom-01, option-o.com/wbrc, option-o.kr/lagom-01.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 4,
+      "rejected_sources": "[\"option-o.com/lagom-navi(라인업 비교표 — 98/102mm·무게 표기 혼재)\", \"option-o.kr/shop_view 유통 가격(6,200,000원 — 참고로만)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "공식 제품·판매·WBrC 페이지 확인. 102mm Mizen 102OM·7.5µm/tick·200~1700rpm·$2,650. 무게(16kg↔15.3kg)·모터(1500W↔1300W) 표기 차이 → conflicts. 방법별 수치표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-22",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 방법별 수치표 없음. 마이크로틱당 7.5µm·스텝리스, 프렌치프레스~에스프레소."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.option-o.com/lagom-01","domain":"option-o.com","kind":"제조사 공식","source":"Option-O LAGOM 01"},{"url":"https://www.option-o.com/shop/p/lagom-01","domain":"option-o.com","kind":"제조사 공식 판매","source":"LAGOM 01 Flat Burr Grinder — USD 2,650"},{"url":"https://www.option-o.com/wbrc","domain":"option-o.com","kind":"제조사 공식 WBrC 페이지","source":"World Brewers Cup Qualified Filter Grinder 2026–2029"},{"url":"http://option-o.kr/lagom-01","domain":"option-o.kr","kind":"제조사 공식 한국 계정","source":"OPTION-O LAGOM 01 한국어 스펙"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/option-o-lagom-01_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 option-o 옵션오 라곰 01 (option-o lagom 01) lagom 01 (102mm 블라인드 버 · 2026–2029 wbrc qualified) lagom 01 블랙 실버 블랙, 실버 전동 플랫 102mm mizen 102om 블라인드 (기본; 98mm 버 캐리어·ssp 102hu·mizen 98om 옵션) cnc 6061-t6 아노다이즈 알루미늄, 핵심 부품 ±0.01mm 스텝리스 마이크로틱 (다이얼 0~10, 숫자 사이 10틱, 틱당 7.5µm) 외부 다이얼 7.5 (마이크로틱) 미확인 (제조사 방법별 수치표 없음; 프렌치프레스~에스프레소) 미확인 (동일) 없음 102mm mizen 102om 블라인드 버(기존 98mm 대비 유효 분쇄면 +18%), pcs(preliminary crushing system) 프리크러셔(102mm 전용), 200~1700 rpm 가변, 에스프레소 설정 최대 6g/s, 잔량 <0.1g, 17×30×36cm, 16kg(영문 페이지; 한국 계정 15.3kg), 호퍼 300g(연속 투입 가능), 마그네틱 그라인드 컵 약 50g·58mm 포터필터 홀더, 자동 퍼지·자동 전원 차단, 모터 1500w 피크(영문; 한국 계정 1300w). 2026–2029 world brewers cup qualified filter grinder(mizen 102om). 가격 us$2,650(2027-02 중순~말 발송 예약), 국내 6,200,000원(option-o.kr). 출처: option-o.com/lagom-01, shop/p/lagom-01, option-o.com/wbrc, option-o.kr/lagom-01. 미확인 0 4 [\"option-o.com/lagom-navi(라인업 비교표 — 98/102mm·무게 표기 혼재)\", \"option-o.kr/shop_view 유통 가격(6,200,000원 — 참고로만)\"] 아니오 미검증 공식 제품·판매·wbrc 페이지 확인. 102mm mizen 102om·7.5µm/tick·200~1700rpm·$2,650. 무게(16kg↔15.3kg)·모터(1500w↔1300w) 표기 차이 → conflicts. 방법별 수치표 없음 → 7단계 미확인. 2026-12-22 false"
+    },
+    {
       "id": "ikape-alkaid-i9",
       "major": "수동머신",
       "medium": "IKAPE",
@@ -21449,7 +22504,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "저울 acaia 아카이아 오닉스 (acaia onyx) onyx (2026-12 출시, 차세대 라인) apx001 블랙 ble연동 3000 0.01 (판독 0.01 / 0.1 / 0.5) 지원중 미확인 (bluetooth low energy 6.0 — 기존 acaia ef dd 프레임 호환 여부 미확인) 2500mah 리튬이온 · usb-c 5v/1a · 최대 22시간 연속 미확인 160×160×32 628±5g, 최소 0.1g, 반복성·직선성 0.1/0.5g, oled, 소리(멜로디·음성), 커스터마이즈 모드 3종(auto split·retention·countdown), umbra 연동. $250·1인 1대 한정. 2026-12-09 출시(미국 즉시, eu 12-11 예약·2027-01 중순 발송, 한국·일본 'coming soon')."
+      "search_text": "저울 acaia 아카이아 오닉스 (acaia onyx) onyx (2026-12 출시, 차세대 라인) apx001 블랙 ble연동 3000 0.01 (판독 0.01 / 0.1 / 0.5) 미확인 미확인 (bluetooth low energy 6.0 — 기존 acaia ef dd 프레임 호환 여부 미확인) 2500mah 리튬이온 · usb-c 5v/1a · 최대 22시간 연속 160×160×32 628±5g, 최소 0.1g, 반복성·직선성 0.1/0.5g, oled, 소리(멜로디·음성), 커스터마이즈 모드 3종(auto split·retention·countdown), umbra 연동. $250·1인 1대 한정. 2026-12-09 출시(미국 즉시, eu 12-11 예약·2027-01 중순 발송, 한국·일본 'coming soon'). · 2026-12-21 표기 정정: 프로토콜 미확인이라 ble_support를 지원중→미확인으로 고침"
     },
     {
       "id": "acaia-umbra",
@@ -21482,7 +22537,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "저울 acaia 아카이아 옴브라 (acaia umbra) umbra (2025-04 출시, 디스플레이 없는 스케일) aul001 블랙 ble연동 1000 0.01 (판독 0.1 / 0.01) 지원중 미확인 (bluetooth low energy 5.4 — acaia 앱·magic relay, 기존 ef dd 프레임 호환 여부 미확인) 1100mah 리튬이온 · usb-c 5v/500ma · 40~48시간 연속 · 대기 최대 14일 미확인 (아노다이징 알루미늄) 105×105×15 300±5g, 최소 0.1/0.01g, 반복성·직선성 0.1g, 표시 한계 1030g, 디스플레이 없음. magic relay로 pearl/pearl s/lunar/pyxis와 표시를 공유하고, 단독으로는 스마트폰 앱으로 사용. 알루미늄·pc. $135. 2026-12-18 기준 공식 판매 중(한국 출시 정보 미확인)."
+      "search_text": "저울 acaia 아카이아 옴브라 (acaia umbra) umbra (2025-04 출시, 디스플레이 없는 스케일) aul001 블랙 ble연동 1000 0.01 (판독 0.1 / 0.01) 미확인 미확인 (bluetooth low energy 5.4 — acaia 앱·magic relay, 기존 ef dd 프레임 호환 여부 미확인) 1100mah 리튬이온 · usb-c 5v/500ma · 40~48시간 연속 · 대기 최대 14일 미확인 (아노다이징 알루미늄) 105×105×15 300±5g, 최소 0.1/0.01g, 반복성·직선성 0.1g, 표시 한계 1030g, 디스플레이 없음. magic relay로 pearl/pearl s/lunar/pyxis와 표시를 공유하고, 단독으로는 스마트폰 앱으로 사용. 알루미늄·pc. $135. 2026-12-18 기준 공식 판매 중(한국 출시 정보 미확인). · 2026-12-21 표기 정정: 프로토콜 미확인이라 ble_support를 지원중→미확인으로 고침"
     },
     {
       "id": "acaia-umbra-duo",
@@ -21513,7 +22568,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "저울 acaia 아카이아 옴브라 듀오 (acaia umbra duo) umbra duo (2025-06 출시, 2배 패널·디스플레이 없음) aul101 미확인 (아노다이징 알루미늄) ble연동 1500 0.01 (판독 0.1 / 0.01) 지원중 미확인 (bluetooth low energy 5.4 — acaia 앱·magic relay, 기존 ef dd 프레임 호환 여부 미확인) 1100mah 리튬이온 · usb-c 5v/500ma · 40~48시간 연속 · 대기 최대 14일 미확인 105×210×21 490±5g, 최소 0.1/0.01g, 반복성·직선성 0.1g, 표시 한계 1530g. 디스플레이 없음. magic relay로 lunar/pearl/pearl model s 등과 표시 공유, 단독으로는 스마트폰(acaia brewmaster 앱) 연결. 아노다이징 알루미늄·pc. $225. 2025-06-18 출시(공식 블로그). 2026-12-19 기준 공식 판매 중(한국 출시 정보 미확인)."
+      "search_text": "저울 acaia 아카이아 옴브라 듀오 (acaia umbra duo) umbra duo (2025-06 출시, 2배 패널·디스플레이 없음) aul101 미확인 (아노다이징 알루미늄) ble연동 1500 0.01 (판독 0.1 / 0.01) 미확인 미확인 (bluetooth low energy 5.4 — acaia 앱·magic relay, 기존 ef dd 프레임 호환 여부 미확인) 1100mah 리튬이온 · usb-c 5v/500ma · 40~48시간 연속 · 대기 최대 14일 105×210×21 490±5g, 최소 0.1/0.01g, 반복성·직선성 0.1g, 표시 한계 1530g. 디스플레이 없음. magic relay로 lunar/pearl/pearl model s 등과 표시 공유, 단독으로는 스마트폰(acaia brewmaster 앱) 연결. 아노다이징 알루미늄·pc. $225. 2025-06-18 출시(공식 블로그). 2026-12-19 기준 공식 판매 중(한국 출시 정보 미확인). · 2026-12-21 표기 정정: 프로토콜 미확인이라 ble_support를 지원중→미확인으로 고침"
     },
     {
       "id": "felicita-incline",
@@ -24656,6 +25711,62 @@
       "owned": false,
       "app_default": false,
       "search_text": "포터필터 ikape 아이카프 kkluo 플랫 바텀리스 포터필터 (ikape kkluo) 평저 e61 + 정밀 바스켓 kklthssbe61 블랙 플랫 바텀 58mm e61 스테인리스 헤드, 알루미늄 합금 핸들 e61 58mm 미확인 바닥에 눕는 평저 구조 + 이중층 정밀 바스켓 us$89.99. 포터필터 홀더 없이 퍽 프렙 가능."
+    },
+    {
+      "id": "weber-unifilter-58",
+      "major": "포터필터",
+      "medium": "Weber Workshops",
+      "minor": "웨버 유니필터 58mm (Weber Workshops Unifilter 58mm)",
+      "name": "웨버 유니필터 58mm (Weber Workshops Unifilter 58mm)",
+      "category": "포터필터",
+      "brand": "Weber Workshops",
+      "generation_variant": "58mm 유니바디 (새 버전 · 2025)",
+      "model_code": "Unifilter (58mm)",
+      "colors": [
+        "FKM 블랙 러버 핸들 / 티크 우드 핸들(스테인리스 코어)"
+      ],
+      "colors_text": "FKM 블랙 러버 핸들 / 티크 우드 핸들(스테인리스 코어)",
+      "series": "Unifilter 유니바디",
+      "spec_size": "58.5mm 퍽 (18~22g 도징, 미디엄 로스트 20g 권장) — 220×85×30mm",
+      "material": "스테인리스 304 단일 단조 강괴(단조·가공·수작업 연마), 핸들 스테인리스 코어 + FKM 러버/티크",
+      "fit_mm": "58mm 표준 포터필터 그룹(E61·La Marzocco·Slayer·Synesso·Kees Van Der Westen·Rocket 등)",
+      "weight_g": "520",
+      "spec_detail": "바스켓과 포터필터가 일체형(리무버블 바스켓 없음), 홀을 벽면까지 개별 레이저 가공. Victoria Arduino·La Marzocco Micra/신형 Mini 호환(잠금 위치 우측으로 치우침), Decent·Flair 58·Breville/Sage·Gaggia Classic Pro 비호환",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "세계 최초 유니바디 포터필터의 새 버전. EPF 100매·Puck Saver 1개 포함. 가격 $395(정가 $428). 49mm 버전(별도: $380, 400g, 190×63×27mm, 16~18g, Olympic Cremina 전 세대·La Pavoni 49mm pre-2000용, 49mm 탬퍼 포함). Flair 58·Decent는 BUCK + Unibasket 조합 권장(제조사). 출처: weberworkshops.com/products/unifilter, weberworkshops.com/products/unifilter49.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "포터필터 weber workshops 웨버 유니필터 58mm (weber workshops unifilter 58mm) 58mm 유니바디 (새 버전 · 2025) unifilter (58mm) fkm 블랙 러버 핸들 / 티크 우드 핸들(스테인리스 코어) unifilter 유니바디 58.5mm 퍽 (18~22g 도징, 미디엄 로스트 20g 권장) — 220×85×30mm 스테인리스 304 단일 단조 강괴(단조·가공·수작업 연마), 핸들 스테인리스 코어 + fkm 러버/티크 58mm 표준 포터필터 그룹(e61·la marzocco·slayer·synesso·kees van der westen·rocket 등) 520 바스켓과 포터필터가 일체형(리무버블 바스켓 없음), 홀을 벽면까지 개별 레이저 가공. victoria arduino·la marzocco micra/신형 mini 호환(잠금 위치 우측으로 치우침), decent·flair 58·breville/sage·gaggia classic pro 비호환 세계 최초 유니바디 포터필터의 새 버전. epf 100매·puck saver 1개 포함. 가격 $395(정가 $428). 49mm 버전(별도: $380, 400g, 190×63×27mm, 16~18g, olympic cremina 전 세대·la pavoni 49mm pre-2000용, 49mm 탬퍼 포함). flair 58·decent는 buck + unibasket 조합 권장(제조사). 출처: weberworkshops.com/products/unifilter, weberworkshops.com/products/unifilter49."
+    },
+    {
+      "id": "weber-unifilter-49",
+      "major": "포터필터",
+      "medium": "Weber Workshops",
+      "minor": "웨버 유니필터 49mm (Weber Workshops Unifilter 49mm)",
+      "name": "웨버 유니필터 49mm (Weber Workshops Unifilter 49mm)",
+      "category": "포터필터",
+      "brand": "Weber Workshops",
+      "generation_variant": "49mm 유니바디 (Cremina·La Pavoni pre-2000)",
+      "model_code": "Unifilter 49",
+      "colors": [
+        "FKM 블랙 러버 핸들 / 티크 우드 핸들(스테인리스 코어)"
+      ],
+      "colors_text": "FKM 블랙 러버 핸들 / 티크 우드 핸들(스테인리스 코어)",
+      "series": "Unifilter 유니바디",
+      "spec_size": "49mm 퍽 (16~18g) — 190×63×27mm",
+      "material": "스테인리스 304 단일 강괴 가공, 핸들 스테인리스 코어 + FKM 러버/티크",
+      "fit_mm": "Olympia Cremina(1967~전 세대)·La Pavoni 49mm pre-Millennium(2000-08 이전); La Pavoni 51mm(2000-08 이후) 비호환",
+      "weight_g": "400",
+      "spec_detail": "49mm 바스켓은 측벽 경사로 사용 가능 홀 지름 약 37mm인 반면 유니필터 49는 직벽·전면 홀로 유효 면적 75% 증가(43% 손실 제거). 49mm 전용 커스텀 탬퍼(스테인리스 코어·티크 핸들) 동봉",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "가격 $380. 58mm 유니필터와 동일 가공·재질. 출처: weberworkshops.com/products/unifilter49.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "포터필터 weber workshops 웨버 유니필터 49mm (weber workshops unifilter 49mm) 49mm 유니바디 (cremina·la pavoni pre-2000) unifilter 49 fkm 블랙 러버 핸들 / 티크 우드 핸들(스테인리스 코어) unifilter 유니바디 49mm 퍽 (16~18g) — 190×63×27mm 스테인리스 304 단일 강괴 가공, 핸들 스테인리스 코어 + fkm 러버/티크 olympia cremina(1967~전 세대)·la pavoni 49mm pre-millennium(2000-08 이전); la pavoni 51mm(2000-08 이후) 비호환 400 49mm 바스켓은 측벽 경사로 사용 가능 홀 지름 약 37mm인 반면 유니필터 49는 직벽·전면 홀로 유효 면적 75% 증가(43% 손실 제거). 49mm 전용 커스텀 탬퍼(스테인리스 코어·티크 핸들) 동봉 가격 $380. 58mm 유니필터와 동일 가공·재질. 출처: weberworkshops.com/products/unifilter49."
     },
     {
       "id": "mhw-assassin-kettle",

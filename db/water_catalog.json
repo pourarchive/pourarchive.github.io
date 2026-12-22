@@ -14,9 +14,9 @@
       "minor": "소분류 — name(제품명)"
     },
     "counts": {
-      "total": 25,
+      "total": 26,
       "by_major": {
-        "시판 생수": 20,
+        "시판 생수": 21,
         "가정 정수물": 1,
         "조합 기준수": 4
       }
@@ -70,7 +70,7 @@
   "taxonomy": [
     {
       "major": "시판 생수",
-      "count": 20,
+      "count": 21,
       "mediums": [
         {
           "medium": "(주)아워홈 (제조원: (주)화인바이오)",
@@ -159,6 +159,16 @@
             {
               "minor": "마운틴 밸리 (Mountain Valley Spring Water)",
               "id": "mountain-valley"
+            }
+          ]
+        },
+        {
+          "medium": "Poland Spring (BlueTriton Brands)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "폴란드 스프링 (Poland Spring)",
+              "id": "poland-spring"
             }
           ]
         },
@@ -1152,19 +1162,19 @@
       "minor": "마운틴 밸리 (Mountain Valley Spring Water)",
       "name": "마운틴 밸리 (Mountain Valley Spring Water)",
       "brand": "Mountain Valley Spring Company",
-      "origin": "미국 아칸소 오아치타 산맥 스프링",
+      "origin": "미국 아칸소 가랜드 카운티 마운틴 밸리 스프링스",
       "minerals": {
-        "ca_mg_l": 67,
-        "mg_mg_l": 7.1,
-        "na_mg_l": "미확인",
-        "k_mg_l": 1.3,
+        "ca_mg_l": "65~70",
+        "mg_mg_l": "6.1~7.2",
+        "na_mg_l": "1.7~2.5",
+        "k_mg_l": "ND~1.2",
         "hco3_mg_l": "미확인"
       },
       "hardness": {
-        "gh_ppm": 196.5,
-        "kh_ppm": "미확인",
-        "tds_ppm": 220,
-        "ph": 7.3
+        "gh_ppm": "190~200",
+        "kh_ppm": 190,
+        "tds_ppm": 210,
+        "ph": "7.3~8.1"
       },
       "source_type": "단일 수원지",
       "korea_sale": false,
@@ -1173,13 +1183,12 @@
         "formula_keys": [
           "gh_from_ca_mg",
           "mixing_weighted_average",
-          "target_ratio",
           "tds_mix"
         ],
         "presets": []
       },
-      "notes": "2020 품질보고서(NSF): Ca 67·Mg 7.1·K 1.3·TDS 220·pH 7.3, 총알칼리도 190~200 as CaCO3. HCO3·Na은 보고서 발췌에 없어 미확인. 2018 보고서: Ca 70·Mg 7.3·K 1.4·TDS 230·pH 7.39.",
-      "search_text": "시판 생수 mountain valley spring company 마운틴 밸리 (mountain valley spring water) 미국 아칸소 오아치타 산맥 스프링 67 7.1 미확인 1.3 미확인 196.5 미확인 220 7.3 단일 수원지 false water_blending_formulas.json gh_from_ca_mg mixing_weighted_average target_ratio tds_mix 2020 품질보고서(nsf): ca 67·mg 7.1·k 1.3·tds 220·ph 7.3, 총알칼리도 190~200 as caco3. hco3·na은 보고서 발췌에 없어 미확인. 2018 보고서: ca 70·mg 7.3·k 1.4·tds 230·ph 7.39."
+      "notes": "2025 Water Analysis Report(공식, Spring Water 컬럼): Ca 65~70·Mg 6.1~7.2·Na 1.7~2.5·K ND~1.2·TDS 210·pH 7.3~8.1·총경도 190~200 as CaCO3·총알칼리도 190 as CaCO3. HCO3는 공식 미보고로 미확인(2차 HCO3 176(finewaters)·230(bottledwaterdata)은 상충으로 기각). 스파클링 컬럼: Ca 56·Mg 5.1·Na 2·K 0.54·TDS 210·pH 5.2·알칼리도 170·경도 160. 이전 2020 NSF 보고서: Ca 67·Mg 7.1·K 1.3·TDS 220·pH 7.3.",
+      "search_text": "시판 생수 mountain valley spring company 마운틴 밸리 (mountain valley spring water) 미국 아칸소 가랜드 카운티 마운틴 밸리 스프링스 65~70 6.1~7.2 1.7~2.5 nd~1.2 미확인 190~200 190 210 7.3~8.1 단일 수원지 false water_blending_formulas.json gh_from_ca_mg mixing_weighted_average tds_mix 2025 water analysis report(공식, spring water 컬럼): ca 65~70·mg 6.1~7.2·na 1.7~2.5·k nd~1.2·tds 210·ph 7.3~8.1·총경도 190~200 as caco3·총알칼리도 190 as caco3. hco3는 공식 미보고로 미확인(2차 hco3 176(finewaters)·230(bottledwaterdata)은 상충으로 기각). 스파클링 컬럼: ca 56·mg 5.1·na 2·k 0.54·tds 210·ph 5.2·알칼리도 170·경도 160. 이전 2020 nsf 보고서: ca 67·mg 7.1·k 1.3·tds 220·ph 7.3."
     },
     {
       "id": "montbest",
@@ -1399,6 +1408,40 @@
       },
       "notes": "프랑스 라벨(Colruyt 제품정보·ODEU 테크시트, 2025): Ca 240·Mg 42·Na 5.2·SO4 400·NO3 4.4·HCO3 384·건조잔류 1084mg/L. K 1.9·pH 7.6은 2016 프랑스 생수 비교표(2차) 값으로 공식 라벨 미표기 → 출처 등급 하. K는 라벨 미표기이므로 참고값. GH·KH는 라벨 Ca·Mg·HCO3로 계산.",
       "search_text": "시판 생수 vittel (nestlé waters, 프랑스) 비텔 (vittel) 프랑스 보주(vosges) — vittel 대수원 240 42 5.2 1.9 384 772.2 314.8 1084 7.6 단일 수원지 true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average target_ratio tds_mix 프랑스 라벨(colruyt 제품정보·odeu 테크시트, 2025): ca 240·mg 42·na 5.2·so4 400·no3 4.4·hco3 384·건조잔류 1084mg/l. k 1.9·ph 7.6은 2016 프랑스 생수 비교표(2차) 값으로 공식 라벨 미표기 → 출처 등급 하. k는 라벨 미표기이므로 참고값. gh·kh는 라벨 ca·mg·hco3로 계산."
+    },
+    {
+      "id": "poland-spring",
+      "major": "시판 생수",
+      "medium": "Poland Spring (BlueTriton Brands)",
+      "minor": "폴란드 스프링 (Poland Spring)",
+      "name": "폴란드 스프링 (Poland Spring)",
+      "brand": "Poland Spring (BlueTriton Brands)",
+      "origin": "미국 메인주 스프링 다수(Poland Spring·Clear Spring·Evergreen·Spruce·Garden·Bradbury·White Cedar·Ellis·Bella Luna·Cold Spring 등)",
+      "minerals": {
+        "ca_mg_l": "4.2~11",
+        "mg_mg_l": "0.92~2.3",
+        "na_mg_l": "1.5~9.7",
+        "k_mg_l": "0.48~1.5",
+        "hco3_mg_l": "미확인"
+      },
+      "hardness": {
+        "gh_ppm": "14~38",
+        "kh_ppm": "미확인 (총알칼리도 ND)",
+        "tds_ppm": "27~84",
+        "ph": "6.2~7.5"
+      },
+      "source_type": "다수 수원지(스프링별·공장별 편차)",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "mixing_weighted_average"
+        ],
+        "presets": []
+      },
+      "notes": "2025 Water Analysis Report(BlueTriton Brands) Spring Water 컬럼 기준. Ca 4.2–11·Mg 0.92–2.3·Na 1.5–9.7·K 0.48–1.5·TDS 27–84·pH 6.2–7.5·총경도 14–38 as CaCO3·총알칼리도 ND·황산염 2.9–7.6·염화물 ND–17·비전도도 42–100·불소 ND–0.21·질산염(as N) 0.02–0.8. HCO3는 공식 미보고이고 알칼리도 ND라 미확인(추정 금지). 스파클링 컬럼: Ca 6.6·Mg 1.1·Na 8.4·K 0.74·TDS 70·pH 4.4·알칼리도 17·경도 21. 메인주 스프링 10곳 혼용으로 수원지별 편차. 출처: Poland Spring 2025 Water Analysis Report PDF(polandspring.com 링크, BlueTriton).",
+      "search_text": "시판 생수 poland spring (bluetriton brands) 폴란드 스프링 (poland spring) 미국 메인주 스프링 다수(poland spring·clear spring·evergreen·spruce·garden·bradbury·white cedar·ellis·bella luna·cold spring 등) 4.2~11 0.92~2.3 1.5~9.7 0.48~1.5 미확인 14~38 미확인 (총알칼리도 nd) 27~84 6.2~7.5 다수 수원지(스프링별·공장별 편차) true water_blending_formulas.json gh_from_ca_mg mixing_weighted_average 2025 water analysis report(bluetriton brands) spring water 컬럼 기준. ca 4.2–11·mg 0.92–2.3·na 1.5–9.7·k 0.48–1.5·tds 27–84·ph 6.2–7.5·총경도 14–38 as caco3·총알칼리도 nd·황산염 2.9–7.6·염화물 nd–17·비전도도 42–100·불소 nd–0.21·질산염(as n) 0.02–0.8. hco3는 공식 미보고이고 알칼리도 nd라 미확인(추정 금지). 스파클링 컬럼: ca 6.6·mg 1.1·na 8.4·k 0.74·tds 70·ph 4.4·알칼리도 17·경도 21. 메인주 스프링 10곳 혼용으로 수원지별 편차. 출처: poland spring 2025 water analysis report pdf(polandspring.com 링크, bluetriton)."
     },
     {
       "id": "home-purifier",
