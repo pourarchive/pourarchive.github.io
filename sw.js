@@ -1,4 +1,4 @@
-/* POUR ARCHIVE 서비스워커 v57 (2026-12-22)
+/* POUR ARCHIVE 서비스워커 v58 (2026-12-22)
  *  - 앱 셸(HTML·매니페스트): 버전별 APP_CACHE · Network-First + 타임아웃(느리면 캐시 폴백)
  *  - 정적 자산(아이콘·스킨)과 DB JSON 7종: 버전과 분리된 ASSET_CACHE(고정 이름) — 새 버전 설치 때
  *    이미 있는 자산은 다시 받지 않아 약 11.3MB 전체 재다운로드를 없앤다.
@@ -10,8 +10,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v57-2026-12-22';
-var CACHE_NAME = CACHE_PREFIX + 'v57-2026-12-22';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v58-2026-12-22';
+var CACHE_NAME = CACHE_PREFIX + 'v58-2026-12-22';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

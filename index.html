@@ -1073,6 +1073,25 @@ select.esp-bean-select{display:none !important}
 .chk-line .hint{display:block;margin-top:2px;font-weight:500}
 .chk-line.on{border-color:rgba(34,197,94,.5);background:rgba(34,197,94,.1)}
 .chk-line.off{opacity:.6}
+/* v58 — PI 판정 체크박스 풀폭(2열 그리드 밖 가로 100%) · 에스프레소 압력 프로파일링(bar) 카드 */
+.esp-pi-full{margin-top:8px;width:100%;box-sizing:border-box;align-items:center;padding:9px 12px}
+.esp-pi-full .esp-pi-text{flex:1;min-width:0}
+.pp-card{margin-top:10px;padding:10px 12px 12px;border:1px solid var(--line-soft);border-radius:12px;background:var(--surface2);box-sizing:border-box;width:100%}
+.pp-card .pp-head .field{margin-bottom:5px}
+.pp-card .pp-head .field .hint{display:inline;font-weight:500;margin-left:3px}
+.pp-card .pp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 8px;margin-top:8px}
+.pp-card .pp-grid label.field{font-size:10.5px;margin-bottom:3px}
+.pp-card .pp-grid .input{min-height:36px;padding:6px 8px;font-size:13px;border-radius:9px}
+.pp-card .pp-endcell{display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
+.pp-card .pp-endcell .field{font-size:10.5px;margin-bottom:3px}
+.pp-card .pp-endcell b{font-size:13px;color:var(--txt-2);padding:0 2px 7px;line-height:1.2}
+.pp-card .pp-plot{margin-top:9px;border:1px solid var(--line-soft);border-radius:9px;overflow:hidden;background:var(--canvas-bg,transparent)}
+.pp-card .pp-plot canvas{display:block;width:100%;height:64px}
+.pp-card .pp-note{margin-top:7px;font-size:11px;line-height:1.5;color:var(--muted)}
+.pp-card .pp-note b{color:var(--txt-2)}
+.pp-card .pp-note .pp-reco{color:var(--teal-text,var(--teal));font-weight:800}
+html[data-theme="amber-terminal"] .pp-card{border-color:rgba(255,140,26,.55);background:rgba(13,8,5,.82)}
+html[data-theme="amber-terminal"] .pp-card .pp-note .pp-reco{color:#2EE66B}
 @media (prefers-reduced-motion:reduce){
   .esp-cut-sign b,.esp-yield.cut .vy-now,.esp-yield.cut .vy-target{animation:none}
   .esp-glass-stream::after{animation:none}
@@ -1115,6 +1134,8 @@ html[data-layout="tablet"] .dial-stage.esp-stage{width:min(100%,420px);height:au
 .legend .lw i{background:var(--teal)}
 .legend .lf i{background:var(--red)}
 .legend .lt i{background:repeating-linear-gradient(90deg,rgba(45,212,191,.55) 0 3px,transparent 3px 6px)}
+.legend .lp i{background:repeating-linear-gradient(90deg,#F59E0B 0 4px,transparent 4px 7px)}
+html[data-theme="amber-terminal"] .esp-chart-card .legend .lp i{background:repeating-linear-gradient(90deg,#FFE066 0 4px,transparent 4px 7px)}
 .steps{display:flex;flex-direction:column;gap:6px}
 .step{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:center;padding:8px 10px;border-radius:11px;background:var(--surface2);border:1px solid transparent;font-size:12.5px}
 .step .tick{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--dim)}
@@ -1992,6 +2013,8 @@ html[data-theme="red-sheep-2027"] #expertDash #edRecipeSelect option,html[data-t
 .ed-pf-legend span::before{content:"";display:inline-block;width:10px;height:2px;border-radius:2px;margin-right:4px;vertical-align:3px}
 .ed-pf-legend .lw::before{background:var(--teal)}
 .ed-pf-legend .lf::before{background:var(--red)}
+.ed-pf-legend .lp::before{background:#F59E0B}
+.ed-pf-legend .lp[hidden]{display:none}
 .ed-pf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px 8px;font-size:clamp(9px,calc(var(--edh) * 0.023),13px);line-height:1.4;color:var(--dash-muted)}
 .ed-pf-grid div{display:flex;gap:4px;min-width:0;white-space:nowrap}
 .ed-pf-grid span{color:var(--dash-dim);flex:none}
@@ -6998,6 +7021,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
                   <span class="lw"><i></i>추출량</span>
                   <span class="lf"><i></i>유속</span>
                   <span class="lt"><i></i>목표</span>
+                  <span class="lp" id="espLegendPressure"><i></i>압력 (bar)</span>
                 </div>
               </div>
               <canvas id="espChart" height="145"></canvas>
@@ -7315,7 +7339,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
       <div class="ed-profile">
         <div class="ed-pf-head">
           <span class="ed-pf-tab">프로파일 정보</span>
-          <span class="ed-pf-legend"><span class="lw">무게 (g)</span><span class="lf">유량 (g/s)</span></span>
+          <span class="ed-pf-legend"><span class="lw">무게 (g)</span><span class="lf">유량 (g/s)</span><span class="lp" id="edPfLegendBar" hidden>압력 (bar)</span></span>
         </div>
         <div class="ed-pf-grid" id="edProfileGrid">
           <div><span>원두</span><b id="edPfBean">—</b></div>
@@ -7524,11 +7548,49 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
           <div>
             <label class="field">프리인퓨전 PI (초) <span class="hint">선택</span></label>
             <input class="input" id="rPiSec" type="number" inputmode="decimal" step="0.1" placeholder="예: 8.5">
-            <label class="chk-line" id="rPiIncludeWrap" for="rPiInclude" style="margin-top:6px">
-              <input type="checkbox" id="rPiInclude" checked>
-              <span>프리인퓨전 PI 초를 판정 시간에 더하기 <span class="hint">켜면 판정 시간 = 타이머 + PI 초 · 끄면 판정 시간 = 타이머 − PI 초 (수율·시간 판정에 적용)</span></span>
-            </label>
           </div>
+        </div>
+        <!-- v58 — PI 판정 체크박스는 2열 그리드 밖에서 가로 100% 풀폭으로 -->
+        <label class="chk-line esp-pi-full" id="rPiIncludeWrap" for="rPiInclude">
+          <input type="checkbox" id="rPiInclude" checked>
+          <span class="esp-pi-text">프리인퓨전 PI 초를 판정 시간에 더하기
+            <span class="hint">켜면 판정 시간 = 타이머 + PI 초 · 끄면 판정 시간 = 타이머 − PI 초 (수율·시간 판정에 적용)</span>
+          </span>
+        </label>
+        <!-- v58 — 압력 프로파일링 (bar) : PI 체크박스 바로 아래 · 프리셋 + 숫자 직접 수정 -->
+        <div class="pp-card" id="rPressureCard">
+          <div class="pp-head">
+            <label class="field" for="rPressurePreset">압력 프로파일링 (bar) <span class="hint">목표 압력 곡선을 추출 그래프에 함께 그립니다 · 0~12 bar</span></label>
+            <select class="input" id="rPressurePreset" aria-label="압력 프로파일 프리셋"></select>
+          </div>
+          <div class="pp-grid">
+            <div>
+              <label class="field" for="rPpPiBar">PI bar</label>
+              <input class="input pp-num" id="rPpPiBar" type="number" inputmode="decimal" min="0" max="12" step="0.5">
+            </div>
+            <div>
+              <label class="field" for="rPpPiSec">PI 초</label>
+              <input class="input pp-num" id="rPpPiSec" type="number" inputmode="decimal" min="0" step="0.5">
+            </div>
+            <div>
+              <label class="field" for="rPpPeakBar">피크 bar</label>
+              <input class="input pp-num" id="rPpPeakBar" type="number" inputmode="decimal" min="0" max="12" step="0.5">
+            </div>
+            <div>
+              <label class="field" for="rPpLateBar">후반 bar</label>
+              <input class="input pp-num" id="rPpLateBar" type="number" inputmode="decimal" min="0" max="12" step="0.5">
+            </div>
+            <div>
+              <label class="field" for="rPpLateSec">후반 시작 초</label>
+              <input class="input pp-num" id="rPpLateSec" type="number" inputmode="decimal" min="0" step="0.5">
+            </div>
+            <div class="pp-endcell">
+              <span class="field">끝 (초)</span>
+              <b id="rPpEndVal">30초</b>
+            </div>
+          </div>
+          <div class="pp-plot"><canvas id="rPpPlot" height="64" aria-label="목표 압력 곡선 미리보기"></canvas></div>
+          <div class="hint pp-note" id="rPpNote"></div>
         </div>
       </div>
       <div class="pour-only">
@@ -9314,12 +9376,22 @@ function chartValveMarkers(plan){
   });
   return out;
 }
+/* v58 — 목표 압력(bar) 곡선 색 — 스킨 배경에 맞춰 고른다(유량 빨간선·무게 선과 겹치지 않는 앰버 계열) */
+function chartPressureColor(){
+  const th = (typeof document !== 'undefined' && document.documentElement) ? document.documentElement.getAttribute('data-theme') : '';
+  if (th === 'amber-terminal') return '#FFE066';
+  if (th === 'white-paper' || th === 'ivory-letterpress' || th === 'mono-white' || th === 'red-sheep-2027') return '#B45309';
+  if (th === 'neon-tokyo') return '#FFB86B';
+  return '#F59E0B';
+}
 function drawChart(canvas, data, opts){
   if (!canvas) return;
   opts = opts || {};
   data = data || {};
   const points = Array.isArray(data.points) ? data.points : [];
   const plan = Array.isArray(data.plan) ? data.plan : [];
+  /* v58 — 목표 압력 프로파일 점선 [{t,bar}] · 0~12 bar 고정 스케일 */
+  const pressurePts = (Array.isArray(data.pressure) && data.pressure.length) ? data.pressure : null;
   const height = opts.height || parseInt(canvas.getAttribute('height'), 10) || 220;
   const size = chartCanvasSize(canvas, height);
   const ctx = canvas.getContext && canvas.getContext('2d');
@@ -9330,7 +9402,9 @@ function drawChart(canvas, data, opts){
   ctx.setTransform(size.dpr, 0, 0, size.dpr, 0, 0);
   ctx.clearRect(0, 0, W, H);
 
-  const pad = opts.mini ? { l: 30, r: 28, t: 8, b: 16 } : { l: 34, r: 32, t: 10, b: 18 };
+  /* 압력(bar) 축을 그리는 차트는 오른쪽에 g/s·bar 두 칸을 둔다 */
+  const pad = opts.mini ? { l: 30, r: pressurePts ? 52 : 28, t: 8, b: 16 }
+    : (pressurePts ? { l: 34, r: 60, t: 10, b: 18 } : { l: 34, r: 32, t: 10, b: 18 });
   const x0 = pad.l, y0 = pad.t;
   const pw = Math.max(40, W - pad.l - pad.r);
   const ph = Math.max(40, H - pad.t - pad.b);
@@ -9345,7 +9419,8 @@ function drawChart(canvas, data, opts){
 
   // ---- ranges ----
   const lastP = points.length ? points[points.length - 1] : null;
-  const lastT = Math.max(lastP ? lastP.t : 0, num(data.elapsed, 0));
+  let lastT = Math.max(lastP ? lastP.t : 0, num(data.elapsed, 0));
+  if (pressurePts) lastT = Math.max(lastT, num(pressurePts[pressurePts.length - 1].t, 0));
   const planEnd = plan.length ? Math.max.apply(null, plan.map(function(s){
     return planField(s, ['tEnd', 'endTimeSec', 'tPour'], 0);
   })) : 0;
@@ -9408,9 +9483,26 @@ function drawChart(canvas, data, opts){
   ctx.textAlign = 'left';
   ctx.fillStyle = P.unitW;
   ctx.fillText('g', 4, y0 + 4);
-  ctx.textAlign = 'right';
-  ctx.fillStyle = 'rgba(239,68,68,0.78)';
-  ctx.fillText('g/s', W - 3, y0 + 4);
+  if (!pressurePts){
+    ctx.textAlign = 'right';
+    ctx.fillStyle = 'rgba(239,68,68,0.78)';
+    ctx.fillText('g/s', W - 3, y0 + 4);
+  } else {
+    /* v58 — 오른쪽 둘째 칸: bar 눈금 0~12 (4 간격) · 아래 줄에 g/s · bar 단위 */
+    const ppCol = chartPressureColor();
+    ctx.font = (opts.mini ? '8px ' : '9px ') + 'ui-monospace, Menlo, monospace';
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'top';
+    ctx.fillStyle = P.dim;
+    ctx.fillText('g/s', x0 + pw + 14, y0 + ph + 4);
+    ctx.fillStyle = ppCol;
+    ctx.fillText('bar', x0 + pw + 36, y0 + ph + 4);
+    ctx.textBaseline = 'middle';
+    for (let b = 0; b <= 12; b += 4){
+      ctx.fillStyle = ppCol;
+      ctx.fillText(String(b), x0 + pw + 36, y0 + ph - clamp(b / 12, 0, 1) * ph);
+    }
+  }
 
   // ---- vertical grid + time labels ----
   const xStep = xMax <= 90 ? 15 : (xMax <= 240 ? 30 : 60);
@@ -9498,6 +9590,32 @@ function drawChart(canvas, data, opts){
         ctx.restore();
       });
     }
+  }
+
+  // ---- v58 목표 압력 프로파일 (bar) — 0~12 bar 고정 스케일 · 보조 점선 ----
+  if (pressurePts && opts.showPressure !== false){
+    const ppCol = chartPressureColor();
+    const YB = function(bar){ return y0 + ph - clamp(num(bar, 0) / 12, 0, 1) * ph; };
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(X(pressurePts[0].t), YB(0));
+    for (let i = 0; i < pressurePts.length; i++) ctx.lineTo(X(pressurePts[i].t), YB(pressurePts[i].bar));
+    ctx.lineTo(X(pressurePts[pressurePts.length - 1].t), YB(0));
+    ctx.closePath();
+    ctx.fillStyle = 'rgba(245,158,11,0.07)';
+    ctx.fill();
+    ctx.beginPath();
+    for (let i = 0; i < pressurePts.length; i++){
+      const px = X(pressurePts[i].t), py = YB(pressurePts[i].bar);
+      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    }
+    ctx.strokeStyle = ppCol;
+    ctx.lineWidth = opts.mini ? 1.2 : 1.7;
+    ctx.lineJoin = 'round';
+    ctx.setLineDash([5, 3]);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.restore();
   }
 
   // ---- target total line ----
@@ -12031,6 +12149,7 @@ function renderDashProfile(force){
     vals = [bi.beanName || '—', tool, um, temp, total ? total + 'g' : '—', (dose && total) ? ratioStr(dose, total) : '—'];
   }
   const sig = vals.join('|');
+  const pfBar = $('#edPfLegendBar'); if (pfBar) pfBar.hidden = !esp;
   if (!force && sig === dashProfileSig) return;
   dashProfileSig = sig;
   ['#edPfBean', '#edPfTool', '#edPfGrind', '#edPfTemp', '#edPfWater', '#edPfRatio'].forEach(function(sel, i){
@@ -12055,7 +12174,8 @@ function drawDashChart(force){
     plan: hasPlan ? brew.plan : [],
     target: hasPlan ? brew.targetTotal : 0,
     elapsed: brew.elapsed,
-    flowBand: esp ? [1.0, 2.2] : null
+    flowBand: esp ? [1.0, 2.2] : null,
+    pressure: esp ? espCurrentPressureCurve() : null
   }, { height: Math.max(110, Math.round(box.clientHeight)), live: true, showBand: false });
 }
 /* 추출량 숫자 자동 맞춤 — CSS 최대 크기(--edwf)가 단계 칸을 넘으면 넘친 만큼만 줄인다.
@@ -14225,6 +14345,14 @@ function drawProfileChart(){
     elapsed: brew.elapsed
   }, { height: profileChartHeight(), live: true, showBand: false });
 }
+/* v58 — 지금 에스프레소 레시피의 목표 압력 곡선(bar) — 없으면 기본 9 bar 플랫 */
+function espCurrentPressureCurve(){
+  const r = (typeof currentRecipe === 'function') ? currentRecipe() : null;
+  const isEsp = r && recipeKind(r) === 'espresso';
+  const D = num(isEsp ? r.duration : 0, 0) > 0 ? num(r.duration, 0) : (num(brew.targetDuration, 0) > 0 ? num(brew.targetDuration, 0) : 30);
+  const pp = isEsp ? (r.pressureProfile || null) : null;
+  return espPpCurve(pp, D);
+}
 function drawEspChart(){
   const c = $('#espChart'); if (!c) return;
   const hasPlan = brew.plan.length > 0;
@@ -14233,7 +14361,8 @@ function drawEspChart(){
     plan: hasPlan ? brew.plan : [],
     target: hasPlan ? brew.targetTotal : 0,
     elapsed: brew.elapsed,
-    flowBand: [1.0, 2.2]
+    flowBand: [1.0, 2.2],
+    pressure: espCurrentPressureCurve()
   }, { height: espChartHeight(), live: true, showBand: false });
 }
 function espChartHeight(){
@@ -19187,7 +19316,7 @@ function setBeanPersonalBlend(on){
     /* 산지 카탈로그의 싱글 노트가 컵노트 칸에 자동으로 채워져 있었으면 비운다 — 여러 원두 블렌딩의 노트가 아니므로 */
     const item = beanSheet.itemId ? BeanDB.byId[beanSheet.itemId] : null;
     if (item){
-      const autoNote = item.kind === 'blend' ? String(item.tasting_notes || '') : String((item.roast_notes && (item.roast_notes.medium || item.roast_notes.light)) || '');
+      const autoNote = item.kind === 'blend' ? String(item.tasting_notes || '') : beanCatalogRoastNotes(item, item.roast_level_default);
       const nEl = $('#bNotes');
       if (nEl && autoNote && String(nEl.value || '').trim() === autoNote.trim()) nEl.value = '';
     }
@@ -21086,6 +21215,29 @@ function firstProcess(s){
    v50부터 컵 노트가 입력돼 있어도(유효 구성 2개 이상) 카드를 항상 표시한다:
    · 컵 노트 미입력 → 자동 추정 맛노트 + [이 추정으로 채우기]
    · 컵 노트 입력 → 사용자 컵노트("…") 유지 · [이 추정으로 채우기]만 숨김 · 아래 평가 4종은 그대로 */
+/* v58 — 산지 원두 카탈로그 향미 노트: 지금 배전도에 맞는 밴드(light/medium/medium_dark/dark)를 우선 읽고,
+   없으면 다른 유효 밴드로 폴백. '미확인' 문자열은 빈 값으로 취급한다.
+   (cr-tarrazu-san-rafael 은 medium_dark 밴드만 보유 — 이전엔 medium||light 만 읽어 빈칸/미확인이 됐다) */
+function beanCatalogNoteBandOf(roastTxt){
+  try {
+    const key = recRoastSpec(String(roastTxt == null ? '' : roastTxt)).key;
+    return BEAN_EST_ROAST_BAND_BY_KEY[key] || 'medium';
+  } catch (e){ return 'medium'; }
+}
+function beanCatalogRoastNotes(item, roastTxt){
+  if (!item) return '';
+  if (item.kind === 'blend') return String(item.tasting_notes || '').trim();
+  const rn = item.roast_notes || {};
+  const clean = function(v){ const t = String(v == null ? '' : v).trim(); return (t && t !== '미확인') ? t : ''; };
+  const hint = String(roastTxt == null ? '' : roastTxt).trim() || String(item.roast_level_default || '').trim();
+  const pref = hint ? beanCatalogNoteBandOf(hint) : 'medium';
+  const order = [pref].concat(['medium', 'medium_dark', 'light', 'dark'].filter(function(b){ return b !== pref; }));
+  for (let i = 0; i < order.length; i++){
+    const v = clean(rn[order[i]]);
+    if (v) return v;
+  }
+  return '';
+}
 function renderBeanDesc(item){
   const box = $('#bDbDesc');
   if (!box) return;
@@ -21132,7 +21284,7 @@ function renderBeanDesc(item){
   if (wit){
     const line = item.kind === 'blend'
       ? (item.tasting_notes || '')
-      : ((item.roast_notes && (item.roast_notes.medium || item.roast_notes.light)) || '');
+      : beanCatalogRoastNotes(item, (($('#bRoast') && $('#bRoast').value) || ''));
     wit.textContent = line ? '“' + line + '”' : '';
   }
   if (specs){
@@ -21303,7 +21455,7 @@ function applyBeanDbItem(item){
   } else {
     if ($('#bName')) $('#bName').value = originDisplayName(item);
     if ($('#bProcess')) $('#bProcess').value = firstProcess(item.processes);
-    if ($('#bNotes')) $('#bNotes').value = (item.roast_notes && (item.roast_notes.medium || item.roast_notes.light)) || '';
+    if ($('#bNotes')) $('#bNotes').value = beanCatalogRoastNotes(item, item.roast_level_default);
     fillBeanManual(item.country || '', item.medium || '', String(item.minor || '').replace(/\s*지역\s*대표$/, '').trim());
     beanSheet.compRows = [];
     beanSheet.compRefText = '';
@@ -24226,6 +24378,8 @@ function openRecipeSheet(mode, kindOpt, recipeIdOpt, opts){
   setv('#rPiSec', r.piSec != null ? r.piSec : '');
   if ($('#rPiInclude')) $('#rPiInclude').checked = (r.piInclude !== false);
   if ($('#rPiIncludeWrap')) $('#rPiIncludeWrap').classList.toggle('on', r.piInclude !== false && r.piSec != null && r.piSec !== '');
+  /* v58 — 압력 프로파일링(bar): 저장된 pressureProfile 복원 · 없으면 기본 9 bar 플랫 */
+  if (typeof espPpInitSheet === 'function') espPpInitSheet(isEsp ? (r.pressureProfile || null) : null, r.duration);
   setv('#rMemo', r.memo || '');
   /* 레시피에 기록된 물 — 추천으로 채웠거나 저장해 둔 물 이름·수질·이유를 다시 보여 준다 */
   setv('#rWaterName', r.waterName || '');
@@ -24298,6 +24452,7 @@ function readRecipeForm(){
     duration: ($('#rDuration') && $('#rDuration').value !== '') ? num($('#rDuration').value, null) : null,
     piSec: (isEspSheet() && $('#rPiSec') && $('#rPiSec').value !== '') ? num($('#rPiSec').value, null) : null,
     piInclude: isEspSheet() ? !!(($('#rPiInclude') || {}).checked) : null,
+    pressureProfile: isEspSheet() ? espPpReadForm() : null,
     memo: ($('#rMemo') ? ($('#rMemo').value || '').trim() : ''),
     waterName: ($('#rWaterName') ? ($('#rWaterName').value || '').trim() : ''),
     waterWhy: ($('#rWaterWhy') ? ($('#rWaterWhy').value || '').trim() : ''),
@@ -24360,8 +24515,9 @@ function updateRecipeSummary(){
   const isEsp = $('#recipeModal').classList.contains('espresso');
   if (isEsp){
     const r = readRecipeForm();
+    const ppShort = (r.pressureProfile && typeof espPpShortLabel === 'function') ? (' · 압력 ' + espPpShortLabel(r.pressureProfile, espPpSheetDuration())) : '';
     out.innerHTML = '추출량 <b>' + (r.water != null ? r.water : '—') + 'g</b> · 비율 ' + ratioStr(r.dose, r.water) +
-      ' · 목표 ' + (r.duration ? fmtClock(r.duration) : '—') + (r.piSec ? (' · PI ' + r.piSec + '초 ' + (r.piInclude ? '더함' : '뺌')) : '') + recipeDrinkSummary();
+      ' · 목표 ' + (r.duration ? fmtClock(r.duration) : '—') + (r.piSec ? (' · PI ' + r.piSec + '초 ' + (r.piInclude ? '더함' : '뺌')) : '') + ppShort + recipeDrinkSummary();
     const wrapPi = $('#rPiIncludeWrap');
     if (wrapPi) wrapPi.classList.toggle('on', !!r.piInclude && r.piSec != null && r.piSec !== '');
     return;
@@ -24456,7 +24612,7 @@ function saveRecipeForm(){
       return;
     }
   }
-  if (isEsp){ data.steps = []; data.duration = data.duration || 30; data.filterType = null; data.piInclude = data.piInclude !== false; } else { data.piSec = null; data.piInclude = null; }
+  if (isEsp){ data.steps = []; data.duration = data.duration || 30; data.filterType = null; data.piInclude = data.piInclude !== false; if (!data.pressureProfile) data.pressureProfile = espPpReadForm(); } else { data.piSec = null; data.piInclude = null; data.pressureProfile = null; }
   /* 2026-12-20 — 라이브러리(스페셜·스탠다드) 참조 레시피는 DB.recipes가 아닌 LIB_RUNTIME에만 있다.
      · 참조를 편집해 저장하면 내 레시피로 새로 저장한다.
      · 참조·복사본에 붙어 있던 '원두 없음(noBean: true)' 표시는 원두를 고르거나 이름을 넣으면 해제한다
@@ -24753,12 +24909,28 @@ const REC_ROAST_BASE = {
 };
 /* 음용 방식 보정 — 아이스는 얼음이 녹아 희석되므로 1℃ 낮춰 뽑는다 */
 const REC_MODE_TEMP_ADJ = { hot: 0, ice: -1 };
-/* 에스프레소는 짧은 추출이라 브루잉보다 낮게 — 배전도별 88~90℃ */
-const REC_ESPRESSO_TEMPS = { 라이트:90, 시티:89, 미디엄:89, 풀시티:88, 다크:88 };
-function recEspressoTemp(v){
+/* v58 — 에스프레소 추천 물온도: 배전도 핫 기본표 → 가공(디카페인 −1℃) → 음용 방식(아이스·칠링볼 −1℃) → 원두 상태(디게싱) 보정.
+   브루잉 추천(buildRecommendation)과 같은 구조다: base + proc.tempAdj + REC_MODE_TEMP_ADJ[mode] + degasAdj.
+   · 배전도 핫 기본: 라이트(약배전) 93 · 시티(중약배전) 92 · 미디엄(중배전) 91 · 풀시티(중강배전) 89 · 다크(강배전) 87℃
+   · 핫 = 기본 · 아이스(🧊 칠링볼 포함) = 기본 −1℃ (예: 중배전 핫 91℃ / 아이스 90℃)
+   · 블렌딩 평가의 중온 권장 90~92℃와 중배전 핫 91℃가 맞도록 상향 조정 */
+const REC_ESPRESSO_TEMPS = { 라이트:93, 시티:92, 미디엄:91, 풀시티:89, 다크:87 };
+function recEspressoBaseTemp(roastKey){
+  const t = REC_ESPRESSO_TEMPS[roastKey];
+  return t == null ? REC_ESPRESSO_TEMPS['미디엄'] : t;
+}
+function recEspressoTempAdjParts(opts){
+  opts = opts || {};
+  const proc = (opts.process != null) ? recProcessSpec(opts.process) : null;
+  const procAdj = proc ? num(proc.tempAdj, 0) : 0;                 /* 디카페인 −1℃ */
+  const modeAdj = (opts.mode === 'ice') ? REC_MODE_TEMP_ADJ.ice : REC_MODE_TEMP_ADJ.hot;   /* 아이스·칠링볼 −1℃ */
+  return { procAdj: procAdj, modeAdj: modeAdj };
+}
+/* 배전도 기본(핫) · opts.process · opts.mode 를 주면 가공·음용 보정까지 더해 돌려준다 */
+function recEspressoTemp(v, opts){
   const key = (typeof v === 'object' && v) ? v.key : recRoastSpec(v).key;
-  const t = REC_ESPRESSO_TEMPS[key];
-  return t == null ? 89 : t;
+  const adj = recEspressoTempAdjParts(opts);
+  return Math.round(clamp(recEspressoBaseTemp(key) + adj.procAdj + adj.modeAdj, 80, 97));
 }
 
 /* ---------------- 에스프레소 추천 정교화 (2026-12-20 지시서 + 마스터 추가 지시) ----------------
@@ -24849,6 +25021,364 @@ function recEspressoGrindRef(grinderName, um){
   return { known:false, fromChart:false, text:'그라인더 에스프레소 분쇄도표 없음 — 목표 ' + um + 'μm에 맞춰 조정',
     recipeText:'', short:'μm 기준', um: um };
 }
+/* ---------------- v58 — 에스프레소 압력 프로파일링 (bar) ----------------
+   0~12 bar 고정 스케일 · 프리셋 5종 + 직접 입력.
+   필드: piBar(PI 압력) · piSec(PI 끝 시각) · peakBar(피크 압력) · lateBar(후반 압력) · lateSec(감압 시작 시각)
+   곡선: (0, piBar) → (piSec, piBar) → 승압(≈2초) → peakBar → (lateSec, peakBar) → 감압(≈2초) → lateBar → (끝 = 목표 추출 시간, lateBar)
+   저장: 레시피.pressureProfile = { preset, piBar, piSec, peakBar, lateBar, lateSec, points[] } */
+var ESP_PP_BAR_MAX = 12;
+var ESP_PP_PRESETS = [
+  { id:'flat9',     label:'기본 9 bar (플랫)',              hint:'일반 에스프레소 추출 · 0~끝 9.0 bar' },
+  { id:'declining', label:'PI → 9→6 bar 감압 (디클라이닝)',  hint:'프리인퓨전 3 bar → 피크 9 bar → 후반 6 bar · 중배전/밸런스' },
+  { id:'bloom',     label:'블루밍 → 8→5 bar (약배전/플로랄)', hint:'저압 PI + 짧은 블루밍 → 8 bar → 5 bar · 약배전/중약배전/워시드' },
+  { id:'low6',      label:'저압 6 bar 터보/스위트',          hint:'2 bar PI → 6.5 bar 유지 · 고추출/산미 강조' },
+  { id:'peak10',    label:'피크 10→7 bar (중강/다크 바디)',   hint:'짧은 PI → 10 bar → 7 bar · 중강/다크/라떼' },
+  { id:'custom',    label:'직접 입력',                     hint:'프리셋을 고른 뒤 숫자를 직접 고쳐도 즉시 반영됩니다' }
+];
+function espPpDef(id){
+  for (var i = 0; i < ESP_PP_PRESETS.length; i++) if (ESP_PP_PRESETS[i].id === id) return ESP_PP_PRESETS[i];
+  return ESP_PP_PRESETS[0];
+}
+function espPpRound1(v){ return Math.round(num(v, 0) * 10) / 10; }
+function espPpDuration(v){
+  const d = num(v, 0);
+  return d > 0 ? d : 30;
+}
+/* 프리셋 → 필드 (목표 추출 시간 D 기준 비율) */
+function espPpFieldsFor(id, D){
+  D = espPpDuration(D);
+  switch (String(id || 'flat9')){
+    case 'declining': return { piBar:3, piSec:Math.max(2, Math.round(D * 0.2)), peakBar:9, lateBar:6, lateSec:Math.round(D * 0.6) };
+    case 'bloom':     return { piBar:2, piSec:Math.max(2, Math.round(D * 0.3)), peakBar:8, lateBar:5, lateSec:Math.round(D * 0.65) };
+    case 'low6':      return { piBar:2, piSec:Math.max(2, Math.round(D * 0.13)), peakBar:6.5, lateBar:6.5, lateSec:D };
+    case 'peak10':    return { piBar:3, piSec:Math.max(2, Math.round(D * 0.1)), peakBar:10, lateBar:7, lateSec:Math.round(D * 0.5) };
+    case 'flat9': default: return { piBar:9, piSec:0, peakBar:9, lateBar:9, lateSec:D };
+  }
+}
+function espPpNormalizeFields(f, D){
+  D = espPpDuration(D);
+  f = f || {};
+  let piBar = clamp(num(f.piBar, 9), 0, ESP_PP_BAR_MAX);
+  let piSec = clamp(num(f.piSec, 0), 0, D);
+  let peakBar = clamp(num(f.peakBar, piBar), 0, ESP_PP_BAR_MAX);
+  let lateBar = clamp(num(f.lateBar, peakBar), 0, ESP_PP_BAR_MAX);
+  let lateSec = clamp(num(f.lateSec, D), 0, D);
+  if (lateSec < piSec) lateSec = piSec;
+  return { piBar: espPpRound1(piBar), piSec: espPpRound1(piSec), peakBar: espPpRound1(peakBar),
+    lateBar: espPpRound1(lateBar), lateSec: espPpRound1(lateSec) };
+}
+function espPpRampSec(D){ return Math.round(clamp(espPpDuration(D) * 0.06, 0.8, 2.5) * 10) / 10; }
+/* 필드 → 차트용 곡선 [{t,bar}] (0~12 bar) */
+function espPpCurve(f, D){
+  D = espPpDuration(D);
+  const v = espPpNormalizeFields(f, D);
+  const ramp = espPpRampSec(D);
+  if (Math.abs(v.peakBar - v.piBar) < 0.05 && Math.abs(v.lateBar - v.piBar) < 0.05){
+    return [{ t:0, bar:v.piBar }, { t:espPpRound1(D), bar:v.piBar }];
+  }
+  const out = [{ t:0, bar:v.piBar }];
+  const push = function(t, bar){
+    t = Math.max(0, Math.min(D, espPpRound1(t)));
+    const last = out[out.length - 1];
+    if (last && t <= last.t + 0.001){ last.bar = bar; return; }
+    out.push({ t:t, bar:bar });
+  };
+  if (v.piSec > 0) push(v.piSec, v.piBar);
+  if (v.lateSec > v.piSec + 0.05){
+    const peakAt = Math.min(v.piSec + ramp, v.lateSec);
+    push(peakAt, v.peakBar);
+    push(v.lateSec, v.peakBar);
+    push(Math.min(v.lateSec + ramp, D), v.lateBar);
+  } else {
+    push(Math.min(v.piSec + ramp, D), v.lateBar);
+  }
+  push(D, out[out.length - 1].bar);
+  return out;
+}
+function espPpDescribe(f, D){
+  D = espPpDuration(D);
+  const v = espPpNormalizeFields(f, D);
+  const ramp = espPpRampSec(D);
+  if (Math.abs(v.peakBar - v.piBar) < 0.05 && Math.abs(v.lateBar - v.piBar) < 0.05) return v.piBar + ' bar 플랫 · 0~' + D + '초';
+  const parts = [];
+  parts.push('PI ' + v.piBar + ' bar' + (v.piSec > 0 ? ' · ' + v.piSec + '초까지' : ''));
+  parts.push('피크 ' + v.peakBar + ' bar · ' + Math.min(v.piSec + ramp, v.lateSec) + '초');
+  if (Math.abs(v.lateBar - v.peakBar) >= 0.05) parts.push('후반 ' + v.lateBar + ' bar · ' + v.lateSec + '초부터');
+  return parts.join(' → ') + ' → 끝 ' + D + '초';
+}
+function espPpShortLabel(f, D){
+  const v = espPpNormalizeFields(f, espPpDuration(D));
+  if (Math.abs(v.peakBar - v.piBar) < 0.05 && Math.abs(v.lateBar - v.piBar) < 0.05) return v.piBar + ' bar 플랫';
+  return v.piBar + '→' + v.peakBar + '→' + v.lateBar + ' bar';
+}
+function espPpPresetForFields(f, D){
+  for (var i = 0; i < ESP_PP_PRESETS.length; i++){
+    const id = ESP_PP_PRESETS[i].id;
+    if (id === 'custom') continue;
+    const c = espPpFieldsFor(id, D), v = espPpNormalizeFields(f, D);
+    if (Math.abs(c.piBar - v.piBar) < 0.05 && Math.abs(c.piSec - v.piSec) < 0.05 && Math.abs(c.peakBar - v.peakBar) < 0.05 &&
+        Math.abs(c.lateBar - v.lateBar) < 0.05 && Math.abs(c.lateSec - v.lateSec) < 0.05) return id;
+  }
+  return 'custom';
+}
+
+/* --- 레시피 시트: 압력 프로파일링 입력·미리보기 --- */
+function espPpSheetDuration(){
+  const el = $('#rDuration');
+  const v = el ? parseFloat(el.value) : NaN;
+  return (isFinite(v) && v > 0) ? v : 30;
+}
+function espPpReadFieldsFromDom(){
+  const val = function(sel, dflt){ const el = $(sel); if (!el || el.value === '') return dflt; const n = Number(el.value); return isFinite(n) ? n : dflt; };
+  return { piBar: val('#rPpPiBar', 9), piSec: val('#rPpPiSec', 0), peakBar: val('#rPpPeakBar', 9), lateBar: val('#rPpLateBar', 9), lateSec: val('#rPpLateSec', 30) };
+}
+function espPpWriteFields(f){
+  const set = function(sel, v){ const el = $(sel); if (el) el.value = (v == null ? '' : String(Math.round(num(v, 0) * 100) / 100)); };
+  set('#rPpPiBar', f.piBar); set('#rPpPiSec', f.piSec); set('#rPpPeakBar', f.peakBar); set('#rPpLateBar', f.lateBar); set('#rPpLateSec', f.lateSec);
+}
+function renderEspPpPresetOptions(){
+  const sel = $('#rPressurePreset');
+  if (!sel) return;
+  const cur = sel.value || 'flat9';
+  sel.innerHTML = ESP_PP_PRESETS.map(function(p){ return '<option value="' + escapeHtml(p.id) + '">' + escapeHtml(p.label) + '</option>'; }).join('');
+  sel.value = cur;
+}
+function espPpSyncUI(){
+  const D = espPpSheetDuration();
+  const sel = $('#rPressurePreset');
+  const preset = sel ? String(sel.value || 'flat9') : 'flat9';
+  const v = espPpNormalizeFields(espPpReadFieldsFromDom(), D);
+  const endEl = $('#rPpEndVal'); if (endEl) endEl.textContent = D + '초';
+  if (typeof drawEspPpPlot === 'function') drawEspPpPlot($('#rPpPlot'), espPpCurve(v, D), D);
+  const note = $('#rPpNote');
+  if (note){
+    const card = $('#rPressureCard');
+    const reco = (card && card.dataset) ? String(card.dataset.reco || '') : '';
+    const def = espPpDef(preset);
+    note.innerHTML = (reco ? '<span class="pp-reco">✨ ' + escapeHtml(reco) + '</span> · ' : '') +
+      escapeHtml(def.hint) + '<br><b>' + escapeHtml(espPpDescribe(v, D)) + '</b>';
+  }
+}
+function espPpInitSheet(pp, D){
+  renderEspPpPresetOptions();
+  D = espPpDuration(D != null ? D : espPpSheetDuration());
+  const card = $('#rPressureCard');
+  if (card && card.dataset) delete card.dataset.reco;
+  let preset = (pp && typeof pp === 'object' && pp.preset) ? String(pp.preset) : 'flat9';
+  if (preset !== 'custom' && !ESP_PP_PRESETS.some(function(p){ return p.id === preset; })) preset = 'flat9';
+  let f = null;
+  if (pp && typeof pp === 'object' && (pp.piBar != null || pp.peakBar != null || pp.lateBar != null)) f = pp;
+  else if (pp && typeof pp === 'object' && Array.isArray(pp.points) && pp.points.length){
+    const pts = pp.points.filter(function(p){ return p && isFinite(Number(p.t)) && isFinite(Number(p.bar)); });
+    if (pts.length){
+      let peak = pts[0];
+      pts.forEach(function(p){ if (Number(p.bar) > Number(peak.bar)) peak = p; });
+      f = { piBar: Number(pts[0].bar), piSec: Number(pts[0].t), peakBar: Number(peak.bar), lateBar: Number(pts[pts.length - 1].bar), lateSec: Number(pts[pts.length - 1].t) };
+    }
+  }
+  if (!f) f = espPpFieldsFor(preset === 'custom' ? 'flat9' : preset, D);
+  const v = espPpNormalizeFields(f, D);
+  const sel = $('#rPressurePreset');
+  if (sel) sel.value = preset;
+  espPpWriteFields(v);
+  espPpSyncUI();
+}
+function espPpApplyPreset(id){
+  const D = espPpSheetDuration();
+  const sel = $('#rPressurePreset');
+  if (!sel) return;
+  const card = $('#rPressureCard'); if (card && card.dataset) delete card.dataset.reco;
+  if (id === 'custom'){ sel.value = 'custom'; espPpSyncUI(); return; }
+  sel.value = id;
+  espPpWriteFields(espPpFieldsFor(id, D));
+  espPpSyncUI();
+  if (typeof updateRecipeSummary === 'function') updateRecipeSummary();
+}
+function espPpOnManualEdit(){
+  const sel = $('#rPressurePreset');
+  if (sel && sel.value !== 'custom') sel.value = 'custom';
+  const card = $('#rPressureCard'); if (card && card.dataset) delete card.dataset.reco;
+  espPpSyncUI();
+  if (typeof updateRecipeSummary === 'function') updateRecipeSummary();
+}
+function espPpRefreshForDuration(){
+  const sel = $('#rPressurePreset');
+  const id = sel ? String(sel.value || 'flat9') : 'flat9';
+  const D = espPpSheetDuration();
+  if (id && id !== 'custom'){
+    espPpWriteFields(espPpFieldsFor(id, D));
+    const card = $('#rPressureCard'); if (card && card.dataset) delete card.dataset.reco;
+  }
+  espPpSyncUI();
+  if (typeof updateRecipeSummary === 'function') updateRecipeSummary();
+}
+function espPpReadForm(){
+  const D = espPpSheetDuration();
+  const sel = $('#rPressurePreset');
+  let preset = sel ? String(sel.value || 'flat9') : 'flat9';
+  if (!ESP_PP_PRESETS.some(function(p){ return p.id === preset; })) preset = 'custom';
+  const v = espPpNormalizeFields(espPpReadFieldsFromDom(), D);
+  return { preset: preset, piBar: v.piBar, piSec: v.piSec, peakBar: v.peakBar, lateBar: v.lateBar, lateSec: v.lateSec, points: espPpCurve(v, D) };
+}
+function espPpApplyRecommended(pp, note, D){
+  if (!pp) return;
+  D = espPpDuration(D != null ? D : espPpSheetDuration());
+  const sel = $('#rPressurePreset');
+  if (sel) sel.value = (pp.preset && ESP_PP_PRESETS.some(function(p){ return p.id === pp.preset; })) ? pp.preset : 'custom';
+  espPpWriteFields(espPpNormalizeFields(pp, D));
+  const card = $('#rPressureCard'); if (card && card.dataset) card.dataset.reco = note || '추천 자동 작성';
+  espPpSyncUI();
+}
+/* 시트 안 미리보기 — 0~12 bar 미니 곡선 */
+function drawEspPpPlot(canvas, pts, D){
+  if (!canvas || typeof canvas.getContext !== 'function') return;
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  const size = chartCanvasSize(canvas, 64);
+  const P = chartPalette();
+  const W = size.w, H = size.h;
+  ctx.setTransform(size.dpr, 0, 0, size.dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = P.bg; ctx.fillRect(0, 0, W, H);
+  const pad = { l: 26, r: 34, t: 8, b: 15 };
+  const x0 = pad.l, y0 = pad.t, pw = Math.max(20, W - pad.l - pad.r), ph = Math.max(20, H - pad.t - pad.b);
+  D = espPpDuration(D);
+  const X = function(t){ return x0 + clamp(t / D, 0, 1) * pw; };
+  const Y = function(b){ return y0 + ph - clamp(b / ESP_PP_BAR_MAX, 0, 1) * ph; };
+  const ppCol = chartPressureColor();
+  ctx.font = '9px ui-monospace, Menlo, monospace';
+  ctx.textBaseline = 'middle';
+  for (let b = 0; b <= ESP_PP_BAR_MAX; b += 4){
+    const y = Math.round(Y(b)) + 0.5;
+    ctx.beginPath(); ctx.moveTo(x0, y); ctx.lineTo(x0 + pw, y);
+    ctx.strokeStyle = b === 0 ? P.gridStrong : P.grid; ctx.lineWidth = 1; ctx.stroke();
+    ctx.textAlign = 'right'; ctx.fillStyle = P.dim; ctx.fillText(String(b), x0 - 4, Y(b));
+  }
+  ctx.textAlign = 'left'; ctx.fillStyle = ppCol; ctx.fillText('bar', x0 + pw + 4, Y(ESP_PP_BAR_MAX));
+  ctx.textAlign = 'right'; ctx.textBaseline = 'top'; ctx.fillStyle = P.dim;
+  ctx.fillText(D + '초', x0 + pw, y0 + ph + 3);
+  const list = Array.isArray(pts) ? pts : [];
+  if (list.length){
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(X(list[0].t), Y(0));
+    for (let i = 0; i < list.length; i++) ctx.lineTo(X(list[i].t), Y(list[i].bar));
+    ctx.lineTo(X(list[list.length - 1].t), Y(0));
+    ctx.closePath();
+    ctx.fillStyle = 'rgba(245,158,11,0.10)'; ctx.fill();
+    ctx.beginPath();
+    for (let i = 0; i < list.length; i++){ const px = X(list[i].t), py = Y(list[i].bar); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); }
+    ctx.strokeStyle = ppCol; ctx.lineWidth = 1.8; ctx.lineJoin = 'round'; ctx.setLineDash([4, 3]); ctx.stroke();
+    ctx.setLineDash([]);
+    for (let i = 0; i < list.length; i++){ ctx.beginPath(); ctx.arc(X(list[i].t), Y(list[i].bar), 2.2, 0, Math.PI * 2); ctx.fillStyle = ppCol; ctx.fill(); }
+    ctx.restore();
+  }
+}
+
+/* --- v58 추천: 압력 프로파일 자동 선택 (배전도·가공 + 머신 성격) --- */
+function recPpBarNumber(v, golden){
+  const t = String(v == null ? '' : v).trim();
+  if (!t || /^미확인/.test(t)) return null;
+  if (golden){
+    const g = t.match(/(\d+(?:\.\d+)?)\s*bar[^()]*골든/);
+    if (g) return Number(g[1]);
+  }
+  const m = t.match(/(\d+(?:\.\d+)?)\s*(?:[~\-–]|to)\s*(\d+(?:\.\d+)?)/);
+  if (m) return Math.round(((Number(m[1]) + Number(m[2])) / 2) * 10) / 10;
+  const n = t.match(/(\d+(?:\.\d+)?)/);
+  return n ? Number(n[1]) : null;
+}
+function recPpMachineCatalogItem(name){
+  const s = String(name || '').trim();
+  if (!s) return null;
+  const norm = function(x){ return String(x || '').toLowerCase().replace(/\s+/g, ''); };
+  const ns = norm(s);
+  if (typeof GearDB !== 'undefined' && GearDB.state === 'ready' && Array.isArray(GearDB.items)){
+    if (typeof DB !== 'undefined' && Array.isArray(DB.gear)){
+      const reg = DB.gear.filter(function(g){ return g && g.cat === '머신' && g.catalogId && norm(g.name) === ns; })[0];
+      if (reg && GearDB.byId[reg.catalogId]) return GearDB.byId[reg.catalogId];
+    }
+    const mach = GearDB.items.filter(function(it){ return it && it.category === '수동머신'; });
+    const exact = mach.filter(function(it){ return norm(it.name) === ns; })[0];
+    if (exact) return exact;
+    const part = mach.filter(function(it){ const n = norm(it.name); return n.indexOf(ns) >= 0 || ns.indexOf(n) >= 0; });
+    if (part.length) return part[0];
+  }
+  return null;
+}
+/* 머신이 압력을 조절할 수 있는 수동·가변압 머신인가 — 아니면 9bar 고정(펌프)로 보고 기본 9 bar 플랫 */
+function recPpMachineIsVariable(machine, shotP){
+  const s = String(machine || '').trim();
+  if (shotP) return true;
+  if (!s) return false;
+  const item = recPpMachineCatalogItem(s);
+  const txt = item ? [item.pressure_preheat_spec, item.notes, item.material, item.name].join(' ') : '';
+  if (txt){
+    const leverish = /레버|크랭크|수동\s*(?:펌프|피스톤)|프로파일링|프로파일\b|다이얼|압력\s*(?:조절|제어)|0\s*[~–-]\s*15\s*bar|3\s*[–-]\s*12\s*bar/i.test(txt);
+    if (leverish) return true;
+    if (/고정|자동\s*(?:펌프|추출)|전동|전자\s*펌프|\d+\s*bar\s*펌프|최대\s*\d+\s*bar/i.test(txt)) return false;
+  }
+  if (/레버|크랭크|플레어|flair|로봇|robot|카페랫|cafelat|파보니|pavoni|크레미나|cremina|아르고스|argos|strietman|스트리트만|elektra|엘렉트라|londinium|런디니움|muvna|무브나|leverpresso|레버프레소|아람|aram|rok|로크/i.test(s)) return true;
+  return false;
+}
+function recPpPresetForBean(roastKey, processKey){
+  if (processKey === '디카페인') return 'low6';
+  if (roastKey === '라이트') return (processKey === '워시드') ? 'bloom' : 'low6';
+  if (roastKey === '시티') return 'bloom';
+  if (roastKey === '미디엄') return 'declining';
+  if (roastKey === '풀시티' || roastKey === '다크') return 'peak10';
+  return 'declining';
+}
+function recPpPresetWhy(id, roastKey, processKey){
+  const kr = { '라이트':'약배전', '시티':'중약배전', '미디엄':'중배전', '풀시티':'중강배전', '다크':'강배전' }[roastKey] || roastKey || '';
+  const byId = {
+    bloom:'약배전·워시드 → 블루밍 → 8→5 bar',
+    declining:'중배전/밸런스 → PI → 9→6 bar 감압',
+    low6:'고추출/산미 강조 → 저압 6 bar',
+    peak10:'중강·다크/바디 → 피크 10→7 bar',
+    flat9:'9 bar 고정 머신 → 기본 9 bar 플랫'
+  };
+  return [kr, processKey].filter(Boolean).join(' · ') + ' · ' + (byId[id] || '');
+}
+function recEspressoPressureProfile(input){
+  input = input || {};
+  const D = num(input.duration, 0) > 0 ? num(input.duration, 0) : 30;
+  const bean = input.bean || null;
+  const roastKey = input.roastKey || recRoastSpec(input.roast, bean).key;
+  const processKey = input.processKey || recProcessSpec(input.process).key;
+  const machine = String(input.machine || '').trim();
+  const shotP = input.shotProfile || null;
+  const piSecIn = num(input.piSec, 0);
+  const variable = recPpMachineIsVariable(machine, shotP);
+  if (!variable){
+    const f = espPpFieldsFor('flat9', D);
+    return Object.assign({ auto:true, source:'flat9', preset:'flat9', note:'9 bar 고정 머신 → 기본 9 bar 플랫' }, f, { points: espPpCurve(f, D) });
+  }
+  const badge = shotP ? String(shotP.badge || shotP.name_ko || '') : '';
+  if (shotP){
+    const offPi = recPpBarNumber(shotP.pre_infusion_bar);
+    const offPeak = recPpBarNumber(shotP.peak_pressure_bar, true);
+    if (offPi == null){
+      /* 압력계 없는 전동 펌프(공식 PI 압력 미확인) — 공식 피크 압력으로 플랫 */
+      const peak = offPeak != null ? offPeak : 9;
+      const f = espPpNormalizeFields({ piBar: peak, piSec: 0, peakBar: peak, lateBar: peak, lateSec: D }, D);
+      return Object.assign({ auto:true, source:'machine', preset:espPpPresetForFields(f, D),
+        note:'머신 공식 샷 프로파일(' + badge + ') → ' + peak + ' bar 플랫' }, f, { points: espPpCurve(f, D) });
+    }
+    const presetId = recPpPresetForBean(roastKey, processKey);
+    const raw = espPpFieldsFor(presetId, D);
+    raw.piBar = offPi;
+    if (offPeak != null){ raw.peakBar = offPeak; if (raw.lateBar > offPeak) raw.lateBar = offPeak; }
+    if (piSecIn > 0) raw.piSec = Math.min(piSecIn, D);
+    const f = espPpNormalizeFields(raw, D);
+    return Object.assign({ auto:true, source:'machine+roast', preset:espPpPresetForFields(f, D),
+      note:'머신 공식 샷 프로파일(' + badge + ') + ' + recPpPresetWhy(presetId, roastKey, processKey) }, f, { points: espPpCurve(f, D) });
+  }
+  const presetId = recPpPresetForBean(roastKey, processKey);
+  const f = espPpNormalizeFields(espPpFieldsFor(presetId, D), D);
+  return Object.assign({ auto:true, source:'roast', preset:presetId, note:recPpPresetWhy(presetId, roastKey, processKey) }, f, { points: espPpCurve(f, D) });
+}
+
 /* 에스프레소 스마트 추천 — 도징·추출량·온도·목표 시간·PI·분쇄(μm·그라인더 눈금)·디게싱 근거 */
 function recEspressoAdvice(input){
   input = input || {};
@@ -24861,32 +25391,48 @@ function recEspressoAdvice(input){
   const doseIn = doseRaw > 0 ? doseRaw : 18.5;
   const shotP = recMatchEspressoShot(input.machine || '');
   let dose = Math.round(clamp(doseIn, 8, 40) * 10) / 10;
-  let water, temp, piSec, duration;
+  let water, tempBase, piSec, duration;
+  let tempFrom = 'roast';
   if (shotP){
     const pd = num(shotP.dose_g, 0), py = num(shotP.yield_g, 0);
     if (pd > 0) dose = pd;
     water = (pd > 0 && py > 0) ? Math.round(dose * (py / pd) * 10) / 10 : Math.round(dose * 2 * 10) / 10;
     const pTemp = recProfileTempForRoast(shotP.temp_c, roastKey);
-    temp = pTemp != null ? Math.round(pTemp) : recEspressoTemp(roastKey);
+    tempBase = pTemp != null ? Math.round(pTemp) : recEspressoTemp(roastKey);
+    if (pTemp != null) tempFrom = 'shot-profile';
     const pPi = recProfileNumberMid(shotP.pre_infusion_sec);
     piSec = pPi != null ? Math.round(pPi * 10) / 10 : REC_ESP_PI_SEC[roastKey];
     const pTotal = recProfileNumberMid(shotP.total_sec);
     duration = pTotal != null ? Math.round(pTotal * 10) / 10 : REC_ESP_TIME_SEC[roastKey];
   } else {
     water = Math.round(dose * 2 * 10) / 10;
-    temp = recEspressoTemp(roastKey);
+    tempBase = recEspressoTemp(roastKey);
     piSec = REC_ESP_PI_SEC[roastKey];
     duration = REC_ESP_TIME_SEC[roastKey];
   }
   const dAdj = REC_ESP_DEGAS_ADJ[degas.state] || REC_ESP_DEGAS_ADJ.none;
-  if (dAdj.temp) temp = clamp(temp + dAdj.temp, 80, 97);
+  /* v58 — 물온도 = 배전도(또는 머신 공식) 기본 + 가공(디카페인 −1℃) + 음용 방식(아이스·칠링볼 −1℃) + 원두 상태(디게싱) */
+  const tMode = input.mode === 'ice' ? 'ice' : 'hot';
+  const tAdj = recEspressoTempAdjParts({ process: proc.key, mode: tMode });
+  const tempDegasAdj = num(dAdj.temp, 0);
+  const tempHot = Math.round(clamp(tempBase + tAdj.procAdj + tempDegasAdj, 80, 97));
+  const tempIce = Math.round(clamp(tempBase + tAdj.procAdj + REC_MODE_TEMP_ADJ.ice + tempDegasAdj, 80, 97));
+  const temp = tMode === 'ice' ? tempIce : tempHot;
   const grind = recEspressoGrindUm({ roast: roastKey, process: proc.key, bean: bean, degas: degas, dose: dose });
   const grindRef = recEspressoGrindRef(input.grinder || '', grind.um);
+  /* v58 — 압력 프로파일링 자동 작성: 배전도·가공 + 머신(공식 샷 프로파일/수동·가변압 vs 9bar 고정) */
+  const ppRec = recEspressoPressureProfile({
+    machine: input.machine || '', roastKey: roastKey, processKey: proc.key, bean: bean,
+    shotProfile: shotP, duration: duration, piSec: piSec
+  });
   return {
     roast: roast, process: proc, bean: bean, degas: degas, degasAdj: dAdj, shotProfile: shotP,
     dose: dose, water: water, ratio: water / dose, temp: temp, piSec: piSec, piInclude: true,
     duration: duration, um: grind.um, grind: grind, grinder: grindRef, grinderName: input.grinder || '',
-    mode: input.mode === 'ice' ? 'ice' : 'hot'
+    pressureProfile: ppRec,
+    tempBase: tempBase, tempFrom: tempFrom, tempProcAdj: tAdj.procAdj, tempModeAdj: tMode === 'ice' ? REC_MODE_TEMP_ADJ.ice : 0,
+    tempDegasAdj: tempDegasAdj, tempHot: tempHot, tempIce: tempIce,
+    mode: tMode
   };
 }
 function recEspressoAdviceHtml(ea){
@@ -24903,9 +25449,24 @@ function recEspressoAdviceHtml(ea){
     ' · 도징 ' + ea.dose + 'g ' + sign(ea.grind.doseAdj) + 'μm' +
     (ea.grind.degasAdj ? ' · 디게싱 ' + sign(ea.grind.degasAdj) + 'μm' : '') + '</div>');
   out.push('<div class="rda-line">원두 상태: <b>' + esc(ea.degas.label) + '</b>' + (ea.degasAdj.why ? ' — ' + esc(ea.degasAdj.why) : '') + '</div>');
-  out.push('<div class="rda-line">물온도 <b>' + ea.temp + '℃</b> · 도징 ' + ea.dose + 'g → 추출량 ' + ea.water + 'g (1:' + (Math.round(ea.ratio * 10) / 10) + ')' +
+  const tempBit = (function(){
+    if (ea.tempHot == null || ea.tempIce == null) return '';
+    const bits = [];
+    bits.push((ea.tempFrom === 'shot-profile' ? '머신 공식 ' : '배전도 기본 ') + ea.tempBase + '℃');
+    if (ea.tempProcAdj) bits.push((ea.process && ea.process.key ? ea.process.key : '가공') + ' ' + (ea.tempProcAdj > 0 ? '+' : '') + ea.tempProcAdj + '℃');
+    if (ea.tempDegasAdj) bits.push('디게싱 ' + (ea.tempDegasAdj > 0 ? '+' : '') + ea.tempDegasAdj + '℃');
+    bits.push('핫 ' + ea.tempHot + '℃');
+    bits.push('아이스 ' + ea.tempIce + '℃ (−1℃)');
+    return ' (' + bits.join(' · ') + ' → ' + (ea.mode === 'ice' ? '아이스 적용' : '핫 적용') + ')';
+  })();
+  out.push('<div class="rda-line">물온도 <b>' + ea.temp + '℃</b>' + tempBit + ' · 도징 ' + ea.dose + 'g → 추출량 ' + ea.water + 'g (1:' + (Math.round(ea.ratio * 10) / 10) + ')' +
     ' · 목표 <b>' + ea.duration + '초</b> · 프리인퓨전 <b>' + ea.piSec + '초 더함</b>(체크 켜짐 — 판정 = 타이머 + PI)</div>');
   out.push('<div class="rda-line">에스프레소 판정은 브루잉보다 좁게 — 샷 시간 ±2초 · 비율 1:1.7~2.4 · 체크 켜짐: 판정 시간 = 타이머 + PI 초 · 체크 꺼짐: 판정 시간 = 타이머 − PI 초.</div>');
+  if (ea.pressureProfile){
+    const pv = ea.pressureProfile;
+    out.push('<div class="rda-sub" style="margin-top:8px">📉 압력 프로파일링 (bar)</div>');
+    out.push('<div class="rda-line"><b>' + esc(espPpDescribe(pv, ea.duration)) + '</b> — ' + esc(pv.note || '') + '</div>');
+  }
   return out.join('');
 }
 /* 2026-12-21 v45 — 배전도 판정: Agtron 우선 + 텍스트 폴백.
@@ -27227,6 +27788,8 @@ function fillRecipeSheetFromRecommendation(dbReady, profReady){
     setv('#rDuration', ea.duration);
     setv('#rPiSec', ea.piSec);
     const piChk = $('#rPiInclude'); if (piChk) piChk.checked = true;
+    /* v58 — 압력 프로파일링 자동 작성 (배전도·가공 + 머신) · 사용자가 아래 숫자를 자유롭게 수정 가능 */
+    if (ea.pressureProfile) espPpApplyRecommended(ea.pressureProfile, ea.pressureProfile.note, ea.duration);
     setv('#rGrindUm', ea.um);
     if (ea.grinder && ea.grinder.known && ea.grinder.recipeText) setv('#rGrind', ea.grinder.recipeText);
     if (iceEsp){
@@ -27244,6 +27807,7 @@ function fillRecipeSheetFromRecommendation(dbReady, profReady){
       + ' · ' + ea.um + 'μm' + (ea.grinder && ea.grinder.known ? ' (' + ea.grinder.recipeText + ')' : '')
       + ' · PI ' + ea.piSec + '초 포함 · 목표 ' + ea.duration + '초'
       + ' · ' + ea.degas.label
+      + (ea.pressureProfile ? ' · 압력 ' + ea.pressureProfile.piBar + '→' + ea.pressureProfile.peakBar + '→' + ea.pressureProfile.lateBar + ' bar' : '')
       + (ea.shotProfile ? ' · 근거 프로파일 ' + recProfileBadgeOf(ea.shotProfile) : '')
       + (iceEsp ? ' · 🧊 칠링볼(얼음 0g, 추출량 유지)' : '')
       + (bean ? ' · ' + bean.name : ' · 원두 미선택 — 배전도 기준')
@@ -27705,6 +28269,15 @@ function bindEvents(){
   ['#rPiInclude'].forEach(function(sel){
     const el = $(sel); if (el) el.addEventListener('change', updateRecipeSummary);
   });
+  /* v58 — 압력 프로파일링 (bar): 프리셋 선택 · 숫자 직접 수정 · 목표 시간 변경 시 프리셋 비율 재계산 */
+  const rPpPresetEl = $('#rPressurePreset');
+  if (rPpPresetEl) rPpPresetEl.addEventListener('change', function(){ espPpApplyPreset(String(rPpPresetEl.value || 'flat9')); });
+  $$('#rPressureCard .pp-num').forEach(function(el){
+    el.addEventListener('input', function(){ espPpOnManualEdit(); });
+    el.addEventListener('change', function(){ espPpOnManualEdit(); });
+  });
+  const rDurationEl = $('#rDuration');
+  if (rDurationEl) rDurationEl.addEventListener('input', function(){ espPpRefreshForDuration(); });
   /* 사용 필터 칸 — 누르면 그 형태로 덮어쓰고 저장한다 (드리퍼를 다시 바꾸면 자동 선택으로 돌아간다) */
   const rFilterTypeEl = $('#rFilterType');
   if (rFilterTypeEl) rFilterTypeEl.addEventListener('click', function(e){
