@@ -13,16 +13,16 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 263,
-      "farm_rows": 228,
-      "region_rows": 35,
+      "total": 266,
+      "farm_rows": 230,
+      "region_rows": 36,
       "by_major": {
         "브라질": 22,
         "파나마": 22,
         "콜롬비아": 21,
-        "에티오피아": 19,
+        "에티오피아": 20,
+        "코스타리카": 20,
         "인도네시아": 19,
-        "코스타리카": 18,
         "과테말라": 13,
         "엘살바도르": 13,
         "온두라스": 12,
@@ -46,13 +46,14 @@
       "by_verification": {
         "L3_AUTHORITATIVE": 59,
         "L2_CROSS_CHECKED": 49,
-        "L1_UNVERIFIED": 155
+        "L1_UNVERIFIED": 158
       }
     },
     "verification": {
       "source_workbook": "attachments/2026-12-22/클레어 공유 엑셀 (1)-27dfe90ef8f74f9eb5f1d5c4b45a8971.xlsx",
       "updated": "2026-12-22",
       "added_rows": 63,
+      "connects_coffee_card_rows": 3,
       "policy": "L1 단일/미기록 → L2 독립 출처 2곳 일치 → L3 농장(사실)+기관(등급) 대조 완료. L1 은 승격 금지, 충돌 시 CONFLICT_FLAG.",
       "levels": {
         "L3_AUTHORITATIVE": "농장(사실)+기관(등급) 대조 완료",
@@ -524,7 +525,7 @@
     },
     {
       "major": "🇪🇹 에티오피아",
-      "count": 19,
+      "count": 20,
       "country": "에티오피아",
       "flag": "🇪🇹",
       "mediums": [
@@ -593,6 +594,24 @@
           ]
         },
         {
+          "medium": "시다마",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "시다마 벤사 지역 대표",
+              "id": "et-sidama-bensa"
+            },
+            {
+              "minor": "Shantawene Washing Station",
+              "id": "et-shantawene"
+            },
+            {
+              "minor": "부라 카라모 · 하이시아 빌리지 (Haisia Village 74158)",
+              "id": "et-sidama-bura-haisia"
+            }
+          ]
+        },
+        {
           "medium": "예가체프",
           "count": 3,
           "minors": [
@@ -611,26 +630,130 @@
           ]
         },
         {
-          "medium": "시다마",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "시다마 벤사 지역 대표",
-              "id": "et-sidama-bensa"
-            },
-            {
-              "minor": "Shantawene Washing Station",
-              "id": "et-shantawene"
-            }
-          ]
-        },
-        {
           "medium": "리무",
           "count": 1,
           "minors": [
             {
               "minor": "Biftu Gudina Cooperative",
               "id": "et-biftu-gudina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇨🇷 코스타리카",
+      "count": 20,
+      "country": "코스타리카",
+      "flag": "🇨🇷",
+      "mediums": [
+        {
+          "medium": "따라주",
+          "count": 10,
+          "minors": [
+            {
+              "minor": "따라주 지역 대표",
+              "id": "cr-tarrazu"
+            },
+            {
+              "minor": "Hacienda La Minita",
+              "id": "cr-la-minita"
+            },
+            {
+              "minor": "Don Eli Micro Mill",
+              "id": "cr-don-eli"
+            },
+            {
+              "minor": "La Lia Micro Mill",
+              "id": "cr-la-lia"
+            },
+            {
+              "minor": "Alto El Vapor",
+              "id": "cr-el-vapor"
+            },
+            {
+              "minor": "Don Cayito",
+              "id": "cr-don-cayito"
+            },
+            {
+              "minor": "Santa Teresa",
+              "id": "cr-santa-teresa-tarrazu"
+            },
+            {
+              "minor": "Finca Voo",
+              "id": "cr-finca-voo"
+            },
+            {
+              "minor": "Quebrada Grande",
+              "id": "cr-quebrada-grande"
+            },
+            {
+              "minor": "따라주 산 라파엘 R.Z SHB",
+              "id": "cr-tarrazu-san-rafael"
+            }
+          ]
+        },
+        {
+          "medium": "센트럴 밸리",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "센트럴 밸리 지역 대표",
+              "id": "cr-central-valley"
+            },
+            {
+              "minor": "Las Lajas",
+              "id": "cr-las-lajas"
+            },
+            {
+              "minor": "Volcán Azul",
+              "id": "cr-volcan-azul"
+            },
+            {
+              "minor": "Hacienda Sonora",
+              "id": "cr-hacienda-sonora"
+            }
+          ]
+        },
+        {
+          "medium": "웨스트 밸리",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "Sumava de Lourdes",
+              "id": "cr-sumava"
+            },
+            {
+              "minor": "웨스트밸리 지역 대표",
+              "id": "cr-west-valley"
+            },
+            {
+              "minor": "Finca Génesis / Génesis Micromill",
+              "id": "cr-finca-genesis"
+            },
+            {
+              "minor": "비스타 알 바예 (Vista al Valle SL48)",
+              "id": "cr-vista-al-valle"
+            }
+          ]
+        },
+        {
+          "medium": "투리알바",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Aquiares Estate",
+              "id": "cr-aquiares"
+            }
+          ]
+        },
+        {
+          "medium": "트레스 리오스",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "트레스 리오스 지역 대표",
+              "id": "cr-tres-rios"
             }
           ]
         }
@@ -769,116 +892,6 @@
             {
               "minor": "Bajawa 소농 7개 농가그룹",
               "id": "id-flores-bajawa"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇨🇷 코스타리카",
-      "count": 18,
-      "country": "코스타리카",
-      "flag": "🇨🇷",
-      "mediums": [
-        {
-          "medium": "따라주",
-          "count": 9,
-          "minors": [
-            {
-              "minor": "따라주 지역 대표",
-              "id": "cr-tarrazu"
-            },
-            {
-              "minor": "Hacienda La Minita",
-              "id": "cr-la-minita"
-            },
-            {
-              "minor": "Don Eli Micro Mill",
-              "id": "cr-don-eli"
-            },
-            {
-              "minor": "La Lia Micro Mill",
-              "id": "cr-la-lia"
-            },
-            {
-              "minor": "Alto El Vapor",
-              "id": "cr-el-vapor"
-            },
-            {
-              "minor": "Don Cayito",
-              "id": "cr-don-cayito"
-            },
-            {
-              "minor": "Santa Teresa",
-              "id": "cr-santa-teresa-tarrazu"
-            },
-            {
-              "minor": "Finca Voo",
-              "id": "cr-finca-voo"
-            },
-            {
-              "minor": "Quebrada Grande",
-              "id": "cr-quebrada-grande"
-            }
-          ]
-        },
-        {
-          "medium": "센트럴 밸리",
-          "count": 4,
-          "minors": [
-            {
-              "minor": "센트럴 밸리 지역 대표",
-              "id": "cr-central-valley"
-            },
-            {
-              "minor": "Las Lajas",
-              "id": "cr-las-lajas"
-            },
-            {
-              "minor": "Volcán Azul",
-              "id": "cr-volcan-azul"
-            },
-            {
-              "minor": "Hacienda Sonora",
-              "id": "cr-hacienda-sonora"
-            }
-          ]
-        },
-        {
-          "medium": "웨스트 밸리",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "Sumava de Lourdes",
-              "id": "cr-sumava"
-            },
-            {
-              "minor": "웨스트밸리 지역 대표",
-              "id": "cr-west-valley"
-            },
-            {
-              "minor": "Finca Génesis / Génesis Micromill",
-              "id": "cr-finca-genesis"
-            }
-          ]
-        },
-        {
-          "medium": "투리알바",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Aquiares Estate",
-              "id": "cr-aquiares"
-            }
-          ]
-        },
-        {
-          "medium": "트레스 리오스",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "트레스 리오스 지역 대표",
-              "id": "cr-tres-rios"
             }
           ]
         }
@@ -12559,6 +12572,120 @@
       "verify_note": "농장·Boquete·고도·도메인 일치",
       "candidate_note": "고도 1,450-1,500m",
       "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인"
+    },
+    {
+      "id": "et-sidama-bura-haisia",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "부라 카라모 · 하이시아 빌리지 (Haisia Village 74158)",
+      "minor_kind": "farm",
+      "region_farm": "Haisia Village, Bura, Sidama",
+      "farm_station": "Haisia Village",
+      "altitude_m": "미확인",
+      "varieties": "74158",
+      "processes": "콜드 퍼먼테이션 내추럴 (Cold Fermentation Natural)",
+      "roast_level_default": "중약배전",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "라즈베리, 히비스커스, 블루베리, 파파야, 복숭아",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "7~10",
+      "roast_date_slot": "roast_date",
+      "purpose": "브루잉",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 부라 카라모 · 하이시아 빌리지 (haisia village 74158) farm haisia village, bura, sidama haisia village 미확인 74158 콜드 퍼먼테이션 내추럴 (cold fermentation natural) 중약배전 미확인 라즈베리, 히비스커스, 블루베리, 파파야, 복숭아 미확인 미확인 7~10 roast_date 브루잉",
+      "entity_type": "farm",
+      "canonical_key": "et||haisia-village-74158",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "로스터리",
+      "source_urls": "",
+      "field_sources": "사실(국가·지역·농장·품종·가공·배전도·향미 노트·로스팅일)=커넥츠커피 원두 카드(라벨) 원문. 그 외 미기록.",
+      "last_checked_at": "2026-12-22",
+      "next_check_at": "2027-01-21",
+      "content_hash": "a39a7d2ea984ac19",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Haisia Village 74158",
+      "candidate_note": "커넥츠커피 카드 (로스팅 2026-12-16, 품목보고번호 202204424577)"
+    },
+    {
+      "id": "cr-vista-al-valle",
+      "major": "🇨🇷 코스타리카",
+      "country": "코스타리카",
+      "flag": "🇨🇷",
+      "medium": "웨스트 밸리",
+      "minor": "비스타 알 바예 (Vista al Valle SL48)",
+      "minor_kind": "farm",
+      "region_farm": "Western Valley · Vista al Valle",
+      "farm_station": "Vista al Valle",
+      "altitude_m": "미확인",
+      "varieties": "SL48",
+      "processes": "허니 (Honey)",
+      "roast_level_default": "중약배전",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "레드 커런트, 감귤, 자두, 대추, 카라멜, 헤이즐넛",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "7~10",
+      "roast_date_slot": "roast_date",
+      "purpose": "겸용",
+      "search_text": "🇨🇷 코스타리카 코스타리카 🇨🇷 웨스트 밸리 비스타 알 바예 (vista al valle sl48) farm western valley · vista al valle vista al valle 미확인 sl48 허니 (honey) 중약배전 미확인 레드 커런트, 감귤, 자두, 대추, 카라멜, 헤이즐넛 미확인 미확인 7~10 roast_date 겸용",
+      "entity_type": "farm",
+      "canonical_key": "cr||vista-al-valle-sl48",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "로스터리",
+      "source_urls": "",
+      "field_sources": "사실(국가·지역·농장·품종·가공·배전도·향미 노트)=커넥츠커피 원두 카드(라벨) 원문. 그 외 미기록.",
+      "last_checked_at": "2026-12-22",
+      "next_check_at": "2027-01-21",
+      "content_hash": "4f47dfdec4e812cc",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Vista al Valle SL48",
+      "candidate_note": "커넥츠커피 카드"
+    },
+    {
+      "id": "cr-tarrazu-san-rafael",
+      "major": "🇨🇷 코스타리카",
+      "country": "코스타리카",
+      "flag": "🇨🇷",
+      "medium": "따라주",
+      "minor": "따라주 산 라파엘 R.Z SHB",
+      "minor_kind": "region",
+      "region_farm": "Tarrazu · San Rafael R.Z SHB",
+      "farm_station": "San Rafael R.Z",
+      "altitude_m": "미확인",
+      "varieties": "Caturra, Catuai (카투라, 카투아이)",
+      "processes": "워시드 (Washed)",
+      "roast_level_default": "중강배전",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미디엄바디, 다크초콜릿, 크리미, 피넛, 시트러스",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "10~14",
+      "roast_date_slot": "roast_date",
+      "purpose": "겸용",
+      "search_text": "🇨🇷 코스타리카 코스타리카 🇨🇷 따라주 따라주 산 라파엘 r.z shb region tarrazu · san rafael r.z shb san rafael r.z 미확인 caturra, catuai (카투라, 카투아이) 워시드 (washed) 중강배전 미확인 미확인 미디엄바디, 다크초콜릿, 크리미, 피넛, 시트러스 미확인 10~14 roast_date 겸용",
+      "entity_type": "region_rep",
+      "canonical_key": "cr|tarrazu-san-rafael-rz|region_rep",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "로스터리",
+      "source_urls": "",
+      "field_sources": "사실(국가·지역·품종·가공·배전도·향미 노트)=커넥츠커피 원두 카드(라벨) 원문(카드 Farm '-'). 그 외 미기록.",
+      "last_checked_at": "2026-12-22",
+      "next_check_at": "2027-01-21",
+      "content_hash": "f61ca43117941913",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "San Rafael R.Z SHB",
+      "candidate_note": "커넥츠커피 카드"
     }
   ]
 }
