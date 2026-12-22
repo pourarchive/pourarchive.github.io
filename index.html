@@ -12886,12 +12886,17 @@ function renderRecipeMetaAll(){
   renderEspressoMeta();
 }
 
-/* ---------------- 드리퍼 항공뷰(위에서 본 90° · 원두 베드 포함) 22종 — 추출 화면 전용 ----------------
-   2026-12-18 새 항공뷰 22종(400×400 투명 PNG, assets/gear-top/<slug>.png).
+/* ---------------- 드리퍼 항공뷰(위에서 본 90° · 원두 베드 포함) 25종 — 추출 화면 전용 ----------------
+   2026-12-18 새 항공뷰 22종(400×400 투명 PNG, assets/gear-top/<slug>.png) → 2026-12-22 v59에서
+   kalita-wave · hario-alpha · ufo-ceramic 3종을 추가하고(25종), 드래곤플라이 62° 원뿔 계열은 대표 슬러그
+   dragonfly-ct62-01 한 장으로, 플랫바텀 트라이스핀 계열은 dragonfly-tri-spin-ct-flat-255 한 장으로 정리했다.
    · 추출 화면(#view-brew)의 푸어 가이드 원형 배경(#dripperImg)과 항공뷰 시트(#dripperTopModal)에만 쓴다.
      장비 등록 카드(#view-tools)에는 쓰지 않는다(측면 카툰 전용).
-   · GEAR_TOP_GROUPS : 그림 slug → 이 그림을 쓰는 카탈로그 id. 모양이 달라도 비슷한 형태면 대용으로 묶는다
-     (원뿔 60° → V60·네오, 웨이브·플랫 → 토치 마운틴·오리가미·디셈버, 사다리꼴 → 칼리타 102 …).
+   · GEAR_TOP_GROUPS : 그림 slug → 이 그림을 쓰는 카탈로그 id. 브랜드별 구분 축을 우선한다
+     (하리오: 네오 · 알파 · 일반(V60) + 스위치·수이렌·무겐·W60 자체 자산 / 칼리타: 웨이브 · 일반(사다리꼴) /
+     타임모어: 벡터(크리스탈 아이) · (B75는 플랫 공용) / 오리가미: 세라믹·에어 · 핀 / UFO: 세라믹 /
+     드래곤플라이: 62° 원뿔 계열 · 플랫 트라이스핀 계열). 나머지는 형태·필터 공용
+     (원뿔 60° → V60, 웨이브·플랫 → 토치 마운틴, 사다리꼴 → 칼리타 102, 플랫밸브 → 디셈버, 침출형 → 클레버 …).
    · GEAR_TOP_GEO    : 그림을 잰 값 — cx·cy(드리퍼 테두리 원의 중심, viewBox 200 기준) · k(테두리를
      반투명 원판 r=91 에 맞추는 배율) · bed(배율 적용 뒤 원두 베드 반지름 — 나선은 bed×0.96 에서 멈춘다).
      tools/build-gear-top-2026-12-18.py 가 html 을 만들고, 2026-12-18 2차값은
@@ -12905,56 +12910,56 @@ const GEAR_TOP_GEO = {
   'hario-switch': { name:'하리오 스위치', bed:57.5, cx:100.17, cy:100.17, k:0.9955 },
   'clever': { name:'클레버', bed:65.2, cx:100.28, cy:100.09, k:1.2126 },
   'hario-v60-neo': { name:'하리오 V60 네오', bed:55.5, cx:99.9, cy:99.86, k:1.0184 },
-  'hario-v60-mugen-ceramic': { name:'하리오 V60 뮤겐', bed:59.9, cx:99.86, cy:99.59, k:1.0234 },
-  'hario-suiren-02': { name:'하리오 수이렌', bed:60.1, cx:99.32, cy:100.34, k:1.0318 },
+  'hario-v60-mugen-ceramic': { name:'하리오 V60 무겐', bed:59.9, cx:99.86, cy:99.59, k:1.0234 },
+  'hario-suiren-02': { name:'하리오 V60 스이렌', bed:60.1, cx:99.32, cy:100.34, k:1.0318 },
   'hario-w60-02': { name:'하리오 W60', bed:58.0, cx:89.42, cy:99.94, k:1.1484 },
   'kalita-102-ceramic': { name:'칼리타 102', bed:65.0, cx:104.43, cy:99.71, k:1.0492 },
-  'origami-air-s': { name:'오리가미 에어', bed:60.6, cx:100.6, cy:100.43, k:1.0639 },
+  'origami-air-s': { name:'오리가미 세라믹·에어', bed:60.6, cx:100.6, cy:100.43, k:1.0639 },
   'origami-pinn': { name:'오리가미 핀', bed:58.6, cx:100.05, cy:100.33, k:1.0604 },
-  'timemore-vector-01': { name:'타임모어 백터', bed:56.8, cx:100.0, cy:99.75, k:1.0151 },
+  'timemore-vector-01': { name:'타임모어 벡터', bed:56.8, cx:100.0, cy:99.75, k:1.0151 },
   'cafec-deep-27': { name:'카펙 딥 27', bed:59.0, cx:78.15, cy:99.92, k:1.3259 },
   'cafec-flower-oval-101': { name:'카펙 플라워 오벌', bed:57.9, cx:88.74, cy:99.96, k:1.1529 },
   'kono-mdk-21': { name:'고노 명문', bed:46.1, cx:100.02, cy:99.81, k:1.008 },
-  'dragonfly-ct62-01': { name:'드래곤플라이 CT62', bed:59.3, cx:95.97, cy:100.84, k:1.0677 },
-  'dragonfly-mp62-01': { name:'드래곤플라이 MP62', bed:55.2, cx:99.91, cy:100.04, k:1.0129 },
-  'dragonfly-sa62-01': { name:'드래곤플라이 SA62', bed:52.3, cx:99.7, cy:100.01, k:1.0156 },
-  'dragonfly-tri-spin-ct-flat-255': { name:'드래곤플라이 트라이스핀', bed:52.0, cx:99.4, cy:100.16, k:1.0249 },
+  'dragonfly-ct62-01': { name:'드래곤플라이 62° 원뿔', bed:59.3, cx:95.97, cy:100.84, k:1.0677 },
+  'dragonfly-tri-spin-ct-flat-255': { name:'드래곤플라이 트라이스핀 플랫', bed:52.0, cx:99.4, cy:100.16, k:1.0249 },
   'brewista-tornado-duo-1': { name:'브루이스타 토네이도 듀오', bed:63.7, cx:108.87, cy:100.01, k:1.1123 },
   'torch-mountain': { name:'토치 마운틴', bed:59.8, cx:100.06, cy:99.6, k:1.0134 },
   'graycano': { name:'그레이카노', bed:60.5, cx:100.09, cy:99.87, k:1.0168 },
   'december-dripper': { name:'디셈버 드리퍼', bed:61.3, cx:99.99, cy:99.87, k:1.0099 },
   'ceado-hoop-brewer': { name:'체아도 후프 브루어', bed:55.7, cx:100.08, cy:99.42, k:1.0166 },
-  'sai-f70-ceramic': { name:'F70 세라믹', bed:62.6, cx:100.09, cy:100.14, k:1.0182 }
+  'sai-f70-ceramic': { name:'세인트 앤소니 F70 세라믹', bed:62.6, cx:100.09, cy:100.14, k:1.0182 },
+  'kalita-wave': { name:'칼리타 웨이브', bed:53.8, cx:99.97, cy:99.95, k:1.266 },
+  'hario-alpha': { name:'하리오 V60 알파', bed:64.0, cx:100.03, cy:100.04, k:0.917 },
+  'ufo-ceramic': { name:'UFO 세라믹', bed:63.7, cx:100.01, cy:100.09, k:0.9169 }
 };
 const GEAR_TOP_GROUPS = {
   'hario-v60-02-ceramic': [
       'hario-v60-01-plastic', 'hario-v60-02-plastic', 'hario-v60-03-plastic', 'hario-v60-tritan',
-      'hario-v60-01-ceramic', 'hario-v60-02-ceramic', 'hario-v60-02-ceramic-color',
-      'hario-v60-02-ceramic-metallic', 'hario-v60-01-glass', 'hario-v60-02-glass',
-      'hario-v60-03-glass', 'hario-v60-01-glass-olive', 'hario-v60-02-glass-olive',
-      'hario-v60-02-glass-walnut', 'hario-v60-02-metal-stainless', 'hario-v60-02-metal-matteblack',
-      'hario-v60-02-copper', 'hario-double-mesh-dripper', 'hario-v60-alpha-01', 'ufo-ceramic-01',
-      'ufo-v3-01-ecozen', 'ufo-v3-02-tritan', 'ufo-v3-01-centercoffee', 'ufo-v2-tritan', 'ufo-v1-3dprint',
-      'ufo-era-ceramic', 'epeios-air-ceramic', 'epeios-air-pro-ceramic', 'epeios-air-gt-mclaren',
-      'epeios-vortex-all-one-glass', 'solo-v1-pctg', 'kinto-scs-2cups-plastic', 'kinto-scs-4cups-plastic',
-      'kinto-scs-s04-2cups-ceramic', 'hario-v60-ran-02', 'hario-v60-kasuya-02',
+      'hario-v60-01-ceramic', 'hario-v60-02-ceramic', 'hario-v60-02-ceramic-color', 'hario-v60-02-ceramic-metallic',
+      'hario-v60-01-glass', 'hario-v60-02-glass', 'hario-v60-03-glass', 'hario-v60-01-glass-olive',
+      'hario-v60-02-glass-olive', 'hario-v60-02-glass-walnut', 'hario-v60-02-metal-stainless',
+      'hario-v60-02-metal-matteblack', 'hario-v60-02-copper', 'hario-double-mesh-dripper', 'epeios-air-ceramic',
+      'epeios-air-pro-ceramic', 'epeios-air-gt-mclaren', 'epeios-vortex-all-one-glass', 'kinto-scs-2cups-plastic',
+      'kinto-scs-4cups-plastic', 'kinto-scs-s04-2cups-ceramic', 'hario-v60-ran-02', 'hario-v60-kasuya-02',
       'hario-v60-japan-collection-02', 'hario-cafeor-dripper-02', 'hario-v60-drip-decanter-02',
       'zebrang-v60-flat-dripper', 'driver-diamond-dripper', 'key-coffee-noi-crystal-dripper',
-      'snow-peak-field-barista-dripper', 'yasukiyo-wood-dripper', '39arita-cera-filter-001',
-      'shelbru-june-dripper', 'chemex-funnex', 'chemex-classic-10cup', 'zero-japan-bee-house-dripper',
-      'bodum-pour-over-mesh', 'stanley-perfect-brew-pour-over', 'beanplus-filterless-dripper',
-      'melodrip-colum-mini', 'chemex-classic-3cup', 'chemex-classic-6cup', 'chemex-classic-8cup',
-      'blue-bottle-dripper', 'hario-v60-titanium-01', 'hario-v60-titanium-02',
-      'mhw-3bomber-elf', 'mhw-3bomber-elf-glass',
-      'goat-story-gina-basic', 'goat-story-gina-smart', 'rivers-cave-reversible'
+      'snow-peak-field-barista-dripper', 'yasukiyo-wood-dripper', '39arita-cera-filter-001', 'shelbru-june-dripper',
+      'chemex-funnex', 'chemex-classic-10cup', 'zero-japan-bee-house-dripper', 'bodum-pour-over-mesh',
+      'stanley-perfect-brew-pour-over', 'beanplus-filterless-dripper', 'melodrip-colum-mini', 'chemex-classic-3cup',
+      'chemex-classic-6cup', 'chemex-classic-8cup', 'blue-bottle-dripper', 'hario-v60-titanium-01',
+      'hario-v60-titanium-02', 'mhw-3bomber-elf', 'mhw-3bomber-elf-glass', 'goat-story-gina-basic',
+      'goat-story-gina-smart', 'rivers-cave-reversible', 'hario-drip-pot-woodneck', 'kalita-new-nel-dripper',
+      'loveramics-brewers-dripper', 'palatti-mist', 'chemex-glass-handle-3cup', 'chemex-glass-handle-6cup',
+      'chemex-glass-handle-8cup', 'chemex-glass-handle-10cup', 'chemex-chemaer-8cup', 'chemex-ottomatic-2',
+      'contour-drip', 'kinto-oct-brewer-2cups', 'kinto-oct-brewer-4cups'
   ],
   'hario-switch': [
       'hario-v60-02-switch-match', 'hario-switch-match-ceramic-03', 'hario-v60-switch-02-glass',
       'hario-v60-switch-02-ceramic', 'hario-v60-switch-03-glass', 'hario-v60-ran-switch-02',
-      'hario-alpha-switch-ceramic-02'
+      'hario-alpha-switch-ceramic-02', 'timemore-delta-switch'
   ],
   'hario-v60-neo': [
-      'hario-v60-neo-01', 'hario-v60-neo-02'
+      'hario-v60-neo-01', 'hario-v60-neo-02', 'hario-v60-neo-ceramic-01', 'hario-v60-neo-ceramic-02'
   ],
   'hario-v60-mugen-ceramic': [
       'hario-v60-mugen-plastic', 'hario-v60-mugen-ceramic', 'hario-v60-mugen-x-switch-02'
@@ -12965,21 +12970,32 @@ const GEAR_TOP_GROUPS = {
   'hario-w60-02': [
       'hario-w60-02'
   ],
+  'hario-alpha': [
+      'hario-v60-alpha-01'
+  ],
   'kalita-102-ceramic': [
       'kalita-101-plastic', 'kalita-102-plastic', 'kalita-101-ceramic', 'kalita-102-ceramic',
-      'kalita-101-ceramic-ha', 'kalita-102-ceramic-ha', 'kalita-101-copper', 'kalita-102-copper',
-      'kalita-101-steel', 'kalita-102-steel', 'melitta-1x2-plastic', 'melitta-1x4-plastic',
-      'melitta-1x2-ceramic', 'melitta-1x4-ceramic', 'kalita-cafe-dripper-ft',
-      'cafec-arita-trapezoid-g101-g102', 'kalita-103-pc', 'kalita-103-ceramic', 'kalita-104-pc', 'melitta-1x1',
-      'melitta-1x6', 'bonavita-bv4000'
+      'kalita-101-ceramic-ha', 'kalita-102-ceramic-ha', 'kalita-101-copper', 'kalita-102-copper', 'kalita-101-steel',
+      'kalita-102-steel', 'melitta-1x2-plastic', 'melitta-1x4-plastic', 'melitta-1x2-ceramic', 'melitta-1x4-ceramic',
+      'kalita-cafe-dripper-ft', 'cafec-arita-trapezoid-g101-g102', 'kalita-103-pc', 'kalita-103-ceramic',
+      'kalita-104-pc', 'melitta-1x1', 'melitta-1x6', 'bonavita-bv4000', 'palatti-terra', 'hario-pegasus-01',
+      'hario-pegasus-02', 'hario-pegasus-03'
   ],
-  'clever': ['clever-s', 'clever-l'],
+  'kalita-wave': [
+      'kalita-wave-155-steel', 'kalita-wave-185-steel', 'kalita-wave-155-glass', 'kalita-wave-185-glass',
+      'kalita-wave-155-copper', 'kalita-wave-185-copper', 'kalita-wave-155-ceramic-ha', 'kalita-wave-185-ceramic-ha',
+      'kalita-wave-155-ceramic-mi', 'kalita-wave-185-ceramic-mi', 'kalita-wave-tsubame-black'
+  ],
+  'clever': [
+      'clever-s', 'clever-l', 'aeropress-clear-colors', 'aeropress-clear-xl', 'aeropress-go', 'aeropress-go-plus',
+      'aeropress-original', 'aeropress-original-xl', 'aeropress-premium', 'aeropress-steel', 'espro-p7',
+      'asobu-cold-brew-maker', 'sowden-softbrew', 'weber-bird-brewer', 'weber-roadrunner'
+  ],
   'origami-air-s': [
-      'origami-dripper-s', 'origami-dripper-m', 'origami-air-s', 'origami-air-m', 'espro-bloom-brewer',
-      'aurli-u360-old-rock-mud'
+      'origami-dripper-s', 'origami-dripper-m', 'origami-air-s', 'origami-air-m'
   ],
   'origami-pinn': [
-      'origami-pinn', 'kinto-oct-brewer-2cups', 'kinto-oct-brewer-4cups'
+      'origami-pinn'
   ],
   'timemore-vector-01': [
       'timemore-crystal-eye-01-glass', 'timemore-crystal-eye-02-glass', 'timemore-crystal-eye-01-pctg',
@@ -12996,44 +13012,38 @@ const GEAR_TOP_GROUPS = {
       'kono-md-21', 'kono-md-41', 'kono-mdn-21', 'kono-mdk-21', 'kono-mdk-41'
   ],
   'dragonfly-ct62-01': [
-      'dragonfly-ct62-01', 'dragonfly-ct62-stand', 'dragonfly-ds62-01', 'dragonfly-cc62-01',
-      'dragonfly-fs62-01', 'dragonfly-ct62-transit-01', 'dragonfly-ct62-big-transit-02'
-  ],
-  'dragonfly-mp62-01': [
-      'dragonfly-mp62-01'
-  ],
-  'dragonfly-sa62-01': [
-      'dragonfly-sa62-01'
+      'dragonfly-ct62-01', 'dragonfly-ct62-stand', 'dragonfly-ds62-01', 'dragonfly-cc62-01', 'dragonfly-fs62-01',
+      'dragonfly-ct62-transit-01', 'dragonfly-ct62-big-transit-02', 'dragonfly-mp62-01', 'dragonfly-sa62-01'
   ],
   'dragonfly-tri-spin-ct-flat-255': [
-      'dragonfly-tri-spin-ct-flat-255', 'dragonfly-tri-spin-fs-flat-280',
-      'dragonfly-tri-spin-fs-flat-transit-280', 'dragonfly-tri-spin-fs-flat-transit-390'
+      'dragonfly-tri-spin-ct-flat-255', 'dragonfly-tri-spin-fs-flat-280', 'dragonfly-tri-spin-fs-flat-transit-280',
+      'dragonfly-tri-spin-fs-flat-transit-390'
   ],
   'brewista-tornado-duo-1': [
       'brewista-tornado-duo-1', 'brewista-tornado-duo-2'
   ],
   'torch-mountain': [
-      'hario-pegasus-01', 'hario-pegasus-02', 'hario-pegasus-03', 'kalita-wave-155-steel',
-      'kalita-wave-185-steel', 'kalita-wave-155-glass', 'kalita-wave-185-glass', 'kalita-wave-155-copper',
-      'kalita-wave-185-copper', 'kalita-wave-155-ceramic-ha', 'kalita-wave-185-ceramic-ha',
-      'kalita-wave-155-ceramic-mi', 'kalita-wave-185-ceramic-mi', 'sinloy-ud71-donut-dripper', 'mk-dripper',
-      'torch-mountain', 'torch-donut', 'kalita-wave-tsubame-black'
+      'sinloy-ud71-donut-dripper', 'mk-dripper', 'torch-mountain', 'torch-donut', 'solo-v1-pctg',
+      'espro-bloom-brewer', 'palatti-dune', 'ratio-four', 'ratio-six-series2', 'ratio-eight-series2', 'fellow-aiden'
   ],
   'graycano': [
       'graycano'
   ],
   'december-dripper': [
       'timemore-b75', 'fellow-stagg-x', 'fellow-stagg-xf', 'mhw-meteorite-dripper', 'notneutral-gino-dripper',
-      'december-dripper', 'nextlevel-pulsar', 'nextlevel-pulsar-mini', 'nextlevel-lvl-10'
+      'december-dripper', 'nextlevel-pulsar', 'nextlevel-pulsar-mini', 'nextlevel-lvl-10', 'aurli-u360-old-rock-mud'
   ],
   'ceado-hoop-brewer': [
       'ceado-hoop-brewer'
   ],
+  'ufo-ceramic': [
+      'ufo-ceramic-01', 'ufo-v3-01-ecozen', 'ufo-v3-02-tritan', 'ufo-v3-01-centercoffee', 'ufo-v2-tritan',
+      'ufo-v1-3dprint', 'ufo-era-ceramic'
+  ],
   'sai-f70-ceramic': [
       'orea-v3-small', 'orea-v3-large', 'orea-v4-narrow', 'orea-v4-wide', 'orea-z1-mk1', 'orea-z1-mk2',
       'april-ceramic', 'april-glass', 'april-plastic-v2', 'orea-o2', 'orea-o1-steel', 'orea-big-boy',
-      'varia-flo-dripper', 'sai-f70-ceramic', 'sworksdesign-bottomless-dripper', 'tricolate',
-      'walkure-bayreuth'
+      'varia-flo-dripper', 'sai-f70-ceramic', 'sworksdesign-bottomless-dripper', 'tricolate', 'walkure-bayreuth'
   ]
 };
 const GEAR_TOP_IMAGES = {};
@@ -13046,37 +13056,50 @@ for (const topSlug in GEAR_TOP_GROUPS){
 }
 const GEAR_TOP_NAME_RULES = [
   [/V60\s*NEO|V60\s*네오|하리오\s*네오/i, 'hario-v60-neo'],
-  [/무겐|mugen|원푸어/i, 'hario-v60-mugen-ceramic'],
-  [/수이렌|suiren/i, 'hario-suiren-02'],
-  [/하리오\s*스위치|hario\s*switch/i, 'hario-switch'],
-  [/클레버|clever/i, 'clever'],
+  [/무겐|뮤겐|mugen|원푸어/i, 'hario-v60-mugen-ceramic'],
+  [/수이렌|스이렌|suiren/i, 'hario-suiren-02'],
   [/W60/i, 'hario-w60-02'],
-  [/칼리타\s*웨이브|칼리타\s*(?:155|185)|kalita\s*wave|wave\s*(?:155|185)|츠바메|tsubame/i, 'torch-mountain'],
+  [/백터|벡터|vector|크리스탈\s*아이|crystal\s*eye/i, 'timemore-vector-01'],
+  [/오라리|아울리|aurli/i, 'december-dripper'],
+  [/스위치|switch|델타|delta/i, 'hario-switch'],
+  [/클레버|clever/i, 'clever'],
+  [/에어로프레스|aeropress/i, 'clever'],
+  [/에스프로\s*블룸|espro\s*bloom|\bBLOOM\b/i, 'torch-mountain'],
+  [/에스프로|espro|프렌치\s*프레스|french\s*press/i, 'clever'],
+  [/아소부|asobu/i, 'clever'],
+  [/사우든|sowden|소프트브루|softbrew/i, 'clever'],
+  [/웨버|weber|로드러너|roadrunner|더\s*버드/i, 'clever'],
+  [/알파|alpha/i, 'hario-alpha'],
+  [/UFO|유에프오/i, 'ufo-ceramic'],
+  [/팔라티\s*테라|palatti\s*terra/i, 'kalita-102-ceramic'],
+  [/팔라티\s*미스트|palatti\s*mist/i, 'hario-v60-02-ceramic'],
+  [/팔라티\s*듄|palatti\s*dune/i, 'torch-mountain'],
   [/오리가미\s*핀|origami\s*pinn|\bpinn\b/i, 'origami-pinn'],
   [/오리가미|origami/i, 'origami-air-s'],
   [/딥\s*27|딥\s*45|deep\s*27|deep\s*45/i, 'cafec-deep-27'],
-  [/플라워|flower/i, 'cafec-flower-oval-101'],
-  [/명문|고노|kono/i, 'kono-mdk-21'],
-  [/CT\s*62|DS\s*62|CC\s*62|FS\s*62|트랜짓/i, 'dragonfly-ct62-01'],
-  [/MP\s*62/i, 'dragonfly-mp62-01'],
-  [/SA\s*62/i, 'dragonfly-sa62-01'],
   [/트라이스핀|tri-?spin/i, 'dragonfly-tri-spin-ct-flat-255'],
-  [/토네이도|tornado/i, 'brewista-tornado-duo-1'],
+  [/CT\s*62|DS\s*62|CC\s*62|FS\s*62|MP\s*62|SA\s*62|트랜짓/i, 'dragonfly-ct62-01'],
+  [/플라워\s*(?:드리퍼|오벌)|카펙\s*플라워|cafec\s*flower|flower\s*(?:dripper|oval)/i, 'cafec-flower-oval-101'],
+  [/명문|고노|kono/i, 'kono-mdk-21'],
+  [/우드넥|woodneck|융\s*드립|뉴\s*넬|new\s*nel/i, 'hario-v60-02-ceramic'],
+  [/페가수스|pegasus/i, 'kalita-102-ceramic'],
+  [/칼리타\s*웨이브|칼리타\s*(?:155|185)|kalita\s*wave|wave\s*(?:155|185)|츠바메|tsubame/i, 'kalita-wave'],
   [/토치|torch/i, 'torch-mountain'],
-  [/페가수스|pegasus/i, 'torch-mountain'],
+  [/신로이|sinloy|도넛|donut|MK\s*(?:포셀린|드리퍼|Dripper)/i, 'torch-mountain'],
+  [/SOLO\s*드리퍼|\bSOLO\b|마젤랩|mazelab/i, 'torch-mountain'],
+  [/레이시오|ratio\s*(?:four|six|eight)|에이든|aiden/i, 'torch-mountain'],
   [/그레이카노|graycano/i, 'graycano'],
   [/디셈버|december/i, 'december-dripper'],
+  [/스태그|stagg|B75|메테오라이트|meteorite|펄서|pulsar|\bLVL\b|노타|gino|notneutral/i, 'december-dripper'],
+  [/컨투어|contour/i, 'hario-v60-02-ceramic'],
+  [/토네이도|tornado/i, 'brewista-tornado-duo-1'],
   [/체아도|ceado|후프|hoop/i, 'ceado-hoop-brewer'],
   [/F\s*70/i, 'sai-f70-ceramic'],
   [/리버스\s*케이브|rivers\s*cave/i, 'hario-v60-02-ceramic'],
-  [/백터|벡터|vector|크리스탈\s*아이|crystal\s*eye/i, 'timemore-vector-01'],
   [/오레아|orea|에이프릴|april|바리아|varia|스웍스|sworks|트리콜레이트|tricolate|발퀴레|walk/i, 'sai-f70-ceramic'],
-  [/스태그|stagg|B75|메테오라이트|meteorite|펄서|pulsar|\bLVL\b|노타|gino|notneutral/i, 'december-dripper'],
-  [/신로이|sinloy|도넛|donut|MK\s*(?:포셀린|드리퍼|Dripper)/i, 'torch-mountain'],
-  [/에스프로|espro|컨투어|contour|오라리|aurli/i, 'origami-air-s'],
-  [/킨토\s*OCT|kinto\s*oct|\bOCT\b/i, 'origami-pinn'],
-  [/칼리타|kalita|멜리타|melitta|메리타|아로마|아리타야키|arita\s*trapezoid|사다리꼴|보나비타|bonavita/i, 'kalita-102-ceramic'],
-  [/킨토|kinto|케멕스|chemex|UFO|유에프오|에페이오스|epeios|고트\s*스토리|GINA|셸브루|shelbru|블루보틀|blue\s*bottle|스노우피크|snow\s*peak|키커피|key\s*coffee|드라이버\s*다이아|diamond|야스키요|yasukiyo|제로재팬|zero\s*japan|보덤|bodum|스탠리|stanley|빈플러스|beanplus|멜로드립|melodrip|SOLO|마젤랩|mazelab|39아리타|V60|하리오|hario|엘프|\belf\b/i, 'hario-v60-02-ceramic']
+  [/러브라믹스|loveramics/i, 'hario-v60-02-ceramic'],
+  [/칼리타|kalita|멜리타|melitta|메리타|아로마|사다리꼴|보나비타|bonavita/i, 'kalita-102-ceramic'],
+  [/킨토|kinto|케멕스|chemex|에페이오스|epeios|고트\s*스토리|(?:^|[^a-z])gina(?:[^a-z]|$)|셸브루|shelbru|블루보틀|blue\s*bottle|스노우피크|snow\s*peak|키커피|key\s*coffee|드라이버\s*다이아|diamond|야스키요|yasukiyo|제로재팬|zero\s*japan|보덤|bodum|스탠리|stanley|빈플러스|beanplus|멜로드립|melodrip|39아리타|V60|하리오|hario|엘프|\belf\b/i, 'hario-v60-02-ceramic']
 ];
 /* 장비/레시피 이름과 catalogId → 항공뷰 slug. 매칭이 없으면 hario-v60-neo 로 폴백한다(빈값 없음). */
 function gearTopSlugFor(g){
@@ -13092,7 +13115,7 @@ function gearTopSlugFor(g){
   return GEAR_TOP_FALLBACK;
 }
 function gearTopImageFor(g){ return GEAR_TOP_DIR + gearTopSlugFor(g) + '.png'; }
-/* 푸어 가이드 원형 배경 — 새 항공뷰 22종(위에서 본 90° · 원두 베드 포함). key = 그림 slug.
+/* 푸어 가이드 원형 배경 — 새 항공뷰 25종(위에서 본 90° · 원두 베드 포함). key = 그림 slug.
    bed = 원두 베드 반지름, cx·cy = 테두리 원의 중심, k = 테두리를 반투명 원판(r=91)에 맞추는 배율. */
 const DRIPPER_ART = {};
 for (const topSlug in GEAR_TOP_GEO){

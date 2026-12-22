@@ -1,4 +1,4 @@
-/* POUR ARCHIVE 서비스워커 v58 (2026-12-22)
+/* POUR ARCHIVE 서비스워커 v59 (2026-12-22)
  *  - 앱 셸(HTML·매니페스트): 버전별 APP_CACHE · Network-First + 타임아웃(느리면 캐시 폴백)
  *  - 정적 자산(아이콘·스킨)과 DB JSON 7종: 버전과 분리된 ASSET_CACHE(고정 이름) — 새 버전 설치 때
  *    이미 있는 자산은 다시 받지 않아 약 11.3MB 전체 재다운로드를 없앤다.
@@ -10,8 +10,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v58-2026-12-22';
-var CACHE_NAME = CACHE_PREFIX + 'v58-2026-12-22';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v59-2026-12-22';
+var CACHE_NAME = CACHE_PREFIX + 'v59-2026-12-22';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
@@ -38,7 +38,9 @@ var STATIC_ASSETS = [
   './assets/skins/paper-white-bg.webp', './assets/skins/paper-white-bg-landscape.webp',
   './assets/skins/hanji-bg.webp', './assets/skins/hanji-bg-landscape.webp',
   './assets/skins/sheep-corner-tl.webp', './assets/skins/sheep-corner-tr.webp', './assets/skins/sheep-corner-bl.webp', './assets/skins/sheep-corner-br.webp',
-  './assets/skins/sheep-lamb.webp', './assets/skins/sheep-cluster.webp', './assets/skins/sheep-brew.webp', './assets/skins/sheep-splash.webp', './assets/skins/sheep-meihua.webp', './assets/skins/sheep-cloud-gold.webp', './assets/skins/sheep-cloud-red.webp', './assets/skins/sheep-flower.webp'
+  './assets/skins/sheep-lamb.webp', './assets/skins/sheep-cluster.webp', './assets/skins/sheep-brew.webp', './assets/skins/sheep-splash.webp', './assets/skins/sheep-meihua.webp', './assets/skins/sheep-cloud-gold.webp', './assets/skins/sheep-cloud-red.webp', './assets/skins/sheep-flower.webp',
+  /* v59 — 항공뷰 신규 3종(칼리타 웨이브 · 하리오 V60 알파 · UFO 세라믹). 나머지 항공뷰는 cacheFirst 런타임 캐시 */
+  './assets/gear-top/kalita-wave.png', './assets/gear-top/hario-alpha.png', './assets/gear-top/ufo-ceramic.png'
 ];
 var CORE_ASSETS = APP_ASSETS.concat(DB_ASSETS).concat(STATIC_ASSETS);
 
