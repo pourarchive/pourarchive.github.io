@@ -1,4 +1,6 @@
-/* POUR ARCHIVE 서비스워커 v61 (2026-12-23)
+/* POUR ARCHIVE 서비스워커 v62 (2026-12-23)
+ *  v62 — 일반 투과식 레시피(침출 단계 없음 · e.g. 테츠 카스야 10-푸어)의 빈 구간을 '대기'로 표시하고
+ *        레시피북 카드·추출 화면 단계 목록·배너/오버레이에서 밸브 배지(🔓 열림/🔒 닫힘)를 표시하지 않는다
  *  v61 — iOS / Bluefy 화면 자동 확대 방지(viewport·touch-action manipulation·입력 16px·핀치 가드)
  *        테츠 카스야 4:6 분쇄도 930μm(C40 약 31클릭) 정정 + 10-푸어(Multi-Pour · 1200μm · 96℃) 신규
  *  v60 — 가로 계기판: 푸어 중 침출(🔒)·밸브 열기(🔓)는 중앙 오버레이 대신 g 아래 1줄 배너(#edValveBanner)
@@ -14,8 +16,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v61-2026-12-23';
-var CACHE_NAME = CACHE_PREFIX + 'v61-2026-12-23';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v62-2026-12-23';
+var CACHE_NAME = CACHE_PREFIX + 'v62-2026-12-23';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
