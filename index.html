@@ -2059,6 +2059,18 @@ html[data-theme="red-sheep-2027"] #expertDash #edRecipeSelect option,html[data-t
 .ed-overlay.shortage .ed-ov{border-color:rgba(74,222,128,.5)}
 .ed-next.short{color:#4ADE80;animation:shortPulse 1s ease-in-out infinite}
 
+/* ---- v60 — g 아래 1줄 침출/밸브 상태 배너 (#edValveBanner) — .ed-bigtop 과 .ed-sub 사이 ----
+   · 푸어 중 침출(🔒)·푸어 중 밸브 열기(🔓): 중앙 오버레이(#edOverlay)를 끄고 큰 무게(g)를 100% 보이게 한 뒤 이 배너로만 안내한다.
+   · 밸브를 연 채 다음 푸어 대기(rest + valveOpenPhase): 중앙 오버레이가 「다음 푸어까지 0:06」을 덮어 보여 주고, 이 배너가 「🔓 밸브 열기 (추출 진행)」를 함께 맡는다.
+   · 색은 스킨 공통 상태 토큰(--st-wait: 침출 호박빛 · --st-done: 밸브 열기 초록)을 써서 11종 스킨(라이트 4종 포함)에서 대비가 유지되고,
+     바탕은 스킨별 불투명 카드색(--dash-ov-bg)을 그대로 써서 크리스마스 니트·오로라 배경 위에서도 글자가 읽힌다. */
+.ed-valvebanner{flex:none;display:none;box-sizing:border-box;min-height:calc(var(--edh) * 0.052);padding:1px calc(var(--edh) * 0.024);border-radius:999px;border:1px solid var(--dash-ov-line);background:var(--dash-ov-bg);color:var(--dash-text);font-size:clamp(10px,calc(var(--edh) * 0.032),17px);font-weight:900;letter-spacing:-.01em;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.ed-valvebanner.on{display:block}
+.ed-valvebanner.imm{border-color:var(--st-wait-line,#F59E0B);background:var(--dash-ov-bg);color:var(--st-wait-ink,#FDE68A)}
+.ed-valvebanner.valve{border-color:var(--st-done-line,#22C55E);background:var(--dash-ov-bg);color:var(--st-done-ink,#86EFAC)}
+/* 라이트 4종 스킨 — 초록(--st-done-ink #15803D)은 종이·아이보리 배경에서 4.3:1 로 AA(4.5)에 살짝 모자라 더 진한 잉크로 올린다 */
+html[data-theme="mono-white"] #expertDash .ed-valvebanner.valve,html[data-theme="ivory-letterpress"] #expertDash .ed-valvebanner.valve,html[data-theme="white-paper"] #expertDash .ed-valvebanner.valve,html[data-theme="red-sheep-2027"] #expertDash .ed-valvebanner.valve{color:#0F6B33}
+
 /* ---- 진행 바 · 안내 줄 · 버튼 ---- */
 .ed-bar{flex:none;height:clamp(5px,calc(var(--edh) * 0.022),14px);border-radius:999px;background:var(--dash-line-soft);border:1px solid var(--dash-line);overflow:hidden}
 .ed-bar i{display:block;height:100%;width:0%;border-radius:999px;background:var(--dash-point);transition:width .12s linear}
@@ -2103,6 +2115,7 @@ html[data-theme="red-sheep-2027"] #expertDash #edRecipeSelect option,html[data-t
 #expertDash[data-skin="beginner"] .ed-timer{font-size:clamp(24px,calc(var(--edh) * 0.1),78px)}
 #expertDash[data-skin="beginner"] .ed-flow b{font-size:clamp(24px,calc(var(--edh) * 0.1),78px)}
 #expertDash[data-skin="beginner"] .ed-overlay{background:var(--dash-overlay-beginner)}
+#expertDash[data-skin="beginner"] .ed-valvebanner{width:100%;max-width:var(--edb-box);margin-left:auto;margin-right:auto}
 
 /* 계기판이 켜진 동안 기존 원판·샷잔·그래프·프로파일 목록·상단바를 숨긴다 */
 body.expert-dash .topbar{display:none}
@@ -7364,6 +7377,8 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
           <div class="ed-ov"><b id="edOvTitle"></b><span id="edOvSub"></span><span class="ed-ov-shortage hidden" id="edOvShortage"></span></div>
         </div>
       </div>
+      <!-- v60 — g 숫자 아래(.ed-bigtop 과 .ed-sub 사이) 1줄 침출/밸브 상태 배너 -->
+      <div class="ed-valvebanner" id="edValveBanner" aria-hidden="true"></div>
       <div class="ed-sub">
         <div class="ed-cell">
           <span class="ed-k">경과 시간</span>
@@ -12085,8 +12100,14 @@ function expertDashStep(esp){
   o.state = '브루잉' + (r && r.dose && r.water ? ' · ' + ratioStr(r.dose, num(r.water, 0) + num(r.ice, 0)) : '');
   return o;
 }
-/* 중앙 안내(침출·다음 푸어 대기·드로다운) — 세로 화면 원판 중앙(#ringStatus)이 이미 계산해 둔 문구를
-   그대로 읽어 쓴다. 문구 규칙이 한 곳(renderPourUI)에만 있으면 두 화면이 어긋나지 않는다. */
+/* 중앙 안내(다음 푸어 대기·드로다운·프리스타일) — 세로 화면 원판 중앙(#ringStatus)이 이미 계산해 둔 문구를
+   그대로 읽어 쓴다. 문구 규칙이 한 곳(renderPourUI)에만 있으면 두 화면이 어긋나지 않는다.
+   v60 — 가로 계기판 분리(2026-12-23 마스터 지시):
+     · 푸어 중 침출(immersion) · 푸어 중 밸브 열기(valve-open, rest 아님) → 중앙 오버레이를 끄고(hideOverlay)
+       큰 무게(g)를 100% 보이게 둔 채 g 아래 1줄 배너(banner)로만 안내한다.
+     · 다음 푸어 대기(rest — 밸브를 연 채 대기하는 valveOpenPhase 포함) · 드로다운 · 프리스타일 → 기존처럼
+       중앙 오버레이가 .ed-bigtop 을 덮어 카운트다운을 보여 준다. rest + valveOpenPhase 이면 세로 원판 메인
+       ('🔓 밸브 열기 (추출 진행)')은 배너가 맡고, 오버레이 메인은 '다음 푸어까지 0:06' 카운트다운으로 올린다. */
 function dashOverlayInfo(){
   if (brewMode === 'espresso') return null;
   if (!brew.running && !brew.armed) return null;
@@ -12098,21 +12119,48 @@ function dashOverlayInfo(){
   let title = String(mainEl.textContent || '').trim();
   let sub = String((subEl && subEl.textContent) || '').trim();
   const cd = String(st.dataset.countdown || '').trim();
+  const imm = st.classList.contains('immersion');
+  const valve = st.classList.contains('valve-open');
+  const free = st.classList.contains('free');
+  const drawdown = st.classList.contains('drawdown');
+  const kind = (typeof pourState !== 'undefined' && pourState) ? pourState.kind : '';
+  const rest = !drawdown && !imm && kind === 'rest';
+  const valvePour = valve && !rest;                /* 푸어 중 밸브 열기 — 오버레이 끔, 배너만 */
   /* 3…2…1 카운트다운은 숫자만 크게 뜬다 → 제목을 '다음 푸어까지 0:03' 처럼 다시 만든다 */
   if (mainEl.classList.contains('big') && cd !== ''){
     title = (sub ? sub + ' ' : '') + fmtClock(num(cd, 0));
     sub = '';
   }
-  if (!title) return null;
+  /* g 아래 1줄 배너 문구 — 침출은 '… · 192g까지'로 간결하게, 밸브 열기는 제목 그대로 한 줄 */
+  let banner = null;
+  if (imm){
+    const cap = String(sub || '').match(/(\d+(?:\.\d+)?\s*g까지)/);
+    const shortSub = cap ? cap[1].replace(/\s+/g, '') : sub;
+    banner = title + (shortSub ? ' · ' + shortSub : '');
+  } else if (valve){
+    banner = title;
+  }
+  /* 밸브를 연 채 다음 푸어를 기다리는 구간(rest + valveOpenPhase) — 오버레이 메인을 카운트다운으로 올린다 */
+  if (valve && rest){
+    const parts = sub.split(' · ');
+    title = parts[0] || title;
+    sub = parts.slice(1).join(' · ');
+  }
+  if (!title && !banner) return null;
   const shortEl = $('#ringShortage');
   const shortage = (shortEl && !shortEl.classList.contains('hidden')) ? String(shortEl.textContent || '').trim() : '';
   return {
     title: title,
     sub: sub,
+    banner: banner,
     countdown: !!cd,
-    imm: st.classList.contains('immersion'),
-    valve: st.classList.contains('valve-open'),
-    free: st.classList.contains('free'),
+    imm: imm,
+    valve: valve,
+    valvePour: valvePour,
+    rest: rest,
+    drawdown: drawdown,
+    free: free,
+    hideOverlay: !!(imm || valvePour),
     shortage: shortage
   };
 }
@@ -12188,8 +12236,9 @@ function fitDashWeight(){
   const side = bt ? bt.querySelector('.ed-side') : null;
   const dash = document.getElementById('expertDash');
   if (!dash || !wl || !b || !bt || !side) return;
+  const bnForFit = document.getElementById('edValveBanner');
   const sig = [dash.clientWidth, dash.clientHeight, dash.getAttribute('data-skin') || 'expert',
-    b.textContent.length, side.textContent].join('|');
+    b.textContent.length, side.textContent, (bnForFit && bnForFit.classList.contains('on')) ? '1' : '0'].join('|');
   if (sig === dashWeightFitSig) return;
   dashWeightFitSig = sig;
   wl.style.removeProperty('--edwf');                 /* 먼저 CSS 기본(최대) 크기로 되돌려 잰다 */
@@ -12273,8 +12322,6 @@ function renderExpertDash(){
       tempEl.removeAttribute('data-prev-temp');
     }
   }
-  fitDashWeight();
-
   /* 저울 칩 — 미연결이면 누르는 즉시 재연결을 시도한다 */
   if (scaleEl){
     const on = !!BLE.connected;
@@ -12282,27 +12329,42 @@ function renderExpertDash(){
     if (scaleTxt) scaleTxt.textContent = scaleStatusText();
   }
 
-  /* 중앙 안내 오버레이 — 뒤의 큰 숫자를 어둡게 눌러 글자가 겹치지 않게 한다 */
+  /* 중앙 안내 오버레이 — 다음 푸어 대기·드로다운·프리스타일만.
+     v60 — 푸어 중 침출·밸브 열기 때는 큰 무게(g)를 절대 덮지 않는다(showOv=false) — g 아래 1줄 배너가 그 안내를 맡는다. */
   const ovEl = $('#edOverlay');
+  const bnEl = $('#edValveBanner');
+  const ov = dashOverlayInfo();
+  const showOv = !!(ov && !ov.hideOverlay);
+  if (bnEl){
+    const bnTxt = (ov && ov.banner) ? ov.banner : '';
+    bnEl.classList.toggle('on', !!bnTxt);
+    bnEl.classList.toggle('imm', !!(ov && ov.imm));
+    bnEl.classList.toggle('valve', !!(ov && ov.valve && !ov.imm));
+    bnEl.setAttribute('aria-hidden', bnTxt ? 'false' : 'true');
+    if (bnEl.textContent !== bnTxt) bnEl.textContent = bnTxt;
+  }
   if (ovEl){
-    const ov = dashOverlayInfo();
-    ovEl.classList.toggle('on', !!ov);
-    ovEl.classList.toggle('count', !!(ov && ov.countdown));
-    ovEl.classList.toggle('imm', !!(ov && (ov.imm || ov.valve)));
-    ovEl.classList.toggle('free', !!(ov && ov.free));
-    ovEl.classList.toggle('shortage', !!(ov && ov.shortage));
-    ovEl.setAttribute('aria-hidden', ov ? 'false' : 'true');
-    if (ov){
+    ovEl.classList.toggle('on', showOv);
+    ovEl.classList.toggle('count', !!(showOv && ov.countdown));
+    ovEl.classList.toggle('imm', !!(showOv && (ov.imm || ov.valve)));
+    ovEl.classList.toggle('free', !!(showOv && ov.free));
+    ovEl.classList.toggle('shortage', !!(showOv && ov.shortage));
+    ovEl.setAttribute('aria-hidden', showOv ? 'false' : 'true');
+    if (showOv){
       const t = $('#edOvTitle'), s = $('#edOvSub'), sh = $('#edOvShortage');
       const tempTxt = (st.temp != null) ? ('🌡️ ' + st.temp + '°C') : '';
       if (t) t.textContent = ov.title;
       if (s) s.textContent = [ov.sub, tempTxt].filter(Boolean).join(' · ');
       if (sh){ sh.textContent = ov.shortage || ''; sh.classList.toggle('hidden', !ov.shortage); }
     } else {
-      const sh = $('#edOvShortage');
+      const t = $('#edOvTitle'), s = $('#edOvSub'), sh = $('#edOvShortage');
+      if (t && t.textContent !== '') t.textContent = '';
+      if (s && s.textContent !== '') s.textContent = '';
       if (sh){ sh.textContent = ''; sh.classList.add('hidden'); }
     }
   }
+  /* 배너가 켜지고 꺼지면 .ed-bigtop 높이가 바뀌므로 그 뒤에 추출량 크기를 다시 맞춘다 */
+  fitDashWeight();
 
   renderDashProfile(false);
   drawDashChart(false);
@@ -13415,6 +13477,7 @@ function renderPourUI(){
       valveOpenShown = true;
       if (statusMain){ statusMain.textContent = '🔓 밸브 열기 (추출 진행)'; statusMain.classList.remove('big'); }
       if (statusSub) statusSub.textContent = '밸브를 열면 추출이 시작됩니다';
+      if (status) status.dataset.countdown = '';   /* v60 — 직전 rest 카운트다운이 남지 않게 */
     }
     /* 푸어 단계(뜸들이기·써클 푸어·센터 푸어)에서는 원 중앙에 글자를 얹지 않는다 — #ringStatus 숨김 유지.
        단, 침출 뒤 밸브를 여는 단계는 예외로 단계 내내 안내를 띄운다. */

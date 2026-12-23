@@ -1,4 +1,6 @@
-/* POUR ARCHIVE 서비스워커 v59 (2026-12-22)
+/* POUR ARCHIVE 서비스워커 v60 (2026-12-23)
+ *  v60 — 가로 계기판: 푸어 중 침출(🔒)·밸브 열기(🔓)는 중앙 오버레이 대신 g 아래 1줄 배너(#edValveBanner)
+ *        다음 푸어 대기(rest)·드로다운은 중앙 오버레이 유지 (밸브 연 채 대기면 오버레이 + 배너 함께)
  *  - 앱 셸(HTML·매니페스트): 버전별 APP_CACHE · Network-First + 타임아웃(느리면 캐시 폴백)
  *  - 정적 자산(아이콘·스킨)과 DB JSON 7종: 버전과 분리된 ASSET_CACHE(고정 이름) — 새 버전 설치 때
  *    이미 있는 자산은 다시 받지 않아 약 11.3MB 전체 재다운로드를 없앤다.
@@ -10,8 +12,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v59-2026-12-22';
-var CACHE_NAME = CACHE_PREFIX + 'v59-2026-12-22';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v60-2026-12-23';
+var CACHE_NAME = CACHE_PREFIX + 'v60-2026-12-23';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
