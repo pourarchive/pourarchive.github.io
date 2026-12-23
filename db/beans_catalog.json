@@ -13,40 +13,42 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 266,
-      "farm_rows": 230,
+      "total": 292,
+      "farm_rows": 256,
       "region_rows": 36,
       "by_major": {
+        "에티오피아": 23,
         "브라질": 22,
         "파나마": 22,
         "콜롬비아": 21,
-        "에티오피아": 20,
         "코스타리카": 20,
         "인도네시아": 19,
+        "대만": 16,
         "과테말라": 13,
         "엘살바도르": 13,
         "온두라스": 12,
+        "중국": 12,
         "케냐": 12,
+        "르완다": 11,
         "니카라과": 10,
         "멕시코": 10,
         "페루": 10,
-        "대만": 9,
-        "르완다": 9,
-        "부룬디": 7,
+        "부룬디": 9,
         "인도": 7,
         "볼리비아": 6,
+        "탄자니아": 6,
         "에콰도르": 5,
         "예멘": 5,
-        "중국": 5,
-        "탄자니아": 5,
+        "태국": 3,
         "미국": 2,
+        "베트남": 1,
         "자메이카": 1,
         "파푸아뉴기니": 1
       },
       "by_verification": {
-        "L3_AUTHORITATIVE": 59,
-        "L2_CROSS_CHECKED": 49,
-        "L1_UNVERIFIED": 158
+        "L3_AUTHORITATIVE": 71,
+        "L2_CROSS_CHECKED": 55,
+        "L1_UNVERIFIED": 166
       }
     },
     "verification": {
@@ -54,6 +56,23 @@
       "updated": "2026-12-22",
       "added_rows": 63,
       "connects_coffee_card_rows": 3,
+      "added_rows_2026_12_23": 18,
+      "added_rows_2026_12_23_note": "2026-12-23 정기 조사(중국·동남아 집중) 신규 18종 — work/daily-db-2026-12-23/candidates.json. 기존 3건(tw-sunlit·tw-zou-zhou-yuan·tw-zhuo-wu-shan) notes 병기",
+      "source_workbook_2026_12_23": "attachments/2026-12-23/2026-12-23 클레어 공유 엑셀-eb1974a73d244f61859cc92fbbde53d3.xlsx",
+      "added_rows_2026_12_23_excel": 8,
+      "added_rows_2026_12_23_excel_note": "2026-12-23 클레어 공유 엑셀 (2) 신규후보_협회옥션 중 마스터 선택 8종 — L3 승격 2(tz-machare·et-gesha-village) + 아프리카 L1 유지 6(et-alo-coffee·et-legesse-botasa-dikale·rw-mayogi·rw-murundo·bi-gitwenge·bi-kiririma). 보류 6건 제외",
+      "promoted_from_held_l1_2026_12_23": [
+        "tz-machare",
+        "et-gesha-village"
+      ],
+      "held_candidates_2026_12_23": [
+        "ke-fairview-estate",
+        "rw-kinini",
+        "ug-mt-elgon-meacce",
+        "mw-mzuzu-misuku",
+        "mw-satemwa",
+        "cd-sopacdi"
+      ],
       "policy": "L1 단일/미기록 → L2 독립 출처 2곳 일치 → L3 농장(사실)+기관(등급) 대조 완료. L1 은 승격 금지, 충돌 시 CONFLICT_FLAG.",
       "levels": {
         "L3_AUTHORITATIVE": "농장(사실)+기관(등급) 대조 완료",
@@ -72,9 +91,7 @@
         "et-mitiku",
         "bi-rubagabaga",
         "bi-gatukuza",
-        "tz-machare",
         "pg-baroida",
-        "et-gesha-village",
         "co-el-vergel",
         "cr-hacienda-doka"
       ],
@@ -101,6 +118,142 @@
     }
   },
   "taxonomy": [
+    {
+      "major": "🇪🇹 에티오피아",
+      "count": 23,
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "mediums": [
+        {
+          "medium": "구지",
+          "count": 8,
+          "minors": [
+            {
+              "minor": "구지 지역 대표",
+              "id": "et-guji"
+            },
+            {
+              "minor": "Hambela Wamena Washing Station",
+              "id": "et-hambela-wamena"
+            },
+            {
+              "minor": "Uraga Washing Stations",
+              "id": "et-uraga"
+            },
+            {
+              "minor": "Ana Sora Washing Station",
+              "id": "et-anasora"
+            },
+            {
+              "minor": "Mormora Washing Station",
+              "id": "et-mormora"
+            },
+            {
+              "minor": "Shakiso Washing Station",
+              "id": "et-shakiso"
+            },
+            {
+              "minor": "Buku Abel Washing Station",
+              "id": "et-buku-abel"
+            },
+            {
+              "minor": "Raro Boda Wet Mill",
+              "id": "et-raro-boda"
+            }
+          ]
+        },
+        {
+          "medium": "게데브",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "Worka Sakaro Washing Station",
+              "id": "et-worka-sakaro"
+            },
+            {
+              "minor": "Halo Hartume Washing Station",
+              "id": "et-halo-hartume"
+            },
+            {
+              "minor": "Chelbesa Washing Station",
+              "id": "et-chelbessa"
+            },
+            {
+              "minor": "Banko Gotiti Cooperative/Washing Station",
+              "id": "et-banko-gotiti"
+            },
+            {
+              "minor": "Danche Washing Station",
+              "id": "et-danche"
+            }
+          ]
+        },
+        {
+          "medium": "시다마",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "시다마 벤사 지역 대표",
+              "id": "et-sidama-bensa"
+            },
+            {
+              "minor": "Shantawene Washing Station",
+              "id": "et-shantawene"
+            },
+            {
+              "minor": "부라 카라모 · 하이시아 빌리지 (Haisia Village 74158)",
+              "id": "et-sidama-bura-haisia"
+            },
+            {
+              "minor": "Alo Coffee",
+              "id": "et-alo-coffee"
+            },
+            {
+              "minor": "Legesse Botasa Dikale",
+              "id": "et-legesse-botasa-dikale"
+            }
+          ]
+        },
+        {
+          "medium": "예가체프",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "예가체프 지역 대표",
+              "id": "et-yirgacheffe"
+            },
+            {
+              "minor": "예가체프 코체레 지역 대표",
+              "id": "et-yirgacheffe-kochere"
+            },
+            {
+              "minor": "Konga Washing Station",
+              "id": "et-konga"
+            }
+          ]
+        },
+        {
+          "medium": "리무",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Biftu Gudina Cooperative",
+              "id": "et-biftu-gudina"
+            }
+          ]
+        },
+        {
+          "medium": "웨스트 오모",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Gesha Village Coffee Estate",
+              "id": "et-gesha-village"
+            }
+          ]
+        }
+      ]
+    },
     {
       "major": "🇧🇷 브라질",
       "count": 22,
@@ -524,124 +677,6 @@
       ]
     },
     {
-      "major": "🇪🇹 에티오피아",
-      "count": 20,
-      "country": "에티오피아",
-      "flag": "🇪🇹",
-      "mediums": [
-        {
-          "medium": "구지",
-          "count": 8,
-          "minors": [
-            {
-              "minor": "구지 지역 대표",
-              "id": "et-guji"
-            },
-            {
-              "minor": "Hambela Wamena Washing Station",
-              "id": "et-hambela-wamena"
-            },
-            {
-              "minor": "Uraga Washing Stations",
-              "id": "et-uraga"
-            },
-            {
-              "minor": "Ana Sora Washing Station",
-              "id": "et-anasora"
-            },
-            {
-              "minor": "Mormora Washing Station",
-              "id": "et-mormora"
-            },
-            {
-              "minor": "Shakiso Washing Station",
-              "id": "et-shakiso"
-            },
-            {
-              "minor": "Buku Abel Washing Station",
-              "id": "et-buku-abel"
-            },
-            {
-              "minor": "Raro Boda Wet Mill",
-              "id": "et-raro-boda"
-            }
-          ]
-        },
-        {
-          "medium": "게데브",
-          "count": 5,
-          "minors": [
-            {
-              "minor": "Worka Sakaro Washing Station",
-              "id": "et-worka-sakaro"
-            },
-            {
-              "minor": "Halo Hartume Washing Station",
-              "id": "et-halo-hartume"
-            },
-            {
-              "minor": "Chelbesa Washing Station",
-              "id": "et-chelbessa"
-            },
-            {
-              "minor": "Banko Gotiti Cooperative/Washing Station",
-              "id": "et-banko-gotiti"
-            },
-            {
-              "minor": "Danche Washing Station",
-              "id": "et-danche"
-            }
-          ]
-        },
-        {
-          "medium": "시다마",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "시다마 벤사 지역 대표",
-              "id": "et-sidama-bensa"
-            },
-            {
-              "minor": "Shantawene Washing Station",
-              "id": "et-shantawene"
-            },
-            {
-              "minor": "부라 카라모 · 하이시아 빌리지 (Haisia Village 74158)",
-              "id": "et-sidama-bura-haisia"
-            }
-          ]
-        },
-        {
-          "medium": "예가체프",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "예가체프 지역 대표",
-              "id": "et-yirgacheffe"
-            },
-            {
-              "minor": "예가체프 코체레 지역 대표",
-              "id": "et-yirgacheffe-kochere"
-            },
-            {
-              "minor": "Konga Washing Station",
-              "id": "et-konga"
-            }
-          ]
-        },
-        {
-          "medium": "리무",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Biftu Gudina Cooperative",
-              "id": "et-biftu-gudina"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "major": "🇨🇷 코스타리카",
       "count": 20,
       "country": "코스타리카",
@@ -892,6 +927,114 @@
             {
               "minor": "Bajawa 소농 7개 농가그룹",
               "id": "id-flores-bajawa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇹🇼 대만",
+      "count": 16,
+      "country": "대만",
+      "flag": "🇹🇼",
+      "mediums": [
+        {
+          "medium": "알리산",
+          "count": 6,
+          "minors": [
+            {
+              "minor": "鄒築園 Zou Zhou Yuan",
+              "id": "tw-zou-zhou-yuan"
+            },
+            {
+              "minor": "卓武山咖啡農場 Zhuo Wu Mountain",
+              "id": "tw-zhuo-wu-shan"
+            },
+            {
+              "minor": "達邦 特富野 농장군",
+              "id": "tw-dabang-tafpang"
+            },
+            {
+              "minor": "Royal Bean Geisha Estate",
+              "id": "tw-royal-bean-geisha"
+            },
+            {
+              "minor": "Yangui Coffee Farm",
+              "id": "tw-yangui"
+            },
+            {
+              "minor": "Melastoma Coffee Estate",
+              "id": "tw-melastoma"
+            }
+          ]
+        },
+        {
+          "medium": "자이",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "Ching Ye Coffee Estate",
+              "id": "tw-ching-ye-coffee-estate"
+            },
+            {
+              "minor": "Homestead coffee",
+              "id": "tw-homestead-coffee"
+            },
+            {
+              "minor": "Hunter Story Studio",
+              "id": "tw-hunter-story-studio"
+            },
+            {
+              "minor": "Alluring Scent Coffee Estate",
+              "id": "tw-alluring-scent-coffee-estate"
+            },
+            {
+              "minor": "Royal Geisha Estate",
+              "id": "tw-royal-geisha-estate"
+            }
+          ]
+        },
+        {
+          "medium": "윈린",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "SONGYUE coffee manor",
+              "id": "tw-songyue-coffee-manor"
+            },
+            {
+              "minor": "Donghong Coffee Farm",
+              "id": "tw-donghong-coffee-farm"
+            }
+          ]
+        },
+        {
+          "medium": "구컹",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "古坑 33개 농장",
+              "id": "tw-gukeng"
+            }
+          ]
+        },
+        {
+          "medium": "난터우",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Sunlit Taiwan Coffee Farm",
+              "id": "tw-sunlit"
+            }
+          ]
+        },
+        {
+          "medium": "타이우",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "泰武 커피생산협동조합",
+              "id": "tw-taiwu"
             }
           ]
         }
@@ -1188,6 +1331,68 @@
       ]
     },
     {
+      "major": "🇨🇳 중국",
+      "count": 12,
+      "country": "중국",
+      "flag": "🇨🇳",
+      "mediums": [
+        {
+          "medium": "윈난",
+          "count": 12,
+          "minors": [
+            {
+              "minor": "윈난 푸얼 지역 대표",
+              "id": "cn-yunnan-puer"
+            },
+            {
+              "minor": "保山 소농",
+              "id": "cn-baoshan"
+            },
+            {
+              "minor": "孟連 소농·협동조합",
+              "id": "cn-menglian"
+            },
+            {
+              "minor": "Yuan Yi Yuan 커피농장",
+              "id": "cn-dehong"
+            },
+            {
+              "minor": "Torch Coffee / Mountain Man Project",
+              "id": "cn-torch-simao"
+            },
+            {
+              "minor": "Banka Washing Station",
+              "id": "cn-yct-banka"
+            },
+            {
+              "minor": "Guiben",
+              "id": "cn-yct-guiben"
+            },
+            {
+              "minor": "Yirong Washing Station",
+              "id": "cn-yirong-washing-station"
+            },
+            {
+              "minor": "DAKAIHE Wash Station",
+              "id": "cn-dakaihe-washing-station"
+            },
+            {
+              "minor": "Autumn Amber Farm",
+              "id": "cn-autumn-amber-farm"
+            },
+            {
+              "minor": "Menglian Tianyu Coffee Farmers Cooperative",
+              "id": "cn-tianyu-menglian"
+            },
+            {
+              "minor": "Zuoyuan Farm",
+              "id": "cn-zuoyuan-farm"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇰🇪 케냐",
       "count": 12,
       "country": "케냐",
@@ -1250,6 +1455,106 @@
             {
               "minor": "Guama Factory",
               "id": "ke-guama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇷🇼 르완다",
+      "count": 11,
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "mediums": [
+        {
+          "medium": "서부 니야마셰케",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Kanzu 워싱스테이션",
+              "id": "rw-kanzu"
+            },
+            {
+              "minor": "Nyagatare Washing Station",
+              "id": "rw-nyagatare-mahembe"
+            },
+            {
+              "minor": "Murundo Coffee Washing Station",
+              "id": "rw-murundo"
+            }
+          ]
+        },
+        {
+          "medium": "서부 카롱기",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Gitesi Washing Station",
+              "id": "rw-gitesi"
+            },
+            {
+              "minor": "Twumba Coffee",
+              "id": "rw-twumba"
+            }
+          ]
+        },
+        {
+          "medium": "남부 냐루구루",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Nyampinga Women's Cooperative",
+              "id": "rw-nyampinga"
+            }
+          ]
+        },
+        {
+          "medium": "남부 후예",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Huye Mountain Coffee",
+              "id": "rw-huye-mountain"
+            }
+          ]
+        },
+        {
+          "medium": "북부 가켄케",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Dukunde Kawa Cooperative",
+              "id": "rw-dukunde-kawa"
+            }
+          ]
+        },
+        {
+          "medium": "북부 기쿰비",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Cooperative Mayogi",
+              "id": "rw-mayogi"
+            }
+          ]
+        },
+        {
+          "medium": "서부 루치로",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Mushonyi 워싱스테이션",
+              "id": "rw-mushonyi"
+            }
+          ]
+        },
+        {
+          "medium": "전역",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "르완다 전역",
+              "id": "rw"
             }
           ]
         }
@@ -1466,168 +1771,14 @@
       ]
     },
     {
-      "major": "🇹🇼 대만",
-      "count": 9,
-      "country": "대만",
-      "flag": "🇹🇼",
-      "mediums": [
-        {
-          "medium": "알리산",
-          "count": 6,
-          "minors": [
-            {
-              "minor": "鄒築園 Zou Zhou Yuan",
-              "id": "tw-zou-zhou-yuan"
-            },
-            {
-              "minor": "卓武山咖啡農場 Zhuo Wu Mountain",
-              "id": "tw-zhuo-wu-shan"
-            },
-            {
-              "minor": "達邦 特富野 농장군",
-              "id": "tw-dabang-tafpang"
-            },
-            {
-              "minor": "Royal Bean Geisha Estate",
-              "id": "tw-royal-bean-geisha"
-            },
-            {
-              "minor": "Yangui Coffee Farm",
-              "id": "tw-yangui"
-            },
-            {
-              "minor": "Melastoma Coffee Estate",
-              "id": "tw-melastoma"
-            }
-          ]
-        },
-        {
-          "medium": "구컹",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "古坑 33개 농장",
-              "id": "tw-gukeng"
-            }
-          ]
-        },
-        {
-          "medium": "난터우",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Sunlit Taiwan Coffee Farm",
-              "id": "tw-sunlit"
-            }
-          ]
-        },
-        {
-          "medium": "타이우",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "泰武 커피생산협동조합",
-              "id": "tw-taiwu"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇷🇼 르완다",
-      "count": 9,
-      "country": "르완다",
-      "flag": "🇷🇼",
-      "mediums": [
-        {
-          "medium": "서부 니야마셰케",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Kanzu 워싱스테이션",
-              "id": "rw-kanzu"
-            },
-            {
-              "minor": "Nyagatare Washing Station",
-              "id": "rw-nyagatare-mahembe"
-            }
-          ]
-        },
-        {
-          "medium": "서부 카롱기",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Gitesi Washing Station",
-              "id": "rw-gitesi"
-            },
-            {
-              "minor": "Twumba Coffee",
-              "id": "rw-twumba"
-            }
-          ]
-        },
-        {
-          "medium": "남부 냐루구루",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Nyampinga Women's Cooperative",
-              "id": "rw-nyampinga"
-            }
-          ]
-        },
-        {
-          "medium": "남부 후예",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Huye Mountain Coffee",
-              "id": "rw-huye-mountain"
-            }
-          ]
-        },
-        {
-          "medium": "북부 가켄케",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Dukunde Kawa Cooperative",
-              "id": "rw-dukunde-kawa"
-            }
-          ]
-        },
-        {
-          "medium": "서부 루치로",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Mushonyi 워싱스테이션",
-              "id": "rw-mushonyi"
-            }
-          ]
-        },
-        {
-          "medium": "전역",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "르완다 전역",
-              "id": "rw"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "major": "🇧🇮 부룬디",
-      "count": 7,
+      "count": 9,
       "country": "부룬디",
       "flag": "🇧🇮",
       "mediums": [
         {
           "medium": "카얀자",
-          "count": 6,
+          "count": 8,
           "minors": [
             {
               "minor": "Heza Washing Station",
@@ -1652,6 +1803,14 @@
             {
               "minor": "Munkaze Coffee",
               "id": "bi-munkaze"
+            },
+            {
+              "minor": "Gitwenge Coffee Washing Station",
+              "id": "bi-gitwenge"
+            },
+            {
+              "minor": "Kiririma Coffee Washing Station",
+              "id": "bi-kiririma"
             }
           ]
         },
@@ -1772,6 +1931,62 @@
       ]
     },
     {
+      "major": "🇹🇿 탄자니아",
+      "count": 6,
+      "country": "탄자니아",
+      "flag": "🇹🇿",
+      "mediums": [
+        {
+          "medium": "카라투",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Blackburn Estate",
+              "id": "tz-blackburn"
+            },
+            {
+              "minor": "Edelweiss Estate",
+              "id": "tz-edelweiss"
+            },
+            {
+              "minor": "Acacia Hills Estate",
+              "id": "tz-acacia-hills"
+            }
+          ]
+        },
+        {
+          "medium": "송웨",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Iyula AMCOS",
+              "id": "tz-iyula"
+            }
+          ]
+        },
+        {
+          "medium": "음베야",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "음베야·킬리만자로 지역 대표",
+              "id": "tz-mbeya"
+            }
+          ]
+        },
+        {
+          "medium": "킬리만자로",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Machare Coffee Estate",
+              "id": "tz-machare"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇪🇨 에콰도르",
       "count": 5,
       "country": "에콰도르",
@@ -1870,80 +2085,32 @@
       ]
     },
     {
-      "major": "🇨🇳 중국",
-      "count": 5,
-      "country": "중국",
-      "flag": "🇨🇳",
+      "major": "🇹🇭 태국",
+      "count": 3,
+      "country": "태국",
+      "flag": "🇹🇭",
       "mediums": [
         {
-          "medium": "윈난",
-          "count": 5,
+          "medium": "치앙라이",
+          "count": 2,
           "minors": [
             {
-              "minor": "윈난 푸얼 지역 대표",
-              "id": "cn-yunnan-puer"
+              "minor": "Doi Chaang Coffee Original Co., Ltd. / Doi Chaang farming group",
+              "id": "th-doi-chaang"
             },
             {
-              "minor": "保山 소농",
-              "id": "cn-baoshan"
-            },
-            {
-              "minor": "孟連 소농·협동조합",
-              "id": "cn-menglian"
-            },
-            {
-              "minor": "Yuan Yi Yuan 커피농장",
-              "id": "cn-dehong"
-            },
-            {
-              "minor": "Torch Coffee / Mountain Man Project",
-              "id": "cn-torch-simao"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇹🇿 탄자니아",
-      "count": 5,
-      "country": "탄자니아",
-      "flag": "🇹🇿",
-      "mediums": [
-        {
-          "medium": "카라투",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "Blackburn Estate",
-              "id": "tz-blackburn"
-            },
-            {
-              "minor": "Edelweiss Estate",
-              "id": "tz-edelweiss"
-            },
-            {
-              "minor": "Acacia Hills Estate",
-              "id": "tz-acacia-hills"
+              "minor": "Mae Fah Luang Foundation under Royal Patronage — Doi Tung Development Project",
+              "id": "th-doi-tung"
             }
           ]
         },
         {
-          "medium": "송웨",
+          "medium": "치앙마이",
           "count": 1,
           "minors": [
             {
-              "minor": "Iyula AMCOS",
-              "id": "tz-iyula"
-            }
-          ]
-        },
-        {
-          "medium": "음베야",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "음베야·킬리만자로 지역 대표",
-              "id": "tz-mbeya"
+              "minor": "Khun Chang Khian 고지농업연구훈련소",
+              "id": "th-khun-chang-kian"
             }
           ]
         }
@@ -1966,6 +2133,24 @@
             {
               "minor": "Greenwell Farms",
               "id": "us-greenwell-farms"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇻🇳 베트남",
+      "count": 1,
+      "country": "베트남",
+      "flag": "🇻🇳",
+      "mediums": [
+        {
+          "medium": "럼동 (달랏)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Cau Dat Bean MTV Company Limited",
+              "id": "vn-cau-dat"
             }
           ]
         }
@@ -6699,14 +6884,17 @@
       "canonical_key": "tw||zou-zhou-yuan-fang-cheng-lun",
       "verification_status": "L3_AUTHORITATIVE",
       "source_tier": "농장+협회",
-      "source_urls": "[association|Alliance for Coffee Excellence (ACE)] https://allianceforcoffeeexcellence.org/2023-best-of-taiwan/\n[association|Alliance for Coffee Excellence (ACE)] https://allianceforcoffeeexcellence.org/taiwan-private-collection-auction-2022/\n[farm|鄒築園 Zou Zhou Yuan] https://www.facebook.com/ALS.CoffeePrince",
+      "source_urls": "[association|Alliance for Coffee Excellence (ACE)] https://allianceforcoffeeexcellence.org/2023-best-of-taiwan/\n[association|Alliance for Coffee Excellence (ACE)] https://allianceforcoffeeexcellence.org/taiwan-private-collection-auction-2022/\n[farm|鄒築園 Zou Zhou Yuan] https://www.facebook.com/ALS.CoffeePrince\n[association|알리산국가풍경구관리처(2026-05-22)] https://www.ali-nsa.net/zh-tw/event/news/3497\n[2차|2차 보도(ynm.com.tw) — 2026 알리산 대회 특등상] https://www.ynm.com.tw/blog/posts/77%E8%90%AC%E5%85%83%E7%AB%B6%E6%A8%99%E9%98%BF%E9%87%8C%E5%B1%B1%E9%9B%99%E7%89%B9%E7%AD%89%E7%8D%8E-y-%EF%BC%86-m-coffee-%E6%88%90%E7%82%BA2026%E6%9C%80%E5%A4%A7%E5%96%AE%E4%B8%80%E8%B2%B7%E5%AE%B6\n[2차|2차 보도(note.com 2026-11-05) — Taiwan Coffee Auction 26] https://note.com/baristatrainer/n/nea2c0a13d831",
       "field_sources": "사실(품종·고도·가공)=농장 우선 / 등급·점수=기관 우선. 농장 자체 웹사이트 미확인(FB 공식 페이지만 검색 본문에 등장). ACE 결과표에 Zou Zhou Yuan·Fang Cheng-Lun 등재.",
-      "last_checked_at": "2026-12-22",
-      "next_check_at": "2027-01-21",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
       "content_hash": "7feb051a8b7d1a91",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "鄒築園 Zou Zhou Yuan"
+      "alias": "鄒築園 Zou Zhou Yuan",
+      "grade_score": "2026 알리산 엘리트 대회 워시드·허니 특등상(索恩娜 So'ngna) · 2026 Taiwan Coffee Auction 26 2위 91.55(Geisha 내추럴, US$371/kg) [후보 조사·공식 발표 재확인 필요]",
+      "verify_note": "2026 대회 실적(알리산 엘리트 대회 특등상·Auction 26 2위 91.55)은 후보 조사 수집 기준 — 공식 발표 재확인 필요.",
+      "candidate_note": " · 2026 실적 병기(후보 조사 2026-12-23 수집 — 공식 발표 재확인 필요): 2026 알리산 엘리트 대회 워시드·허니 특등상(索恩娜 So'ngna 배치, 워시드 26만·허니 42만 NT$ 낙찰) · 2026 Taiwan Coffee Auction 26 2위 91.55(Geisha 내추럴, US$371/kg) · 2026 대만국제커피전 참가(진행)."
     },
     {
       "id": "tw-zhuo-wu-shan",
@@ -6736,14 +6924,17 @@
       "canonical_key": "tw||zhuo-wu-mountain-hsu-ting-yeh",
       "verification_status": "L3_AUTHORITATIVE",
       "source_tier": "농장+협회",
-      "source_urls": "[farm|卓武山咖啡農場 Zhuo Wu Mountain Coffee Farm] https://www.zhuowucafe.com/about\n[association|Alliance for Coffee Excellence (ACE)] https://allianceforcoffeeexcellence.org/2023-best-of-taiwan/",
+      "source_urls": "[farm|卓武山咖啡農場 Zhuo Wu Mountain Coffee Farm] https://www.zhuowucafe.com/about\n[association|Alliance for Coffee Excellence (ACE)] https://allianceforcoffeeexcellence.org/2023-best-of-taiwan/\n[association|알리산국가풍경구관리처(2026-05-22)] https://www.ali-nsa.net/zh-tw/event/news/3497\n[2차|2차 보도(life.tw) — 2026 알리산 대회 藝伎水洗 특등상 55만 NT$] https://life.tw/article/2026%E9%98%BF%E9%87%8C%E5%B1%B1%E8%8E%8A%E5%9C%92%E5%92%96%E5%95%A1%E5%AA%92%E5%90%88%E6%9C%83-%E8%97%9D%E4%BC%8E%E6%B0%B4%E6%B4%97%E7%B5%84%E7%89%B9%E7%AD%89%E7%8D%8E55%E8%90%AC%E5%BE%97%E6%A8%99-3042459",
       "field_sources": "사실(품종·고도·가공)=농장 우선 / 등급·점수=기관 우선. 공식 사이트 About에 차산촌·Hsu Ting-Yeh·2001 커피 전환 명시. ACE 결과표에도 등재.",
-      "last_checked_at": "2026-12-22",
-      "next_check_at": "2027-01-21",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
       "content_hash": "b04399714e0d2551",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "卓武山咖啡農場 Zhuo Wu Mountain"
+      "alias": "卓武山咖啡農場 Zhuo Wu Mountain",
+      "grade_score": "2026 알리산 엘리트 대회 藝伎水洗 특등상(15kg 55만 NT$ 낙찰) · 워시드/허니 금질상 [후보 조사·공식 발표 재확인 필요]",
+      "verify_note": "2026 알리산 엘리트 대회 실적(藝伎水洗 특등상·워시드/허니 금질상)은 후보 조사 수집 기준 — 공식 발표 재확인 필요.",
+      "candidate_note": " · 2026 실적 병기(후보 조사 2026-12-23 수집 — 공식 발표 재확인 필요): 2026 알리산 엘리트 대회 藝伎水洗 특등상(15kg 55만 NT$ 낙찰) · 워시드/허니 금질상."
     },
     {
       "id": "pg-sigri",
@@ -12133,20 +12324,20 @@
       "canonical_key": "tw||sunlit-taiwan-coffee-farm",
       "verification_status": "L3_AUTHORITATIVE",
       "source_tier": "농장+협회",
-      "source_urls": "[1차|기관 공식(ACE/CoE)] https://farmdirectory.cupofexcellence.org/listing/2-sunlit-taiwan-coffee-farm-taiwan-2024/\n[2차|ACE + 농장 공식 Facebook] https://www.facebook.com/permalink.php?story_fbid=pfbid02hXrB7QPd8CWphLMmH5YU6vzs8b9C8srzKei19HLLs3ayKJYvxXv1WjNuHBfe36DTl&id=100063984281923",
+      "source_urls": "[1차|기관 공식(ACE/CoE)] https://farmdirectory.cupofexcellence.org/listing/2-sunlit-taiwan-coffee-farm-taiwan-2024/\n[2차|ACE + 농장 공식 Facebook] https://www.facebook.com/permalink.php?story_fbid=pfbid02hXrB7QPd8CWphLMmH5YU6vzs8b9C8srzKei19HLLs3ayKJYvxXv1WjNuHBfe36DTl&id=100063984281923\n[2차|ACE Taiwan 2025 결과(기존 COE 기록)] https://allianceforcoffeeexcellence.org/taiwan-2025/\n[2차|2차 보도(note.com 2026-11-05) — Taiwan Coffee Auction 26] https://note.com/baristatrainer/n/nea2c0a13d831",
       "field_sources": "사실(품종·고도·가공)=농장 우선 / 등급·점수=기관 우선. 1차 출처: 기관 공식(ACE/CoE) / 2차 검증: ACE + 농장 공식 Facebook",
-      "last_checked_at": "2026-12-22",
-      "next_check_at": "2027-01-21",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
       "content_hash": "a61a6a30dddf8f0f",
       "conflict_flag": "",
       "image_source": "fallback",
       "alias": "Sunlit Taiwan Coffee Farm · 向陽台灣咖啡",
-      "grade_score": "CoE Taiwan 2024 2위 91.31 Presidential",
+      "grade_score": "CoE Taiwan 2024 2위 91.31 Presidential · 2026 Taiwan Coffee Auction 26 1위 91.90 (2차 보도, 공식 재확인 필요)",
       "source_grade": "기관 공식(ACE/CoE)",
       "verify_source": "ACE + 농장 공식 Facebook",
       "verify_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02hXrB7QPd8CWphLMmH5YU6vzs8b9C8srzKei19HLLs3ayKJYvxXv1WjNuHBfe36DTl&id=100063984281923",
-      "verify_note": "向陽台灣咖啡·2024 Taiwan CoE Presidential·91.31 대조",
-      "candidate_note": "고도 1,300m",
+      "verify_note": "向陽台灣咖啡·2024 Taiwan CoE Presidential·91.31 대조 / 2026 Taiwan Coffee Auction 26 1위 91.90은 2차 보도(note.com 2026-11-05) 기준 — 공식 대회 발표 재확인 필요.",
+      "candidate_note": "고도 1,300m · 2026 Taiwan Coffee Auction 26 1위 91.90 병기(2차 보도 기준·공식 대회 발표 재확인 필요) — 프로듀서 Lin Yen-Chien(92向陽台灣咖啡 Xiangyang Taiwan Coffee), Geisha 허니, 30kg US$12,630(US$421/kg, 낙찰 Zi Ye Coffee). 기존 CoE Taiwan 기록 유지.",
       "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
       "lot": {
         "auction": "CoE Taiwan",
@@ -12686,6 +12877,1318 @@
       "image_source": "fallback",
       "alias": "San Rafael R.Z SHB",
       "candidate_note": "커넥츠커피 카드"
+    },
+    {
+      "id": "th-doi-chaang",
+      "major": "🇹🇭 태국",
+      "country": "태국",
+      "flag": "🇹🇭",
+      "medium": "치앙라이",
+      "minor": "Doi Chaang Coffee Original Co., Ltd. / Doi Chaang farming group",
+      "minor_kind": "farm",
+      "region_farm": "치앙라이 주 매수아이 군 와위 면 · 반 도이창(도이창 마을) — 1,000~1,700m",
+      "farm_station": "Doi Chaang Coffee Original Co., Ltd. / Doi Chaang farming group (2003 등록 · 2008 생산자조직 설립)",
+      "altitude_m": "1,000~1,700",
+      "varieties": "Arabica (공식 \"Arabica species only\")",
+      "processes": "웻 프로세스 — 체리 부상 선별 → 펄핑 → 건식 발효 24h + 습식 발효 24h → 샘물 침지 20~24h → 파티오 7~8일 일조 건조",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인 (공식 GI 특성: 달콤한 향·균형 잡힌 산미·낮은 카페인)",
+        "medium": "미확인 (공식 GI 특성: 달콤한 향·균형 잡힌 산미·낮은 카페인(생두 1.1% 미만))",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇭 태국 태국 🇹🇭 치앙라이 doi chaang coffee original co., ltd. / doi chaang farming group farm 치앙라이 주 매수아이 군 와위 면 · 반 도이창(도이창 마을) — 1,000~1,700m doi chaang coffee original co., ltd. / doi chaang farming group (2003 등록 · 2008 생산자조직 설립) 1,000~1,700 arabica (공식 \"arabica species only\") 웻 프로세스 — 체리 부상 선별 → 펄핑 → 건식 발효 24h + 습식 발효 24h → 샘물 침지 20~24h → 파티오 7~8일 일조 건조 미확인 미확인 (공식 gi 특성: 달콤한 향·균형 잡힌 산미·낮은 카페인) 미확인 (공식 gi 특성: 달콤한 향·균형 잡힌 산미·낮은 카페인(생두 1.1% 미만)) 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "th||doi-chaang-coffee-wawee-mae-suai-chiang-rai",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "농장+협회",
+      "source_urls": "[farm|Doi Chaang Coffee] https://doichaangcoffee.co.th/en/about-us/the-land/\n[farm|Doi Chaang Coffee] https://doichaangcoffee.co.th/en/about-us/from-earth-to-cup/\n[association|EU GI / 일본 지리적표시 등록] https://pd.jgic.jp/en/register/entry/139.html",
+      "field_sources": "사실(고도·가공·품종)=농장 공식 우선 / 지리적표시=EU GI 2015-08 등록·일본 GI 등록 2023-07-20. ※ 행정구역은 치앙라이 주 매수아이 군(와위 면) — 치앙마이가 아님.",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "4f494be7ba36d2ef",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Doi Chaang Coffee / กาแฟดอยช้าง",
+      "grade_score": "EU Geographical Indication (2015-08)",
+      "source_grade": "농장 공식 + EU GI",
+      "verify_source": "EU GI·일본 GI 등록",
+      "verify_url": "https://pd.jgic.jp/en/register/entry/139.html",
+      "verify_note": "고도 1,000~1,700m·두 마을(Doi Chaang·Ban Mai Phatthana)·48시간 발효·생두 카페인 1.1% 미만 일치.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "미기록",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "th-doi-tung",
+      "major": "🇹🇭 태국",
+      "country": "태국",
+      "flag": "🇹🇭",
+      "medium": "치앙라이",
+      "minor": "Mae Fah Luang Foundation under Royal Patronage — Doi Tung Development Project",
+      "minor_kind": "farm",
+      "region_farm": "치앙라이 주 매파루앙 군·매수아이 군 경계 · 도이퉁 개발 프로젝트 구역(93,515 라이 = 149.62km²)",
+      "farm_station": "Mae Fah Luang Foundation under Royal Patronage — Doi Tung Development Project (1988 커피 재배 시작)",
+      "altitude_m": "미확인 (고도표 미공개 — \"비교적 고지대·연평균 22℃\" 표기)",
+      "varieties": "Arabica — Catimor 중심(공식), Caturra·Catuai (doitung.com)",
+      "processes": "미확인 (공식 상세 미표기)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인 (공식: 향긋하고 균형 잡힌 맛)",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇭 태국 태국 🇹🇭 치앙라이 mae fah luang foundation under royal patronage — doi tung development project farm 치앙라이 주 매파루앙 군·매수아이 군 경계 · 도이퉁 개발 프로젝트 구역(93,515 라이 = 149.62km²) mae fah luang foundation under royal patronage — doi tung development project (1988 커피 재배 시작) 미확인 (고도표 미공개 — \"비교적 고지대·연평균 22℃\" 표기) arabica — catimor 중심(공식), caturra·catuai (doitung.com) 미확인 (공식 상세 미표기) 미확인 미확인 미확인 (공식: 향긋하고 균형 잡힌 맛) 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "th||doi-tung-development-project-mae-fah-luang",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "농장+협회",
+      "source_urls": "[farm|Mae Fah Luang Foundation] https://www.maefahluang.org/en/doitung-development-project/\n[farm|DoiTung] https://www.doitung.com/en/cafe-doitung/\n[association|일본 지리적표시 등록] https://www.maff.go.jp/e/policies/intel/gi_act/register/s138.html",
+      "field_sources": "사실(산지·품종·역사)=재단 공식 / 지리적표시=태국 GI·일본 GI 등록 2023-07-20·UNODC 인증.",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "519297fd76bfc6e6",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "DoiTung Coffee / กาแฟดอยตุง",
+      "grade_score": "태국 GI + UNODC 인증 / 일본 GI 등록(2023-07-20)",
+      "source_grade": "재단 공식 + GI",
+      "verify_source": "MAFF GI 등록",
+      "verify_url": "https://www.maff.go.jp/e/policies/intel/gi_act/register/s138.html",
+      "verify_note": "재배 지역(매파루앙·매수아이 경계 149.62km²)·1988년 시작·Catimor 중심·UNODC 인증 일치.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "미기록",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "th-khun-chang-kian",
+      "major": "🇹🇭 태국",
+      "country": "태국",
+      "flag": "🇹🇭",
+      "medium": "치앙마이",
+      "minor": "Khun Chang Khian 고지농업연구훈련소",
+      "minor_kind": "farm",
+      "region_farm": "치앙마이 주 매림 군 · 쿤창키안(도이수텝-도이푸이 국립공원, 1,200~1,400m)",
+      "farm_station": "Khun Chang Khian 고지농업연구훈련소(치앙마이대 농대) · 쿤창키안 마을 농가(몽족 공동체) · kck.coffee",
+      "altitude_m": "1,200~1,300 (연구소) · 마을 1,200~1,400",
+      "varieties": "Catimor(27~30년생, 1986 식재) · Bourbon/Phanokkok(orange bourbon) 등",
+      "processes": "웻 프로세스 (Wet Process)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인 (유통: 베리·초콜릿·와이니)",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇭 태국 태국 🇹🇭 치앙마이 khun chang khian 고지농업연구훈련소 farm 치앙마이 주 매림 군 · 쿤창키안(도이수텝-도이푸이 국립공원, 1,200~1,400m) khun chang khian 고지농업연구훈련소(치앙마이대 농대) · 쿤창키안 마을 농가(몽족 공동체) · kck.coffee 1,200~1,300 (연구소) · 마을 1,200~1,400 catimor(27~30년생, 1986 식재) · bourbon/phanokkok(orange bourbon) 등 웻 프로세스 (wet process) 미확인 미확인 (유통: 베리·초콜릿·와이니) 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "th||khun-chang-khian-research-station-chiang-mai",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "농장+기관(연구소)",
+      "source_urls": "[farm|Khun Chang Kian Coffee Farmer] https://kck.coffee/\n[association|치앙마이대 연구소 논문] https://kuojs.lib.ku.ac.th/index.php/tferj/article/view/6152\n[association|치앙마이대 연구소 소개(지자체)] https://www.lovethailand.org/travel/en/1-Chiang-Mai/16535-Ban-Khun-Chang-Khian.html",
+      "field_sources": "사실(고도·연구소·식재)=치앙마이대 논문(연구소 262라이·1,200~1,300m·연강수 2,495.5mm·연평균 19.8℃·Catimor 1986 식재) / 마을 농가 사이트. ※ 쿤창키안 \"마을\"과 \"고지농업연구훈련소\"는 별개 주체 — 혼동 주의.",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "34bdb8d87f919411",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Khun Chang Kian / ขุนช่างเคี่ยน",
+      "grade_score": "미확인",
+      "source_grade": "마을 농가 사이트 + 치앙마이대 연구소 논문",
+      "verify_source": "치앙마이대 연구소 논문(KUOJ)",
+      "verify_url": "https://kuojs.lib.ku.ac.th/index.php/tferj/article/view/6152",
+      "verify_note": "연구소 면적 262라이·고도 1,200~1,300m·1968년 첫 커피 연구소 유래(마을 안내).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "미기록",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "vn-cau-dat",
+      "major": "🇻🇳 베트남",
+      "country": "베트남",
+      "flag": "🇻🇳",
+      "medium": "럼동 (달랏)",
+      "minor": "Cau Dat Bean MTV Company Limited",
+      "minor_kind": "farm",
+      "region_farm": "럼동 성 달랏 시 쑤언쯔엉 면 까우닷 마을 (Cau Dat–Tram Hanh, 1,500~1,650m)",
+      "farm_station": "Cau Dat Bean MTV Company Limited (까우닷 빈 · 1925년 프랑스 식민기 커피 첫 식재지)",
+      "altitude_m": "1,500~1,650 (공식 1,600m 이상 표기 병행)",
+      "varieties": "Typica, Bourbon, Moka, Catimor (1925년 Moka·Typica·Bourbon 도입 + 2000년대 Catimor)",
+      "processes": "Washed(발효 36~48h·건조 10~12일), Natural(일조 25일), Honey(건조 15~18일), Anaerobic(무접종)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인 (공식: 밝은 산미·꽃향·단 여운)",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇻🇳 베트남 베트남 🇻🇳 럼동 (달랏) cau dat bean mtv company limited farm 럼동 성 달랏 시 쑤언쯔엉 면 까우닷 마을 (cau dat–tram hanh, 1,500~1,650m) cau dat bean mtv company limited (까우닷 빈 · 1925년 프랑스 식민기 커피 첫 식재지) 1,500~1,650 (공식 1,600m 이상 표기 병행) typica, bourbon, moka, catimor (1925년 moka·typica·bourbon 도입 + 2000년대 catimor) washed(발효 36~48h·건조 10~12일), natural(일조 25일), honey(건조 15~18일), anaerobic(무접종) 미확인 미확인 (공식: 밝은 산미·꽃향·단 여운) 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "vn||cau-dat-bean-lam-dong-da-lat",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "농장",
+      "source_urls": "[farm|Cau Dat Bean] https://caudatcoffee.com.vn/gioi-thieu\n[farm|Cau Dat Bean] https://caudatcoffee.com.vn/vietnam-high-altitude-arabica-premium-green-coffee-beans-from-cau-dat-1650m\n[farm|Cau Dat Bean] https://caudatcoffee.com.vn/cau-dat-arabica-green-coffee-beans-premium-high-altitude-coffee-from-vietnam",
+      "field_sources": "사실(고도·품종·가공)=농장 공식 우선. 수출 등급 Screen 16/18·G1·수분 12.5% 이하.",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "5bb4228ac9224435",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Cau Dat Bean / Cầu Đất Arabica",
+      "grade_score": "미확인 (등급 Grade 1 / Screen 16·18)",
+      "source_grade": "농장 공식",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "고도 1,500~1,650m·Cau Dat–Tram Hanh·1925년 도입 품종·가공 방식 일치.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "미기록",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "cn-yct-banka",
+      "major": "🇨🇳 중국",
+      "country": "중국",
+      "flag": "🇨🇳",
+      "medium": "윈난",
+      "minor": "Banka Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "윈난 푸얼 멍롄 · 방카 마을(Banka, 미얀마 접경) — Yunnan Coffee Traders 소유 와싱스테이션",
+      "farm_station": "Banka Washing Station (Yunnan Coffee Traders · wet mill manager Mr. Chen)",
+      "altitude_m": "1,400+",
+      "varieties": "미확인 (Catimor 계열)",
+      "processes": "워시드(Banka), 내추럴(Banka·Aqi Badu 별도 플롯)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇳 중국 중국 🇨🇳 윈난 banka washing station farm 윈난 푸얼 멍롄 · 방카 마을(banka, 미얀마 접경) — yunnan coffee traders 소유 와싱스테이션 banka washing station (yunnan coffee traders · wet mill manager mr. chen) 1,400+ 미확인 (catimor 계열) 워시드(banka), 내추럴(banka·aqi badu 별도 플롯) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cn||yunnan-coffee-traders-banka-washing-station-menglian",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "농장",
+      "source_urls": "[farm|Yunnan Coffee Traders] https://yunnancoffeetraders.com/explore-our-farms/",
+      "field_sources": "사실(지역·고도·가공)=농장(수집·가공 사이트) 우선. 생산 공동체=라후·와족.",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "b1a06cd3392374da",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "YCT Banka Washing Station",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "멍롄·1,400m+·Banka washed·Banka/Aqi Badu natural.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "미기록",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "cn-yct-guiben",
+      "major": "🇨🇳 중국",
+      "country": "중국",
+      "flag": "🇨🇳",
+      "medium": "윈난",
+      "minor": "Guiben",
+      "minor_kind": "farm",
+      "region_farm": "윈난 푸얼 멍롄 · 궈이번(Guiben, 라오스 접경의 차 재배 지역 인근)",
+      "farm_station": "Guiben (Yunnan Coffee Traders farm · Mr. Zhang)",
+      "altitude_m": "1,400+",
+      "varieties": "미확인",
+      "processes": "내추럴(일반 발효·고발효), 허니",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇳 중국 중국 🇨🇳 윈난 guiben farm 윈난 푸얼 멍롄 · 궈이번(guiben, 라오스 접경의 차 재배 지역 인근) guiben (yunnan coffee traders farm · mr. zhang) 1,400+ 미확인 내추럴(일반 발효·고발효), 허니 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cn||yunnan-coffee-traders-guiben-menglian",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "농장",
+      "source_urls": "[farm|Yunnan Coffee Traders] https://yunnancoffeetraders.com/explore-our-farms/",
+      "field_sources": "사실(지역·고도·가공)=농장(수집·가공 사이트) 우선. 생산 공동체=하니·먀오·야오·한족.",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "3cad58928e233836",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "YCT Guiben",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "멍롄·1,400m+·Guiben natural(regular/high ferment)·honey.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "미기록",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "cn-yirong-washing-station",
+      "major": "🇨🇳 중국",
+      "country": "중국",
+      "flag": "🇨🇳",
+      "medium": "윈난",
+      "minor": "Yirong Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "윈난 푸얼 멍롄 · 이롱 와싱스테이션(Yirong, Menglian)",
+      "farm_station": "Yirong Washing Station (Shu from Yunnan · 생산자 Luo Yi (Jean))",
+      "altitude_m": "1,400~1,600",
+      "varieties": "Catimor (P3P4), Sarchimor",
+      "processes": "아나에로빅 내추럴(14일), 허니, 워시드",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인 (수출 로트 No.29: 와인·사탕수수·딸기 / No.9: 구아바·밤·초콜릿)",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇳 중국 중국 🇨🇳 윈난 yirong washing station farm 윈난 푸얼 멍롄 · 이롱 와싱스테이션(yirong, menglian) yirong washing station (shu from yunnan · 생산자 luo yi (jean)) 1,400~1,600 catimor (p3p4), sarchimor 아나에로빅 내추럴(14일), 허니, 워시드 미확인 미확인 (수출 로트 no.29: 와인·사탕수수·딸기 / no.9: 구아바·밤·초콜릿) 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cn||yirong-washing-station-menglian",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "농장",
+      "source_urls": "[farm|Shu from Yunnan] https://shufromyunnan.com/pages/roasters-green-bean-is-here",
+      "field_sources": "사실(지역·고도·품종·가공)=수출·가공 업체(Shu from Yunnan) 우선. 생산자 Luo Yi(Jean).",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "9f70386dc5c28074",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Yirong Washing Station",
+      "grade_score": "Cupping 86.5 (No.29 아나에로빅) · 86 (No.9 허니)",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "멍롄·1,400~1,600m·Catimor P3P4·14일 아나에로빅(No.29)·허니(No.9).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "2025-2026",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "cn-dakaihe-washing-station",
+      "major": "🇨🇳 중국",
+      "country": "중국",
+      "flag": "🇨🇳",
+      "medium": "윈난",
+      "minor": "DAKAIHE Wash Station",
+      "minor_kind": "farm",
+      "region_farm": "윈난 푸얼 · 다카이허 와싱스테이션 (DAKAIHE Wash Station, Pu'er)",
+      "farm_station": "DAKAIHE Wash Station (Shu from Yunnan)",
+      "altitude_m": "1,100~1,300",
+      "varieties": "Catimor",
+      "processes": "워시드 (EU 유기농 인증)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인 (수출 로트 No.11: 아말라키·다크초콜릿·생 푸얼차)",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇳 중국 중국 🇨🇳 윈난 dakaihe wash station farm 윈난 푸얼 · 다카이허 와싱스테이션 (dakaihe wash station, pu'er) dakaihe wash station (shu from yunnan) 1,100~1,300 catimor 워시드 (eu 유기농 인증) 미확인 미확인 (수출 로트 no.11: 아말라키·다크초콜릿·생 푸얼차) 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cn||dakaihe-washing-station-puer",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[farm|Shu from Yunnan] https://shufromyunnan.com/pages/roasters-green-bean-is-here",
+      "field_sources": "사실(지역·고도·가공)=수출·가공 업체(Shu from Yunnan).",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "e2d1426c9c5d33a7",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Dakaihe Washing Station",
+      "grade_score": "Cupping 86 (No.11) · EU Organic",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "푸얼·1,100~1,300m·Catimor·워시드·EU 유기농 인증.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "2024-2025",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "cn-autumn-amber-farm",
+      "major": "🇨🇳 중국",
+      "country": "중국",
+      "flag": "🇨🇳",
+      "medium": "윈난",
+      "minor": "Autumn Amber Farm",
+      "minor_kind": "farm",
+      "region_farm": "윈난 린창(Lincang) · 가을 앰버 농장(Autumn Amber Farm, 평균 고도 1,600m+ — 거대 카르스트 싱크홀 인근)",
+      "farm_station": "Autumn Amber Farm (Lincang)",
+      "altitude_m": "1,600+",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇳 중국 중국 🇨🇳 윈난 autumn amber farm farm 윈난 린창(lincang) · 가을 앰버 농장(autumn amber farm, 평균 고도 1,600m+ — 거대 카르스트 싱크홀 인근) autumn amber farm (lincang) 1,600+ 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cn||autumn-amber-farm-lincang",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회·기관(CoE)",
+      "source_urls": "[association|Yunnan Specialty Coffee] https://www.yunnanspecialtycoffee.com/partner-farms-1",
+      "field_sources": "사실(산지·고도)=수출업체 소개. 수상=2025 Yunnan CoE Pilot Program 1위.",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "53c19e099a07c918",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Autumn Amber Farm",
+      "grade_score": "2025 Yunnan CoE Pilot Program 1위",
+      "source_grade": "CoE 파일럿 수상",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "린창·1,600m+·2025 Yunnan CoE Pilot Program 1위.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "2025",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "cn-tianyu-menglian",
+      "major": "🇨🇳 중국",
+      "country": "중국",
+      "flag": "🇨🇳",
+      "medium": "윈난",
+      "minor": "Menglian Tianyu Coffee Farmers Cooperative",
+      "minor_kind": "farm",
+      "region_farm": "윈난 푸얼 멍롄 · 만마오 마을(Manmao) — 맹롄 톈위 커피농민협동조합",
+      "farm_station": "Menglian Tianyu Coffee Farmers Cooperative (YePing · 2010 창립 · 120ha)",
+      "altitude_m": "1,450~1,750 (Sucafina) / 1,480~1,638 (Yunnan Specialty Coffee)",
+      "varieties": "Catimor",
+      "processes": "아나에로빅 내추럴(밀봉 배럴 10~15일 → 건조대)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인 (수출: 스톤프룻·베리, 시럽 같은 와인 바디)",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇳 중국 중국 🇨🇳 윈난 menglian tianyu coffee farmers cooperative farm 윈난 푸얼 멍롄 · 만마오 마을(manmao) — 맹롄 톈위 커피농민협동조합 menglian tianyu coffee farmers cooperative (yeping · 2010 창립 · 120ha) 1,450~1,750 (sucafina) / 1,480~1,638 (yunnan specialty coffee) catimor 아나에로빅 내추럴(밀봉 배럴 10~15일 → 건조대) 미확인 미확인 (수출: 스톤프룻·베리, 시럽 같은 와인 바디) 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cn||menglian-tianyu-cooperative-manmao",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "농장+수출업체",
+      "source_urls": "[farm|Yunnan Specialty Coffee] https://www.yunnanspecialtycoffee.com/partner-farms-1\n[exporter|Sucafina] https://sucafina.com/na/offerings/menglian-tianyu-anaerobic-natural",
+      "field_sources": "사실(고도·품종·가공)=수출업체(Sucafina) + Yunnan Specialty Coffee 소개.",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "bde3d3ac18274456",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Menglian Tianyu Cooperative",
+      "grade_score": "미확인 (Screen 14+)",
+      "source_grade": "수출업체 Sucafina + Yunnan Specialty Coffee",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "만마오 마을·YePing·2010 창립·120ha·10~15일 아나에로빅 내추럴.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "미기록",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "cn-zuoyuan-farm",
+      "major": "🇨🇳 중국",
+      "country": "중국",
+      "flag": "🇨🇳",
+      "medium": "윈난",
+      "minor": "Zuoyuan Farm",
+      "minor_kind": "farm",
+      "region_farm": "윈난 바오산 루장바(고려공산맥 기슭) · 쭤위안 농장(Zuoyuan Farm, 1998 설립 · Mr. Fan)",
+      "farm_station": "Zuoyuan Farm (Lujiangba, Baoshan)",
+      "altitude_m": "1,100~1,400",
+      "varieties": "Geisha, Bourbon, Typica",
+      "processes": "유기농 재배(양 거름·샘물 관개) · 실험적 가공",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇳 중국 중국 🇨🇳 윈난 zuoyuan farm farm 윈난 바오산 루장바(고려공산맥 기슭) · 쭤위안 농장(zuoyuan farm, 1998 설립 · mr. fan) zuoyuan farm (lujiangba, baoshan) 1,100~1,400 geisha, bourbon, typica 유기농 재배(양 거름·샘물 관개) · 실험적 가공 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cn||zuoyuan-farm-lujiangba-baoshan",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장(소개)",
+      "source_urls": "[association|Yunnan Specialty Coffee] https://www.yunnanspecialtycoffee.com/partner-farms-1",
+      "field_sources": "사실(산지·고도·품종)=수출업체 소개. 수상 이력=Starbucks Reserve 선정 2019~2024 4회.",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "676868fac293478d",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Zuoyuan Farm",
+      "grade_score": "Starbucks Reserve 프로그램 2019~2024 4회 선정",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "바오산 루장바·1,100~1,400m·Geisha/Bourbon/Typica·유기농.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "미기록",
+        "rank": "",
+        "score": "",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "tw-ching-ye-coffee-estate",
+      "major": "🇹🇼 대만",
+      "country": "대만",
+      "flag": "🇹🇼",
+      "medium": "자이",
+      "minor": "Ching Ye Coffee Estate",
+      "minor_kind": "farm",
+      "region_farm": "자이 현 · 청예 커피농장(聯合成青葉咖啡莊園, Ching Ye Coffee Estate)",
+      "farm_station": "Ching Ye Coffee Estate (Yeh Shih-Yuan, 葉世源)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha",
+      "processes": "내추럴 (COE 2025)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇼 대만 대만 🇹🇼 자이 ching ye coffee estate farm 자이 현 · 청예 커피농장(聯合成青葉咖啡莊園, ching ye coffee estate) ching ye coffee estate (yeh shih-yuan, 葉世源) 미확인 gesha 내추럴 (coe 2025) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tw||ching-ye-coffee-estate",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "협회(ACE/COE)",
+      "source_urls": "[association|Alliance for Coffee Excellence — Taiwan 2025 COE] https://allianceforcoffeeexcellence.org/taiwan-2025/\n[association|阿里山국가풍경구 2026 대회 결과] https://www.ali-nsa.net/zh-tw/event/news/3497",
+      "field_sources": "사실(품종·가공·점수·순위)=ACE Cup of Excellence Taiwan 2025 결과표 우선. 2026 알리산 대회=교통부 관광서 알리산국가풍경구관리처 보도",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "5edfa52636585537",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "聯合成青葉咖啡莊園",
+      "grade_score": "COE Taiwan 2025 5위 89.63 · 2026 알리산 엘리트 대회 일조 특등상(鄒築園·최고점 외)",
+      "source_grade": "ACE/COE 결과표",
+      "verify_source": "Alliance for Coffee Excellence",
+      "verify_url": "https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "verify_note": "점수 89.63 · Gesha · 내추럴 (COE 2025) · Ching Ye Coffee Estate (Yeh Shih-Yuan, 葉世源) · Auction $72.00/lb (99.21 lb).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "COE Taiwan 2025 Auction — $72.00/lb",
+        "crop_year": "2025",
+        "rank": "5",
+        "score": "89.63",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "tw-songyue-coffee-manor",
+      "major": "🇹🇼 대만",
+      "country": "대만",
+      "flag": "🇹🇼",
+      "medium": "윈린",
+      "minor": "SONGYUE coffee manor",
+      "minor_kind": "farm",
+      "region_farm": "윈린 현 · 쑹위에 커피 매너(嵩岳咖啡莊園, SONGYUE coffee manor)",
+      "farm_station": "SONGYUE coffee manor (Guo Liang Zhi, 郭亮志)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha",
+      "processes": "내추럴 (COE 2025)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇼 대만 대만 🇹🇼 윈린 songyue coffee manor farm 윈린 현 · 쑹위에 커피 매너(嵩岳咖啡莊園, songyue coffee manor) songyue coffee manor (guo liang zhi, 郭亮志) 미확인 gesha 내추럴 (coe 2025) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tw||songyue-coffee-manor",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "협회(ACE/COE)",
+      "source_urls": "[association|Alliance for Coffee Excellence — Taiwan 2025 COE] https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "field_sources": "사실(품종·가공·점수·순위)=ACE Cup of Excellence Taiwan 2025 결과표 우선",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "ee6dd5a13a035189",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "嵩岳咖啡莊園",
+      "grade_score": "COE Taiwan 2025 7위 89.34",
+      "source_grade": "ACE/COE 결과표",
+      "verify_source": "Alliance for Coffee Excellence",
+      "verify_url": "https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "verify_note": "점수 89.34 · Gesha · 내추럴 (COE 2025) · SONGYUE coffee manor (Guo Liang Zhi, 郭亮志) · Auction $61.50/lb (99.21 lb).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "COE Taiwan 2025 Auction — $61.50/lb",
+        "crop_year": "2025",
+        "rank": "7",
+        "score": "89.34",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "tw-homestead-coffee",
+      "major": "🇹🇼 대만",
+      "country": "대만",
+      "flag": "🇹🇼",
+      "medium": "자이",
+      "minor": "Homestead coffee",
+      "minor_kind": "farm",
+      "region_farm": "자이 현 · 홈스테드 커피(家園莊園, Homestead coffee)",
+      "farm_station": "Homestead coffee (Huang Bo-Wei, 黃柏維)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha",
+      "processes": "허니 (COE 2025)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇼 대만 대만 🇹🇼 자이 homestead coffee farm 자이 현 · 홈스테드 커피(家園莊園, homestead coffee) homestead coffee (huang bo-wei, 黃柏維) 미확인 gesha 허니 (coe 2025) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tw||homestead-coffee",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "협회(ACE/COE)",
+      "source_urls": "[association|Alliance for Coffee Excellence — Taiwan 2025 COE] https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "field_sources": "사실(품종·가공·점수·순위)=ACE Cup of Excellence Taiwan 2025 결과표 우선",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "db498176424dae87",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "家園莊園",
+      "grade_score": "COE Taiwan 2025 8위 89.11",
+      "source_grade": "ACE/COE 결과표",
+      "verify_source": "Alliance for Coffee Excellence",
+      "verify_url": "https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "verify_note": "점수 89.11 · Gesha · 허니 (COE 2025) · Homestead coffee (Huang Bo-Wei, 黃柏維) · Auction $46.00/lb (101.41 lb).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "COE Taiwan 2025 Auction — $46.00/lb",
+        "crop_year": "2025",
+        "rank": "8",
+        "score": "89.11",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "tw-hunter-story-studio",
+      "major": "🇹🇼 대만",
+      "country": "대만",
+      "flag": "🇹🇼",
+      "medium": "자이",
+      "minor": "Hunter Story Studio",
+      "minor_kind": "farm",
+      "region_farm": "자이 현 · 헌터 스토리 스튜디오(獵人書房, Hunter Story Studio)",
+      "farm_station": "Hunter Story Studio (Voyu Poiconx)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha 80% + Purpurascens 20%",
+      "processes": "허니 (COE 2025)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇼 대만 대만 🇹🇼 자이 hunter story studio farm 자이 현 · 헌터 스토리 스튜디오(獵人書房, hunter story studio) hunter story studio (voyu poiconx) 미확인 gesha 80% + purpurascens 20% 허니 (coe 2025) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tw||hunter-story-studio",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "협회(ACE/COE)",
+      "source_urls": "[association|Alliance for Coffee Excellence — Taiwan 2025 COE] https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "field_sources": "사실(품종·가공·점수·순위)=ACE Cup of Excellence Taiwan 2025 결과표 우선",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "f1b0f7d08e37c22a",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "獵人書房",
+      "grade_score": "COE Taiwan 2025 9위 88.95",
+      "source_grade": "ACE/COE 결과표",
+      "verify_source": "Alliance for Coffee Excellence",
+      "verify_url": "https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "verify_note": "점수 88.95 · Gesha 80% + Purpurascens 20% · 허니 (COE 2025) · Hunter Story Studio (Voyu Poiconx) · Auction $33.50/lb (94.8 lb).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "COE Taiwan 2025 Auction — $33.50/lb",
+        "crop_year": "2025",
+        "rank": "9",
+        "score": "88.95",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "tw-alluring-scent-coffee-estate",
+      "major": "🇹🇼 대만",
+      "country": "대만",
+      "flag": "🇹🇼",
+      "medium": "자이",
+      "minor": "Alluring Scent Coffee Estate",
+      "minor_kind": "farm",
+      "region_farm": "자이 현 · 샹샹지우이 커피농장(香香久溢咖啡莊園, Alluring Scent Coffee Estate)",
+      "farm_station": "Alluring Scent Coffee Estate (Wu Jhao-Yun, 吳兆允)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha 75% + SL34 25%",
+      "processes": "내추럴 (COE 2025)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇼 대만 대만 🇹🇼 자이 alluring scent coffee estate farm 자이 현 · 샹샹지우이 커피농장(香香久溢咖啡莊園, alluring scent coffee estate) alluring scent coffee estate (wu jhao-yun, 吳兆允) 미확인 gesha 75% + sl34 25% 내추럴 (coe 2025) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tw||alluring-scent-coffee-estate",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "협회(ACE/COE)",
+      "source_urls": "[association|Alliance for Coffee Excellence — Taiwan 2025 COE] https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "field_sources": "사실(품종·가공·점수·순위)=ACE Cup of Excellence Taiwan 2025 결과표 우선",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "be6e5455a62eefb5",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "香香久溢咖啡莊園",
+      "grade_score": "COE Taiwan 2025 10위 88.71",
+      "source_grade": "ACE/COE 결과표",
+      "verify_source": "Alliance for Coffee Excellence",
+      "verify_url": "https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "verify_note": "점수 88.71 · Gesha 75% + SL34 25% · 내추럴 (COE 2025) · Alluring Scent Coffee Estate (Wu Jhao-Yun, 吳兆允) · Auction $55.50/lb (99.21 lb).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "COE Taiwan 2025 Auction — $55.50/lb",
+        "crop_year": "2025",
+        "rank": "10",
+        "score": "88.71",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "tw-donghong-coffee-farm",
+      "major": "🇹🇼 대만",
+      "country": "대만",
+      "flag": "🇹🇼",
+      "medium": "윈린",
+      "minor": "Donghong Coffee Farm",
+      "minor_kind": "farm",
+      "region_farm": "윈린 현 · 둥훙 커피농장(東泓咖啡莊園, Donghong Coffee Farm)",
+      "farm_station": "Donghong Coffee Farm (Chen Shan-Tung, 陳善東)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha 70% + SL34 30%",
+      "processes": "내추럴 (COE 2025)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇼 대만 대만 🇹🇼 윈린 donghong coffee farm farm 윈린 현 · 둥훙 커피농장(東泓咖啡莊園, donghong coffee farm) donghong coffee farm (chen shan-tung, 陳善東) 미확인 gesha 70% + sl34 30% 내추럴 (coe 2025) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tw||donghong-coffee-farm",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "협회(ACE/COE)",
+      "source_urls": "[association|Alliance for Coffee Excellence — Taiwan 2025 COE] https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "field_sources": "사실(품종·가공·점수·순위)=ACE Cup of Excellence Taiwan 2025 결과표 우선",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "b441a72daf876fc3",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "東泓咖啡莊園",
+      "grade_score": "COE Taiwan 2025 14위 88.53",
+      "source_grade": "ACE/COE 결과표",
+      "verify_source": "Alliance for Coffee Excellence",
+      "verify_url": "https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "verify_note": "점수 88.53 · Gesha 70% + SL34 30% · 내추럴 (COE 2025) · Donghong Coffee Farm (Chen Shan-Tung, 陳善東) · Auction $40.50/lb (110.23 lb).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "COE Taiwan 2025 Auction — $40.50/lb",
+        "crop_year": "2025",
+        "rank": "14",
+        "score": "88.53",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "tw-royal-geisha-estate",
+      "major": "🇹🇼 대만",
+      "country": "대만",
+      "flag": "🇹🇼",
+      "medium": "자이",
+      "minor": "Royal Geisha Estate",
+      "minor_kind": "farm",
+      "region_farm": "자이 현 · 로열 게이샤 에스테이트(皇家藝伎莊園, Royal Geisha Estate)",
+      "farm_station": "Royal Geisha Estate (Huang Yu-Fang, 黃玉芳)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha",
+      "processes": "내추럴 (COE 2025)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇼 대만 대만 🇹🇼 자이 royal geisha estate farm 자이 현 · 로열 게이샤 에스테이트(皇家藝伎莊園, royal geisha estate) royal geisha estate (huang yu-fang, 黃玉芳) 미확인 gesha 내추럴 (coe 2025) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tw||royal-geisha-estate",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "협회(ACE/COE)",
+      "source_urls": "[association|Alliance for Coffee Excellence — Taiwan 2025 COE] https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "field_sources": "사실(품종·가공·점수·순위)=ACE Cup of Excellence Taiwan 2025 결과표 우선",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "3a99ab57ca800f9b",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "皇家藝伎莊園",
+      "grade_score": "COE Taiwan 2025 15위 88.39",
+      "source_grade": "ACE/COE 결과표",
+      "verify_source": "Alliance for Coffee Excellence",
+      "verify_url": "https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "verify_note": "점수 88.39 · Gesha · 내추럴 (COE 2025) · Royal Geisha Estate (Huang Yu-Fang, 黃玉芳) · Auction $42.00/lb (343.92 lb).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "COE Taiwan 2025 Auction — $42.00/lb",
+        "crop_year": "2025",
+        "rank": "15",
+        "score": "88.39",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "tz-machare",
+      "major": "🇹🇿 탄자니아",
+      "country": "탄자니아",
+      "flag": "🇹🇿",
+      "medium": "킬리만자로",
+      "minor": "Machare Coffee Estate",
+      "minor_kind": "farm",
+      "region_farm": "Kilimanjaro · Machare Coffee Estate",
+      "farm_station": "Machare Coffee Estate",
+      "altitude_m": "미확인",
+      "varieties": "Arabica (세부 미확인)",
+      "processes": "Washed, Honey, Anaerobic 실험",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇿 탄자니아 탄자니아 🇹🇿 킬리만자로 machare coffee estate farm kilimanjaro · machare coffee estate 미확인 arabica (세부 미확인) washed, honey, anaerobic 실험 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tz||machare-coffee-estate",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식] https://macharecoffee.com/en/coffee-farm\n[2차|탄자니아 Tea Board(커피 기관 아님)] https://www.teaboard.go.tz/news/a-tea-expert-from-the-board-visits-a-tea-plantation-in-moshi-kilimanjaro",
+      "field_sources": "사실(품종·고도·가공)=농장 우선 / 등급·점수=기관 우선. 1차 출처: 농장 공식 / 2차 검증: 탄자니아 Tea Board(커피 기관 아님)",
+      "last_checked_at": "2026-12-22",
+      "next_check_at": "2027-01-21",
+      "content_hash": "0986df401d5bcbbd",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Machare Coffee Estate",
+      "grade_score": "점수 없음",
+      "source_grade": "농장 공식",
+      "verify_source": "탄자니아 Tea Board(커피 기관 아님)",
+      "verify_url": "https://www.teaboard.go.tz/news/a-tea-expert-from-the-board-visits-a-tea-plantation-in-moshi-kilimanjaro",
+      "verify_note": "동일성은 강하나 커피 협회·기관 원본이 아니라 엄격 기준 L1 유지. 마스터 판단 시 재검토",
+      "candidate_note": "140ha, 고도 최대 1,550m",
+      "next_step": "마스터 판단으로 HELD_L1에서 L3_AUTHORITATIVE 승격(2026-12-23). 독립 공식 원본 확보 후 재검증"
+    },
+    {
+      "id": "et-gesha-village",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "웨스트 오모",
+      "minor": "Gesha Village Coffee Estate",
+      "minor_kind": "farm",
+      "region_farm": "West Omo / Bench Maji 인근 · Gesha Village Coffee Estate",
+      "farm_station": "Gesha Village Coffee Estate",
+      "altitude_m": "미확인",
+      "varieties": "Gesha 1931, Gori Gesha, Illubabor Forest",
+      "processes": "공식 페이지 미표기",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 웨스트 오모 gesha village coffee estate farm west omo / bench maji 인근 · gesha village coffee estate 미확인 gesha 1931, gori gesha, illubabor forest 공식 페이지 미표기 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et||gesha-village-coffee-estate",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식] https://www.geshavillage.com/the-village/\n[2차|SCA 패널 소개(등록부급 아님)] https://sca.coffee/sca-news/podcast/78/east-african-quality-innovation-expo-lectures-2019-a3b78",
+      "field_sources": "사실(품종·고도·가공)=농장 우선 / 등급·점수=기관 우선. 1차 출처: 농장 공식 / 2차 검증: SCA 패널 소개(등록부급 아님)",
+      "last_checked_at": "2026-12-22",
+      "next_check_at": "2027-01-21",
+      "content_hash": "8d2e453ff5b14c7b",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Gesha Village Coffee Estate",
+      "grade_score": "점수 미표기",
+      "source_grade": "농장 공식",
+      "verify_source": "SCA 패널 소개(등록부급 아님)",
+      "verify_url": "https://sca.coffee/sca-news/podcast/78/east-african-quality-innovation-expo-lectures-2019-a3b78",
+      "verify_note": "동일성은 확인되나 협회 원본으로 약해 엄격 기준 L1 유지. 마스터 판단 시 재검토",
+      "candidate_note": "471ha, 커피 341ha 공식 표기",
+      "next_step": "마스터 판단으로 HELD_L1에서 L3_AUTHORITATIVE 승격(2026-12-23). 독립 공식 원본 확보 후 재검증"
+    },
+    {
+      "id": "et-alo-coffee",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Alo Coffee",
+      "minor_kind": "farm",
+      "region_farm": "Sidama, Bensa (Alo Kebele) · Alo Coffee (Alo Washing Station)",
+      "farm_station": "Alo Coffee (Alo Washing Station)",
+      "altitude_m": "미확인",
+      "varieties": "74158 (농장 공식) / 74165 (CoE 2021 랏)",
+      "processes": "Washed, Natural, Controlled Fermentation (농장 공식) / Anaerobic (CoE 2021 랏)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 alo coffee farm sidama, bensa (alo kebele) · alo coffee (alo washing station) alo coffee (alo washing station) 미확인 74158 (농장 공식) / 74165 (coe 2021 랏) washed, natural, controlled fermentation (농장 공식) / anaerobic (coe 2021 랏) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama-bensa|alo-coffee",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장/기관",
+      "source_urls": "[1차|농장 공식 + 기관 공식] https://alo-coffee.com/our-coffee/\n[1차|농장 공식 + 기관 공식] https://allianceforcoffeeexcellence.org/ethiopia-2021/",
+      "field_sources": "품종·가공=농장 공식(74158) / 등급·점수=ACE / 랏 품종·가공=ACE 랏 기준",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "eaf9b8ea015cd31b",
+      "conflict_flag": "CONFLICT_FLAG: 농장 74158·Washed/Natural vs CoE랏 74165·Anaerobic",
+      "image_source": "fallback",
+      "alias": "Alo Village",
+      "grade_score": "CoE Ethiopia 2021 1위 90.60 (기관)",
+      "source_grade": "농장 공식 + 기관 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://alo-coffee.com/our-coffee/ ; https://allianceforcoffeeexcellence.org/ethiopia-2021/",
+      "verify_note": "고도 공식 미확인. 농장 주력 스펙과 CoE 랏 스펙 상이",
+      "candidate_note": "고도 공식 미확인. 농장 주력 스펙과 CoE 랏 스펙 상이",
+      "next_step": "보류: 농장 행/CoE 랏 행 분리 여부 마스터 판단 대기",
+      "lot": {
+        "auction": "CoE Ethiopia",
+        "crop_year": 2021,
+        "rank": "1위",
+        "score": "90.60",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "et-legesse-botasa-dikale",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Legesse Botasa Dikale",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Legesse Botasa Dikale",
+      "farm_station": "Legesse Botasa Dikale",
+      "altitude_m": "미확인",
+      "varieties": "JARC 74158 (랏 기준)",
+      "processes": "Natural (랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 legesse botasa dikale farm sidama · legesse botasa dikale 미확인 jarc 74158 (랏 기준) natural (랏 기준) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|legesse-botasa-dikale",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/ethiopia-2022/",
+      "field_sources": "등급·점수·품종·가공=ACE 랏 기준 / 고도=미확인",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "97706a48ebe1379a",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Legese Botosa Dikale",
+      "grade_score": "CoE Ethiopia 2022 1위 90.69 (기관)",
+      "source_grade": "기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2022/",
+      "verify_note": "고도·세부 케벨레 미확인. ACE 페이지 실접속 확인, 결과표는 동적 로딩이라 점수는 보도 교차확인만(승격 근거 아님)",
+      "candidate_note": "고도·세부 케벨레 미확인. ACE 페이지 실접속 확인, 결과표는 동적 로딩이라 점수는 보도 교차확인만(승격 근거 아님)",
+      "next_step": "L1 유지: 농장 공식/ACE Farm Directory에서 고도 확인 후 재검증",
+      "lot": {
+        "auction": "CoE Ethiopia",
+        "crop_year": 2022,
+        "rank": "1위",
+        "score": "90.69",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "rw-mayogi",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "북부 기쿰비",
+      "minor": "Cooperative Mayogi",
+      "minor_kind": "farm",
+      "region_farm": "Northern Province, Gicumbi (Muko) · Cooperative Mayogi",
+      "farm_station": "Cooperative Mayogi",
+      "altitude_m": "미확인",
+      "varieties": "Bourbon (랏 기준)",
+      "processes": "Washed (랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 북부 기쿰비 cooperative mayogi farm northern province, gicumbi (muko) · cooperative mayogi 미확인 bourbon (랏 기준) washed (랏 기준) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|gicumbi-muko|mayogi",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/rwanda-2018/",
+      "field_sources": "등급·점수=ACE / 품종·가공=ACE 랏 기준 / 고도=미확인",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "10672505f8b0c5a3",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Muyogi (오표기 주의)",
+      "grade_score": "CoE Rwanda 2018 2위 90.06 (기관)",
+      "source_grade": "기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/rwanda-2018/",
+      "verify_note": "고도 미확인, 제2 독립 출처 없음",
+      "candidate_note": "고도 미확인, 제2 독립 출처 없음",
+      "next_step": "L1 유지: 협동조합 공식/ACE Farm Directory 고도 확인",
+      "lot": {
+        "auction": "CoE Rwanda",
+        "crop_year": 2018,
+        "rank": "2위",
+        "score": "90.06",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "rw-murundo",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "서부 니야마셰케",
+      "minor": "Murundo Coffee Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Western Province, Nyamasheke (Mahembe) · Murundo Coffee Washing Station (Kivubelt)",
+      "farm_station": "Murundo Coffee Washing Station (Kivubelt)",
+      "altitude_m": "1708 (CWS) / 1515~1900 (농가)",
+      "varieties": "Bourbon (랏 기준)",
+      "processes": "Washed (Wet processing)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 서부 니야마셰케 murundo coffee washing station farm western province, nyamasheke (mahembe) · murundo coffee washing station (kivubelt) murundo coffee washing station (kivubelt) 1708 (cws) / 1515~1900 (농가) bourbon (랏 기준) washed (wet processing) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|nyamasheke-mahembe|murundo",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(ACE + ACE Farm Directory)] https://allianceforcoffeeexcellence.org/rwanda-2018/\n[1차|기관 공식(ACE + ACE Farm Directory)] https://farmdirectory.cupofexcellence.org/listing/2018-rwanda-90-03-10/",
+      "field_sources": "고도·지역·가공=ACE Farm Directory / 등급·점수=ACE",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "56bea1f32d5384d7",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Murundo CWS",
+      "grade_score": "CoE Rwanda 2018 3위 90.03 (기관)",
+      "source_grade": "기관 공식(ACE + ACE Farm Directory)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/rwanda-2018/ ; https://farmdirectory.cupofexcellence.org/listing/2018-rwanda-90-03-10/",
+      "verify_note": "제미나이 지역 표기 Gihombo를 ACE Farm Directory Mahembe로 정정. CWS 1708m, 농가 1515~1900m. 같은 기관 복수 페이지는 독립으로 세지 않음",
+      "candidate_note": "제미나이 지역 표기 Gihombo를 ACE Farm Directory Mahembe로 정정. CWS 1708m, 농가 1515~1900m. 같은 기관 복수 페이지는 독립으로 세지 않음",
+      "next_step": "L1 유지: 운영사(Kivubelt) 공식 제2 출처 확보 시 L2/L3 검토",
+      "lot": {
+        "auction": "CoE Rwanda",
+        "crop_year": 2018,
+        "rank": "3위",
+        "score": "90.03",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "bi-gitwenge",
+      "major": "🇧🇮 부룬디",
+      "country": "부룬디",
+      "flag": "🇧🇮",
+      "medium": "카얀자",
+      "minor": "Gitwenge Coffee Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Kayanza Province (Gatara) · Gitwenge Coffee Washing Station (Sogestal Kayanza)",
+      "farm_station": "Gitwenge Coffee Washing Station (Sogestal Kayanza)",
+      "altitude_m": "미확인",
+      "varieties": "Bourbon (랏 기준)",
+      "processes": "Washed (랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇮 부룬디 부룬디 🇧🇮 카얀자 gitwenge coffee washing station farm kayanza province (gatara) · gitwenge coffee washing station (sogestal kayanza) gitwenge coffee washing station (sogestal kayanza) 미확인 bourbon (랏 기준) washed (랏 기준) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "bi|kayanza-gatara|gitwenge",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/burundi-2019/",
+      "field_sources": "등급·점수=ACE / 품종·가공=ACE 랏 기준 / 고도=미확인",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "1db782accc4839de",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Gitwenge Coffee Washing Station",
+      "grade_score": "CoE Burundi 2019 2위 89.92 (기관)",
+      "source_grade": "기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/burundi-2019/",
+      "verify_note": "고도 미확인. 기존 bi-gitwe(Gitwe)와 별개, 병합 금지",
+      "candidate_note": "고도 미확인. 기존 bi-gitwe(Gitwe)와 별개, 병합 금지",
+      "next_step": "L1 유지: ACE Farm Directory/운영사 공식 고도 확인",
+      "lot": {
+        "auction": "CoE Burundi",
+        "crop_year": 2019,
+        "rank": "2위",
+        "score": "89.92",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "bi-kiririma",
+      "major": "🇧🇮 부룬디",
+      "country": "부룬디",
+      "flag": "🇧🇮",
+      "medium": "카얀자",
+      "minor": "Kiririma Coffee Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Kayanza Province (Kabarore) · Kiririma Coffee Washing Station (Sogestal Kayanza)",
+      "farm_station": "Kiririma Coffee Washing Station (Sogestal Kayanza)",
+      "altitude_m": "미확인",
+      "varieties": "Bourbon (랏 기준)",
+      "processes": "Washed (랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇮 부룬디 부룬디 🇧🇮 카얀자 kiririma coffee washing station farm kayanza province (kabarore) · kiririma coffee washing station (sogestal kayanza) kiririma coffee washing station (sogestal kayanza) 미확인 bourbon (랏 기준) washed (랏 기준) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "bi|kayanza-kabarore|kiririma",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/burundi-2019/",
+      "field_sources": "등급·점수=ACE / 품종·가공=ACE 랏 기준 / 고도=미확인",
+      "last_checked_at": "2026-12-23",
+      "next_check_at": "2027-01-22",
+      "content_hash": "2c21ab9db3ddb6c0",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Kiririma Coffee Washing Station",
+      "grade_score": "CoE Burundi 2019 4위 89.27 (기관)",
+      "source_grade": "기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/burundi-2019/",
+      "verify_note": "고도 공식 미확인(2차 자료 1880m는 승격 근거로 미채택)",
+      "candidate_note": "고도 공식 미확인(2차 자료 1880m는 승격 근거로 미채택)",
+      "next_step": "L1 유지: ACE Farm Directory/운영사 공식 고도 확인",
+      "lot": {
+        "auction": "CoE Burundi",
+        "crop_year": 2019,
+        "rank": "4위",
+        "score": "89.27",
+        "lot_code": ""
+      }
     }
   ]
 }

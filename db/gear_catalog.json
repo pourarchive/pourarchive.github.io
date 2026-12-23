@@ -17,20 +17,20 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 603,
+      "total": 620,
       "by_major": {
-        "드리퍼": 186,
-        "침출장비": 39,
-        "그라인더": 131,
-        "수동머신": 54,
-        "바스켓": 40,
+        "드리퍼": 188,
+        "침출장비": 41,
+        "그라인더": 138,
+        "수동머신": 55,
+        "바스켓": 42,
         "저울": 16,
         "탬퍼": 36,
         "분배기/WDT": 35,
         "도징/퍽스크린": 32,
         "포터필터": 8,
         "케틀": 13,
-        "기타도구": 13
+        "기타도구": 16
       }
     },
     "grind_bands_um": {
@@ -273,7 +273,7 @@
   "taxonomy": [
     {
       "major": "드리퍼",
-      "count": 186,
+      "count": 188,
       "mediums": [
         {
           "medium": "HARIO",
@@ -926,6 +926,28 @@
           ]
         },
         {
+          "medium": "MHW-3BOMBER",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "MHW-3BOMBER 메테오라이트 드리퍼 (Meteorite)",
+              "id": "mhw-meteorite-dripper"
+            },
+            {
+              "minor": "쓰리바머 엘프 드리퍼 V01/V02 (MHW-3BOMBER Elf Coffee Dripper)",
+              "id": "mhw-3bomber-elf"
+            },
+            {
+              "minor": "쓰리바머 엘프 글래스 드리퍼 V01 (MHW-3BOMBER Elf Glass Coffee Dripper)",
+              "id": "mhw-3bomber-elf-glass"
+            },
+            {
+              "minor": "쓰리바머 에그노트 드리퍼 (MHW-3BOMBER Eggonaut Dripper)",
+              "id": "mhw-3bomber-eggonaut-dripper"
+            }
+          ]
+        },
+        {
           "medium": "April",
           "count": 3,
           "minors": [
@@ -940,24 +962,6 @@
             {
               "minor": "에이프릴 브루어 플라스틱 2.0",
               "id": "april-plastic-v2"
-            }
-          ]
-        },
-        {
-          "medium": "MHW-3BOMBER",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "MHW-3BOMBER 메테오라이트 드리퍼 (Meteorite)",
-              "id": "mhw-meteorite-dripper"
-            },
-            {
-              "minor": "쓰리바머 엘프 드리퍼 V01/V02 (MHW-3BOMBER Elf Coffee Dripper)",
-              "id": "mhw-3bomber-elf"
-            },
-            {
-              "minor": "쓰리바머 엘프 글래스 드리퍼 V01 (MHW-3BOMBER Elf Glass Coffee Dripper)",
-              "id": "mhw-3bomber-elf-glass"
             }
           ]
         },
@@ -1152,6 +1156,16 @@
           ]
         },
         {
+          "medium": "Mark Ceramic",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "마크 세라믹 시그니처 핸드메이드 드리퍼 (Mark Ceramic Signature Series Handmade Dripper · 태국 람빵)",
+              "id": "mark-ceramic-signature-dripper"
+            }
+          ]
+        },
+        {
           "medium": "Mazelab",
           "count": 1,
           "minors": [
@@ -1305,7 +1319,7 @@
     },
     {
       "major": "침출장비",
-      "count": 39,
+      "count": 41,
       "mediums": [
         {
           "medium": "AeroPress",
@@ -1462,6 +1476,20 @@
           ]
         },
         {
+          "medium": "MHW-3BOMBER",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "쓰리바머 커피 바로 아이스 드리퍼 600ml (MHW-3BOMBER Coffee Baro Ice Dripper Cold Drip Coffee Maker)",
+              "id": "mhw-3bomber-coffee-baro-ice-dripper"
+            },
+            {
+              "minor": "쓰리바머 프레시 아이스 드리퍼 (MHW-3BOMBER Fresh Ice Dripper Cold Drip Coffee Maker)",
+              "id": "mhw-3bomber-fresh-ice-dripper"
+            }
+          ]
+        },
+        {
           "medium": "Weber Workshops",
           "count": 2,
           "minors": [
@@ -1569,11 +1597,11 @@
     },
     {
       "major": "그라인더",
-      "count": 131,
+      "count": 138,
       "mediums": [
         {
           "medium": "TIMEMORE",
-          "count": 16,
+          "count": 17,
           "minors": [
             {
               "minor": "타임모어 휘리 01S (Timemore Whirly 01S)",
@@ -1638,6 +1666,56 @@
             {
               "minor": "타임모어 스컬프터 064 (터보 버·필터 전용·단종)",
               "id": "timemore-sculptor-064"
+            },
+            {
+              "minor": "타임모어 체스트넛 C6 (TIMEMORE Chestnut C6)",
+              "id": "timemore-chestnut-c6"
+            }
+          ]
+        },
+        {
+          "medium": "1Zpresso",
+          "count": 10,
+          "minors": [
+            {
+              "minor": "1Zpresso ZP6 Special",
+              "id": "1zpresso-zp6-special"
+            },
+            {
+              "minor": "1Zpresso K-Ultra",
+              "id": "1zpresso-k-ultra"
+            },
+            {
+              "minor": "1Zpresso J-Ultra",
+              "id": "1zpresso-j-ultra"
+            },
+            {
+              "minor": "1Zpresso Q Air",
+              "id": "1zpresso-q-air"
+            },
+            {
+              "minor": "1Zpresso Q2",
+              "id": "1zpresso-q2"
+            },
+            {
+              "minor": "1Zpresso X-Ultra",
+              "id": "1zpresso-x-ultra"
+            },
+            {
+              "minor": "1Zpresso JX-Pro",
+              "id": "1zpresso-jx-pro"
+            },
+            {
+              "minor": "1Zpresso K-Max",
+              "id": "1zpresso-k-max"
+            },
+            {
+              "minor": "1Zpresso J-Max",
+              "id": "1zpresso-j-max"
+            },
+            {
+              "minor": "1Zpresso 다이아몬드 A (1Zpresso Diamond A)",
+              "id": "1zpresso-diamond-a"
             }
           ]
         },
@@ -1688,48 +1766,6 @@
           ]
         },
         {
-          "medium": "1Zpresso",
-          "count": 9,
-          "minors": [
-            {
-              "minor": "1Zpresso ZP6 Special",
-              "id": "1zpresso-zp6-special"
-            },
-            {
-              "minor": "1Zpresso K-Ultra",
-              "id": "1zpresso-k-ultra"
-            },
-            {
-              "minor": "1Zpresso J-Ultra",
-              "id": "1zpresso-j-ultra"
-            },
-            {
-              "minor": "1Zpresso Q Air",
-              "id": "1zpresso-q-air"
-            },
-            {
-              "minor": "1Zpresso Q2",
-              "id": "1zpresso-q2"
-            },
-            {
-              "minor": "1Zpresso X-Ultra",
-              "id": "1zpresso-x-ultra"
-            },
-            {
-              "minor": "1Zpresso JX-Pro",
-              "id": "1zpresso-jx-pro"
-            },
-            {
-              "minor": "1Zpresso K-Max",
-              "id": "1zpresso-k-max"
-            },
-            {
-              "minor": "1Zpresso J-Max",
-              "id": "1zpresso-j-max"
-            }
-          ]
-        },
-        {
           "medium": "Mazzer",
           "count": 8,
           "minors": [
@@ -1764,6 +1800,40 @@
             {
               "minor": "메저 오메가 (Mazzer Omega)",
               "id": "mazzer-omega"
+            }
+          ]
+        },
+        {
+          "medium": "KINGrinder",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "킹그라인더 K4 (KINGrinder K4)",
+              "id": "kingrinder-k4"
+            },
+            {
+              "minor": "킹그라인더 K6 (KINGrinder K6)",
+              "id": "kingrinder-k6"
+            },
+            {
+              "minor": "킹그라인더 P2 (KINGrinder P2)",
+              "id": "kingrinder-p2"
+            },
+            {
+              "minor": "킹그라인더 K0 (KINGrinder K0)",
+              "id": "kingrinder-k0"
+            },
+            {
+              "minor": "킹그라인더 K1 (KINGrinder K1)",
+              "id": "kingrinder-k1"
+            },
+            {
+              "minor": "킹그라인더 K2 (KINGrinder K2)",
+              "id": "kingrinder-k2"
+            },
+            {
+              "minor": "킹그라인더 K7 (KINGrinder K7)",
+              "id": "kingrinder-k7"
             }
           ]
         },
@@ -1824,36 +1894,6 @@
             {
               "minor": "페모북 A5 (Femobook A5)",
               "id": "femobook-a5"
-            }
-          ]
-        },
-        {
-          "medium": "KINGrinder",
-          "count": 6,
-          "minors": [
-            {
-              "minor": "킹그라인더 K4 (KINGrinder K4)",
-              "id": "kingrinder-k4"
-            },
-            {
-              "minor": "킹그라인더 K6 (KINGrinder K6)",
-              "id": "kingrinder-k6"
-            },
-            {
-              "minor": "킹그라인더 P2 (KINGrinder P2)",
-              "id": "kingrinder-p2"
-            },
-            {
-              "minor": "킹그라인더 K0 (KINGrinder K0)",
-              "id": "kingrinder-k0"
-            },
-            {
-              "minor": "킹그라인더 K1 (KINGrinder K1)",
-              "id": "kingrinder-k1"
-            },
-            {
-              "minor": "킹그라인더 K2 (KINGrinder K2)",
-              "id": "kingrinder-k2"
             }
           ]
         },
@@ -2074,6 +2114,24 @@
           ]
         },
         {
+          "medium": "MHW-3BOMBER",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "쓰리바머 F74 내비게이터 (MHW-3BOMBER F74 Navigator)",
+              "id": "mhw-3bomber-f74-navigator"
+            },
+            {
+              "minor": "쓰리바머 프리시전 R3 프로 (MHW-3BOMBER Precision R3 Pro · Blade R3 Pro)",
+              "id": "mhw-3bomber-precision-r3-pro"
+            },
+            {
+              "minor": "쓰리바머 스나이퍼 전동 그라인더 (MHW-3BOMBER Sniper Electric Coffee Grinder)",
+              "id": "mhw-3bomber-sniper-electric"
+            }
+          ]
+        },
+        {
           "medium": "Weber Workshops",
           "count": 3,
           "minors": [
@@ -2116,6 +2174,20 @@
             {
               "minor": "체아도 라이프 X 터치 (Ceado Life X Touch)",
               "id": "ceado-life-x-touch"
+            }
+          ]
+        },
+        {
+          "medium": "DF64 Coffee / DF Grinders",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "DF64 Gen 2 (V2.x)",
+              "id": "df64-gen2"
+            },
+            {
+              "minor": "DF64V Gen 3 (DF64V V3 · 가변 회전수)",
+              "id": "df64v-gen-3"
             }
           ]
         },
@@ -2230,22 +2302,22 @@
           ]
         },
         {
+          "medium": "Bincoo",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "빙쿠 DM11 전동 그라인더 (Bincoo DM11 Electric Coffee Grinder)",
+              "id": "bincoo-dm11"
+            }
+          ]
+        },
+        {
           "medium": "Breville",
           "count": 1,
           "minors": [
             {
               "minor": "브레빌 스마트 그라인더 프로 (Breville Smart Grinder Pro BCG820)",
               "id": "breville-smart-grinder-pro"
-            }
-          ]
-        },
-        {
-          "medium": "DF64 Coffee / DF Grinders",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "DF64 Gen 2 (V2.x)",
-              "id": "df64-gen2"
             }
           ]
         },
@@ -2276,16 +2348,6 @@
             {
               "minor": "레이버드 넥서스 64X (LAYBIRD Nexus 64X)",
               "id": "laybird-nexus-64x"
-            }
-          ]
-        },
-        {
-          "medium": "MHW-3BOMBER",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "쓰리바머 F74 내비게이터 (MHW-3BOMBER F74 Navigator)",
-              "id": "mhw-3bomber-f74-navigator"
             }
           ]
         },
@@ -2333,7 +2395,7 @@
     },
     {
       "major": "수동머신",
-      "count": 54,
+      "count": 55,
       "mediums": [
         {
           "medium": "Flair Espresso",
@@ -2578,6 +2640,16 @@
           ]
         },
         {
+          "medium": "Bincoo",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "빙쿠 H3 포터블 에스프레소 머신 (Bincoo H3 Portable Espresso Machine)",
+              "id": "bincoo-h3-portable-espresso"
+            }
+          ]
+        },
+        {
           "medium": "Cafflano",
           "count": 1,
           "minors": [
@@ -2681,7 +2753,7 @@
     },
     {
       "major": "바스켓",
-      "count": 40,
+      "count": 42,
       "mediums": [
         {
           "medium": "Pesado",
@@ -2872,6 +2944,20 @@
             {
               "minor": "플레어 58 하이플로우 바스켓 18g",
               "id": "flair-58-basket-high-flow"
+            }
+          ]
+        },
+        {
+          "medium": "MHW-3BOMBER",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "쓰리바머 BEP 버터플라이 필터 바스켓 (MHW-3BOMBER BEP Butterfly Coffee Filter Basket)",
+              "id": "mhw-3bomber-bep-butterfly-basket"
+            },
+            {
+              "minor": "쓰리바머 DH 필터 바스켓 58mm (MHW-3BOMBER DH Filter Basket)",
+              "id": "mhw-3bomber-dh-filter-basket"
             }
           ]
         },
@@ -3803,11 +3889,11 @@
     },
     {
       "major": "기타도구",
-      "count": 13,
+      "count": 16,
       "mediums": [
         {
           "medium": "MHW-3BOMBER",
-          "count": 3,
+          "count": 4,
           "minors": [
             {
               "minor": "쓰리바머 에스프레소 칠링볼 30mm 2개 (Espresso Chilling Ball)",
@@ -3820,6 +3906,10 @@
             {
               "minor": "쓰리바머 월넛 태핑 스테이션 (Knock Box Tamping Station 51–58mm)",
               "id": "mhw-tamping-station"
+            },
+            {
+              "minor": "쓰리바머 아로마 커피 서버 (MHW-3BOMBER Aroma Coffee Server · WBrC Champion Collaboration)",
+              "id": "mhw-3bomber-aroma-coffee-server"
             }
           ]
         },
@@ -3866,6 +3956,20 @@
             {
               "minor": "페사도 모듈러 퍽 스크린 홀더 (Modular Puck Screen Holder)",
               "id": "pesado-puck-screen-holder"
+            }
+          ]
+        },
+        {
+          "medium": "Squeaky",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "스퀴키 HOM 아로마 디스플레이 툴 (Squeaky HOM, The Coffee Aroma Display Tool — Tall · 태국)",
+              "id": "squeaky-hom-tall"
+            },
+            {
+              "minor": "스퀴키 스타게이트 커피 파티클 게이트 (Squeaky STARGATE — The Coffee Particle Gate · 태국)",
+              "id": "squeaky-stargate"
             }
           ]
         },
@@ -10176,6 +10280,72 @@
       "search_text": "드리퍼 chemex 케멕스 켐에어 8컵 (chemex chemaer 8 cup, cm-aer8) chemaer · 8컵 (브루어 + 내장 에어레이터) cm-aer8 투명 유리 8컵(40 oz = 1,183ml) — h9in×ø5¼in. 에어레이션 시 10~20 oz 배치 권장 비다공성 붕규산 유리(내부 패들 일체 성형) chemex bonded fp-1·fc-100·fs-100·fsu-100 느림 — 두꺼운 본디드 필터 + 내부 패들로 에어레이션 원뿔(일체형 서버) 스위치 베이스(하리오) 장착 불가 — 케멕스 일체형 서버(콘 드리퍼 구조 아님) 2023-02 발표·출시 $60. chemex가 trendglas(오스트리아 유리) 및 헝가리 바리스타 챔피언 attila molnár와 공동 개발. 하부 벨에 일체 성형한 패들 2개가 원형 스월 시 커피를 뒤섞어 산소를 더하고 온도를 낮춰 추출 후 맛을 바꿈(와인 디캔팅처럼). 브루잉 40 oz까지, 에어레이션 10~20 oz, 와인 25.4 oz까지 가능. 세척: 손세척 또는 식세기. 출처: chemexcoffeemaker.com 제품 페이지, sprudge·daily coffee news(2023-02). 미확인"
     },
     {
+      "id": "mhw-3bomber-eggonaut-dripper",
+      "major": "드리퍼",
+      "medium": "MHW-3BOMBER",
+      "minor": "쓰리바머 에그노트 드리퍼 (MHW-3BOMBER Eggonaut Dripper)",
+      "name": "쓰리바머 에그노트 드리퍼 (MHW-3BOMBER Eggonaut Dripper)",
+      "category": "드리퍼",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "Eggonaut (2025-05 출시 · 휴대용 폴딩 플랫바텀 세트)",
+      "model_code": "Eggonaut Dripper (Set)",
+      "colors": [
+        "미드나이트 블랙"
+      ],
+      "colors_text": "미드나이트 블랙",
+      "spec_size": "접힌 크기 약 100×105×140mm · 무게 약 210g",
+      "material": "Tritan, SUS304 스테인리스, 실리콘, PU, 아연 합금",
+      "compatible_filters": "155 사이즈 플랫바텀 필터 (칼리타 155형)",
+      "flow_profile": "3모드(Flow Control / Practice / Free Brew) — 조절식 플로 스플리터, 31개 균등 타공",
+      "shape": "플랫바텀",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스 없음 — 자체 스탠드·드리퍼·플로 스플리터 일체형 휴대 키트",
+      "img_side_slot": "assets/db/drippers/mhw-3bomber-eggonaut-dripper_side.png",
+      "img_top_slot": "assets/db/drippers/mhw-3bomber-eggonaut-dripper_top.png",
+      "notes": "계란 모양 휴대용 올인원 푸어오버 키트(드리퍼+스탠드+조절식 플로 스플리터+숏·롱 스트랩 크로스바디 파우치). 31개 타공, 3모드, 155 플랫바텀 필터. 접힘 100×105×140mm, 210g. 전자레인지·식기세척기 불가(손세척). 공식가 €68.95(글로벌 US$59). 출처: mhw3bomber.com/zh-cn/products/mhw-3bomber-eggonaut-dripper, bomb3rglobal.com(2025-05-16), 제조사 뉴스 블로그.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/mhw-3bomber-eggonaut-dripper_side.png",
+        "top": "assets/db/drippers/mhw-3bomber-eggonaut-dripper_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 mhw-3bomber 쓰리바머 에그노트 드리퍼 (mhw-3bomber eggonaut dripper) eggonaut (2025-05 출시 · 휴대용 폴딩 플랫바텀 세트) eggonaut dripper (set) 미드나이트 블랙 접힌 크기 약 100×105×140mm · 무게 약 210g tritan, sus304 스테인리스, 실리콘, pu, 아연 합금 155 사이즈 플랫바텀 필터 (칼리타 155형) 3모드(flow control / practice / free brew) — 조절식 플로 스플리터, 31개 균등 타공 플랫바텀 스위치 베이스 없음 — 자체 스탠드·드리퍼·플로 스플리터 일체형 휴대 키트 계란 모양 휴대용 올인원 푸어오버 키트(드리퍼+스탠드+조절식 플로 스플리터+숏·롱 스트랩 크로스바디 파우치). 31개 타공, 3모드, 155 플랫바텀 필터. 접힘 100×105×140mm, 210g. 전자레인지·식기세척기 불가(손세척). 공식가 €68.95(글로벌 us$59). 출처: mhw3bomber.com/zh-cn/products/mhw-3bomber-eggonaut-dripper, bomb3rglobal.com(2025-05-16), 제조사 뉴스 블로그. 미확인"
+    },
+    {
+      "id": "mark-ceramic-signature-dripper",
+      "major": "드리퍼",
+      "medium": "Mark Ceramic",
+      "minor": "마크 세라믹 시그니처 핸드메이드 드리퍼 (Mark Ceramic Signature Series Handmade Dripper · 태국 람빵)",
+      "name": "마크 세라믹 시그니처 핸드메이드 드리퍼 (Mark Ceramic Signature Series Handmade Dripper · 태국 람빵)",
+      "category": "드리퍼",
+      "brand": "Mark Ceramic",
+      "generation_variant": "Signature Series (핸드메이드 · 1~2컵 · 2026-05 공개)",
+      "model_code": "미확인",
+      "colors": [
+        "시그니처 글레이즈 갤러리(개체별 유약 상이)"
+      ],
+      "colors_text": "시그니처 글레이즈 갤러리(개체별 유약 상이)",
+      "spec_size": "1~2컵",
+      "material": "스페클드 스톤웨어(1,200℃ 이상 고온 소성)",
+      "compatible_filters": "원뿔형(V60) 필터",
+      "flow_profile": "정밀 리브 설계(깊이·각도를 조정한 내부 리브로 공기 흐름 균형)",
+      "shape": "원뿔",
+      "angle_deg": "미확인",
+      "compatibility": "스위치 베이스 미확인",
+      "img_side_slot": "assets/db/drippers/mark-ceramic-signature-dripper_side.png",
+      "img_top_slot": "assets/db/drippers/mark-ceramic-signature-dripper_top.png",
+      "notes": "태국 람빵(Lampang) 도자기 공방 \"มาร์คเซรามิค(Mark Ceramic)\"의 핸드메이드 시그니처 드리퍼. 100% 수작업 성형(개체마다 흔적 상이), 1,200℃ 이상 고온 소성으로 열보존, V60 원뿔 필터 호환, 1~2컵, 스페클드 스톤웨어. 가격·치수·각도 미표기. 출처: markceramic.com/shop/ceramicdripper.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/mark-ceramic-signature-dripper_side.png",
+        "top": "assets/db/drippers/mark-ceramic-signature-dripper_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 mark ceramic 마크 세라믹 시그니처 핸드메이드 드리퍼 (mark ceramic signature series handmade dripper · 태국 람빵) signature series (핸드메이드 · 1~2컵 · 2026-05 공개) 미확인 시그니처 글레이즈 갤러리(개체별 유약 상이) 1~2컵 스페클드 스톤웨어(1,200℃ 이상 고온 소성) 원뿔형(v60) 필터 정밀 리브 설계(깊이·각도를 조정한 내부 리브로 공기 흐름 균형) 원뿔 스위치 베이스 미확인 태국 람빵(lampang) 도자기 공방 \"มาร์คเซรามิค(mark ceramic)\"의 핸드메이드 시그니처 드리퍼. 100% 수작업 성형(개체마다 흔적 상이), 1,200℃ 이상 고온 소성으로 열보존, v60 원뿔 필터 호환, 1~2컵, 스페클드 스톤웨어. 가격·치수·각도 미표기. 출처: markceramic.com/shop/ceramicdripper."
+    },
+    {
       "id": "hario-v60-switch-02-glass",
       "major": "침출장비",
       "medium": "HARIO",
@@ -11503,6 +11673,73 @@
       "owned": false,
       "app_default": false,
       "search_text": "침출장비 weber workshops 웨버 로드러너 (weber workshops the roadrunner) the roadrunner (여행용 bird · 노바이패스 진공) the roadrunner 미확인 원두 20~35g, 물 최대 400g 투입 → 커피 최대 350g(350ml). 85mm(카라페 지름)×180mm 높이, 330g(건조) 버진 트라이탄 카라페, 304 스테인리스 드라이브 샤프트·아지테이터, 실리콘 씰 (bpa·bps·pfoa·pfos·프탈레이트 free) 스테인리스 메쉬 재사용 필터 1개 + cafec japan 아바카 종이 필터 150장(전용 틴 케이스) 포함 노바이패스 진공 여과 — 침출 후 윙너트를 돌려 포드를 올리면 아래 진공으로 커피만 통과(바이패스 없음) 원통형 침출 챔버 스위치 베이스 무관 — 독립형 노바이패스 브루어(웨버 bird의 여행용 경량판) 2026 웨버 워크샵 최초 커피 브루어 bird의 여행용 파생. 접이식 양방향(bistable) 핸들, 카라페 안에 수납되는 통합 원두 셀러 3개(각 30g, 편도 밸브), 네오프렌 슬리브, 150장 아바카 필터 포함. 손세척 전용(식세기 불가). 가격 $150. 무게 330g(부속 제외). 출처: weberworkshops.com/products/roadrunner, weberworkshops.com/collections/bestsellers."
+    },
+    {
+      "id": "mhw-3bomber-coffee-baro-ice-dripper",
+      "major": "침출장비",
+      "medium": "MHW-3BOMBER",
+      "minor": "쓰리바머 커피 바로 아이스 드리퍼 600ml (MHW-3BOMBER Coffee Baro Ice Dripper Cold Drip Coffee Maker)",
+      "name": "쓰리바머 커피 바로 아이스 드리퍼 600ml (MHW-3BOMBER Coffee Baro Ice Dripper Cold Drip Coffee Maker)",
+      "category": "침출장비",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "Coffee Baro Ice Dripper (콜드 드립 · 600ml)",
+      "model_code": "Baro Ice Dropping Pot",
+      "colors": [
+        "투명"
+      ],
+      "colors_text": "투명",
+      "spec_size": "600ml · 무게 535g · 분쇄통 약 40g",
+      "material": "PCTG, SUS304 스테인리스, 유리, 실리콘",
+      "compatible_filters": "내장 드립 필터(종이 필터 불필요 — 더블홀 드립 필터)",
+      "flow_profile": "냉수 적하식 — 조절식 적하 속도, 더블홀 드립 필터·넓은 접촉면",
+      "shape": "콜드 드립 타워(적하식)",
+      "angle_deg": "",
+      "compatibility": "콜드 드립 전용 — 600mL",
+      "img_side_slot": "assets/db/drippers/mhw-3bomber-coffee-baro-ice-dripper_side.png",
+      "img_top_slot": "assets/db/drippers/mhw-3bomber-coffee-baro-ice-dripper_top.png",
+      "notes": "냉수 적하식 콜드 드립 메이커. 투명 PCTG 분쇄통(약 40g), 더블홀 드립 필터·넓은 접촉면, 적하 속도 조절, FDA/NSF/ANSI 식품접촉 기준. 600mL·535g. 공식가 €42.95(정가 €53.95, 2026-12-23 세일 중). 출처: mhw3bomber.com/products/mhw-3bomber-ice-drip-coffee-tea-pot.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/mhw-3bomber-coffee-baro-ice-dripper_side.png",
+        "top": "assets/db/drippers/mhw-3bomber-coffee-baro-ice-dripper_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 mhw-3bomber 쓰리바머 커피 바로 아이스 드리퍼 600ml (mhw-3bomber coffee baro ice dripper cold drip coffee maker) coffee baro ice dripper (콜드 드립 · 600ml) baro ice dropping pot 투명 600ml · 무게 535g · 분쇄통 약 40g pctg, sus304 스테인리스, 유리, 실리콘 내장 드립 필터(종이 필터 불필요 — 더블홀 드립 필터) 냉수 적하식 — 조절식 적하 속도, 더블홀 드립 필터·넓은 접촉면 콜드 드립 타워(적하식) 콜드 드립 전용 — 600ml 냉수 적하식 콜드 드립 메이커. 투명 pctg 분쇄통(약 40g), 더블홀 드립 필터·넓은 접촉면, 적하 속도 조절, fda/nsf/ansi 식품접촉 기준. 600ml·535g. 공식가 €42.95(정가 €53.95, 2026-12-23 세일 중). 출처: mhw3bomber.com/products/mhw-3bomber-ice-drip-coffee-tea-pot. 미확인"
+    },
+    {
+      "id": "mhw-3bomber-fresh-ice-dripper",
+      "major": "침출장비",
+      "medium": "MHW-3BOMBER",
+      "minor": "쓰리바머 프레시 아이스 드리퍼 (MHW-3BOMBER Fresh Ice Dripper Cold Drip Coffee Maker)",
+      "name": "쓰리바머 프레시 아이스 드리퍼 (MHW-3BOMBER Fresh Ice Dripper Cold Drip Coffee Maker)",
+      "category": "침출장비",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "Fresh Ice Dripper (2024-08 공개 · 국내 2024-11 표기 · 콜드 드립)",
+      "model_code": "Fresh Ice Drip Coffee Maker",
+      "colors": [
+        "투명",
+        "블랙"
+      ],
+      "colors_text": "투명, 블랙",
+      "spec_size": "약 400ml · 무게 약 620g",
+      "material": "PCTG, SUS304, PP, 실리콘",
+      "compatible_filters": "탈착식 고밀도 필터(내장)",
+      "flow_profile": "정압 적하(일방향 배기 밸브)·정밀 유량 제어 밸브·적하 관찰창",
+      "shape": "콜드 드립 타워(적하식)",
+      "angle_deg": "",
+      "compatibility": "콜드 드립 전용 — 약 400mL",
+      "img_side_slot": "assets/db/drippers/mhw-3bomber-fresh-ice-dripper_side.png",
+      "img_top_slot": "assets/db/drippers/mhw-3bomber-fresh-ice-dripper_top.png",
+      "notes": "2024년 여름 공개·국내 2024-11 출시 표기. 일방향 배기 밸브로 적하 속도 저하 방지·정압 유지, 유량 제어 밸브·적하 관찰창, PCTG·SUS304, 탈착식 고밀도 필터. 400mL·620g. 공식가 €103.95(글로벌 US$90). 국내 84,900원(오늘의집). 출처: mhw3bomber.com/zh-cn/products/mhw-3bomber-fresh-ice-drip-coffee-maker, bomb3rglobal.com, 제조사 발표 블로그.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/mhw-3bomber-fresh-ice-dripper_side.png",
+        "top": "assets/db/drippers/mhw-3bomber-fresh-ice-dripper_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 mhw-3bomber 쓰리바머 프레시 아이스 드리퍼 (mhw-3bomber fresh ice dripper cold drip coffee maker) fresh ice dripper (2024-08 공개 · 국내 2024-11 표기 · 콜드 드립) fresh ice drip coffee maker 투명 블랙 투명, 블랙 약 400ml · 무게 약 620g pctg, sus304, pp, 실리콘 탈착식 고밀도 필터(내장) 정압 적하(일방향 배기 밸브)·정밀 유량 제어 밸브·적하 관찰창 콜드 드립 타워(적하식) 콜드 드립 전용 — 약 400ml 2024년 여름 공개·국내 2024-11 출시 표기. 일방향 배기 밸브로 적하 속도 저하 방지·정압 유지, 유량 제어 밸브·적하 관찰창, pctg·sus304, 탈착식 고밀도 필터. 400ml·620g. 공식가 €103.95(글로벌 us$90). 국내 84,900원(오늘의집). 출처: mhw3bomber.com/zh-cn/products/mhw-3bomber-fresh-ice-drip-coffee-maker, bomb3rglobal.com, 제조사 발표 블로그. 미확인"
     },
     {
       "id": "mahlkonig-x64-sd",
@@ -19588,6 +19825,436 @@
       "search_text": "그라인더 option-o 옵션오 라곰 01 (option-o lagom 01) lagom 01 (102mm 블라인드 버 · 2026–2029 wbrc qualified) lagom 01 블랙 실버 블랙, 실버 전동 플랫 102mm mizen 102om 블라인드 (기본; 98mm 버 캐리어·ssp 102hu·mizen 98om 옵션) cnc 6061-t6 아노다이즈 알루미늄, 핵심 부품 ±0.01mm 스텝리스 마이크로틱 (다이얼 0~10, 숫자 사이 10틱, 틱당 7.5µm) 외부 다이얼 7.5 (마이크로틱) 미확인 (제조사 방법별 수치표 없음; 프렌치프레스~에스프레소) 미확인 (동일) 없음 102mm mizen 102om 블라인드 버(기존 98mm 대비 유효 분쇄면 +18%), pcs(preliminary crushing system) 프리크러셔(102mm 전용), 200~1700 rpm 가변, 에스프레소 설정 최대 6g/s, 잔량 <0.1g, 17×30×36cm, 16kg(영문 페이지; 한국 계정 15.3kg), 호퍼 300g(연속 투입 가능), 마그네틱 그라인드 컵 약 50g·58mm 포터필터 홀더, 자동 퍼지·자동 전원 차단, 모터 1500w 피크(영문; 한국 계정 1300w). 2026–2029 world brewers cup qualified filter grinder(mizen 102om). 가격 us$2,650(2027-02 중순~말 발송 예약), 국내 6,200,000원(option-o.kr). 출처: option-o.com/lagom-01, shop/p/lagom-01, option-o.com/wbrc, option-o.kr/lagom-01. 미확인 0 4 [\"option-o.com/lagom-navi(라인업 비교표 — 98/102mm·무게 표기 혼재)\", \"option-o.kr/shop_view 유통 가격(6,200,000원 — 참고로만)\"] 아니오 미검증 공식 제품·판매·wbrc 페이지 확인. 102mm mizen 102om·7.5µm/tick·200~1700rpm·$2,650. 무게(16kg↔15.3kg)·모터(1500w↔1300w) 표기 차이 → conflicts. 방법별 수치표 없음 → 7단계 미확인. 2026-12-22 false"
     },
     {
+      "id": "timemore-chestnut-c6",
+      "major": "그라인더",
+      "medium": "TIMEMORE",
+      "minor": "타임모어 체스트넛 C6 (TIMEMORE Chestnut C6)",
+      "name": "타임모어 체스트넛 C6 (TIMEMORE Chestnut C6)",
+      "category": "그라인더",
+      "brand": "TIMEMORE",
+      "generation_variant": "Chestnut C6 (2026-10-15 발표 · 2026-11 중국 출시)",
+      "model_code": "Chestnut C6",
+      "colors": [
+        "옵시디언 블랙(월넛 노브)",
+        "던 골드(하드 메이플 노브)",
+        "건메탈 그레이"
+      ],
+      "colors_text": "옵시디언 블랙(월넛 노브), 던 골드(하드 메이플 노브), 건메탈 그레이",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 44mm S2C-044-I 7점(seven-point) (420 스테인리스, 5축 CNC, 55~58 HRC)",
+      "material": "알루미늄 합금(전 금속 바디)·스테인리스·솔리드 우드 노브, 3베어링 구조",
+      "step_unit": "클릭 (상단 외부 다이얼 0~9.0 · 9대그립 · 90클릭 · 15µm/클릭)",
+      "adjust_style": "외부 조절식",
+      "micron_per_step": "15",
+      "espresso_range": "0~2.0 대그립 (0~20클릭) — 제조사 권장 출발점",
+      "brew_range": "푸어오버 6.0~9.0 대그립(60~90클릭) · 프렌치프레스 8.0~9.0 대그립(80~90클릭) · 모카 2.0~4.0 대그립(20~40클릭)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "0~2.0 대그립 (0~20클릭)",
+      "grind_moka": "2.0~4.0 대그립 (20~40클릭)",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "6.0~9.0 대그립 (60~90클릭)",
+      "grind_french_press": "8.0~9.0 대그립 (80~90클릭)",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "15",
+      "grind_source_note": "TIMEMORE 글로벌 스토어 미등재(2026-12-23). 홍콩 공식 유통(Quality Life) 제품 페이지의 \"Official grind suggestions\"(대그립 0~9.0 표기)와 Coffee Gear News 발표 기사 — 대그립 1칸=10클릭(0.015mm×10)이라 클릭 환산 병기.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/timemore-chestnut-c6_side.png",
+      "notes": "2026-10-15 TIMEMORE 베트남 채널이 먼저 공개, 2026-11 중국 판매 시작. 44mm S2C-044-I 7점 코니컬(420 스테인리스·5축 CNC·55~58 HRC, C5 42mm S2C-042-III 대비 유효 분쇄면 30% 증가). 상단 외부 다이얼 0~9.0(9대그립·90클릭·15µm/클릭), 3베어링, 전 금속(알루미늄 합금)+솔리드 우드 노브. 660g, 180×54×185mm, 호퍼 약 30g(발표 리뷰 35g)·캐치컵 25~30g. 제조사 권장 출발점(대그립): 에스프레소 0~2.0, 모카 2.0~4.0, 푸어오버 6.0~9.0, 프렌치 8.0~9.0 — 전통적 중·다크배전 에스프레소용이며 라이트 SOE는 권장하지 않음. 가격: 중국 476 CNY(2026-11 Taobao 예약) ↔ 홍콩 HK$580 ↔ Taobao 2026-12-19 표기 ¥1,040 (상충). 출처: qualitylife.coffee(en/zh) 제품 페이지, coffeegearnews.com(2026-10-17), beanbook.app(2026-12-01).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 3,
+      "rejected_sources": "[\"beanbook.app(AI 정리 — 교차 확인용)\", \"smzdm.com(중국 커뮤니티 정리)\", \"timemore.co.kr(국내 미출시)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 글로벌 스토어 미등재 → 홍콩 공식 유통 상세·전문지 보도·중국 판매 정보로 교차. 44mm S2C-044-I·90클릭·15µm·0~9.0 다이얼·660g 확인. 방법별 차트는 대그립 표기 → 클릭 환산 병기.",
+      "modified_date": "2026-12-23",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"0~2.0 대그립 (0~20클릭)","brew_range":"푸어오버 6.0~9.0 대그립 · 프렌치 8.0~9.0 대그립 · 모카 2.0~4.0 대그립"},"methods":{"turkish":null,"espresso":"0~2.0 대그립(0~20클릭)","moka":"2.0~4.0 대그립(20~40클릭)","aeropress":null,"pourover":"6.0~9.0 대그립(60~90클릭)","french_press":"8.0~9.0 대그립(80~90클릭)","cold_brew":null,"v60":null},"confirmed_methods":4,"url_confirmed_methods":0,"note":"제조사 권장 출발점은 대그립(0~9.0, 1칸=10클릭) 표기. 클릭 환산 병기. 공식 글로벌 스토어 제품 페이지 미등재로 공식 유통·전문지 보도 기준."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.qualitylife.coffee/en/products/timemore-c6-shouyao-modouji","domain":"qualitylife.coffee","kind":"공식 유통(홍콩) 제품 페이지","source":"TIMEMORE Chestnut C6 Manual Grinder"},{"url":"https://coffeegearnews.com/news/timemore-chestnut-c6-launch/","domain":"coffeegearnews.com","kind":"전문지 보도(2026-10-17)","source":"Timemore announces Chestnut C6 hand grinder"},{"url":"https://www.timemore.com/collections/manual-grinders","domain":"timemore.com","kind":"제조사 공식 글로벌 스토어(미등재 확인)","source":"TIMEMORE Manual Coffee Grinders — C6 미등재"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/timemore-chestnut-c6_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 timemore 타임모어 체스트넛 c6 (timemore chestnut c6) chestnut c6 (2026-10-15 발표 · 2026-11 중국 출시) chestnut c6 옵시디언 블랙(월넛 노브) 던 골드(하드 메이플 노브) 건메탈 그레이 옵시디언 블랙(월넛 노브), 던 골드(하드 메이플 노브), 건메탈 그레이 핸드 코니컬 44mm s2c-044-i 7점(seven-point) (420 스테인리스, 5축 cnc, 55~58 hrc) 알루미늄 합금(전 금속 바디)·스테인리스·솔리드 우드 노브, 3베어링 구조 클릭 (상단 외부 다이얼 0~9.0 · 9대그립 · 90클릭 · 15µm/클릭) 외부 조절식 15 0~2.0 대그립 (0~20클릭) — 제조사 권장 출발점 푸어오버 6.0~9.0 대그립(60~90클릭) · 프렌치프레스 8.0~9.0 대그립(80~90클릭) · 모카 2.0~4.0 대그립(20~40클릭) 없음 2026-10-15 timemore 베트남 채널이 먼저 공개, 2026-11 중국 판매 시작. 44mm s2c-044-i 7점 코니컬(420 스테인리스·5축 cnc·55~58 hrc, c5 42mm s2c-042-iii 대비 유효 분쇄면 30% 증가). 상단 외부 다이얼 0~9.0(9대그립·90클릭·15µm/클릭), 3베어링, 전 금속(알루미늄 합금)+솔리드 우드 노브. 660g, 180×54×185mm, 호퍼 약 30g(발표 리뷰 35g)·캐치컵 25~30g. 제조사 권장 출발점(대그립): 에스프레소 0~2.0, 모카 2.0~4.0, 푸어오버 6.0~9.0, 프렌치 8.0~9.0 — 전통적 중·다크배전 에스프레소용이며 라이트 soe는 권장하지 않음. 가격: 중국 476 cny(2026-11 taobao 예약) ↔ 홍콩 hk$580 ↔ taobao 2026-12-19 표기 ¥1,040 (상충). 출처: qualitylife.coffee(en/zh) 제품 페이지, coffeegearnews.com(2026-10-17), beanbook.app(2026-12-01). 미확인 0 3 [\"beanbook.app(ai 정리 — 교차 확인용)\", \"smzdm.com(중국 커뮤니티 정리)\", \"timemore.co.kr(국내 미출시)\"] 아니오 미검증 제조사 글로벌 스토어 미등재 → 홍콩 공식 유통 상세·전문지 보도·중국 판매 정보로 교차. 44mm s2c-044-i·90클릭·15µm·0~9.0 다이얼·660g 확인. 방법별 차트는 대그립 표기 → 클릭 환산 병기. 2026-12-23 false"
+    },
+    {
+      "id": "mhw-3bomber-precision-r3-pro",
+      "major": "그라인더",
+      "medium": "MHW-3BOMBER",
+      "minor": "쓰리바머 프리시전 R3 프로 (MHW-3BOMBER Precision R3 Pro · Blade R3 Pro)",
+      "name": "쓰리바머 프리시전 R3 프로 (MHW-3BOMBER Precision R3 Pro · Blade R3 Pro)",
+      "category": "그라인더",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "Precision R3 Pro (2026 업그레이드 — 티타늄 코팅 버·스레드 캐치컵)",
+      "model_code": "G5847B / US-G5847B-pro",
+      "colors": [
+        "블랙",
+        "실버 (월넛 그립)"
+      ],
+      "colors_text": "블랙, 실버 (월넛 그립)",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 \"Rapidity-3\" 티타늄 코팅 (45° 7성 스타 코어 + 70° 프리즘 코어; 외경 약 39.7mm·내경 약 31.8mm — 제조사 \"시판 48mm 버와 유효 분쇄 내경 동등\")",
+      "material": "SUS304·SUS420·알루미늄 합금·월넛·실리콘",
+      "step_unit": "클릭 (외부 숫자 조절 링 110클릭/회전 · 약 0.015mm/클릭 · 1회전으로 전 구간)",
+      "adjust_style": "외부 조절식",
+      "micron_per_step": "15",
+      "espresso_range": "0~20클릭 (에스프레소)",
+      "brew_range": "모카 20~60 · 푸어오버/사이폰 60~100 · 콜드브루/프렌치프레스 90~110클릭",
+      "grind_turkish": "미확인",
+      "grind_espresso": "0~20클릭",
+      "grind_moka": "20~60클릭",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "60~100클릭 (푸어오버/사이폰)",
+      "grind_french_press": "90~110클릭",
+      "grind_cold_brew": "90~110클릭",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "15",
+      "grind_source_note": "MHW-3BOMBER 대만 공식 페이지(mhw3bombertaiwan.com/products/r3) \"研磨方案參考建議\": 에스프레소 0~20 · 모카 20~60 · 푸어오버/사이폰 60~100 · 콜드브루/프렌치 90~110 (110클릭/회전, 0.015mm/클릭). 미표기 방법은 미확인.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/mhw-3bomber-precision-r3-pro_side.png",
+      "notes": "2024년 Blade R3(G5847B, 48mm 7성 버·마그네틱 캐치컵)의 2026 Pro 업그레이드. 티타늄 진공 코팅 Rapidity-3 버(45° 7성 + 70° 프리즘), 3축 베어링 중축, 외부 숫자 조절 링 110클릭/회전·약 0.015mm/클릭·1회전 전 구간, 11개 대스케일 마크. 5종 시프트(300/400/500/600/850µm) 내장 캐치컵(스레드 체결) + 전용 시프터, 용량 약 20g, 725g, 높이 190mm·지름 50mm·핸들 200mm. ※ 버 지름 표기: 공식 대만 페이지 \"외경 39.7mm·내경 31.8mm, 시판 48mm 버와 유효 내경 동일\" ↔ 해외 유통 다수 \"48mm\". 가격: 브랜드 사이트 US$138.95(2026-12-21) · 글로벌 스토어 $120 · 아마존 $107.99 · 대만 NT$3,280. 출처: bomb3rglobal.com Precision R3 Pro, mhw3bombertaiwan.com/products/r3, 아마존 US-G5847B-pro.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 4,
+      "rejected_sources": "[\"cuisvera.com(유통 $315.76 — 가격 과장)\", \"beanz-eg.com(유통 48mm)\", \"fixcoffee.shop(유통)\", \"mhw-3bombervietnam.com(유통)\", \"cremabench.com / coffeechronicler.com(리뷰 집계)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 글로벌·대만 공식 페이지와 아마존 리스팅 확인. 110클릭/회전·0.015mm·20g·725g·시프트 5종 일치. 버 지름은 제조사 표기(외경 39.7mm)와 유통 표기(48mm)가 달라 양쪽 병기.",
+      "modified_date": "2026-12-23",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"0~20클릭","brew_range":"모카 20~60 · 푸어오버/사이폰 60~100 · 콜드브루/프렌치 90~110클릭"},"methods":{"turkish":null,"espresso":"0~20클릭","moka":"20~60클릭","aeropress":null,"pourover":"60~100클릭","french_press":"90~110클릭","cold_brew":"90~110클릭","v60":null},"confirmed_methods":5,"url_confirmed_methods":5,"note":"제조사(대만 공식) 클릭 기준 차트. 110클릭/회전·0.015mm/클릭."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://bomb3rglobal.com/products/mhw-3bomber-precision-r3-manual-coffee-grinder-1","domain":"bomb3rglobal.com","kind":"제조사 공식 글로벌 스토어","source":"Precision R3 Pro Manual Coffee Grinder"},{"url":"https://mhw3bombertaiwan.com/products/r3","domain":"mhw3bombertaiwan.com","kind":"제조사 공식(대만) 상세·눈금표","source":"利刃 R3 pro 外調式手搖磨豆機"},{"url":"https://www.amazon.com/dp/B0GJRF24LQ","domain":"amazon.com","kind":"제조사 공식 아마존 스토어(MHW-3BOMBER Direct)","source":"MHW-3BOMBER R3 Pro Manual Coffee Grinder (2026 Upgraded)"},{"url":"https://gear.qualitylife.coffee/en/p/mhw-3bomber-precision-r3-pro","domain":"gear.qualitylife.coffee","kind":"가격 확인(집계 — 인용 경로)","source":"Precision R3 Pro — OEM price US$138.95"}],
+      "aggregator_paths": ["gear.qualitylife.coffee(스펙 집계 — 인용 경로로만)"],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/mhw-3bomber-precision-r3-pro_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 mhw-3bomber 쓰리바머 프리시전 r3 프로 (mhw-3bomber precision r3 pro · blade r3 pro) precision r3 pro (2026 업그레이드 — 티타늄 코팅 버·스레드 캐치컵) g5847b / us-g5847b-pro 블랙 실버 (월넛 그립) 블랙, 실버 (월넛 그립) 핸드 코니컬 \"rapidity-3\" 티타늄 코팅 (45° 7성 스타 코어 + 70° 프리즘 코어; 외경 약 39.7mm·내경 약 31.8mm — 제조사 \"시판 48mm 버와 유효 분쇄 내경 동등\") sus304·sus420·알루미늄 합금·월넛·실리콘 클릭 (외부 숫자 조절 링 110클릭/회전 · 약 0.015mm/클릭 · 1회전으로 전 구간) 외부 조절식 15 0~20클릭 (에스프레소) 모카 20~60 · 푸어오버/사이폰 60~100 · 콜드브루/프렌치프레스 90~110클릭 없음 2024년 blade r3(g5847b, 48mm 7성 버·마그네틱 캐치컵)의 2026 pro 업그레이드. 티타늄 진공 코팅 rapidity-3 버(45° 7성 + 70° 프리즘), 3축 베어링 중축, 외부 숫자 조절 링 110클릭/회전·약 0.015mm/클릭·1회전 전 구간, 11개 대스케일 마크. 5종 시프트(300/400/500/600/850µm) 내장 캐치컵(스레드 체결) + 전용 시프터, 용량 약 20g, 725g, 높이 190mm·지름 50mm·핸들 200mm. ※ 버 지름 표기: 공식 대만 페이지 \"외경 39.7mm·내경 31.8mm, 시판 48mm 버와 유효 내경 동일\" ↔ 해외 유통 다수 \"48mm\". 가격: 브랜드 사이트 us$138.95(2026-12-21) · 글로벌 스토어 $120 · 아마존 $107.99 · 대만 nt$3,280. 출처: bomb3rglobal.com precision r3 pro, mhw3bombertaiwan.com/products/r3, 아마존 us-g5847b-pro. 미확인 0 4 [\"cuisvera.com(유통 $315.76 — 가격 과장)\", \"beanz-eg.com(유통 48mm)\", \"fixcoffee.shop(유통)\", \"mhw-3bombervietnam.com(유통)\", \"cremabench.com / coffeechronicler.com(리뷰 집계)\"] 아니오 미검증 제조사 글로벌·대만 공식 페이지와 아마존 리스팅 확인. 110클릭/회전·0.015mm·20g·725g·시프트 5종 일치. 버 지름은 제조사 표기(외경 39.7mm)와 유통 표기(48mm)가 달라 양쪽 병기. 2026-12-23 false"
+    },
+    {
+      "id": "mhw-3bomber-sniper-electric",
+      "major": "그라인더",
+      "medium": "MHW-3BOMBER",
+      "minor": "쓰리바머 스나이퍼 전동 그라인더 (MHW-3BOMBER Sniper Electric Coffee Grinder)",
+      "name": "쓰리바머 스나이퍼 전동 그라인더 (MHW-3BOMBER Sniper Electric Coffee Grinder)",
+      "category": "그라인더",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "Sniper (G5867B 블랙 / G6155W-OS 화이트)",
+      "model_code": "G5867B",
+      "colors": [
+        "블랙",
+        "화이트"
+      ],
+      "colors_text": "블랙, 화이트",
+      "type": "전동",
+      "burr_type_mm": "코니컬 48mm 7코어 티타늄 코팅 SUS420",
+      "material": "알루미늄 합금·SUS420·SUS304·월넛·자석·실리콘·PC",
+      "step_unit": "스텝리스 (포인트 조절 — 가격 집계 사이트 표기)",
+      "adjust_style": "미확인",
+      "micron_per_step": "미확인",
+      "espresso_range": "20~40 (유통 표기 — 공식 미확인)",
+      "brew_range": "푸어오버 70~100 · 사이폰 110~140 (제조사 블로그) · 필터 70~100 (유통)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "20~40 (유통 표기 — 공식 미확인)",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "70~100 (제조사 블로그)",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "MHW-3BOMBER 공식 블로그(푸어오버 70~100·사이폰 110~140), 유통 표기 에스프레소 20~40·필터 70~100. 0~140 스케일 추정되나 전체 차트 미확인.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/mhw-3bomber-sniper-electric_side.png",
+      "notes": "48mm 7코어 티타늄 코팅 SUS420 버, 스텝리스, 단일 도징 30g, 2.6~2.7kg, 115×120×295mm, 24V 출력(AC 200-240V), 자석 탈착식 출구·도징컵, 월넛 패널, 3모드(에스프레소~프렌치프레스). 공식 블로그 레시피: 푸어오버 70~100(89℃·1:15), 사이폰 110~140(92~95℃·1:12). 공식가 US$669(2026-10-11 브랜드 사이트, Quality Life 인용) · 유통 AU$549·SGD570. ※ 에스프레소 20~40은 유통 표기 — 공식 차트 확인 필요. 출처: mhw3bomber.com(전동 그라인더 라인업·커피 아카데미 블로그), yk-coffee.com, hyperbatch.co, kohikona.com(유통).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 5,
+      "rejected_sources": "[\"kohikona.com(유통 — 가격 $378)\", \"percolate.sg(유통)\", \"cremialab.com(유통)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 공식 라인업·블로그(푸어오버 70~100·사이폰 110~140) 확인. 버 48mm 7코어 티타늄·30g·24V·2.6~2.7kg·115×120×295mm은 유통·집계 일치. 조절 위치·스텝리스 세부·에스프레소 눈금 공식 미확인.",
+      "modified_date": "2026-12-23",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"20~40 (유통 표기)","brew_range":"푸어오버 70~100 · 사이폰 110~140"},"methods":{"turkish":null,"espresso":"20~40 (유통 표기 — 공식 미확인)","moka":null,"aeropress":null,"pourover":"70~100","french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":2,"url_confirmed_methods":1,"note":"제조사 블로그에서 푸어오버·사이폰 수치만 확인. 에스프레소 20~40은 유통 표기 — 공식 미확인."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://mhw3bomber.com/collections/electric-grinder-1","domain":"mhw3bomber.com","kind":"제조사 공식 전동 그라인더 라인업","source":"Electric Grinder — MHW-3BOMBER(BOMB3R)"},{"url":"https://mhw3bomber.com/blogs/mhw-3bomber-coffee-academy/difference-between-pour-over-coffee-and-siphon-coffee","domain":"mhw3bomber.com","kind":"제조사 공식 블로그(눈금 예시)","source":"Sniper Electric grinder 70–100 / 110–140"},{"url":"https://gear.qualitylife.coffee/en/p/mhw-3bomber-sniper","domain":"gear.qualitylife.coffee","kind":"가격·스펙 집계(인용 경로)","source":"Sniper — official price US$669, checked 2026-10-11"},{"url":"https://yk-coffee.com/products/mhw-3bomber-g5867b-g6155w-os-sniper","domain":"yk-coffee.com","kind":"해외 유통 상세","source":"MHW-3BOMBER Sniper G5867B — 48mm conical"},{"url":"https://hyperbatch.co/products/sniper-electric-coffee-grinder","domain":"hyperbatch.co","kind":"해외 유통(눈금 범위)","source":"Sniper — Espresso 20-40 / Filter 70-100"}],
+      "aggregator_paths": ["gear.qualitylife.coffee(스펙 집계 — 인용 경로로만)"],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/mhw-3bomber-sniper-electric_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 mhw-3bomber 쓰리바머 스나이퍼 전동 그라인더 (mhw-3bomber sniper electric coffee grinder) sniper (g5867b 블랙 / g6155w-os 화이트) g5867b 블랙 화이트 블랙, 화이트 전동 코니컬 48mm 7코어 티타늄 코팅 sus420 알루미늄 합금·sus420·sus304·월넛·자석·실리콘·pc 스텝리스 (포인트 조절 — 가격 집계 사이트 표기) 미확인 20~40 (유통 표기 — 공식 미확인) 푸어오버 70~100 · 사이폰 110~140 (제조사 블로그) · 필터 70~100 (유통) 없음 48mm 7코어 티타늄 코팅 sus420 버, 스텝리스, 단일 도징 30g, 2.6~2.7kg, 115×120×295mm, 24v 출력(ac 200-240v), 자석 탈착식 출구·도징컵, 월넛 패널, 3모드(에스프레소~프렌치프레스). 공식 블로그 레시피: 푸어오버 70~100(89℃·1:15), 사이폰 110~140(92~95℃·1:12). 공식가 us$669(2026-10-11 브랜드 사이트, quality life 인용) · 유통 au$549·sgd570. ※ 에스프레소 20~40은 유통 표기 — 공식 차트 확인 필요. 출처: mhw3bomber.com(전동 그라인더 라인업·커피 아카데미 블로그), yk-coffee.com, hyperbatch.co, kohikona.com(유통). 0 5 [\"kohikona.com(유통 — 가격 $378)\", \"percolate.sg(유통)\", \"cremialab.com(유통)\"] 아니오 미검증 제조사 공식 라인업·블로그(푸어오버 70~100·사이폰 110~140) 확인. 버 48mm 7코어 티타늄·30g·24v·2.6~2.7kg·115×120×295mm은 유통·집계 일치. 조절 위치·스텝리스 세부·에스프레소 눈금 공식 미확인. 2026-12-23 false"
+    },
+    {
+      "id": "kingrinder-k7",
+      "major": "그라인더",
+      "medium": "KINGrinder",
+      "minor": "킹그라인더 K7 (KINGrinder K7)",
+      "name": "킹그라인더 K7 (KINGrinder K7)",
+      "category": "그라인더",
+      "brand": "KINGrinder",
+      "generation_variant": "K7 (2026 New Arrival — K6 후속)",
+      "model_code": "K7",
+      "colors": [
+        "블랙 (실리콘 슬리브)"
+      ],
+      "colors_text": "블랙 (실리콘 슬리브)",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 53mm 7날(7-edge) 스테인리스",
+      "material": "알루미늄 합금 바디 + 실리콘 슬리브, 스테인리스 버",
+      "step_unit": "클릭 (상단 조절 100클릭/회전 · 15µm/클릭)",
+      "adjust_style": "외부 조절식",
+      "micron_per_step": "15",
+      "espresso_range": "30~40클릭 (에스프레소)",
+      "brew_range": "터키시 20~30 · 모카/에어로프레스 40~50 · 푸어오버 60~80 · 프렌치 80~100클릭",
+      "grind_turkish": "20~30클릭",
+      "grind_espresso": "30~40클릭",
+      "grind_moka": "40~50클릭 (모카포트·에어로프레스 공통)",
+      "grind_aeropress": "40~50클릭 (모카포트·에어로프레스 공통)",
+      "grind_pourover": "60~80클릭",
+      "grind_french_press": "80~100클릭",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "15",
+      "grind_source_note": "KINGrinder K7 공식 PDF 매뉴얼(K7-EN) \"Brewing methods K7\": Turkish 20-30 · Espresso 30-40 · Moka pot/AeroPress 40-50 · Pour-Over 60-80 · French Press 80-100 (1회전 100클릭, 15µm/클릭, 15클릭 이하 금지).",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kingrinder-k7_side.png",
+      "notes": "2026년 신형(K6 후속 · 2026 New Arrival). 53mm 7날 대형 스테인리스 버, 상단 조절 100클릭/회전·15µm/클릭, 영점 보정 링, 자석+베이요넷(1/4회전) 캐치컵, 실리콘 슬리브, 6.35mm(1/4in) 육각 섕크로 전동 드라이버(15~25Nm) 사용 가능, 15클릭 이하 분쇄 금지. 공식 PDF 차트: 터키시 20~30 · 에스프레소 30~40 · 모카포트/에어로프레스 40~50 · 푸어오버 60~80 · 프렌치 80~100클릭. 용량 약 30~35g(리뷰). 가격 $150(9 Bar Benchmark 리뷰). ※ 커뮤니티 지적: 실리콘 슬리브가 보정 링을 밀어 영점이 세션당 수 클릭 밀릴 수 있음 → 슬리브 제거 사용 권장(Asser Christensen, 2026-04-06). 출처: kingrinder.com/k7en, KINGrinder K7-EN PDF 매뉴얼, coffeechronicler.com 리뷰, 9 Bar Benchmark 리뷰(2026-07-13).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 4,
+      "rejected_sources": "[\"wearethemouth.com(리뷰 — 53mm 확인)\", \"brewsimply.co(유통)\", \"shopee.tw(유통)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 공식 페이지·PDF 매뉴얼 확인(클릭·µm·6개 방법 수치). 53mm 버 지름·30~35g 용량은 리뷰·유통 다수. 무게·소재 세부 미확인.",
+      "modified_date": "2026-12-23",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"30~40클릭","brew_range":"터키시 20~30 · 모카/에어로프레스 40~50 · 푸어오버 60~80 · 프렌치 80~100클릭"},"methods":{"turkish":"20~30클릭","espresso":"30~40클릭","moka":"40~50클릭","aeropress":"40~50클릭","pourover":"60~80클릭","french_press":"80~100클릭","cold_brew":null,"v60":null},"confirmed_methods":6,"url_confirmed_methods":6,"note":"제조사 공식 PDF 매뉴얼 클릭 차트. 1회전 100클릭·15µm/클릭."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.kingrinder.com/k7en","domain":"kingrinder.com","kind":"제조사 공식 페이지","source":"KINGrinder K7 — 2026 New Arrival"},{"url":"https://uploads.strikinglycdn.com/files/3e69b2c8-59a3-4467-8821-d5fbc6c7a026/KINGrinder+K7-EN.pdf","domain":"uploads.strikinglycdn.com","kind":"제조사 공식 매뉴얼 PDF","source":"KINGRINDER K7 MANUAL (brew chart)"},{"url":"https://coffeechronicler.com/kingrinder-k7-review/","domain":"coffeechronicler.com","kind":"측정·실사용 리뷰(2026-04-06)","source":"KINGrinder K7 Review"},{"url":"https://www.youtube.com/watch?v=9HOxuT2zl58","domain":"youtube.com","kind":"실사용 벤치마크 리뷰(9 Bar Benchmark, 2026-07-13)","source":"KINGrinder K7 Review — Benchmark Test"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kingrinder-k7_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kingrinder 킹그라인더 k7 (kingrinder k7) k7 (2026 new arrival — k6 후속) k7 블랙 (실리콘 슬리브) 핸드 코니컬 53mm 7날(7-edge) 스테인리스 알루미늄 합금 바디 + 실리콘 슬리브, 스테인리스 버 클릭 (상단 조절 100클릭/회전 · 15µm/클릭) 외부 조절식 15 30~40클릭 (에스프레소) 터키시 20~30 · 모카/에어로프레스 40~50 · 푸어오버 60~80 · 프렌치 80~100클릭 없음 2026년 신형(k6 후속 · 2026 new arrival). 53mm 7날 대형 스테인리스 버, 상단 조절 100클릭/회전·15µm/클릭, 영점 보정 링, 자석+베이요넷(1/4회전) 캐치컵, 실리콘 슬리브, 6.35mm(1/4in) 육각 섕크로 전동 드라이버(15~25nm) 사용 가능, 15클릭 이하 분쇄 금지. 공식 pdf 차트: 터키시 20~30 · 에스프레소 30~40 · 모카포트/에어로프레스 40~50 · 푸어오버 60~80 · 프렌치 80~100클릭. 용량 약 30~35g(리뷰). 가격 $150(9 bar benchmark 리뷰). ※ 커뮤니티 지적: 실리콘 슬리브가 보정 링을 밀어 영점이 세션당 수 클릭 밀릴 수 있음 → 슬리브 제거 사용 권장(asser christensen, 2026-04-06). 출처: kingrinder.com/k7en, kingrinder k7-en pdf 매뉴얼, coffeechronicler.com 리뷰, 9 bar benchmark 리뷰(2026-07-13). 미확인 0 4 [\"wearethemouth.com(리뷰 — 53mm 확인)\", \"brewsimply.co(유통)\", \"shopee.tw(유통)\"] 아니오 미검증 제조사 공식 페이지·pdf 매뉴얼 확인(클릭·µm·6개 방법 수치). 53mm 버 지름·30~35g 용량은 리뷰·유통 다수. 무게·소재 세부 미확인. 2026-12-23 false"
+    },
+    {
+      "id": "1zpresso-diamond-a",
+      "major": "그라인더",
+      "medium": "1Zpresso",
+      "minor": "1Zpresso 다이아몬드 A (1Zpresso Diamond A)",
+      "name": "1Zpresso 다이아몬드 A (1Zpresso Diamond A)",
+      "category": "그라인더",
+      "brand": "1Zpresso",
+      "generation_variant": "Diamond A (2026-04 출시 · 1Zpresso 탁상형 플래그십)",
+      "model_code": "1Z-Diamond A",
+      "colors": [
+        "실버"
+      ],
+      "colors_text": "실버",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 50mm 8각(octagonal) 저탄소·고질소 합금강 (버 8날)",
+      "material": "알루미늄 합금·스테인리스·실리콘 (통합 흡착 베이스)",
+      "step_unit": "클릭 (상단 조절 다이얼 100클릭/회전 · 15µm/클릭 · 1회전 이상 가능)",
+      "adjust_style": "외부 조절식",
+      "micron_per_step": "15",
+      "espresso_range": "미확인 (제조사 \"Grind Settings Reference chart\" 별도 제공 — 수치 미확인)",
+      "brew_range": "미확인 (푸어오버~에스프레소 스타일·라이트~다크 전 구간 대응 표기)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "15",
+      "grind_source_note": "1Zpresso Diamond A 공식 제품 페이지·사용 매뉴얼(2026-04-27) — \"Grind Settings Reference chart\" 언급만 있고 수치표는 본문 미노출. 다이얼 100클릭/회전·0.015mm/클릭·1회전 후 버 간격 약 1.5mm.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/1zpresso-diamond-a_side.png",
+      "notes": "2026-04-23 공식 페이지 공개·출시. 1Zpresso의 첫 탁상형(사이드 크랭크) 핸드 그라인더. 50mm 8각 저탄소·고질소 합금강 코니컬 버, 상단 조절 다이얼 100클릭/회전·15µm/클릭(1회전 거리 약 1.5mm), 접이식 핸들, 통합 흡착 베이스(흡착컵 2개·확장 베이스), 자석 트위스트 캐치빈 80g, 도구 없이 분해. 3kg, 200×140(확장 240)×70mm. 가격 US$699(1zpresso.coffee) · 대만 NT$12,800(정가 NT$16,999) · EU €549(4barista). ※ 무게 \"3kg\"(제품 스펙) vs 페이지 상품 표 \"5kg\"(배송 중량 추정) — 제품 스펙 3kg 채택. 출처: 1zpresso.coffee/diamond-a, product/diamond-a, user-manual-diamond-a, 1zpresso.com.tw/products/diamonda, 4barista.com.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 5,
+      "rejected_sources": "[\"espressocatalog.com(집계)\", \"espressocatalog(가격)\", \"espressocatalog.com(가격 확인 2026-11-07)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 공식 페이지·판매 페이지·사용 매뉴얼·대만 스토어 확인. 50mm 8각 버·100클릭/회전·15µm·80g·3kg·$699. 방법별 수치표 미노출 → 7단계 미확인.",
+      "modified_date": "2026-12-23",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"공식 방법별 수치표 미노출. 다이얼 100클릭/회전·0.015mm/클릭·1회전 약 1.5mm."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://1zpresso.coffee/diamond-a/","domain":"1zpresso.coffee","kind":"제조사 공식 소개","source":"Diamond A — 1Zpresso"},{"url":"https://1zpresso.coffee/product/diamond-a/","domain":"1zpresso.coffee","kind":"제조사 공식 판매 페이지","source":"Diamond A Manual Coffee Grinder — $699"},{"url":"https://1zpresso.coffee/user-manual-diamond-a/","domain":"1zpresso.coffee","kind":"제조사 공식 사용 매뉴얼(2026-04-27)","source":"User Manual – Diamond A"},{"url":"https://www.1zpresso.com.tw/products/diamonda","domain":"1zpresso.com.tw","kind":"제조사 공식 대만 스토어","source":"【1Zpresso】Diamond A — NT$12,800"},{"url":"https://www.4barista.com/1zpresso-diamond-a","domain":"4barista.com","kind":"유통(€549·스펙)","source":"1Zpresso Diamond A"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/1zpresso-diamond-a_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 1zpresso 1zpresso 다이아몬드 a (1zpresso diamond a) diamond a (2026-04 출시 · 1zpresso 탁상형 플래그십) 1z-diamond a 실버 핸드 코니컬 50mm 8각(octagonal) 저탄소·고질소 합금강 (버 8날) 알루미늄 합금·스테인리스·실리콘 (통합 흡착 베이스) 클릭 (상단 조절 다이얼 100클릭/회전 · 15µm/클릭 · 1회전 이상 가능) 외부 조절식 15 미확인 (제조사 \"grind settings reference chart\" 별도 제공 — 수치 미확인) 미확인 (푸어오버~에스프레소 스타일·라이트~다크 전 구간 대응 표기) 없음 2026-04-23 공식 페이지 공개·출시. 1zpresso의 첫 탁상형(사이드 크랭크) 핸드 그라인더. 50mm 8각 저탄소·고질소 합금강 코니컬 버, 상단 조절 다이얼 100클릭/회전·15µm/클릭(1회전 거리 약 1.5mm), 접이식 핸들, 통합 흡착 베이스(흡착컵 2개·확장 베이스), 자석 트위스트 캐치빈 80g, 도구 없이 분해. 3kg, 200×140(확장 240)×70mm. 가격 us$699(1zpresso.coffee) · 대만 nt$12,800(정가 nt$16,999) · eu €549(4barista). ※ 무게 \"3kg\"(제품 스펙) vs 페이지 상품 표 \"5kg\"(배송 중량 추정) — 제품 스펙 3kg 채택. 출처: 1zpresso.coffee/diamond-a, product/diamond-a, user-manual-diamond-a, 1zpresso.com.tw/products/diamonda, 4barista.com. 미확인 0 5 [\"espressocatalog.com(집계)\", \"espressocatalog(가격)\", \"espressocatalog.com(가격 확인 2026-11-07)\"] 아니오 미검증 제조사 공식 페이지·판매 페이지·사용 매뉴얼·대만 스토어 확인. 50mm 8각 버·100클릭/회전·15µm·80g·3kg·$699. 방법별 수치표 미노출 → 7단계 미확인. 2026-12-23 false"
+    },
+    {
+      "id": "df64v-gen-3",
+      "major": "그라인더",
+      "medium": "DF64 Coffee / DF Grinders",
+      "minor": "DF64V Gen 3 (DF64V V3 · 가변 회전수)",
+      "name": "DF64V Gen 3 (DF64V V3 · 가변 회전수)",
+      "category": "그라인더",
+      "brand": "DF64 Coffee / DF Grinders",
+      "generation_variant": "DF64V Gen 3 / V3 (가변 속도)",
+      "model_code": "DF64V Gen 3",
+      "colors": [
+        "블랙",
+        "실버"
+      ],
+      "colors_text": "블랙, 실버",
+      "type": "전동",
+      "burr_type_mm": "플랫 64mm Red Titanium (TiN 코팅, 정격 약 3,000kg)",
+      "material": "알루미늄 바디·CNC 메탈 컵·우드 베이스",
+      "step_unit": "스텝리스 (그라인드 인디케이터 내장)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인",
+      "espresso_range": "미확인 (제조사 방법별 수치표 없음 — 에스프레소·필터·콜드브루 전 구간)",
+      "brew_range": "미확인 (동일)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "DF64 공식 제품 페이지 — 방법별 수치표 없음. 800~1800rpm 가변 회전수 다이얼·스텝리스.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/df64v-gen-3_side.png",
+      "notes": "DF64V 3세대(현행). 64mm Red Titanium 플랫 버, 800~1800rpm 가변 회전수 다이얼, 싱글 도징·싱글 슈트·플라즈마 방전기(Gen 3), 마그네틱 팝코닝 방지판·출구 슈트, 고무 벨로우즈·우드 리드, CNC 메탈 컵. 잔량 최소화 설계. 3.9kg, 20×10×33cm. 가격 US$499(정가 $600). DF64 Gen 2(V2.7, $359)와 별개 행. ※ 조절 방식은 기존 DF64 Gen 2 행과 동일하게 \"외부 다이얼\"로 분류(제조사 표현은 \"custom grind size indicator\", 스텝리스). 출처: df64coffee.com/products/df64v-coffee-grinder, dfgrinders.com/collections/coffee-grinders.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "[\"df64coffee.com/collections/models(판매 목록 — 스펙 근거로만)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 공식 페이지 2곳 확인. 64mm Red Titanium·800~1800rpm·3.9kg·20×10×33cm·$499. 방법별 수치표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-23",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 방법별 수치표 없음. 800~1800rpm 가변·스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://df64coffee.com/products/df64v-coffee-grinder","domain":"df64coffee.com","kind":"제조사 공식 제품 페이지","source":"DF64V Gen 3 Variable Speed Coffee Grinder — $499"},{"url":"https://dfgrinders.com/collections/coffee-grinders","domain":"dfgrinders.com","kind":"제조사 공식(DF Grinders) 라인업","source":"Coffee & Espresso Grinders — DF64V Gen 3 $499"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/df64v-gen-3_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 df64 coffee / df grinders df64v gen 3 (df64v v3 · 가변 회전수) df64v gen 3 / v3 (가변 속도) df64v gen 3 블랙 실버 블랙, 실버 전동 플랫 64mm red titanium (tin 코팅, 정격 약 3,000kg) 알루미늄 바디·cnc 메탈 컵·우드 베이스 스텝리스 (그라인드 인디케이터 내장) 외부 다이얼 미확인 미확인 (제조사 방법별 수치표 없음 — 에스프레소·필터·콜드브루 전 구간) 미확인 (동일) 없음 df64v 3세대(현행). 64mm red titanium 플랫 버, 800~1800rpm 가변 회전수 다이얼, 싱글 도징·싱글 슈트·플라즈마 방전기(gen 3), 마그네틱 팝코닝 방지판·출구 슈트, 고무 벨로우즈·우드 리드, cnc 메탈 컵. 잔량 최소화 설계. 3.9kg, 20×10×33cm. 가격 us$499(정가 $600). df64 gen 2(v2.7, $359)와 별개 행. ※ 조절 방식은 기존 df64 gen 2 행과 동일하게 \"외부 다이얼\"로 분류(제조사 표현은 \"custom grind size indicator\", 스텝리스). 출처: df64coffee.com/products/df64v-coffee-grinder, dfgrinders.com/collections/coffee-grinders. 0 2 [\"df64coffee.com/collections/models(판매 목록 — 스펙 근거로만)\"] 아니오 미검증 제조사 공식 페이지 2곳 확인. 64mm red titanium·800~1800rpm·3.9kg·20×10×33cm·$499. 방법별 수치표 없음 → 7단계 미확인. 2026-12-23 false"
+    },
+    {
+      "id": "bincoo-dm11",
+      "major": "그라인더",
+      "medium": "Bincoo",
+      "minor": "빙쿠 DM11 전동 그라인더 (Bincoo DM11 Electric Coffee Grinder)",
+      "name": "빙쿠 DM11 전동 그라인더 (Bincoo DM11 Electric Coffee Grinder)",
+      "category": "그라인더",
+      "brand": "Bincoo",
+      "generation_variant": "DM11 (2026-10-14 공개 · Kickstarter)",
+      "model_code": "DM11",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "코니컬 38mm 6성(六星) CNC 스틸",
+      "material": "전 금속 바디",
+      "step_unit": "전자식 조절 (연속 미세 조절 + 속도 조절)",
+      "adjust_style": "전자식",
+      "micron_per_step": "미확인",
+      "espresso_range": "미확인",
+      "brew_range": "미확인",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Bincoo 공식 뉴스 블로그(2026-10-14) — 방법별 수치 없음. 전자식 분쇄도 조절·가변 속도.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/bincoo-dm11_side.png",
+      "notes": "2026-10-14 Bincoo 신제품 뉴스·Kickstarter 런칭. 38mm 6성 CNC 스틸 버, 72W 브러시리스 모터, 전자식 분쇄도 조절 + 가변 속도, 수직 배출 구조, 플라즈마 정전기 방지, 상단 누름식 원두 투입, 통합 디스플레이. 약 275mm 높이·180×105mm·2.95kg, 원두통 80~100g, 분쇄통 약 70g. 가격·출시일 미정(Kickstarter) → 보류. 출처: bincoo.com 발표 블로그(2026-10-14).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "[]",
+      "is_composite_range": "아니오",
+      "verification_status": "보류",
+      "verification_note": "제조사 공식 블로그 확인. Kickstarter 단계라 가격·출시일·방법별 수치 미공개 → 보류.",
+      "modified_date": "2026-12-23",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"방법별 수치·가격 미공개(크라우드펀딩 단계)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.bincoo.com/blogs/new-product-news/meet-the-bincoo-dm11-precision-grinding-made-effortless","domain":"bincoo.com","kind":"제조사 공식 신제품 발표(2026-10-14)","source":"Meet the Bincoo DM11"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/bincoo-dm11_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 bincoo 빙쿠 dm11 전동 그라인더 (bincoo dm11 electric coffee grinder) dm11 (2026-10-14 공개 · kickstarter) dm11 미확인 전동 코니컬 38mm 6성(六星) cnc 스틸 전 금속 바디 전자식 조절 (연속 미세 조절 + 속도 조절) 전자식 없음 2026-10-14 bincoo 신제품 뉴스·kickstarter 런칭. 38mm 6성 cnc 스틸 버, 72w 브러시리스 모터, 전자식 분쇄도 조절 + 가변 속도, 수직 배출 구조, 플라즈마 정전기 방지, 상단 누름식 원두 투입, 통합 디스플레이. 약 275mm 높이·180×105mm·2.95kg, 원두통 80~100g, 분쇄통 약 70g. 가격·출시일 미정(kickstarter) → 보류. 출처: bincoo.com 발표 블로그(2026-10-14). 0 1 [] 아니오 보류 제조사 공식 블로그 확인. kickstarter 단계라 가격·출시일·방법별 수치 미공개 → 보류. 2026-12-23 false"
+    },
+    {
       "id": "ikape-alkaid-i9",
       "major": "수동머신",
       "medium": "IKAPE",
@@ -21018,6 +21685,31 @@
       "search_text": "수동머신 la pavoni 라 파보니 에스페르토 — 아빌레 / 컴페텐테 / 에도토 (la pavoni esperto) esperto (아빌레 lplesa01 · 컴페텐테 lplesc01 · 에도토 lplese01) lplesa01 / lplesc01 / lplese01 아빌레 크롬 황동·컴페텐테 골드·에도토 코퍼(로즈 골드) — 보일러 재질: 아빌레·컴페텐테 황동 에도토 구리 아빌레 크롬 황동·컴페텐테 골드·에도토 코퍼(로즈 골드) — 보일러 재질: 아빌레·컴페텐테 황동, 에도토 구리 52mm (필터 장착 내경 52mm; 1컵/2컵/competition 필터 포함) 미확인 (1컵·2컵·competition 필터 포함) 보일러: 아빌레/컴페텐테 황동, 에도토 구리. 그룹: 황동. 레버 손잡이·보일러 캡: 목재, 베이스 크롬 스틸 수동 직접 레버(52mm 그룹), 1.6l 단일 보일러, 950w(220-240v 50/60hz), 보일러 압력 0.8bar, 보일러·그룹 압력계, brewing pressure profiling control(bppc), 온도 스트립·온도 표시등, 압력스탯 경연용 에스프레소 머신. 3종(아빌레·컴페텐테·에도토) 사양 동일, 외관·보일러 재질만 다름. 200×290×410mm(카탈로그; smeg 카탈로그는 포터필터 포함 470×200×505mm), 6.2kg. 구성: 1컵/2컵/competition 필터, 스테인리스 탬퍼, 스쿱, 2스파우트 포터필터, 1홀 스팀 노즐(ø1.5·ø2mm). 출처: lapavoni.com 기술문서·카탈로그 pdf(2022), smeg 그룹 제품 카탈로그(lplese01eu)."
     },
     {
+      "id": "bincoo-h3-portable-espresso",
+      "major": "수동머신",
+      "medium": "Bincoo",
+      "minor": "빙쿠 H3 포터블 에스프레소 머신 (Bincoo H3 Portable Espresso Machine)",
+      "name": "빙쿠 H3 포터블 에스프레소 머신 (Bincoo H3 Portable Espresso Machine)",
+      "category": "수동머신",
+      "brand": "Bincoo",
+      "generation_variant": "H3 (2026-10-14 예고 · \"coming soon\" 출시 전)",
+      "model_code": "H3",
+      "colors": [],
+      "colors_text": "미확인",
+      "portafilter_mm": "58 (바텀리스 포터필터)",
+      "dose_range_g": "18~20g",
+      "material": "미확인",
+      "pressure_preheat_spec": "150W 가열·15,000mAh 배터리·30W 고속충전, 최대 20bar(일정압 9bar 모드·다단 가변압·수동 가변압 3모드), Bluetooth 미니프로그램·디스플레이, 자동 퍼크 배출",
+      "img_45_slot": "assets/db/espresso/bincoo-h3-portable-espresso_45.png",
+      "notes": "2026-10-14 Bincoo 신제품 예고(\"coming soon\"). 58mm 상용 규격 바텀리스 포터필터, 18~20g, 3가지 추출 모드(일정압 9bar·다단 가변압·수동 가변압), 최대 20bar, 150W 히터·15,000mAh 배터리·30W 고속충전, Bluetooth 연결 미니프로그램(추출 파라미터·데이터·예약), 자동 퍼크 배출, 디스플레이. 출시일·가격 미정 → 보류(출시 전). 출처: bincoo.com 발표 블로그(2026-10-14).",
+      "images": {
+        "angle45": "assets/db/espresso/bincoo-h3-portable-espresso_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 bincoo 빙쿠 h3 포터블 에스프레소 머신 (bincoo h3 portable espresso machine) h3 (2026-10-14 예고 · \"coming soon\" 출시 전) h3 미확인 58 (바텀리스 포터필터) 18~20g 150w 가열·15,000mah 배터리·30w 고속충전, 최대 20bar(일정압 9bar 모드·다단 가변압·수동 가변압 3모드), bluetooth 미니프로그램·디스플레이, 자동 퍼크 배출 2026-10-14 bincoo 신제품 예고(\"coming soon\"). 58mm 상용 규격 바텀리스 포터필터, 18~20g, 3가지 추출 모드(일정압 9bar·다단 가변압·수동 가변압), 최대 20bar, 150w 히터·15,000mah 배터리·30w 고속충전, bluetooth 연결 미니프로그램(추출 파라미터·데이터·예약), 자동 퍼크 배출, 디스플레이. 출시일·가격 미정 → 보류(출시 전). 출처: bincoo.com 발표 블로그(2026-10-14)."
+    },
+    {
       "id": "ims-big-bang-21-5",
       "major": "바스켓",
       "medium": "IMS Filtri",
@@ -22097,6 +22789,61 @@
       "owned": false,
       "app_default": false,
       "search_text": "바스켓 bincoo 빙쿠 gykf2437 정밀 타공 바스켓 58.5mm 18–20g a/b 패턴 gykf2437 (sjl-gykf2437-2) 스테인리스 58.5mm 16~18 / 18~20 스테인리스 (cnc 방사형 타공) 해당 없음 (바스켓) 방사형(버스트) 타공으로 채널링 완화. 58.5mm 탬퍼와 맞물림. us$24.61~25.99."
+    },
+    {
+      "id": "mhw-3bomber-bep-butterfly-basket",
+      "major": "바스켓",
+      "medium": "MHW-3BOMBER",
+      "minor": "쓰리바머 BEP 버터플라이 필터 바스켓 (MHW-3BOMBER BEP Butterfly Coffee Filter Basket)",
+      "name": "쓰리바머 BEP 버터플라이 필터 바스켓 (MHW-3BOMBER BEP Butterfly Coffee Filter Basket)",
+      "category": "바스켓",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "BEP Butterfly 2.0 (이중층 · 745홀)",
+      "model_code": "BEP Butterfly Basket",
+      "colors": [],
+      "colors_text": "미확인",
+      "portafilter_mm": "58.5 (58mm) · 53/54mm 겸용(제조사 규격 표기)",
+      "dose_range_g": "15~17g (15g/18g 규격)",
+      "material": "SUS304 스테인리스 (바닥 0.8mm 보강)",
+      "pressure_preheat_spec": "없음(바스켓)",
+      "img_45_slot": "assets/db/espresso/mhw-3bomber-bep-butterfly-basket_45.png",
+      "notes": "제조사 비교표: 745홀(매트릭스 배열), 홀 지름 외곽 0.55mm·내부 0.16mm, 이중층(내층=미세분 차단·외층=추출 효율), 직벽·평저, 15g/18g, 44g/46g, 53/54mm·58mm 겸용. 공식가 €27.95. 출처: mhw3bomber.com/products/bep-butterfly-coffee-filter-2-0, 제조사 DH 발표 블로그 비교표.",
+      "images": {
+        "angle45": "assets/db/espresso/mhw-3bomber-bep-butterfly-basket_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "바스켓 mhw-3bomber 쓰리바머 bep 버터플라이 필터 바스켓 (mhw-3bomber bep butterfly coffee filter basket) bep butterfly 2.0 (이중층 · 745홀) bep butterfly basket 미확인 58.5 (58mm) · 53/54mm 겸용(제조사 규격 표기) 15~17g (15g/18g 규격) sus304 스테인리스 (바닥 0.8mm 보강) 없음(바스켓) 제조사 비교표: 745홀(매트릭스 배열), 홀 지름 외곽 0.55mm·내부 0.16mm, 이중층(내층=미세분 차단·외층=추출 효율), 직벽·평저, 15g/18g, 44g/46g, 53/54mm·58mm 겸용. 공식가 €27.95. 출처: mhw3bomber.com/products/bep-butterfly-coffee-filter-2-0, 제조사 dh 발표 블로그 비교표."
+    },
+    {
+      "id": "mhw-3bomber-dh-filter-basket",
+      "major": "바스켓",
+      "medium": "MHW-3BOMBER",
+      "minor": "쓰리바머 DH 필터 바스켓 58mm (MHW-3BOMBER DH Filter Basket)",
+      "name": "쓰리바머 DH 필터 바스켓 58mm (MHW-3BOMBER DH Filter Basket)",
+      "category": "바스켓",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "DH (Depth) — 중·강배전용 · 580홀 3종 홀 크기",
+      "model_code": "DH Filter Basket",
+      "colors": [
+        "내추럴",
+        "티타늄 블랙",
+        "티타늄 골드",
+        "이리데슨트"
+      ],
+      "colors_text": "내추럴, 티타늄 블랙, 티타늄 골드, 이리데슨트",
+      "portafilter_mm": "58.5 (58mm)",
+      "dose_range_g": "18g",
+      "material": "AISI304 스테인리스",
+      "pressure_preheat_spec": "없음(바스켓)",
+      "img_45_slot": "assets/db/espresso/mhw-3bomber-dh-filter-basket_45.png",
+      "notes": "중·강배전(다크 로스트) 전용 설계. 580홀 동심원 등거리 크로스 배열, 홀 지름 0.2mm(외곽)/0.25mm·0.3mm(내부 교대), 직벽·평저·무홈. 제조사 비교표: BEP 745홀·DEX 872홀·JusBean 1800홀(중국 한정)·DH 580홀. 공식가 €53.95(2026-12-23 품절 표기). 출처: mhw3bomber.com/products/mhw-3bomber-dh-filter-basket, 제조사 발표 블로그.",
+      "images": {
+        "angle45": "assets/db/espresso/mhw-3bomber-dh-filter-basket_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "바스켓 mhw-3bomber 쓰리바머 dh 필터 바스켓 58mm (mhw-3bomber dh filter basket) dh (depth) — 중·강배전용 · 580홀 3종 홀 크기 dh filter basket 내추럴 티타늄 블랙 티타늄 골드 이리데슨트 내추럴, 티타늄 블랙, 티타늄 골드, 이리데슨트 58.5 (58mm) 18g aisi304 스테인리스 없음(바스켓) 중·강배전(다크 로스트) 전용 설계. 580홀 동심원 등거리 크로스 배열, 홀 지름 0.2mm(외곽)/0.25mm·0.3mm(내부 교대), 직벽·평저·무홈. 제조사 비교표: bep 745홀·dex 872홀·jusbean 1800홀(중국 한정)·dh 580홀. 공식가 €53.95(2026-12-23 품절 표기). 출처: mhw3bomber.com/products/mhw-3bomber-dh-filter-basket, 제조사 발표 블로그."
     },
     {
       "id": "timemore-black-mirror-basic-3-link",
@@ -26519,6 +27266,88 @@
       "owned": false,
       "app_default": false,
       "search_text": "기타도구 nucleus coffee tools 뉴클리어스 파라곤 에스프레소 칠링락 세트 (paragon espresso) 칠링락 30mm 4개 + 마운트 2개 pg-espresso 블랙·골드 마운트 파라곤 칠링락 ø30mm · 마운트 34×120mm sus304 + 티타늄 코팅, 글리세린·물 코어 에스프레소 컵 미확인 높이 조절 마운트, 샷을 식히지 않고 향만 잡음 fda 식품 안전 소재. 컵 마운트는 실리콘 그립."
+    },
+    {
+      "id": "mhw-3bomber-aroma-coffee-server",
+      "major": "기타도구",
+      "medium": "MHW-3BOMBER",
+      "minor": "쓰리바머 아로마 커피 서버 (MHW-3BOMBER Aroma Coffee Server · WBrC Champion Collaboration)",
+      "name": "쓰리바머 아로마 커피 서버 (MHW-3BOMBER Aroma Coffee Server · WBrC Champion Collaboration)",
+      "category": "기타도구",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "2019 WBrC 챔피언 두지아닝(Jianing Du) 협업 (2025-09-30 공개)",
+      "model_code": "미확인",
+      "colors": [
+        "투명(글라스)"
+      ],
+      "colors_text": "투명(글라스)",
+      "series": "WBrC Champion Collaboration",
+      "spec_size": "미확인",
+      "material": "유리",
+      "fit_mm": "",
+      "weight_g": "미확인",
+      "spec_detail": "디퓨저 뚜껑 6출구·12 플로 가이드, 좁은 목·마이크로 확산 주입구, 원뿔·평바텀 드리퍼 호환, 칠링 액세서리 호환, 미니 드리퍼 겸용",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "2019 월드 브루어스 컵 챔피언 두지아닝(중국)에서 영감을 받은 아로마 보존 서버. 공식가 €121.95, 2026-12-23 기준 품절(Sold Out). 출처: mhw3bomber.com/zh-cn/products/mhw-3bomber-aroma-coffee-server.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 mhw-3bomber 쓰리바머 아로마 커피 서버 (mhw-3bomber aroma coffee server · wbrc champion collaboration) 2019 wbrc 챔피언 두지아닝(jianing du) 협업 (2025-09-30 공개) 미확인 투명(글라스) wbrc champion collaboration 유리 디퓨저 뚜껑 6출구·12 플로 가이드, 좁은 목·마이크로 확산 주입구, 원뿔·평바텀 드리퍼 호환, 칠링 액세서리 호환, 미니 드리퍼 겸용 2019 월드 브루어스 컵 챔피언 두지아닝(중국)에서 영감을 받은 아로마 보존 서버. 공식가 €121.95, 2026-12-23 기준 품절(sold out). 출처: mhw3bomber.com/zh-cn/products/mhw-3bomber-aroma-coffee-server."
+    },
+    {
+      "id": "squeaky-hom-tall",
+      "major": "기타도구",
+      "medium": "Squeaky",
+      "minor": "스퀴키 HOM 아로마 디스플레이 툴 (Squeaky HOM, The Coffee Aroma Display Tool — Tall · 태국)",
+      "name": "스퀴키 HOM 아로마 디스플레이 툴 (Squeaky HOM, The Coffee Aroma Display Tool — Tall · 태국)",
+      "category": "기타도구",
+      "brand": "Squeaky",
+      "generation_variant": "HOM Tall (오리지널 · 태국 논타부리)",
+      "model_code": "HOM",
+      "colors": [
+        "오리지널 + 알루미늄 마그네틱 스탠드(골드·실버·블랙)"
+      ],
+      "colors_text": "오리지널 + 알루미늄 마그네틱 스탠드(골드·실버·블랙)",
+      "series": "HOM",
+      "spec_size": "7×7×21cm · 0.25kg",
+      "material": "미확인 (금속 시트 내장 · 알루미늄 플라워 버전)",
+      "fit_mm": "",
+      "weight_g": "250",
+      "spec_detail": "마그네틱 스티커 베이스로 바·테이블에 부착, 커피 향을 맡기 위한 아로마 디스플레이 툴(일본 수상 표기)",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "태국 논타부리 \"Squeaky\" 브랜드(2023 설립). \"HOM\"은 태국어로 \"좋은 향\". 일본 어워드 수상 표기. $39~45. 출처: squeaky.coffee/product/hom-the-coffee-aroma-display-tool/.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 squeaky 스퀴키 hom 아로마 디스플레이 툴 (squeaky hom, the coffee aroma display tool — tall · 태국) hom tall (오리지널 · 태국 논타부리) hom 오리지널 + 알루미늄 마그네틱 스탠드(골드·실버·블랙) 7×7×21cm · 0.25kg 미확인 (금속 시트 내장 · 알루미늄 플라워 버전) 250 마그네틱 스티커 베이스로 바·테이블에 부착, 커피 향을 맡기 위한 아로마 디스플레이 툴(일본 수상 표기) 태국 논타부리 \"squeaky\" 브랜드(2023 설립). \"hom\"은 태국어로 \"좋은 향\". 일본 어워드 수상 표기. $39~45. 출처: squeaky.coffee/product/hom-the-coffee-aroma-display-tool/."
+    },
+    {
+      "id": "squeaky-stargate",
+      "major": "기타도구",
+      "medium": "Squeaky",
+      "minor": "스퀴키 스타게이트 커피 파티클 게이트 (Squeaky STARGATE — The Coffee Particle Gate · 태국)",
+      "name": "스퀴키 스타게이트 커피 파티클 게이트 (Squeaky STARGATE — The Coffee Particle Gate · 태국)",
+      "category": "기타도구",
+      "brand": "Squeaky",
+      "generation_variant": "STARGATE (2026 신제품 · 추출 후 입자 컨트롤)",
+      "model_code": "STARGATE",
+      "colors": [],
+      "colors_text": "미확인(실리콘 게이트 홀더)",
+      "series": "STARGATE",
+      "spec_size": "7×7×5cm · 0.3kg",
+      "material": "SS316 메시 디스크 + 실리콘 홀더",
+      "fit_mm": "",
+      "weight_g": "300",
+      "spec_detail": "교체형 SS316 메시 디스크 5종(XS·S·M·L·XL), 드립 후 커피가 통과하는 입자를 제어(clarity·texture·body), 풀세트(홀더 1 + 게이트 5), 경기용 세트(홀더 8 + 5종×4세트)",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "태국 Squeaky의 드립 후 입자 제어 도구(\"ABC Technique\"). $20~399. 출처: squeaky.coffee/product/stargate/.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 squeaky 스퀴키 스타게이트 커피 파티클 게이트 (squeaky stargate — the coffee particle gate · 태국) stargate (2026 신제품 · 추출 후 입자 컨트롤) stargate 미확인(실리콘 게이트 홀더) 7×7×5cm · 0.3kg ss316 메시 디스크 + 실리콘 홀더 300 교체형 ss316 메시 디스크 5종(xs·s·m·l·xl), 드립 후 커피가 통과하는 입자를 제어(clarity·texture·body), 풀세트(홀더 1 + 게이트 5), 경기용 세트(홀더 8 + 5종×4세트) 태국 squeaky의 드립 후 입자 제어 도구(\"abc technique\"). $20~399. 출처: squeaky.coffee/product/stargate/."
     }
   ]
 }

@@ -13,38 +13,39 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 47,
+      "total": 50,
       "by_major": {
-        "나무사이로 (Namusairo)": 4,
+        "나무사이로 (Namusairo)": 5,
         "모모스커피 (Momos Coffee)": 4,
+        "빈브라더스 (Bean Brothers)": 4,
         "앤트러사이트 (Anthracite Coffee)": 4,
         "커피루소 (Coffee Lusso)": 4,
         "프릳츠 (Fritz Coffee Company)": 4,
         "180커피로스터스 (180 Coffee Roasters)": 3,
         "502커피로스터스 (502 Coffee Roasters)": 3,
         "블랙업커피 (BLACKUP COFFEE)": 3,
-        "빈브라더스 (Bean Brothers)": 3,
         "센터커피 (Center Coffee)": 3,
         "커피몽타주 (Coffee Montage)": 3,
         "테라로사 (TERAROSA)": 3,
         "로우키 (Lowkey Coffee)": 2,
         "커피리브레 (Coffee Libre)": 2,
-        "펠트커피 (FELT Coffee)": 2
+        "펠트커피 (FELT Coffee)": 2,
+        "다운트커피 (DAUNT Coffee · 부산 광안동)": 1
       },
       "by_roast_group": {
-        "라이트": 1,
-        "미디엄라이트": 5,
+        "라이트": 2,
+        "미디엄라이트": 6,
         "미디엄": 10,
-        "미디엄다크": 9,
+        "미디엄다크": 10,
         "다크": 8,
         "미확인": 14
       },
-      "composition_disclosed": 37,
+      "composition_disclosed": 40,
       "by_disclosure_level": {
-        "full_ratio": 26,
+        "full_ratio": 27,
         "undisclosed": 10,
-        "partial_other": 1,
-        "components_only": 10
+        "partial_other": 2,
+        "components_only": 11
       }
     },
     "fields": {
@@ -65,7 +66,7 @@
   "taxonomy": [
     {
       "major": "나무사이로 (Namusairo)",
-      "count": 4,
+      "count": 5,
       "mediums": [
         {
           "medium": "다크",
@@ -82,6 +83,16 @@
             {
               "minor": "프렌치 (French)",
               "id": "namusairo-french"
+            }
+          ]
+        },
+        {
+          "medium": "라이트",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "날아올라 2026 Holiday Edition (Fly High)",
+              "id": "namusairo-flying-high-2026-holiday"
             }
           ]
         },
@@ -126,6 +137,46 @@
             {
               "minor": "스무 번째 겨울 (The Twentieth Winter) — 시즈널 블렌드",
               "id": "momos-twentieth-winter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "빈브라더스 (Bean Brothers)",
+      "count": 4,
+      "mediums": [
+        {
+          "medium": "미디엄다크",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "블랙수트 (Black Suit)",
+              "id": "bb-black-suit"
+            },
+            {
+              "minor": "몰트 (Malt)",
+              "id": "bb-malt"
+            }
+          ]
+        },
+        {
+          "medium": "다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "세븐티 (Seventy)",
+              "id": "bb-seventy"
+            }
+          ]
+        },
+        {
+          "medium": "미디엄라이트",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "크리스마스 블렌드 2026 (Christmas Blend)",
+              "id": "beanbrothers-christmas-blend-2026"
             }
           ]
         }
@@ -360,36 +411,6 @@
       ]
     },
     {
-      "major": "빈브라더스 (Bean Brothers)",
-      "count": 3,
-      "mediums": [
-        {
-          "medium": "미디엄다크",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "블랙수트 (Black Suit)",
-              "id": "bb-black-suit"
-            },
-            {
-              "minor": "몰트 (Malt)",
-              "id": "bb-malt"
-            }
-          ]
-        },
-        {
-          "medium": "다크",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "세븐티 (Seventy)",
-              "id": "bb-seventy"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "major": "센터커피 (Center Coffee)",
       "count": 3,
       "mediums": [
@@ -552,6 +573,22 @@
             {
               "minor": "시즈널 에스프레소 블렌드 (Seasonal Espresso Blend)",
               "id": "felt-seasonal-espresso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "다운트커피 (DAUNT Coffee · 부산 광안동)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미디엄다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "난동 (暖冬, NANDONG) — 2026 겨울 시즌 한정 블렌드",
+              "id": "daunt-nandong-2026-winter"
             }
           ]
         }
@@ -2451,6 +2488,138 @@
       "official_url": "https://www.lussolab.co.kr/goods/goods_view.php?goodsNo=1000000061",
       "notes": "공식몰 500g 24,000원. 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인).",
       "search_text": "커피루소 (coffee lusso) 미확인 비터스윗 (bittersweet) 과테말라 40% · 인도 30% · 인도네시아 20% · 케냐 10% true 카카오, 허브, 스파이스, 호두 — 묵직한 바디감 에스프레소(공식 가이드 2샷: 18.5g±1 → 35g±2, 25s±2, 아메리카노 물 250ml) 공식몰 500g 24,000원. 출처: lussolab 공식몰 상품 페이지(2026-12-21 확인)."
+    },
+    {
+      "id": "namusairo-flying-high-2026-holiday",
+      "major": "나무사이로 (Namusairo)",
+      "medium": "라이트",
+      "minor": "날아올라 2026 Holiday Edition (Fly High)",
+      "roastery": "나무사이로 (Namusairo)",
+      "blend_name": "날아올라 2026 Holiday Edition (Fly High)",
+      "roast_level": "라이트 (Light)",
+      "composition": "에티오피아 첼베사 워시드(게데오 게뎁 Chelbesa Washing Station, 1,950~2,200m) + 분초(Buncho) 시다마 허니(1,900~2,100m) — 에티오피아 고유품종",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "첼베사",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "분초 시다마 허니",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "자스민, 테나담, 향기롭다, 달콤한 사탕 (Jasmine, Tenadam, Fragrant, Sweet Candy)",
+      "recommended_use": "미확인 (공식 용도 표기 없음)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://namusairo.com/product/%EB%82%A0%EC%95%84%EC%98%AC%EB%9D%BC/30/category/100/display/1/",
+      "notes": "12월 한정(2026). 200g 18,000원, 매일(월·화·수·목) 로스팅. 김활성의 노래 '날아올라'에서 이름.",
+      "search_text": "나무사이로 (namusairo) 라이트 날아올라 2026 holiday edition (fly high) 라이트 (light) 에티오피아 첼베사 워시드(게데오 게뎁 chelbesa washing station, 1,950~2,200m) + 분초(buncho) 시다마 허니(1,900~2,100m) — 에티오피아 고유품종 true 자스민, 테나담, 향기롭다, 달콤한 사탕 (jasmine, tenadam, fragrant, sweet candy) 미확인 (공식 용도 표기 없음) 미확인 12월 한정(2026). 200g 18,000원, 매일(월·화·수·목) 로스팅. 김활성의 노래 '날아올라'에서 이름."
+    },
+    {
+      "id": "beanbrothers-christmas-blend-2026",
+      "major": "빈브라더스 (Bean Brothers)",
+      "medium": "미디엄라이트",
+      "minor": "크리스마스 블렌드 2026 (Christmas Blend)",
+      "roastery": "빈브라더스 (Bean Brothers)",
+      "blend_name": "크리스마스 블렌드 2026 (Christmas Blend)",
+      "roast_level": "미디엄 라이트 (Medium Light)",
+      "composition": "에티오피아 벤티 넨카 내추럴 40% + 에티오피아 라레사 레드 허니 35% + 라레사 블랙 허니 25%",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "벤티 넨카",
+          "process": "내추럴",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "라레사 레드",
+          "process": "허니",
+          "ratioPct": 35.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 25.0,
+          "labelRaw": "라레사 블랙 허니",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "partial_other",
+      "tasting_notes": "라즈베리, 레드커런트, 블랙 체리, 초콜릿",
+      "recommended_use": "필터·라떼(공식: 우유와도 잘 어울림) — 하리오 V60·칼리타 웨이브 브루 가이드 제공(1:15.5)",
+      "body_acidity_balance": "붉은 베리 산미 · 다크 초콜릿 묵직한 단맛",
+      "official_url": "https://www.beanbrothers.co.kr/info/coffeewiki_detail?cateCd=006008001&cateNm=SEASONAL&goodsNo=1000001574",
+      "notes": "2026년 12월 출시. 벤티 넨카(구지 함벨라, 2,000~2,300m)·라레사 엡타 스페셜티 건조 시설(게뎁, 2,150~2,200m). 허니 가공 원두가 크리스마스 블렌드에 처음.",
+      "search_text": "빈브라더스 (bean brothers) 미디엄라이트 크리스마스 블렌드 2026 (christmas blend) 미디엄 라이트 (medium light) 에티오피아 벤티 넨카 내추럴 40% + 에티오피아 라레사 레드 허니 35% + 라레사 블랙 허니 25% true 라즈베리, 레드커런트, 블랙 체리, 초콜릿 필터·라떼(공식: 우유와도 잘 어울림) — 하리오 v60·칼리타 웨이브 브루 가이드 제공(1:15.5) 붉은 베리 산미 · 다크 초콜릿 묵직한 단맛 2026년 12월 출시. 벤티 넨카(구지 함벨라, 2,000~2,300m)·라레사 엡타 스페셜티 건조 시설(게뎁, 2,150~2,200m). 허니 가공 원두가 크리스마스 블렌드에 처음."
+    },
+    {
+      "id": "daunt-nandong-2026-winter",
+      "major": "다운트커피 (DAUNT Coffee · 부산 광안동)",
+      "medium": "미디엄다크",
+      "minor": "난동 (暖冬, NANDONG) — 2026 겨울 시즌 한정 블렌드",
+      "roastery": "다운트커피 (DAUNT Coffee · 부산 광안동)",
+      "blend_name": "난동 (暖冬, NANDONG) — 2026 겨울 시즌 한정 블렌드",
+      "roast_level": "미디엄 다크 (Medium Dark)",
+      "composition": "코스타리카 허니 40% + 에티오피아 내추럴 30% + 에티오피아 와인 내추럴 30%",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "",
+          "process": "허니",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "내추럴",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "와인",
+          "process": "내추럴",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "사과, 크랜베리, 시나몬, 와이니",
+      "recommended_use": "홀빈·에스프레소·모카포트·필터브루잉·콜드브루·프렌치프레스",
+      "body_acidity_balance": "사과·크랜베리 과일 향 · 시나몬 · 와인 여운 · 시럽질감 미디엄 바디",
+      "official_url": "https://www.daunt.co.kr/goods/goods_view.php?goodsNo=1000000047",
+      "notes": "200g/500g/1kg, 200g 20,000원. 겨울 시즌 한정.",
+      "search_text": "다운트커피 (daunt coffee · 부산 광안동) 미디엄다크 난동 (暖冬, nandong) — 2026 겨울 시즌 한정 블렌드 미디엄 다크 (medium dark) 코스타리카 허니 40% + 에티오피아 내추럴 30% + 에티오피아 와인 내추럴 30% true 사과, 크랜베리, 시나몬, 와이니 홀빈·에스프레소·모카포트·필터브루잉·콜드브루·프렌치프레스 사과·크랜베리 과일 향 · 시나몬 · 와인 여운 · 시럽질감 미디엄 바디 200g/500g/1kg, 200g 20,000원. 겨울 시즌 한정."
     }
   ]
 }

@@ -2,7 +2,7 @@
 <html lang="ko" data-layout="auto">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
 <meta name="mobile-web-app-capable" content="yes">
@@ -46,7 +46,7 @@
   --safe-b:env(safe-area-inset-bottom, 0px);
   /* 화면 스킨 3종(2026-12-19) — 기본 레이싱 그린. [data-theme] 는 아래 '화면 스킨 3종' 블록에서 바꾼다 */
   --page-bg:#000000;
-  --bar-bg:rgba(0,0,0,.96);
+  --bar-bg:#000000;
   --txt-strong:#FFFFFF;
   --txt-2:#E4E4E7;
   --el-bg:#111113;
@@ -107,6 +107,19 @@ body{
 .mono{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Roboto Mono",monospace;font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
+/* v61 — iOS / Bluefy 화면 자동 확대 방지 (2026-12-23)
+   · html·body와 버튼·카드·탭 전체에 touch-action:manipulation → 더블탭 확대를 막고 스크롤·탭은 그대로.
+     (기존 canvas 의 touch-action:pan-y 등 명시값은 그대로 유지한다 — 이 규칙에 canvas 를 넣지 않는다.) */
+html,body{touch-action:manipulation}
+button,a,select,label,.btn,.tile,.card,.seg button,.rb-lib,.rb-item,.chip,.pill,.modal,.sheet{touch-action:manipulation}
+/* v61 — iOS WebKit(Safari/Bluefy) 입력 포커스 자동 확대 방지: 텍스트 입력·선택·텍스트영역의 계산 font-size 를 최소 16px 로.
+   개별 규칙(13px·14px·12px 등)이 있어도 !important 로 덮는다. range·checkbox·radio·hidden 은 포커스 확대 대상이 아니다. */
+@supports (-webkit-touch-callout: none){
+  input:not([type="range"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="button"]):not([type="submit"]):not([type="file"]),select,textarea{font-size:16px !important}
+}
+@media (max-width:640px),(pointer:coarse){
+  input:not([type="range"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="button"]):not([type="submit"]):not([type="file"]),select,textarea{font-size:16px !important}
+}
 h1,h2,h3,p{margin:0}
 ol,ul{margin:0;padding:0;list-style:none}
 .hidden{display:none !important}
@@ -1946,8 +1959,12 @@ html[data-theme="amber-terminal"] .esp-chart-card .legend .lp i{background:repea
 body.expert-dash #expertDash{display:flex}
 #expertDash{
   position:fixed;inset:0;z-index:60;flex-direction:column;
+  /* v61 — iOS 가로 모드(노치·다이나믹 아일랜드·홈 인디케이터·플로팅 바) 안전 여백.
+     env() 가 0으로 오는 WebView(Bluefy 등)에서도 우측 g/s·세로로 버튼과 하단 버튼 테두리가 잘리지 않게
+     max() 바닥 여유(좌우 26px · 아래 16px)를 env() 위에 더한다. 100dvh + border-box 로 툴바 높이에도 버튼이 넘지 않는다. */
+  box-sizing:border-box;height:100vh;height:100dvh;max-height:100dvh;
   gap:calc(var(--edh) * 0.018);
-  padding:calc(6px + env(safe-area-inset-top,0px)) calc(12px + env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) calc(12px + env(safe-area-inset-left,0px));
+  padding:calc(6px + max(6px,env(safe-area-inset-top,0px))) calc(14px + max(26px,env(safe-area-inset-right,0px))) calc(10px + max(16px,env(safe-area-inset-bottom,0px))) calc(14px + max(26px,env(safe-area-inset-left,0px)));
   background:var(--dash-bg);color:var(--dash-text);overflow:hidden;user-select:none;-webkit-user-select:none;
 }
 .ed-top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:calc(var(--edh) * 0.075)}
@@ -2135,6 +2152,7 @@ body.expert-dash #view-espresso .brew-main{display:none}
 }
 /* 회전 잠금을 지원하지 않는 기기 — 계기판 상자만 90° 돌려 가로 레이아웃을 만든다 */body.expert-dash.landscape-rotate #expertDash{
   inset:auto;top:50%;left:50%;width:100vh;height:100vw;width:100dvh;height:100dvw;
+  max-height:100dvw;
   transform:translate(-50%,-50%) rotate(90deg);transform-origin:center center;
 }
 body.landscape-rotate{overflow:hidden}
@@ -2159,7 +2177,7 @@ body.landscape-rotate .modal.open .sheet{max-height:calc(100dvw - 20px);width:10
    바뀌고, 저울 연결 초록불(#22C55E)·5g 부족 경고(#4ADE80)·컷/유량 빨간선(#EF4444/#F87171)·에러 배지·경고 앰버는
    모든 스킨에서 그대로 고정이다. 가로 계기판(#expertDash)은 전용 블랙 계기판이라 스킨과 무관하게 레이싱 그린 고정. */
 html[data-theme="mono-black"]{
-  --page-bg:#000000;--bar-bg:rgba(0,0,0,.96);
+  --page-bg:#000000;--bar-bg:#000000;
   --surface:#0B0B0C;--surface2:#151517;--surface3:#1F1F22;--line:#2C2C30;--line-soft:#1C1C1F;--edge:#414147;
   --text:#F4F4F5;--muted:#A1A1AA;--dim:#8A8A93;
   --txt-strong:#FFFFFF;--txt-2:#E4E4E7;
@@ -2177,7 +2195,7 @@ html[data-theme="mono-black"]{
   --dash-done-bg:rgba(244,244,245,.10);--dash-done-line:rgba(244,244,245,.55);--dash-done-text:#F4F4F5;
 }
 html[data-theme="mono-white"]{
-  --page-bg:#F6F6F3;--bar-bg:rgba(246,246,243,.94);
+  --page-bg:#F6F6F3;--bar-bg:#F6F6F3;
   --surface:#FFFFFF;--surface2:#F0F0EC;--surface3:#E5E5DF;--line:#D3D3CB;--line-soft:#E3E3DD;--edge:#B7B7AE;
   --text:#151514;--muted:#55554F;--dim:#6E6E68;
   --txt-strong:#111110;--txt-2:#1F1F1D;
@@ -2318,7 +2336,7 @@ html.skin-swap body{animation:skinSwapFade .34s ease}
      세그먼트 트랙·입력칸·비활성 셀은 눌린 음각, 활성/다크 버튼·칩은 볼록한 양각 그림자.
    ============================================================ */
 html[data-theme="ivory-letterpress"]{
-  --page-bg:#EFE8DC;--bar-bg:rgba(243,237,227,.94);
+  --page-bg:#EFE8DC;--bar-bg:#F3EDE3;
   --surface:#F4EEE3;--surface2:#EBE3D5;--surface3:#E1D7C6;--line:#C6B69D;--line-soft:#DCD1BF;--edge:#AF9D83;
   --text:#2A241E;--muted:#665D51;--dim:#6F6557;--txt-strong:#231F1A;--txt-2:#332B24;
   --el-bg:#EAE2D3;--el-bg-2:#F1EBDF;--sheet-bg:#F4EEE3;--canvas-bg:#F4EEE3;--modal-bg:rgba(46,38,28,.46);--overlay-bg:rgba(243,237,227,.96);
@@ -2642,7 +2660,7 @@ html[data-theme="ivory-letterpress"] body:has(#view-espresso.active) #expertDash
    · 저울 연결 초록불(#22C55E)·5g 부족 경고(#4ADE80)·컷/유량 빨간선(#EF4444)·핑크 목표물량(#FF4D94)은 고정.
    ============================================================ */
 html[data-theme="midnight-velvet"]{
-  --page-bg:#0B1224;--bar-bg:rgba(8,13,28,.5);
+  --page-bg:#0B1224;--bar-bg:#0A1123;
   --surface:rgba(13,21,38,.82);--surface2:rgba(18,28,50,.86);--surface3:rgba(25,38,64,.9);
   --line:#C9A96E;--line-soft:rgba(201,169,110,.36);--edge:#B69358;
   --text:#ECE6D8;--muted:#B3AEA1;--dim:#9396A6;--txt-strong:#F7F2E6;--txt-2:#EADFCA;
@@ -2673,9 +2691,10 @@ html[data-theme="midnight-velvet"] body{background:#0B1224 url("assets/skins/vel
 html[data-theme="midnight-velvet"] .splash{background:#0A1123 url("assets/skins/velvet-bg.webp") center / cover no-repeat}
 html[data-theme="midnight-velvet"] .splash-title{font-family:var(--font-display);font-style:italic;font-weight:800;letter-spacing:.12em;color:#22C55E}
 html[data-theme="midnight-velvet"] .splash-title .sl{color:#22C55E;text-shadow:0 0 14px rgba(34,197,94,.45)}
+/* v61 — 상단 고정 헤더는 모든 스킨에서 불투명(스크롤한 레시피 바·카드가 비쳐 겹치지 않는다) */
 html[data-theme="midnight-velvet"] .topbar{
   background:linear-gradient(90deg,rgba(201,169,110,0),#C9A96E 24%,#EAD19E 50%,#C9A96E 76%,rgba(201,169,110,0)) center bottom / 100% 1px no-repeat,
-             linear-gradient(180deg,rgba(8,13,28,.66),rgba(8,13,28,.14));
+             linear-gradient(180deg,#0A1123,#0B1326);
   border-bottom:0;box-shadow:0 6px 18px rgba(2,6,18,.35);
   backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);
 }
@@ -3053,7 +3072,7 @@ html[data-theme="midnight-velvet"] body:has(#view-espresso.active) #expertDash .
      - 활성 탭·주요 버튼은 에메랄드 그린 네온 채움(#3DDC6E→#22C55E→#16A34A), 상태 색(저울 초록불·유량/물높이 레드)은 고정
    ============================================================ */
 html[data-theme="neon-tokyo"]{
-  --page-bg:#0C0716;--bar-bg:rgba(10,6,20,.55);
+  --page-bg:#0C0716;--bar-bg:#0A0616;
   --surface:rgba(22,14,40,.80);--surface2:rgba(28,18,50,.86);--surface3:rgba(38,24,66,.9);
   --line:#A855F7;--line-soft:rgba(168,85,247,.34);--edge:#8B5CF6;
   --text:#F1EBFF;--muted:#B7ABD4;--dim:#9387B3;--txt-strong:#FFFFFF;--txt-2:#E2D7FF;
@@ -3089,9 +3108,10 @@ html[data-theme="neon-tokyo"] body{background:#0C0716 url("assets/skins/neon-bg.
 html[data-theme="neon-tokyo"] .splash{background:#0A0614 url("assets/skins/neon-bg.webp") center / cover no-repeat}
 html[data-theme="neon-tokyo"] .splash-title{font-family:"Playfair Display",serif;font-style:italic;font-weight:800;letter-spacing:.12em;color:#22C55E;text-shadow:0 0 18px rgba(34,197,94,.42)}
 html[data-theme="neon-tokyo"] .splash-title .sl{color:#22C55E;text-shadow:0 0 16px rgba(34,197,94,.5)}
+/* v61 — 불투명 딥 바이올렛(아래 네온 그라데이션 1px 선은 유지) */
 html[data-theme="neon-tokyo"] .topbar{
   background:linear-gradient(90deg,#FF2E93 0%,#B14BFF 46%,#00F0FF 100%) center bottom / 100% 1px no-repeat,
-             linear-gradient(180deg,rgba(10,6,22,.74),rgba(10,6,22,.12));
+             linear-gradient(180deg,#0A0616,#0C0716);
   border-bottom:0;box-shadow:0 6px 22px rgba(168,85,247,.16);
   backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);
 }
@@ -3621,7 +3641,7 @@ html[data-theme="neon-tokyo"] body:has(#view-espresso.active) #expertDash .ed-bt
      - #xmasDecor: 모서리 눈사람·홀리·별·눈결정 장식 (pointer-events:none)
    ============================================================ */
 html[data-theme="christmas"]{
-  --page-bg:#4A1018;--bar-bg:rgba(30,6,10,.42);
+  --page-bg:#4A1018;--bar-bg:#2E090F;
   --surface:rgba(62,12,20,.86);--surface2:rgba(76,16,26,.9);--surface3:rgba(96,24,34,.92);
   --line:#D4AF63;--line-soft:rgba(212,175,99,.4);--edge:#C29A55;
   --text:#F5E6C8;--muted:#DECAAC;--dim:#BFA98F;--txt-strong:#FFF4E0;--txt-2:#F0DDC0;
@@ -3673,9 +3693,10 @@ html[data-theme="christmas"] .splash::before{background-image:url("assets/skins/
 html[data-theme="christmas"] .splash::after{background-image:url("assets/skins/xmas-snowflake.svg"),url("assets/skins/xmas-star.svg");background-position:18px calc(100% - 28px),calc(100% - 24px) calc(100% - 40px);background-size:30px auto,22px auto}
 html[data-theme="christmas"] .splash-title{font-family:"Playfair Display",serif;font-style:italic;font-weight:800;letter-spacing:.12em;color:#22C55E}
 html[data-theme="christmas"] .splash-title .sl{color:#22C55E;text-shadow:0 0 14px rgba(34,197,94,.45)}
+/* v61 — 불투명 딥 버건디(금색 1px 선 유지) — 스크롤 시 뒤 레시피 바가 로고와 겹치지 않는다 */
 html[data-theme="christmas"] .topbar{
   background:linear-gradient(90deg,rgba(212,175,99,.1),#D4AF63 22%,#F7E0A3 50%,#D4AF63 78%,rgba(212,175,99,.1)) center bottom / 100% 1px no-repeat,
-             linear-gradient(180deg,rgba(40,8,14,.72),rgba(40,8,14,.16));
+             linear-gradient(180deg,#2E090F,#2A080E);
   border-bottom:0;box-shadow:0 6px 18px rgba(20,4,8,.4);
   backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);
 }
@@ -4259,7 +4280,7 @@ html[data-theme="christmas"] body.expert-dash #xmasDecor .xd-s4{right:86px;botto
 @font-face{font-family:"Doto Local";font-style:normal;font-weight:100 900;font-display:swap;src:url("assets/skins/doto-latin.woff2") format("woff2")}
 
 html[data-theme="amber-terminal"]{
-  --page-bg:#0A0705;--bar-bg:rgba(10,7,5,.96);
+  --page-bg:#0A0705;--bar-bg:#0C0806;
   --surface:#120C08;--surface2:#170F0B;--surface3:#21140C;
   --line:#FF8C1A;--line-soft:rgba(255,140,26,.34);--edge:#FF8C1A;
   --text:#FFB366;--muted:#C97A2E;--dim:#B36A27;--txt-strong:#FF9A2E;--txt-2:#FFB66B;
@@ -4301,8 +4322,9 @@ html[data-theme="amber-terminal"] .splash::before{content:"";position:absolute;i
 /* 2026-12-20 — 기본 스킨처럼 잔 아래 중앙에서 POUR ARCHIVE 11글자가 한 글자씩 켜진다 (주황 세리프 + 글로우 유지 · 'P' 한 글자 고정 해제) */
 html[data-theme="amber-terminal"] .splash-title{font-family:"Playfair Display",Georgia,serif;font-style:normal;font-weight:800;font-size:clamp(19px,6vw,30px);letter-spacing:.07em;color:#FF8C1A;line-height:1.1;text-shadow:0 0 14px rgba(255,140,26,.72),0 0 30px rgba(255,140,26,.38)}
 html[data-theme="amber-terminal"] .splash-title .sl{color:#FF8C1A;text-shadow:0 0 14px rgba(255,140,26,.72),0 0 30px rgba(255,140,26,.38)}
+/* v61 — 불투명 앰버 터미널 배경 */
 html[data-theme="amber-terminal"] .topbar{
-  background:linear-gradient(180deg,rgba(12,8,6,.96),rgba(10,7,5,.76));
+  background:linear-gradient(180deg,#0C0806,#0A0705);
   border-bottom:1px solid #FF8C1A;box-shadow:0 0 14px rgba(255,140,26,.26),0 4px 16px rgba(0,0,0,.55);
   backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);
 }
@@ -4717,7 +4739,7 @@ html[data-theme="amber-terminal"] body:has(#view-espresso.active) #expertDash .e
      - 숫자(무게·시간·유량·목표)는 Playfair Display 세리프, 본문은 Noto Sans KR
    ============================================================ */
 html[data-theme="white-paper"]{
-  --page-bg:#EFECE6;--bar-bg:rgba(243,240,234,.95);
+  --page-bg:#EFECE6;--bar-bg:#F5F2EC;
   --surface:#FDFCF9;--surface2:#F6F3EC;--surface3:#ECE7DC;--line:#B9B1A3;--line-soft:#DCD5C7;--edge:#141414;
   --text:#1A1A1A;--muted:#524E46;--dim:#615C53;--txt-strong:#101010;--txt-2:#232323;
   --el-bg:#FCFBF7;--el-bg-2:#F6F3EC;--sheet-bg:#FCFAF5;--canvas-bg:#FFFFFF;
@@ -4754,8 +4776,9 @@ html[data-theme="white-paper"] .splash::before{content:"";position:absolute;top:
 /* 2026-12-20 — 기본 스킨처럼 잔 아래 중앙에서 POUR ARCHIVE 11글자가 한 글자씩 켜진다 (검정 산세리프 유지 · 'P' 한 글자 고정 해제) */
 html[data-theme="white-paper"] .splash-title{font-family:var(--font-sans);font-style:normal;font-weight:900;font-size:clamp(19px,6vw,30px);letter-spacing:.06em;color:#101010;line-height:1.1;text-shadow:none}
 html[data-theme="white-paper"] .splash-title .sl{color:#101010;text-shadow:none}
+/* v61 — 불투명 화이트 페이퍼 배경 */
 html[data-theme="white-paper"] .topbar{
-  background:linear-gradient(180deg,rgba(245,242,236,.96),rgba(242,239,232,.88));
+  background:linear-gradient(180deg,#F5F2EC,#F2EFE8);
   border-bottom:1.5px solid #101010;box-shadow:0 1px 0 rgba(255,255,255,.6) inset;
   backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
 }
@@ -5259,7 +5282,7 @@ html.aurora-paused #auroraBg .ab-curtain,html.aurora-paused #auroraBg .ab-stars{
 
 /* ---------- 2) 변수 + 바탕·스플래시·상단바·로고 ---------- */
 html[data-theme="aurora-glass"]{
-  --page-bg:#060B1A;--bar-bg:rgba(6,11,26,.74);
+  --page-bg:#060B1A;--bar-bg:#080E20;
   --surface:rgba(22,34,64,.44);--surface2:rgba(30,44,80,.40);--surface3:rgba(44,62,104,.46);
   --line:rgba(255,255,255,.22);--line-soft:rgba(255,255,255,.12);--edge:rgba(255,255,255,.22);
   --text:#F3F7FF;--muted:rgba(214,226,246,.86);--dim:rgba(172,190,220,.90);--txt-strong:#FFFFFF;--txt-2:#E4ECFA;
@@ -5299,8 +5322,9 @@ html[data-theme="aurora-glass"] body:has(#splashOverlay:not(.hidden):not(.out)) 
 /* 2026-12-20 — 기본 스킨처럼 잔 아래 중앙에서 POUR ARCHIVE 11글자가 한 글자씩 켜진다 (그린 이탤릭 세리프 + 글로우 유지 · 'P' 한 글자 고정 해제) */
 html[data-theme="aurora-glass"] .splash-title{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:800;font-size:clamp(18px,5.7vw,29px);letter-spacing:.06em;color:#2EE66B;line-height:1.1;text-shadow:0 0 14px rgba(46,230,107,.66),0 0 30px rgba(46,230,107,.34)}
 html[data-theme="aurora-glass"] .splash-title .sl{color:#2EE66B;text-shadow:0 0 14px rgba(46,230,107,.66),0 0 30px rgba(46,230,107,.34)}
+/* v61 — 불투명 오로라 딥 네이비 배경 */
 html[data-theme="aurora-glass"] .topbar{
-  background:linear-gradient(180deg,rgba(8,14,32,.86),rgba(6,11,26,.56));
+  background:linear-gradient(180deg,#080E20,#060B1A);
   border-bottom:1px solid rgba(255,255,255,.14);box-shadow:0 6px 24px rgba(2,6,20,.32);
   backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);
 }
@@ -5725,7 +5749,7 @@ html[data-theme="aurora-glass"] body:has(#view-espresso.active) #expertDash .ed-
 
 /* ---------- 1) 변수 ---------- */
 html[data-theme="red-sheep-2027"]{
-  --page-bg:#F2E9D8;--bar-bg:rgba(243,235,220,.94);
+  --page-bg:#F2E9D8;--bar-bg:#F5EEE2;
   --surface:#F6EFE2;--surface2:#EFE4D0;--surface3:#E5D8BF;--line:#C2A469;--line-soft:#DCCDB0;--edge:#A61C1C;
   --text:#1C1612;--muted:#5A4A40;--dim:#6B5A4C;--txt-strong:#1C1612;--txt-2:#2A211B;
   --el-bg:#F6EFE2;--el-bg-2:#EFE4D0;--sheet-bg:#F5EDDD;--canvas-bg:#F7F0E4;
@@ -5809,8 +5833,9 @@ html[data-theme="red-sheep-2027"] .splash-title .sl{color:#0B5E2C;text-shadow:no
   html[data-theme="red-sheep-2027"] .splash-inner{padding-bottom:80px}
 }
 
+/* v61 — 불투명 한지 크림 배경 */
 html[data-theme="red-sheep-2027"] .topbar{
-  background:linear-gradient(180deg,rgba(245,238,226,.96),rgba(242,233,216,.90));
+  background:linear-gradient(180deg,#F5EEE2,#F2E9D8);
   border-bottom:1.5px solid rgba(166,28,28,.55);box-shadow:none;
   backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
 }
@@ -6176,7 +6201,7 @@ html[data-theme="red-sheep-2027"] .setting-name{color:#1C1612}
 html[data-theme="red-sheep-2027"] .ble-status{color:#1C1612}
 
 /* ---------- 16) 가로모드 계기판 (37353 전문가 · 37354 초보자 · 37355 에스프레소) ---------- */
-html[data-theme="red-sheep-2027"] #expertDash{background:transparent;padding-left:calc(26px + env(safe-area-inset-left,0px));padding-right:calc(26px + env(safe-area-inset-right,0px));padding-top:calc(8px + env(safe-area-inset-top,0px))}
+html[data-theme="red-sheep-2027"] #expertDash{background:transparent;padding-left:calc(14px + max(26px,env(safe-area-inset-left,0px)));padding-right:calc(14px + max(26px,env(safe-area-inset-right,0px)));padding-top:calc(8px + max(6px,env(safe-area-inset-top,0px)))}
 html[data-theme="red-sheep-2027"] #expertDash::before{content:"";position:absolute;inset:6px;border:2px solid #A61C1C;border-radius:8px;box-shadow:inset 0 0 0 2px rgba(242,233,216,.9),inset 0 0 0 3px rgba(201,162,75,.85);background:var(--rs-frame-sm) transparent;pointer-events:none;z-index:5}
 html[data-theme="red-sheep-2027"] #expertDash .ed-topnote{color:#1C1612}
 html[data-theme="red-sheep-2027"] #expertDash .ed-pill,html[data-theme="red-sheep-2027"] #expertDash .ed-gear{border:1.5px solid #B8965A;background:#FAF4E9;color:#5A2A22;box-shadow:none}
@@ -6688,11 +6713,12 @@ html[data-theme="christmas"] body.expert-dash #xmasDecor .xd-br{right:2px;bottom
 html[data-theme="christmas"] body.expert-dash #xmasDecor .xd-s3,html[data-theme="christmas"] body.expert-dash #xmasDecor .xd-s4{width:12px;height:12px;bottom:4px}
 
 /* ---------- P2-9 크리스마스 니트 이음선 완화 · 설정 세그먼트 서리 침범 방지 ---------- */
+/* v61 — 아래로 투명해지던 그라데이션을 불투명 딥 버건디로 고정(스크롤 내용이 헤더 뒤로 비쳐 로고와 겹치지 않게) */
 html[data-theme="christmas"] .topbar{
   background:linear-gradient(90deg,rgba(212,175,99,.1),#D4AF63 22%,#F7E0A3 50%,#D4AF63 78%,rgba(212,175,99,.1)) center bottom / 100% 1px no-repeat,
-             linear-gradient(180deg,rgba(46,9,15,.42) 0%,rgba(46,9,15,.20) 60%,rgba(46,9,15,0) 100%)!important;
+             linear-gradient(180deg,#2E090F 0%,#2A080E 100%)!important;
   backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
-  box-shadow:none!important;
+  box-shadow:0 6px 18px rgba(20,4,8,.4)!important;
 }
 html[data-theme="christmas"] .tile-box,html[data-theme="christmas"] .home-recipe-btn,
 html[data-theme="christmas"] .card,html[data-theme="christmas"] .log,
@@ -8159,6 +8185,14 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
    POUR ARCHIVE — 1. 데이터 · 상태 · 저장
    ===================================================================== */
 'use strict';
+
+/* v61 — iOS / Bluefy 화면 자동 확대(핀치·제스처 줌) 방지 (2026-12-23)
+   · gesturestart/gesturechange(WebKit 핀치) 와 두 손가락 이상 터치만 preventDefault.
+   · 한 손가락 탭·스크롤은 건드리지 않는다 (e.touches.length > 1 일 때만 막는다). */
+document.addEventListener('gesturestart', function(e){ e.preventDefault(); }, { passive: false });
+document.addEventListener('gesturechange', function(e){ e.preventDefault(); }, { passive: false });
+document.addEventListener('touchstart', function(e){ if (e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
+document.addEventListener('touchmove', function(e){ if (e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
 
 const LS_KEY = 'pourstudio.v1';
 const $  = (sel, root) => (root || document).querySelector(sel);
@@ -10124,6 +10158,8 @@ function pushPacket(bytes, charUuid, decoded){
 function bleSupport(){ 
   if (typeof navigator === 'undefined') return { ok: false, reason: 'navigator 없음' };
   if (!navigator.bluetooth) return { ok: false, reason: 'navigator.bluetooth 없음' };
+  /* v61 — Bluefy·WebView 중 bluetooth 객체는 있어도 requestDevice 가 없는 경우까지 안전하게 막는다 */
+  if (typeof navigator.bluetooth.requestDevice !== 'function') return { ok: false, reason: 'Web Bluetooth requestDevice 미지원' };
   if (typeof window !== 'undefined' && window.isSecureContext === false) return { ok: false, reason: 'HTTPS 아님' };
   return { ok: true, reason: '' };
 }
@@ -10384,6 +10420,7 @@ function scaleStatusText(){
   return '저울 연결';
 }
 async function rememberedScaleDevices(){
+  /* v61 — Bluefy 등 getDevices 미지원·실패 시 빈 목록으로 폴백(→ connectScale 의 기기 선택창으로 이어짐) */
   try {
     const bt = (typeof navigator !== 'undefined') ? navigator.bluetooth : null;
     if (!bt || typeof bt.getDevices !== 'function') return [];
@@ -11272,7 +11309,8 @@ function hideScaleGuardNotice(){
 }
 
 function vibrate(pattern){
-  try { if (navigator.vibrate) navigator.vibrate(pattern); } catch (e) {}
+  /* v61 — Bluefy/iOS WebKit 은 navigator.vibrate 미지원(또는 비함수) → 예외 없이 조용히 넘어간다 */
+  try { if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') navigator.vibrate(pattern); } catch (e) {}
 }
 async function requestWakeLock(){
   try { if (navigator.wakeLock && !wakeLock) wakeLock = await navigator.wakeLock.request('screen'); } catch (e) {}
@@ -12571,36 +12609,52 @@ function renderEdRecipeSelect(force){
   if (sel.disabled !== disabled) sel.disabled = disabled;
 }
 function renderAllRecipeSelects(){
+  const esc = escapeHtml;
+  /* v61 (2026-12-23) — 세로 모드(#recipeSelect · #espRecipeSelect)도 가로 #edRecipeSelect 와 같은 목록:
+     <optgroup 내 레시피>(참조 포함) + <optgroup 기본 레시피>(원추형·플랫바텀형·침출형·제로바이패스형 / 기본 에스프레소 1:2).
+     기본 레시피는 DB.recipes 에 넣지 않는 가상 레시피라 내 레시피가 0개여도 항상 보이고 바로 선택·추출할 수 있다.
+     가로·세로 어느 쪽에서 바꿔도 applyRecipe → renderAllRecipeSelects → renderEdRecipeSelect 로 선택값이 동기화된다. */
   const sel = $('#recipeSelect');
   if (sel){
     const list = DB.recipes.filter(function(r){ return recipeKind(r) === 'pour'; });
-    sel.innerHTML = '<option value="">레시피 선택 (없음)</option>' + list.map(function(r){
-      return '<option value="' + r.id + '">' + escapeHtml(r.name) + '</option>';
+    const curR = currentRecipeId ? recipeById(currentRecipeId) : null;
+    const cur = (curR && recipeKind(curR) === 'pour') ? currentRecipeId : '';
+    const curRef = !!(cur && LIB_RUNTIME[cur] && !isDefaultRecipeId(cur));
+    let html = '';
+    if (!cur) html += '<option value="">레시피 선택 (없음)</option>';
+    const refOpt = (curRef && !list.some(function(r){ return r.id === cur; }))
+      ? '<option value="' + esc(cur) + '">' + esc((LIB_RUNTIME[cur].name || '') + ' (참조)') + '</option>' : '';
+    const mineOpts = list.map(function(r){
+      return '<option value="' + esc(r.id) + '">' + esc(r.name) + '</option>';
     }).join('');
-    /* 참조 레시피를 '바로 추출'한 상태면 드롭다운에도 그 이름이 보여야 한다 */
-    if (currentRecipeId && LIB_RUNTIME[currentRecipeId]){
-      sel.innerHTML += '<option value="' + currentRecipeId + '">' + escapeHtml(LIB_RUNTIME[currentRecipeId].name + ' (참조)') + '</option>';
-    }
-    /* v56 — 가로 모드에서 고른 기본 레시피(가상)도 세로 드롭다운에 같은 값으로 보인다 */
-    if (currentRecipeId && isDefaultRecipeId(currentRecipeId) && recipeKind(recipeById(currentRecipeId)) === 'pour'){
-      sel.innerHTML += '<option value="' + currentRecipeId + '">' + escapeHtml(recipeById(currentRecipeId).name) + '</option>';
-    }
-    sel.value = (currentRecipeId && recipeKind(recipeById(currentRecipeId)) === 'pour') ? currentRecipeId : '';
+    if (refOpt || mineOpts) html += '<optgroup label="내 레시피">' + refOpt + mineOpts + '</optgroup>';
+    const defs = defaultRecipesForKind('pour');
+    if (defs.length) html += '<optgroup label="기본 레시피">' + defs.map(function(r){
+      return '<option value="' + esc(r.id) + '">' + esc(r.name) + '</option>';
+    }).join('') + '</optgroup>';
+    sel.innerHTML = html;
+    sel.value = cur;
   }
   const es = $('#espRecipeSelect');
   if (es){
     const list = DB.recipes.filter(function(r){ return recipeKind(r) === 'espresso'; });
-    const defEsp = (currentRecipeId && isDefaultRecipeId(currentRecipeId) && recipeKind(recipeById(currentRecipeId)) === 'espresso')
-      ? '<option value="' + currentRecipeId + '">' + escapeHtml(recipeById(currentRecipeId).name) + '</option>' : '';
-    if (!list.length){
-      es.innerHTML = '<option value="">에스프레소 레시피 없음</option>' + defEsp;
-      es.value = defEsp ? currentRecipeId : '';
-    } else {
-      es.innerHTML = list.map(function(r){
-        return '<option value="' + r.id + '">' + escapeHtml(r.name) + '</option>';
-      }).join('') + defEsp;
-      es.value = (currentRecipeId && recipeKind(recipeById(currentRecipeId)) === 'espresso') ? currentRecipeId : list[0].id;
-    }
+    const curR = currentRecipeId ? recipeById(currentRecipeId) : null;
+    const cur = (curR && recipeKind(curR) === 'espresso') ? currentRecipeId : '';
+    const curRef = !!(cur && LIB_RUNTIME[cur] && !isDefaultRecipeId(cur));
+    let html = '';
+    if (!cur) html += '<option value="">' + (list.length ? '프리스타일 (레시피 없음)' : '에스프레소 레시피 없음') + '</option>';
+    const refOpt = (curRef && !list.some(function(r){ return r.id === cur; }))
+      ? '<option value="' + esc(cur) + '">' + esc((LIB_RUNTIME[cur].name || '') + ' (참조)') + '</option>' : '';
+    const mineOpts = list.map(function(r){
+      return '<option value="' + esc(r.id) + '">' + esc(r.name) + '</option>';
+    }).join('');
+    if (refOpt || mineOpts) html += '<optgroup label="내 레시피">' + refOpt + mineOpts + '</optgroup>';
+    const defs = defaultRecipesForKind('espresso');
+    if (defs.length) html += '<optgroup label="기본 레시피">' + defs.map(function(r){
+      return '<option value="' + esc(r.id) + '">' + esc(r.name) + '</option>';
+    }).join('') + '</optgroup>';
+    es.innerHTML = html;
+    es.value = cur ? cur : (list[0] ? list[0].id : '');
   }
   renderEdRecipeSelect();
 }
@@ -17799,7 +17853,7 @@ function logBodyHtml(l){
      스탠다드 단계는 앱 기본값 써클 푸어(원두까지)로 두었다.
    · v44 (2026-12-21) 기본 분쇄도 μm 정비 — grindUm 은 고정값이 아니라 사용자 그라인더로
      클릭·다이얼을 환산할 때 쓰는 레시피 기본값이다.
-       - 원문에 C40(코만단테) 클릭이 있으면 공식 30μm/클릭으로 환산한다 (예: 28클릭=840μm, 40~45클릭≈1200μm).
+       - 원문에 C40(코만단테) 클릭이 있으면 공식 30μm/클릭으로 환산한다 (예: 두지아닝 28클릭=840μm · 카스야 10-푸어 40~45클릭≈1200μm · 카스야 4:6 31클릭=930μm).
        - 원문에 다른 그라인더 눈금이 있으면 DB 분쇄도표의 해당 밴드 보간값을 쓴다 (ZP6 5.2 → 약 850μm).
        - 혼합 분쇄(grindMixed:true · 셔리 쉬 2022)나 정성 표현만 있는 레시피(medium·medium-fine)는
          단일 μm 기준이 없으므로 grindUm:null 로 두고 자동 환산하지 않는다(원문 grind 텍스트 유지).
@@ -17808,7 +17862,7 @@ const RECIPE_LIBRARY = [
   /* -------- 스페셜 : * 챔피언 · 인플루언서 (참조용) -------- */
   {
     id:'lib-kasuya-46', tab:'special', name:'테츠 카스야 4:6 메소드', source:'2016 WBrC 챔피언',
-    dripper:'하리오 V60', filterType:'cone', dose:20, water:300, temp:92, grind:'코어스 (약 1200μm · C40 40~45클릭)', grindUm:1200, totalTime:210,
+    dripper:'하리오 V60', filterType:'cone', dose:20, water:300, temp:92, grind:'중굵음 (약 930μm · C40 약 31클릭)', grindUm:930, totalTime:210,   /* v61 — 1200μm 는 10-푸어 기준으로 정정 · 4:6은 프로파일 원문 C40 약 31클릭(≈930μm) */
     memo:'첫 40%(120g)가 단맛·산미 밸런스, 뒤 60%(180g) 분할 횟수가 농도를 결정 · ※ 윈튼 5-푸어와 같은 20g/300g·60g×5 골격이지만 45초 간격·앞 40% 비율 조절(4:6)이 다름',
     steps:[
       [0,8,50,'센터 푸어'],[8,45,50,'뜸들이기'],
@@ -17816,6 +17870,20 @@ const RECIPE_LIBRARY = [
       [90,100,180,'센터 푸어'],[100,135,180,'뜸들이기'],
       [135,145,240,'센터 푸어'],[145,180,240,'뜸들이기'],
       [180,190,300,'센터 푸어'],[190,210,300,'드로다운']
+    ]
+  },
+  {
+    /* v61 — 테츠 카스야 10-푸어 (2026 Multi-Pour): 극굵은 분쇄(1200μm)·96℃ 고온수·30g씩 10회 분할 푸어.
+       30~36s 이후의 빈 구간은 앱이 '침출 대기' 단계로 자동으로 잇는다(pourPlan P1-3). */
+    id:'lib-kasuya-10pour', tab:'special', name:'테츠 카스야 10-푸어 (Multi-Pour)', source:'테츠 카스야 (2026 Multi-Pour)',
+    dripper:'하리오 V60', filterType:'cone', dose:20, water:300, temp:96, grind:'극굵음 (약 1200μm · C40 40~45클릭)', grindUm:1200, totalTime:210,
+    memo:'극굵은 분쇄와 96℃ 고온수로 30g씩 10회 나눠 부어 시럽 같은 바디·단맛을 끌어내는 테츠 카스야 2026 Multi-Pour',
+    steps:[
+      [0,6,30,'써클 푸어 (블룸)'],[6,30,30,'뜸들이기'],   /* 0~6s 30g 블룸 푸어(normHandling → 뜸들이기 · 물량 증가로 푸어 판정) */
+      [30,36,60,'써클 푸어 (원두까지)'],[45,51,90,'써클 푸어 (원두까지)'],[60,66,120,'써클 푸어 (원두까지)'],
+      [75,81,150,'써클 푸어 (원두까지)'],[90,96,180,'써클 푸어 (원두까지)'],[105,111,210,'써클 푸어 (원두까지)'],
+      [120,126,240,'써클 푸어 (원두까지)'],[135,141,270,'써클 푸어 (원두까지)'],[150,156,300,'써클 푸어 (원두까지)'],
+      [156,210,300,'드로다운']
     ]
   },
   {
@@ -18203,7 +18271,7 @@ function immersionGrindShort(text){
    · 숫자/숫자 문자열 — 그대로
    · 범위('800-1000' · '800~1000') — 중간값을 환산 기준 기본값으로
    · '미확인'이어도 원문 grind_text 에 C40(코만단테) 클릭이 명시돼 있으면 공식 30μm/클릭으로 환산
-     (카스야 4:6 1200μm = C40 40~45클릭 · RECIPE_LIBRARY 와 같은 규칙)
+     (카스야 10-푸어 1200μm = C40 40~45클릭 · RECIPE_LIBRARY 와 같은 규칙)
    · 정성 표현만 있으면 null — 자동 환산하지 않고 원문 grind 텍스트를 유지 */
 function immersionGrindUmOf(item){
   if (!item) return null;
@@ -26804,10 +26872,10 @@ function recProfileMetaLine(p, kind){
   }
   return bits.join(' · ');
 }
-/* v45 — 추천 프로파일 원문 참고치와 라이브러리 기본 grindUm 이 다른 항목 정리(카스야·April·윈튼).
-   라이브러리 기본값(grindUm)을 환산 기준으로 쓰고, 참고치 차이는 화면에 그대로 밝힌다. */
+/* v45 — 추천 프로파일 원문 참고치와 라이브러리 기본 grindUm 이 다른 항목 정리(April·윈튼).
+   라이브러리 기본값(grindUm)을 환산 기준으로 쓰고, 참고치 차이는 화면에 그대로 밝힌다.
+   v61 — 카스야 4:6 라이브러리 기본값을 프로파일 원문과 같은 930μm(C40 약 31클릭)로 정정해 차이 없음(항목 제거). 1200μm 는 10-푸어 기본값. */
 const REC_PROFILE_LIB_GRIND_NOTE = {
-  'lib-kasuya-46': '프로파일 원문 참고 C40 약 31클릭(≈930μm) vs 라이브러리 1200μm — 라이브러리 원문(약 1200μm · C40 40~45클릭)을 기본값으로 사용',
   'lib-april-2019': '프로파일 참고 추정 680~820μm vs 라이브러리 960μm(C40 30~34클릭 중간) — 라이브러리 기본값을 사용',
   'lib-winton-5pour': '프로파일 Comandante 약 30클릭(≈900μm) — 라이브러리 880μm와 근사(±10% 범위 안)'
 };

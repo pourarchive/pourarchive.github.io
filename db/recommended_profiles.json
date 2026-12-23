@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "POUR ARCHIVE 추천 엔진 전용 프로파일 — 브루잉 레시피 10 · 에스프레소 샷 프로파일 7",
+    "title": "POUR ARCHIVE 추천 엔진 전용 프로파일 — 브루잉 레시피 12 · 에스프레소 샷 프로파일 7",
     "version": "recommended-profiles-1.0",
     "created": "2026-12-19",
     "updated": "2026-12-22",
@@ -10,11 +10,12 @@
     "sources": [
       "work/daily-db-2026-12-19/candidates.json (recommended_brews · espresso_shot_profiles)",
       "work/daily-db-2026-12-21/candidates.json (recommended_brews — WBrC 2021·2015 우승 V60 2종)",
-      "work/daily-db-2026-12-22/candidates.json (recommended_brews 3종 · espresso_shot_profiles 2종)"
+      "work/daily-db-2026-12-22/candidates.json (recommended_brews 3종 · espresso_shot_profiles 2종)",
+      "work/daily-db-2026-12-23/candidates.json (recommended_brews 2종 — WBrC 2022 챔피언 셰리 수 ZP6 꽃향·K-Ultra 과일)"
     ],
     "counts": {
-      "total": 17,
-      "recommended_brews": 10,
+      "total": 19,
+      "recommended_brews": 12,
       "espresso_shot_profiles": 7
     },
     "brew_dripper_families": [
@@ -867,6 +868,161 @@
           "endSec": 615,
           "targetG": 260,
           "note": "세게 누르면 떫어짐"
+        }
+      ]
+    },
+    {
+      "id": "v60-sherry-hsu-zp6-floral",
+      "badge": "WBrC 2022 챔피언 셰리 수 · ZP6 꽃향 프로파일",
+      "library_id": null,
+      "name_ko": "셰리 수 ZP6 플로럴 레시피 (14g/210g·75→93℃·2:10)",
+      "name_en": "Sherry Hsu WBrC 2022 — ZP6 Floral Profile (dual temperature)",
+      "author": "셰리 수 (Sherry Hsu)",
+      "author_role": "2022 월드 브루어스 컵 챔피언 (대만 첫 여성 우승 · Sherry Selection)",
+      "tier": "special",
+      "gear_type": "퍼콜레이션",
+      "dripper_family": "flat-bottom",
+      "compatible_drippers": "플랫바텀 드리퍼 (원문 'Flat-bottom dripper') — 1Zpresso ZP6 Special 사용",
+      "roast_fit": "라이트~미디엄 (컬롬비아 워시드 게이샤, 꽃향 중심)",
+      "dose_g": 14,
+      "water_g": 210,
+      "ratio": "1:15",
+      "temp_c": "75℃(뜸) → 93℃(2~4차)",
+      "temp_start_c": 75,
+      "temp_end_c": 93,
+      "grind_um": "미확인",
+      "grind_text": "1Zpresso ZP6 Special 다이얼 4.8 (외부 조절 90클릭/회전·22µm/클릭)",
+      "total_sec": 130,
+      "acidity": 5,
+      "sweetness": 4,
+      "body": 3,
+      "clarity": 5,
+      "difficulty": "보통",
+      "beginner_ok": true,
+      "why": "꽃향 중심 커피는 낮은 온도(75℃) 뜸으로 섬세한 아로마가 과하게 빠져나오지 않게 잡고, 이어 93℃로 올려 단맛과 추출 깊이를 채운다. ZP6는 미분이 적어 꽃향의 맑은 분리가 잘 드러난다.",
+      "notes": "출처: 1zpresso.coffee '1Zpresso ZP6 vs. K-Ultra vs. X-Ultra Hand Grinder Review — WBrC Champion Sherry's Recipe'(2026-05-20). 30초 간격 4회 푸어: 0:00 75℃ 50g → 0:30 93℃ 100g(원형) → 1:00 93℃ 150g(중앙) → 1:30 93℃ 210g(중앙), 총 약 2:10. 원저자 조정법: 익숙치 않은 커피는 컵핑 분쇄도 근처에서 시작해 산미가 날카롭고 단맛이 부족하면 가늘게, 너무 진하거나 무거우면 굵게.",
+      "verified": "medium",
+      "source": "1Zpresso 공식 블로그(2026-05-20) — WBrC 2022 챔피언 셰리 수 시연 정리",
+      "source_url": "https://1zpresso.coffee/zp6-kultra-xultra-review-sherry/",
+      "source_urls": [
+        "https://1zpresso.coffee/zp6-kultra-xultra-review-sherry/"
+      ],
+      "steps": [
+        {
+          "seq": 1,
+          "label": "뜸 50g (75℃)",
+          "handling": "75℃ 물 50g으로 뜸",
+          "immersion": false,
+          "tempC": 75,
+          "startSec": 0,
+          "endSec": 30,
+          "targetG": 50,
+          "note": "낮은 온도로 꽃향 아로마 보존"
+        },
+        {
+          "seq": 2,
+          "label": "2차 푸어 100g (93℃·원형)",
+          "handling": "93℃ 물을 원형으로 부어 100g",
+          "immersion": false,
+          "tempC": 93,
+          "startSec": 30,
+          "endSec": 60,
+          "targetG": 100,
+          "note": "온도 전환"
+        },
+        {
+          "seq": 3,
+          "label": "3차 푸어 150g (93℃·중앙)",
+          "handling": "93℃ 물을 중앙에 부어 150g",
+          "immersion": false,
+          "tempC": 93,
+          "startSec": 60,
+          "endSec": 90,
+          "targetG": 150,
+          "note": ""
+        },
+        {
+          "seq": 4,
+          "label": "4차 푸어 210g (93℃·중앙)",
+          "handling": "93℃ 물을 중앙에 부어 210g",
+          "immersion": false,
+          "tempC": 93,
+          "startSec": 90,
+          "endSec": 130,
+          "targetG": 210,
+          "note": "총 추출 약 2:10"
+        }
+      ]
+    },
+    {
+      "id": "v60-sherry-hsu-kultra-fruity",
+      "badge": "WBrC 2022 챔피언 셰리 수 · K-Ultra 과일 프로파일",
+      "library_id": null,
+      "name_ko": "셰리 수 K-Ultra 프루티 레시피 (14g/210g·93→75℃)",
+      "name_en": "Sherry Hsu WBrC 2022 — K-Ultra Fruity Profile (hot start, cool finish)",
+      "author": "셰리 수 (Sherry Hsu)",
+      "author_role": "2022 월드 브루어스 컵 챔피언 (대만 첫 여성 우승 · Sherry Selection)",
+      "tier": "special",
+      "gear_type": "퍼콜레이션",
+      "dripper_family": "flat-bottom",
+      "compatible_drippers": "플랫바텀 드리퍼 (원문 'Flat-bottom dripper') — 1Zpresso K-Ultra 사용",
+      "roast_fit": "라이트~미디엄 (과테말라 내추럴 게이샤, 과일 중심)",
+      "dose_g": 14,
+      "water_g": 210,
+      "ratio": "1:15",
+      "temp_c": "93℃(1~2차) → 75℃(마지막)",
+      "temp_start_c": 93,
+      "temp_end_c": 75,
+      "grind_um": "미확인",
+      "grind_text": "1Zpresso K-Ultra (외부 조절 100클릭/회전·20µm/클릭) — 원문에 세부 클릭 수 미표기",
+      "total_sec": null,
+      "acidity": 4,
+      "sweetness": 5,
+      "body": 4,
+      "clarity": 4,
+      "difficulty": "보통",
+      "beginner_ok": true,
+      "why": "과일 중심 커피는 앞·중반을 뜨거운 93℃로 뽑아 단맛과 과일 향을 최대화하고, 마지막에 75℃로 낮춰 과추출과 발효 뉘앙스를 줄여 깔끔하게 마무리한다. K-Ultra는 미분이 ZP6보다 많아 단맛·바디를 강조한다.",
+      "notes": "출처 동일(1zpresso.coffee, 2026-05-20). 14g/210g, 93℃ 시작 → 75℃ 마무리. 푸어: 93℃ 50g → 93℃ 170g → 75℃ 210g (원문 표에 시간 미표기 → 단계 시간 null). 셰리 수의 우승 루틴은 K-Ultra 전신 K-Pro 사용.",
+      "verified": "medium",
+      "source": "1Zpresso 공식 블로그(2026-05-20) — WBrC 2022 챔피언 셰리 수 시연 정리",
+      "source_url": "https://1zpresso.coffee/zp6-kultra-xultra-review-sherry/",
+      "source_urls": [
+        "https://1zpresso.coffee/zp6-kultra-xultra-review-sherry/"
+      ],
+      "steps": [
+        {
+          "seq": 1,
+          "label": "1차 푸어 50g (93℃)",
+          "handling": "93℃ 물 50g",
+          "immersion": false,
+          "tempC": 93,
+          "startSec": null,
+          "endSec": null,
+          "targetG": 50,
+          "note": "원문 시간 미표기"
+        },
+        {
+          "seq": 2,
+          "label": "2차 푸어 170g (93℃)",
+          "handling": "93℃ 물을 부어 170g",
+          "immersion": false,
+          "tempC": 93,
+          "startSec": null,
+          "endSec": null,
+          "targetG": 170,
+          "note": "원문 시간 미표기"
+        },
+        {
+          "seq": 3,
+          "label": "마지막 푸어 210g (75℃)",
+          "handling": "75℃ 물로 210g까지",
+          "immersion": false,
+          "tempC": 75,
+          "startSec": null,
+          "endSec": null,
+          "targetG": 210,
+          "note": "발효 뉘앙스 억제·마무리"
         }
       ]
     }
