@@ -1,4 +1,6 @@
-/* POUR ARCHIVE 서비스워커 v62 (2026-12-23)
+/* POUR ARCHIVE 서비스워커 v63 (2026-12-23)
+ *  v63 — 가로 계기판 오른쪽 단계 칸(.ed-side)의 `g` 디센더 잘림 수정: .ed-target line-height 1.32·padding-bottom 2px·overflow-y visible,
+ *        .ed-stepname/.ed-hnd line-height 여유, .ed-side 우측 12px 안쪽 여백
  *  v62 — 일반 투과식 레시피(침출 단계 없음 · e.g. 테츠 카스야 10-푸어)의 빈 구간을 '대기'로 표시하고
  *        레시피북 카드·추출 화면 단계 목록·배너/오버레이에서 밸브 배지(🔓 열림/🔒 닫힘)를 표시하지 않는다
  *  v61 — iOS / Bluefy 화면 자동 확대 방지(viewport·touch-action manipulation·입력 16px·핀치 가드)
@@ -16,8 +18,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v62-2026-12-23';
-var CACHE_NAME = CACHE_PREFIX + 'v62-2026-12-23';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v63-2026-12-23';
+var CACHE_NAME = CACHE_PREFIX + 'v63-2026-12-23';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
