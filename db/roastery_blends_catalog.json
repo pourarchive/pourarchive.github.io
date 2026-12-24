@@ -13,7 +13,7 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 50,
+      "total": 52,
       "by_major": {
         "나무사이로 (Namusairo)": 5,
         "모모스커피 (Momos Coffee)": 4,
@@ -28,6 +28,7 @@
         "커피몽타주 (Coffee Montage)": 3,
         "테라로사 (TERAROSA)": 3,
         "로우키 (Lowkey Coffee)": 2,
+        "아노말리 커피 (Anomali Coffee · 인도네시아)": 2,
         "커피리브레 (Coffee Libre)": 2,
         "펠트커피 (FELT Coffee)": 2,
         "다운트커피 (DAUNT Coffee · 부산 광안동)": 1
@@ -36,13 +37,13 @@
         "라이트": 2,
         "미디엄라이트": 6,
         "미디엄": 10,
-        "미디엄다크": 10,
+        "미디엄다크": 12,
         "다크": 8,
         "미확인": 14
       },
-      "composition_disclosed": 40,
+      "composition_disclosed": 42,
       "by_disclosure_level": {
-        "full_ratio": 27,
+        "full_ratio": 29,
         "undisclosed": 10,
         "partial_other": 2,
         "components_only": 11
@@ -521,6 +522,26 @@
             {
               "minor": "클라시코 블렌드 (Classico Blend)",
               "id": "lowkey-classico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "아노말리 커피 (Anomali Coffee · 인도네시아)",
+      "count": 2,
+      "mediums": [
+        {
+          "medium": "미디엄다크",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "콥수스 블렌드 (Kopsus Blend)",
+              "id": "anomali-kopsus-blend"
+            },
+            {
+              "minor": "블랙 펄 (Black Pearl)",
+              "id": "anomali-black-pearl"
             }
           ]
         }
@@ -2620,6 +2641,73 @@
       "official_url": "https://www.daunt.co.kr/goods/goods_view.php?goodsNo=1000000047",
       "notes": "200g/500g/1kg, 200g 20,000원. 겨울 시즌 한정.",
       "search_text": "다운트커피 (daunt coffee · 부산 광안동) 미디엄다크 난동 (暖冬, nandong) — 2026 겨울 시즌 한정 블렌드 미디엄 다크 (medium dark) 코스타리카 허니 40% + 에티오피아 내추럴 30% + 에티오피아 와인 내추럴 30% true 사과, 크랜베리, 시나몬, 와이니 홀빈·에스프레소·모카포트·필터브루잉·콜드브루·프렌치프레스 사과·크랜베리 과일 향 · 시나몬 · 와인 여운 · 시럽질감 미디엄 바디 200g/500g/1kg, 200g 20,000원. 겨울 시즌 한정."
+    },
+    {
+      "id": "anomali-kopsus-blend",
+      "major": "아노말리 커피 (Anomali Coffee · 인도네시아)",
+      "medium": "미디엄다크",
+      "minor": "콥수스 블렌드 (Kopsus Blend)",
+      "roastery": "아노말리 커피 (Anomali Coffee · 인도네시아)",
+      "blend_name": "콥수스 블렌드 (Kopsus Blend)",
+      "roast_level": "중강배전 (시티·풀시티·프렌치 다층 블렌딩)",
+      "composition": "인도네시아 아라비카 60% + 인도네시아 로부스타 40% (100% 인도네시아산)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "인도네시아",
+          "region": "",
+          "farm": "아라비카",
+          "process": "",
+          "ratioPct": 60.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "인도네시아",
+          "region": "",
+          "farm": "로부스타",
+          "process": "",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "다크 초콜릿, 카라멜, 프레시 버터",
+      "recommended_use": "에스프레소 · 라떼(코피 수수) · 핸드드립",
+      "body_acidity_balance": "바디 강(5/5) · 산미 낮음(1.5/5)",
+      "official_url": "https://store.anomalicoffee.com/catalog/anomali-coffee-biji-kopi-susu-blend",
+      "notes": "공식 판매 페이지(store.anomalicoffee.com, 2026-12-24 확인): Komposisi 60% Arabica · 40% Robusta · Body High · Acidity Low · Tasting Notes Dark Chocolate, Caramel, Fresh Butter · 추천 에스프레소·Kopi Susu(코피 수수)·라떼·카푸치노 · 200g Rp 104,500(500g·1kg 있음). 공식 상품명은 'Anomali Coffee Biji Kopi Susu Blend'. 100% 인도네시아산·배전도(중강배전 — 시티·풀시티·프렌치 다층 블렌딩)·바디/산미 수치는 마스터 실물 확인(2026-12-24) — 공식 페이지에는 배전도 표기 없음.",
+      "search_text": "아노말리 커피 (anomali coffee · 인도네시아) 미디엄다크 콥수스 블렌드 (kopsus blend) 중강배전 (시티·풀시티·프렌치 다층 블렌딩) 인도네시아 아라비카 60% + 인도네시아 로부스타 40% (100% 인도네시아산) true 다크 초콜릿, 카라멜, 프레시 버터 에스프레소 · 라떼(코피 수수) · 핸드드립 바디 강(5/5) · 산미 낮음(1.5/5) 공식 판매 페이지(store.anomalicoffee.com, 2026-12-24 확인): komposisi 60% arabica · 40% robusta · body high · acidity low · tasting notes dark chocolate, caramel, fresh butter · 추천 에스프레소·kopi susu(코피 수수)·라떼·카푸치노 · 200g rp 104,500(500g·1kg 있음). 공식 상품명은 'anomali coffee biji kopi susu blend'. 100% 인도네시아산·배전도(중강배전 — 시티·풀시티·프렌치 다층 블렌딩)·바디/산미 수치는 마스터 실물 확인(2026-12-24) — 공식 페이지에는 배전도 표기 없음."
+    },
+    {
+      "id": "anomali-black-pearl",
+      "major": "아노말리 커피 (Anomali Coffee · 인도네시아)",
+      "medium": "미디엄다크",
+      "minor": "블랙 펄 (Black Pearl)",
+      "roastery": "아노말리 커피 (Anomali Coffee · 인도네시아)",
+      "blend_name": "블랙 펄 (Black Pearl)",
+      "roast_level": "풀시티 (에스프레소 로스트)",
+      "composition": "인도네시아 수마트라 아라비카 100% (돌록상굴 1,300~1,400m · Typica / Sigarar Utang & Ateng · Semi Wash)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "인도네시아",
+          "region": "",
+          "farm": "수마트라 아라비카",
+          "process": "",
+          "ratioPct": 100.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "다크 초콜릿, 카라멜, 헤이즐넛",
+      "recommended_use": "에스프레소 · 아이스 아메리카노 · 핸드드립",
+      "body_acidity_balance": "바디 중강 · 산미 중",
+      "official_url": "https://www.anomalicoffee.com/catalog/anomali-coffee-biji-kopi-black-pearl-200-gram",
+      "notes": "공식 판매 페이지(anomalicoffee.com, 2026-12-24 확인): Sumatra 100% · Region Humbang Has Dolok Sanggul(돌록상굴) · Height 1,300~1,400 mdpl · Processing Semi Wash · Variety Sigarar Utang & Ateng · Tasting Notes Dark Chocolate, Caramel, Hazelnut Finish · Medium Acidity · Medium to High Body · 'Anomali Coffee House Blend' · 주 용도 Espresso · 200g Rp 168,000 · 추천 추출 Dripper·Plunger·Cafflano Kompact. 품종 Typica 병기·배전도(풀시티 — 에스프레소 로스트)는 마스터 실물 확인(2026-12-24).",
+      "search_text": "아노말리 커피 (anomali coffee · 인도네시아) 미디엄다크 블랙 펄 (black pearl) 풀시티 (에스프레소 로스트) 인도네시아 수마트라 아라비카 100% (돌록상굴 1,300~1,400m · typica / sigarar utang & ateng · semi wash) true 다크 초콜릿, 카라멜, 헤이즐넛 에스프레소 · 아이스 아메리카노 · 핸드드립 바디 중강 · 산미 중 공식 판매 페이지(anomalicoffee.com, 2026-12-24 확인): sumatra 100% · region humbang has dolok sanggul(돌록상굴) · height 1,300~1,400 mdpl · processing semi wash · variety sigarar utang & ateng · tasting notes dark chocolate, caramel, hazelnut finish · medium acidity · medium to high body · 'anomali coffee house blend' · 주 용도 espresso · 200g rp 168,000 · 추천 추출 dripper·plunger·cafflano kompact. 품종 typica 병기·배전도(풀시티 — 에스프레소 로스트)는 마스터 실물 확인(2026-12-24)."
     }
   ]
 }
