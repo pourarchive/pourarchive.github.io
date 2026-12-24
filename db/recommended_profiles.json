@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "POUR ARCHIVE 추천 엔진 전용 프로파일 — 브루잉 레시피 12 · 에스프레소 샷 프로파일 7",
+    "title": "POUR ARCHIVE 추천 엔진 전용 프로파일 — 브루잉 레시피 13 · 에스프레소 샷 프로파일 7",
     "version": "recommended-profiles-1.0",
     "created": "2026-12-19",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "generated_by": "db/build_db.py",
     "visibility": "recommendation-engine-only",
     "visibility_note": "스마트 추천 엔진·근거 카탈로그에서만 쓴다. 사용자 레시피북(DB.recipes · db/immersion_recipes.json)에는 기본 노출하지 않는다. 브루잉의 library_id 는 레시피북에 같은 레시피가 있으면 그 id 를 가리키고(중복 수록 금지), 없으면 null 이다. index.html 스마트 추천이 이 파일을 읽어 근거·출처 배지(badge)를 표시한다.",
@@ -11,11 +11,12 @@
       "work/daily-db-2026-12-19/candidates.json (recommended_brews · espresso_shot_profiles)",
       "work/daily-db-2026-12-21/candidates.json (recommended_brews — WBrC 2021·2015 우승 V60 2종)",
       "work/daily-db-2026-12-22/candidates.json (recommended_brews 3종 · espresso_shot_profiles 2종)",
-      "work/daily-db-2026-12-23/candidates.json (recommended_brews 2종 — WBrC 2022 챔피언 셰리 수 ZP6 꽃향·K-Ultra 과일)"
+      "work/daily-db-2026-12-23/candidates.json (recommended_brews 2종 — WBrC 2022 챔피언 셰리 수 ZP6 꽃향·K-Ultra 과일)",
+      "work/daily-db-2026-12-24/candidates.json (recommended_brews 1종 — WBrC 2026 챔피언 나스 자파르 UFO V3+하리오 스위치)"
     ],
     "counts": {
-      "total": 19,
-      "recommended_brews": 12,
+      "total": 20,
+      "recommended_brews": 13,
       "espresso_shot_profiles": 7
     },
     "brew_dripper_families": [
@@ -1023,6 +1024,91 @@
           "endSec": null,
           "targetG": 210,
           "note": "발효 뉘앙스 억제·마무리"
+        }
+      ]
+    },
+    {
+      "id": "ufo-switch-nas-jaafar-wbrc-2026",
+      "badge": "WBrC 2026 챔피언 나스 자파르 · UFO V3 + 하리오 스위치",
+      "library_id": null,
+      "name_ko": "나스 자파르 2026 WBrC 우승 레시피 (UFO V3+스위치·15g/200g·92℃·2:10)",
+      "name_en": "Nas Jaafar WBrC 2026 Champion — UFO V3 on Hario Switch (percolation → immersion → drain)",
+      "author": "나스 자파르 (Nas Jaafar)",
+      "author_role": "2026 월드 브루어스 컵 챔피언 (말레이시아 첫 우승 · Falcon Coffees)",
+      "tier": "special",
+      "gear_type": "하이브리드 (퍼콜레이션 → 침출)",
+      "dripper_family": "hario-v60-neo",
+      "compatible_drippers": "UFO 드리퍼 V3(80° 원뿔) + 하리오 스위치 베이스 · 펄프+라이오셀 필터(원저자 장비) · WDT 툴",
+      "roast_fit": "라이트 — 원두: 파나마 Finca Nuguo Geisha Anaerobic Natural(1,700m), 핫에어 6:45 라이트 로스팅(대회 3일 전)",
+      "dose_g": 15,
+      "water_g": 200,
+      "ratio": "1:13.3",
+      "temp_c": "92",
+      "temp_start_c": 92,
+      "temp_end_c": 92,
+      "grind_um": "약 700",
+      "grind_text": "Option-O Lagom 01 다이얼 7 · 모터 3단(약 580 RPM) — 원저자 무대 표기 약 700μm",
+      "total_sec": 130,
+      "acidity": 4,
+      "sweetness": 4,
+      "body": 3,
+      "clarity": 5,
+      "difficulty": "보통",
+      "beginner_ok": false,
+      "why": "스위치를 열어 둔 1단계(퍼콜레이션)로 낮은 저항·빠른 흐름을 만들어 붉은 꽃향·감귤 산미를 살리고, 닫은 2단계(침출)로 높은 저항·긴 접촉 시간을 만들어 사탕수수 단맛·부드러운 질감·살구를 끌어낸다. UFO V3의 80° 벽면각은 얕고 넓은 커피 베드로 흐름을 균일하게 한다.",
+      "notes": "출처: note.com/brewers 'Winner (1st Place) Nas Jaafar, Malaysia — 2026 World Brewers Cup'(2026-06-26), Pourist·gota.cafe 정리. 물 50ppm(Mg·Ca 균형), 92℃. 0:00 스위치 열고 원형 100g → 0:58 스위치 닫기 → 1:00 나머지 100g 부어 침출(2:00까지) → 2:00 스위치 열기 → 2:10 종료. 원두: Finca Nuguo(파나마) Geisha Anaerobic Natural 1,700m. 컵노트: 히비스커스·만다린·사탕수수(핫) → 살구·레드애플·사탕수수(웜·콜드).",
+      "verified": "high",
+      "source": "2026 World Brewers Cup 결선 발표 정리 — note.com/brewers(2026-06-26), Pourist, gota.cafe",
+      "source_url": "https://note.com/brewers/n/nc0e25f1ae82c",
+      "source_urls": [
+        "https://note.com/brewers/n/nc0e25f1ae82c",
+        "https://pourist.app/en/recipes/nas-jaafar-wbrc-2026-winning-recipe",
+        "https://gota.cafe/en/recipes/ufo/ufo-jaafar-wbrc"
+      ],
+      "steps": [
+        {
+          "seq": 1,
+          "label": "1차 푸어 100g (퍼콜레이션·스위치 열림)",
+          "handling": "스위치를 연 상태에서 원형으로 92℃ 물 100g을 부어 0:58까지 배출",
+          "immersion": false,
+          "tempC": 92,
+          "startSec": 0,
+          "endSec": 58,
+          "targetG": 100,
+          "note": "낮은 저항·빠른 흐름 — 붉은 꽃향·감귤 산미"
+        },
+        {
+          "seq": 2,
+          "label": "스위치 닫기 (0:58)",
+          "handling": "하리오 스위치 밸브를 닫아 배출을 멈춤",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 58,
+          "endSec": 60,
+          "targetG": 100,
+          "note": "침출 전환 준비"
+        },
+        {
+          "seq": 3,
+          "label": "2차 푸어 100g (침출·스위치 닫힘)",
+          "handling": "1:00에 남은 92℃ 물 100g을 부어 200g까지, 2:00까지 침출",
+          "immersion": true,
+          "tempC": 92,
+          "startSec": 60,
+          "endSec": 120,
+          "targetG": 200,
+          "note": "높은 저항·긴 접촉 — 사탕수수 단맛·살구·부드러운 질감"
+        },
+        {
+          "seq": 4,
+          "label": "스위치 열기·드립 (2:00~2:10)",
+          "handling": "2:00에 스위치를 열어 2:10까지 배출 후 종료",
+          "immersion": false,
+          "tempC": null,
+          "startSec": 120,
+          "endSec": 130,
+          "targetG": 200,
+          "note": "총 추출 2:10"
         }
       ]
     }
