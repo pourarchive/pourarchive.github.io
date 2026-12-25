@@ -13,21 +13,21 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 332,
-      "farm_rows": 296,
+      "total": 340,
+      "farm_rows": 304,
       "region_rows": 36,
       "by_major": {
-        "브라질": 30,
-        "콜롬비아": 26,
+        "브라질": 33,
+        "콜롬비아": 27,
         "에티오피아": 24,
         "파나마": 22,
+        "페루": 22,
         "코스타리카": 20,
-        "페루": 20,
         "인도네시아": 19,
         "대만": 16,
+        "에콰도르": 14,
         "과테말라": 13,
         "엘살바도르": 13,
-        "에콰도르": 12,
         "온두라스": 12,
         "중국": 12,
         "케냐": 12,
@@ -51,7 +51,7 @@
       "by_verification": {
         "L3_AUTHORITATIVE": 71,
         "L2_CROSS_CHECKED": 88,
-        "L1_UNVERIFIED": 173
+        "L1_UNVERIFIED": 181
       }
     },
     "verification": {
@@ -90,6 +90,9 @@
         "la-sinouk-coffee-plantation",
         "pg-kindeng-estate"
       ],
+      "added_rows_2026_12_25": 8,
+      "added_rows_2026_12_25_note": "2026-12-25 클레어 공유 엑셀 승인분(신규 8종 L1_UNVERIFIED — 브라질 3 · 콜롬비아 1 · 페루 2 · 에콰도르 2) + 기존 4종 고도·이력 보강(br-sitio-vargem-alegre · br-sitio-nossa-senhora-das-candeias · br-fazenda-olhos-dagua · br-fazenda-campo-alegre)",
+      "source_workbook_2026_12_25": "attachments/2026-12-25/2026-12-25 클레어 공유 엑셀-bf997dc4f3904196a2f8ee8c179090da.xlsx",
       "policy": "L1 단일/미기록 → L2 독립 출처 2곳 일치 → L3 농장(사실)+기관(등급) 대조 완료. L1 은 승격 금지, 충돌 시 CONFLICT_FLAG.",
       "levels": {
         "L3_AUTHORITATIVE": "농장(사실)+기관(등급) 대조 완료",
@@ -138,7 +141,7 @@
   "taxonomy": [
     {
       "major": "🇧🇷 브라질",
-      "count": 30,
+      "count": 33,
       "country": "브라질",
       "flag": "🇧🇷",
       "mediums": [
@@ -255,6 +258,20 @@
           ]
         },
         {
+          "medium": "발리 다 그라마",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Fazenda Baobá",
+              "id": "br-fazenda-baoba"
+            },
+            {
+              "minor": "Fazenda Recreio",
+              "id": "br-fazenda-recreio"
+            }
+          ]
+        },
+        {
           "medium": "카르무 데 미나스",
           "count": 2,
           "minors": [
@@ -293,6 +310,16 @@
           ]
         },
         {
+          "medium": "샤파다 지아만치나",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Fazenda Tijuco",
+              "id": "br-fazenda-tijuco"
+            }
+          ]
+        },
+        {
           "medium": "카파라오",
           "count": 1,
           "minors": [
@@ -326,7 +353,7 @@
     },
     {
       "major": "🇨🇴 콜롬비아",
-      "count": 26,
+      "count": 27,
       "country": "콜롬비아",
       "flag": "🇨🇴",
       "mediums": [
@@ -451,6 +478,20 @@
           ]
         },
         {
+          "medium": "톨리마",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "톨리마 지역 대표",
+              "id": "co-tolima"
+            },
+            {
+              "minor": "Montreal",
+              "id": "co-finca-montreal"
+            }
+          ]
+        },
+        {
           "medium": "후일라",
           "count": 2,
           "minors": [
@@ -481,16 +522,6 @@
             {
               "minor": "킨디오 지역 대표",
               "id": "co-quindio"
-            }
-          ]
-        },
-        {
-          "medium": "톨리마",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "톨리마 지역 대표",
-              "id": "co-tolima"
             }
           ]
         }
@@ -757,6 +788,132 @@
       ]
     },
     {
+      "major": "🇵🇪 페루",
+      "count": 22,
+      "country": "페루",
+      "flag": "🇵🇪",
+      "mediums": [
+        {
+          "medium": "카하마르카",
+          "count": 11,
+          "minors": [
+            {
+              "minor": "카하마르카 지역 대표",
+              "id": "pe-cajamarca"
+            },
+            {
+              "minor": "Cooperativa La Prosperidad de Chirinos",
+              "id": "pe-chirinos"
+            },
+            {
+              "minor": "Finca Churupampa",
+              "id": "pe-churupampa"
+            },
+            {
+              "minor": "El Mirador",
+              "id": "pe-el-mirador"
+            },
+            {
+              "minor": "Finca La Esperanza",
+              "id": "pe-finca-la-esperanza"
+            },
+            {
+              "minor": "Finca La Ponderosa",
+              "id": "pe-finca-la-ponderosa"
+            },
+            {
+              "minor": "El Romerillo 2",
+              "id": "pe-el-romerillo-2"
+            },
+            {
+              "minor": "Finca Los Pinos",
+              "id": "pe-finca-los-pinos"
+            },
+            {
+              "minor": "La Palmera",
+              "id": "pe-la-palmera"
+            },
+            {
+              "minor": "Yuzu",
+              "id": "pe-yuzu"
+            },
+            {
+              "minor": "La Catarata",
+              "id": "pe-la-catarata"
+            }
+          ]
+        },
+        {
+          "medium": "쿠스코",
+          "count": 8,
+          "minors": [
+            {
+              "minor": "Asociación Valle del Inca",
+              "id": "pe-valle-del-inca"
+            },
+            {
+              "minor": "Campo Verde",
+              "id": "pe-campo-verde"
+            },
+            {
+              "minor": "Montaña",
+              "id": "pe-montana"
+            },
+            {
+              "minor": "Paqchaq Pata",
+              "id": "pe-paqchaq-pata"
+            },
+            {
+              "minor": "San Sebastian",
+              "id": "pe-san-sebastian-inkawasi"
+            },
+            {
+              "minor": "Caminos del Inka Coffee Estate",
+              "id": "pe-caminos-del-inka"
+            },
+            {
+              "minor": "Campo Verde (Wilfredo Arias Candia)",
+              "id": "pe-campo-verde-wilfredo-arias"
+            },
+            {
+              "minor": "La Florentina",
+              "id": "pe-la-florentina"
+            }
+          ]
+        },
+        {
+          "medium": "하엔",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "CENFROCAFÉ",
+              "id": "pe-cenfrocafe"
+            }
+          ]
+        },
+        {
+          "medium": "후닌",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Finca Tasta",
+              "id": "pe-finca-tasta"
+            }
+          ]
+        },
+        {
+          "medium": "후아누코",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Palma Pampa",
+              "id": "pe-palma-pampa"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇨🇷 코스타리카",
       "count": 20,
       "country": "코스타리카",
@@ -869,118 +1026,6 @@
             {
               "minor": "트레스 리오스 지역 대표",
               "id": "cr-tres-rios"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇵🇪 페루",
-      "count": 20,
-      "country": "페루",
-      "flag": "🇵🇪",
-      "mediums": [
-        {
-          "medium": "카하마르카",
-          "count": 10,
-          "minors": [
-            {
-              "minor": "카하마르카 지역 대표",
-              "id": "pe-cajamarca"
-            },
-            {
-              "minor": "Cooperativa La Prosperidad de Chirinos",
-              "id": "pe-chirinos"
-            },
-            {
-              "minor": "Finca Churupampa",
-              "id": "pe-churupampa"
-            },
-            {
-              "minor": "El Mirador",
-              "id": "pe-el-mirador"
-            },
-            {
-              "minor": "Finca La Esperanza",
-              "id": "pe-finca-la-esperanza"
-            },
-            {
-              "minor": "Finca La Ponderosa",
-              "id": "pe-finca-la-ponderosa"
-            },
-            {
-              "minor": "El Romerillo 2",
-              "id": "pe-el-romerillo-2"
-            },
-            {
-              "minor": "Finca Los Pinos",
-              "id": "pe-finca-los-pinos"
-            },
-            {
-              "minor": "La Palmera",
-              "id": "pe-la-palmera"
-            },
-            {
-              "minor": "Yuzu",
-              "id": "pe-yuzu"
-            }
-          ]
-        },
-        {
-          "medium": "쿠스코",
-          "count": 8,
-          "minors": [
-            {
-              "minor": "Asociación Valle del Inca",
-              "id": "pe-valle-del-inca"
-            },
-            {
-              "minor": "Campo Verde",
-              "id": "pe-campo-verde"
-            },
-            {
-              "minor": "Montaña",
-              "id": "pe-montana"
-            },
-            {
-              "minor": "Paqchaq Pata",
-              "id": "pe-paqchaq-pata"
-            },
-            {
-              "minor": "San Sebastian",
-              "id": "pe-san-sebastian-inkawasi"
-            },
-            {
-              "minor": "Caminos del Inka Coffee Estate",
-              "id": "pe-caminos-del-inka"
-            },
-            {
-              "minor": "Campo Verde (Wilfredo Arias Candia)",
-              "id": "pe-campo-verde-wilfredo-arias"
-            },
-            {
-              "minor": "La Florentina",
-              "id": "pe-la-florentina"
-            }
-          ]
-        },
-        {
-          "medium": "후닌",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Finca Tasta",
-              "id": "pe-finca-tasta"
-            }
-          ]
-        },
-        {
-          "medium": "후아누코",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Palma Pampa",
-              "id": "pe-palma-pampa"
             }
           ]
         }
@@ -1233,6 +1278,100 @@
       ]
     },
     {
+      "major": "🇪🇨 에콰도르",
+      "count": 14,
+      "country": "에콰도르",
+      "flag": "🇪🇨",
+      "mediums": [
+        {
+          "medium": "로하",
+          "count": 8,
+          "minors": [
+            {
+              "minor": "Hacienda La Papaya",
+              "id": "ec-hacienda-la-papaya"
+            },
+            {
+              "minor": "Papá Café",
+              "id": "ec-papa-cafe-angelino-abad"
+            },
+            {
+              "minor": "Luis Carpio y Karina Iñiguez",
+              "id": "ec-luis-carpio-karina-iniguez"
+            },
+            {
+              "minor": "Carlos Jaramillo",
+              "id": "ec-carlos-jaramillo-saraguro"
+            },
+            {
+              "minor": "Augosto Soto",
+              "id": "ec-augosto-soto"
+            },
+            {
+              "minor": "Johonnatan Jumbo",
+              "id": "ec-cafe-johann-jumbo"
+            },
+            {
+              "minor": "Galo Paul Villalta",
+              "id": "ec-galo-paul-villalta"
+            },
+            {
+              "minor": "La Noria",
+              "id": "ec-la-noria"
+            }
+          ]
+        },
+        {
+          "medium": "임바부라",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Finca Soledad",
+              "id": "ec-finca-soledad"
+            },
+            {
+              "minor": "Andres Yepez",
+              "id": "ec-andres-yepez"
+            }
+          ]
+        },
+        {
+          "medium": "피친차",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Finca Cruz Loma",
+              "id": "ec-cruz-loma"
+            },
+            {
+              "minor": "Finca Maputo",
+              "id": "ec-finca-maputo"
+            }
+          ]
+        },
+        {
+          "medium": "엘 오로",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Finca Nostrum",
+              "id": "ec-finca-nostrum"
+            }
+          ]
+        },
+        {
+          "medium": "침보라소",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Finca Lugmapata",
+              "id": "ec-finca-lugmapata"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇬🇹 과테말라",
       "count": 13,
       "country": "과테말라",
@@ -1413,86 +1552,6 @@
             {
               "minor": "Finca Las Duanas",
               "id": "sv-las-duanas"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇪🇨 에콰도르",
-      "count": 12,
-      "country": "에콰도르",
-      "flag": "🇪🇨",
-      "mediums": [
-        {
-          "medium": "로하",
-          "count": 7,
-          "minors": [
-            {
-              "minor": "Hacienda La Papaya",
-              "id": "ec-hacienda-la-papaya"
-            },
-            {
-              "minor": "Papá Café",
-              "id": "ec-papa-cafe-angelino-abad"
-            },
-            {
-              "minor": "Luis Carpio y Karina Iñiguez",
-              "id": "ec-luis-carpio-karina-iniguez"
-            },
-            {
-              "minor": "Carlos Jaramillo",
-              "id": "ec-carlos-jaramillo-saraguro"
-            },
-            {
-              "minor": "Augosto Soto",
-              "id": "ec-augosto-soto"
-            },
-            {
-              "minor": "Johonnatan Jumbo",
-              "id": "ec-cafe-johann-jumbo"
-            },
-            {
-              "minor": "Galo Paul Villalta",
-              "id": "ec-galo-paul-villalta"
-            }
-          ]
-        },
-        {
-          "medium": "임바부라",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Finca Soledad",
-              "id": "ec-finca-soledad"
-            },
-            {
-              "minor": "Andres Yepez",
-              "id": "ec-andres-yepez"
-            }
-          ]
-        },
-        {
-          "medium": "피친차",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Finca Cruz Loma",
-              "id": "ec-cruz-loma"
-            },
-            {
-              "minor": "Finca Maputo",
-              "id": "ec-finca-maputo"
-            }
-          ]
-        },
-        {
-          "medium": "침보라소",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Finca Lugmapata",
-              "id": "ec-finca-lugmapata"
             }
           ]
         }
@@ -14443,9 +14502,9 @@
       "minor_kind": "farm",
       "region_farm": "Mantiqueira de Minas · Cristina, MG · Sítio Vargem Alegre",
       "farm_station": "Sítio Vargem Alegre (Cleverson Daniel da Silva)",
-      "altitude_m": "미확인",
+      "altitude_m": "1250",
       "varieties": "Geisha",
-      "processes": "Washed/Honey (CoE Brazil 2026 Via Úmida 카테고리)",
+      "processes": "Honey/Washed (2026 CoE 랏 원문 표기) · CoE Brazil 2026 Via Úmida 카테고리",
       "roast_level_default": "미확인",
       "roast_notes": {
         "light": "미확인",
@@ -14456,15 +14515,15 @@
       "degassing_days_recommended": "미확인",
       "roast_date_slot": "roast_date",
       "purpose": "미확인",
-      "search_text": "🇧🇷 브라질 브라질 🇧🇷 만티케이라 지 미나스 sítio vargem alegre farm mantiqueira de minas · cristina, mg · sítio vargem alegre sítio vargem alegre (cleverson daniel da silva) 미확인 geisha washed/honey (coe brazil 2026 via úmida 카테고리) 미확인 미확인 미확인 미확인 roast_date",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 만티케이라 지 미나스 sítio vargem alegre farm mantiqueira de minas · cristina, mg · sítio vargem alegre sítio vargem alegre (cleverson daniel da silva) 1250 geisha honey/washed (2026 coe 랏 원문 표기) · coe brazil 2026 via úmida 카테고리 미확인 미확인 미확인 미확인 미확인 roast_date",
       "entity_type": "farm",
       "canonical_key": "br||sitio-vargem-alegre-cristina",
       "verification_status": "L2_CROSS_CHECKED",
       "source_tier": "협회",
       "source_urls": "[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/brazil-2026/\n[2차|국가협회 BSCA + ACE/CoE] https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/\n[2차|ACE Farm Directory] https://farmdirectory.cupofexcellence.org/listing/1-sitio-vargem-alegre-brazil-2026-wet/",
       "field_sources": "사실(품종·가공·점수·순위·낙찰)=기관 공식 ACE/CoE 우선 / 농장 세부=ACE Farm Directory·농장 자료 우선(없으면 미확인)",
-      "last_checked_at": "2026-12-24",
-      "next_check_at": "2027-01-23",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
       "content_hash": "16f2d13e346b00c4",
       "conflict_flag": "",
       "image_source": "fallback",
@@ -14596,7 +14655,7 @@
       "minor_kind": "farm",
       "region_farm": "Mantiqueira de Minas · Cristina, MG · Sítio Nossa Senhora das Candeias",
       "farm_station": "Sítio Nossa Senhora das Candeias (Hilda Cândida da Silva)",
-      "altitude_m": "미확인",
+      "altitude_m": "1230",
       "varieties": "Geisha",
       "processes": "Natural (CoE Brazil 2026 Via Seca 카테고리)",
       "roast_level_default": "미확인",
@@ -14609,15 +14668,15 @@
       "degassing_days_recommended": "미확인",
       "roast_date_slot": "roast_date",
       "purpose": "미확인",
-      "search_text": "🇧🇷 브라질 브라질 🇧🇷 만티케이라 지 미나스 sítio nossa senhora das candeias farm mantiqueira de minas · cristina, mg · sítio nossa senhora das candeias sítio nossa senhora das candeias (hilda cândida da silva) 미확인 geisha natural (coe brazil 2026 via seca 카테고리) 미확인 미확인 미확인 미확인 roast_date",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 만티케이라 지 미나스 sítio nossa senhora das candeias farm mantiqueira de minas · cristina, mg · sítio nossa senhora das candeias sítio nossa senhora das candeias (hilda cândida da silva) 1230 geisha natural (coe brazil 2026 via seca 카테고리) 미확인 미확인 미확인 미확인 미확인 roast_date",
       "entity_type": "farm",
       "canonical_key": "br||sitio-nossa-senhora-das-candeias-cristina",
       "verification_status": "L2_CROSS_CHECKED",
       "source_tier": "협회",
       "source_urls": "[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/brazil-2026/\n[2차|국가협회 BSCA + ACE/CoE] https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/\n[2차|ACE Farm Directory] https://farmdirectory.cupofexcellence.org/listing/1-sitio-nossa-senhora-das-candeias-brazil-2026-dry/",
       "field_sources": "사실(품종·가공·점수·순위·낙찰)=기관 공식 ACE/CoE 우선 / 농장 세부=ACE Farm Directory·농장 자료 우선(없으면 미확인)",
-      "last_checked_at": "2026-12-24",
-      "next_check_at": "2027-01-23",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
       "content_hash": "d89912b5936bdd61",
       "conflict_flag": "",
       "image_source": "fallback",
@@ -14647,7 +14706,7 @@
       "minor_kind": "farm",
       "region_farm": "Cerrado Mineiro, MG · Fazenda Olhos d’Água (BSCA 2026 도시 표기 미확인)",
       "farm_station": "Fazenda Olhos d’Água (Flávio Márcio Ferreira da Silva)",
-      "altitude_m": "미확인",
+      "altitude_m": "1200",
       "varieties": "Arara",
       "processes": "Natural (CoE Brazil 2026 Via Seca 카테고리)",
       "roast_level_default": "미확인",
@@ -14660,24 +14719,24 @@
       "degassing_days_recommended": "미확인",
       "roast_date_slot": "roast_date",
       "purpose": "미확인",
-      "search_text": "🇧🇷 브라질 브라질 🇧🇷 세하도 fazenda olhos d’água farm cerrado mineiro, mg · fazenda olhos d’água (bsca 2026 도시 표기 미확인) fazenda olhos d’água (flávio márcio ferreira da silva) 미확인 arara natural (coe brazil 2026 via seca 카테고리) 미확인 미확인 미확인 미확인 roast_date",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 세하도 fazenda olhos d’água farm cerrado mineiro, mg · fazenda olhos d’água (bsca 2026 도시 표기 미확인) fazenda olhos d’água (flávio márcio ferreira da silva) 1200 arara natural (coe brazil 2026 via seca 카테고리) 미확인 미확인 미확인 미확인 미확인 roast_date",
       "entity_type": "farm",
       "canonical_key": "br||fazenda-olhos-dagua-cerrado-mineiro",
       "verification_status": "L2_CROSS_CHECKED",
       "source_tier": "협회",
-      "source_urls": "[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/brazil-2026/\n[2차|국가협회 BSCA + ACE/CoE] https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/\n[2차|ACE Farm Directory] https://farmdirectory.cupofexcellence.org/listing/2-fazenda-olhos-dagua-brazil-2026-dry/",
+      "source_urls": "[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/brazil-2026/\n[2차|국가협회 BSCA + ACE/CoE] https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/\n[2차|ACE Farm Directory] https://farmdirectory.cupofexcellence.org/listing/2-fazenda-olhos-dagua-brazil-2026-dry/\n[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/brazil-2024/\n[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/brazil-2025/",
       "field_sources": "사실(품종·가공·점수·순위·낙찰)=기관 공식 ACE/CoE 우선 / 농장 세부=ACE Farm Directory·농장 자료 우선(없으면 미확인)",
-      "last_checked_at": "2026-12-24",
-      "next_check_at": "2027-01-23",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
       "content_hash": "26b5267bb1329f2c",
       "conflict_flag": "",
       "image_source": "fallback",
       "alias": "Fazenda Olhos d’Água",
-      "grade_score": "CoE Brazil 2026 Natural 2위 90.88 (Presidential)",
+      "grade_score": "CoE Brazil 2026 Natural 2위 90.88 (Presidential) · 이력: 2024 Wet 2위 90.89 · 2025 Dry 4위 89.55 · 2025 Experimental 4위 89.89",
       "source_grade": "기관 공식(ACE/CoE)",
       "verify_source": "ACE + BSCA",
       "verify_url": "https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/",
-      "verify_note": "ACE Brazil 2026 Natural 2위 90.88 · Flávio Márcio Ferreira da Silva · Arara · Cerrado Mineiro — BSCA 결과 일치. 2025 CoE에도 Natural·Experimental 양 부문 입상(4위·4위). 랏 낙찰 $49.00·$20.10·$20.10/lb.",
+      "verify_note": "ACE Brazil 2026 Natural 2위 90.88 · Flávio Márcio Ferreira da Silva · Arara · Cerrado Mineiro — BSCA 결과 일치. 2025 CoE에도 Natural·Experimental 양 부문 입상(4위·4위). 랏 낙찰 $49.00·$20.10·$20.10/lb. 2024·2025 CoE 이력(2024 Wet 2위 90.89 · 2025 Dry 4위 89.55 · 2025 Experimental 4위 89.89)을 ACE 2024·2025 결과 페이지에서 추가 확인.",
       "candidate_note": "",
       "next_step": "",
       "lot": {
@@ -14800,7 +14859,7 @@
       "minor_kind": "farm",
       "region_farm": "Café da Canastra · Piumhi, MG · Fazenda Campo Alegre",
       "farm_station": "Fazenda Campo Alegre (Jair Brás)",
-      "altitude_m": "미확인",
+      "altitude_m": "965",
       "varieties": "Paraíso",
       "processes": "Experimental (CoE Brazil 2026 Experimental 카테고리)",
       "roast_level_default": "미확인",
@@ -14813,15 +14872,15 @@
       "degassing_days_recommended": "미확인",
       "roast_date_slot": "roast_date",
       "purpose": "미확인",
-      "search_text": "🇧🇷 브라질 브라질 🇧🇷 카페 다 카나스트라 fazenda campo alegre farm café da canastra · piumhi, mg · fazenda campo alegre fazenda campo alegre (jair brás) 미확인 paraíso experimental (coe brazil 2026 experimental 카테고리) 미확인 미확인 미확인 미확인 roast_date",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 카페 다 카나스트라 fazenda campo alegre farm café da canastra · piumhi, mg · fazenda campo alegre fazenda campo alegre (jair brás) 965 paraíso experimental (coe brazil 2026 experimental 카테고리) 미확인 미확인 미확인 미확인 미확인 roast_date",
       "entity_type": "farm",
       "canonical_key": "br||fazenda-campo-alegre-piumhi",
       "verification_status": "L2_CROSS_CHECKED",
       "source_tier": "협회",
       "source_urls": "[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/brazil-2026/\n[2차|국가협회 BSCA + ACE/CoE] https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/\n[2차|ACE Farm Directory] https://farmdirectory.cupofexcellence.org/listing/3-fazenda-campo-alegre-brazil-2026-experimental/",
       "field_sources": "사실(품종·가공·점수·순위·낙찰)=기관 공식 ACE/CoE 우선 / 농장 세부=ACE Farm Directory·농장 자료 우선(없으면 미확인)",
-      "last_checked_at": "2026-12-24",
-      "next_check_at": "2027-01-23",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
       "content_hash": "c5aa0718f4d3c8d2",
       "conflict_flag": "",
       "image_source": "fallback",
@@ -16431,6 +16490,358 @@
       "verify_note": "협회 디렉토리 실접속: Gleno·Ermera·wet/dry milling·experimental processing 확인. 설비 활동을 가공 필드에 넣지 않음. 기관 표기는 ACT(제미나이 ACTL 표기 정정)",
       "candidate_note": "협회 디렉토리 실접속: Gleno·Ermera·wet/dry milling·experimental processing 확인. 설비 활동을 가공 필드에 넣지 않음. 기관 표기는 ACT(제미나이 ACTL 표기 정정)",
       "next_step": "L1 유지: 고도·품종·표준 가공명 확인"
+    },
+    {
+      "id": "br-fazenda-baoba",
+      "major": "🇧🇷 브라질",
+      "country": "브라질",
+      "flag": "🇧🇷",
+      "medium": "발리 다 그라마",
+      "minor": "Fazenda Baobá",
+      "minor_kind": "farm",
+      "region_farm": "Região Vulcânica (Vale da Grama), São Sebastião da Grama, São Paulo · Fazenda Baobá",
+      "farm_station": "Fazenda Baobá",
+      "altitude_m": "1350 (2026 CoE 랏 기준)",
+      "varieties": "Red Catucai (2026 CoE 랏 기준)",
+      "processes": "Honey (2026 CoE 랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 발리 다 그라마 fazenda baobá farm região vulcânica (vale da grama), são sebastião da grama, são paulo · fazenda baobá 1350 (2026 coe 랏 기준) red catucai (2026 coe 랏 기준) honey (2026 coe 랏 기준) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "br|sao-sebastiao-da-grama-regiao-vulcanica|fazenda-baoba",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(BSCA/ACE) + 농장 공식] https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/\n[1차|기관 공식(BSCA/ACE) + 농장 공식] https://farmdirectory.cupofexcellence.org/listing/5-fazenda-baoba-brazil-2026-wet/\n[1차|기관 공식(BSCA/ACE) + 농장 공식] https://www.baobacafe.com.br/baoba",
+      "field_sources": "등급·고도·품종·가공=ACE 2026 랏 / 지역=BSCA+농장 공식",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
+      "content_hash": "311be72793300a5b",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Baobá Cafés Especiais",
+      "grade_score": "CoE Brazil 2026 Wet 5위 87.98 (기관)",
+      "source_grade": "기관 공식(BSCA/ACE) + 농장 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/ ; https://farmdirectory.cupofexcellence.org/listing/5-fazenda-baoba-brazil-2026-wet/ ; https://www.baobacafe.com.br/baoba",
+      "verify_note": "농장 공식은 정체성·위치·지역 대회 수상 이력 근거로만 사용(브랜드·로스팅 일체형). 고도·품종은 ACE 2026 랏 값, 농장 소개 up to 1,400m는 농장 범위라 랏 1,350과 구분. BSCA·ACE는 동일 대회 공동 주관이라 독립 1곳",
+      "candidate_note": "농장 공식은 정체성·위치·지역 대회 수상 이력 근거로만 사용(브랜드·로스팅 일체형). 고도·품종은 ACE 2026 랏 값, 농장 소개 up to 1,400m는 농장 범위라 랏 1,350과 구분. BSCA·ACE는 동일 대회 공동 주관이라 독립 1곳",
+      "next_step": "L1 유지: 농장 공식 스펙 대조 시 재검증"
+    },
+    {
+      "id": "br-fazenda-tijuco",
+      "major": "🇧🇷 브라질",
+      "country": "브라질",
+      "flag": "🇧🇷",
+      "medium": "샤파다 지아만치나",
+      "minor": "Fazenda Tijuco",
+      "minor_kind": "farm",
+      "region_farm": "Chapada Diamantina, Piatã, Bahia · Fazenda Tijuco",
+      "farm_station": "Fazenda Tijuco",
+      "altitude_m": "1270 (2026 CoE 랏 기준)",
+      "varieties": "Arara (2026 CoE 랏 기준)",
+      "processes": "Honey (2026 CoE 랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 샤파다 지아만치나 fazenda tijuco farm chapada diamantina, piatã, bahia · fazenda tijuco 1270 (2026 coe 랏 기준) arara (2026 coe 랏 기준) honey (2026 coe 랏 기준) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "br|piata-chapada-diamantina|fazenda-tijuco",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(BSCA/ACE)] https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/\n[1차|기관 공식(BSCA/ACE)] https://farmdirectory.cupofexcellence.org/listing/6-fazenda-tijuco-brazil-2026-wet/",
+      "field_sources": "등급·고도·품종·가공=ACE 2026 랏 / 지역=BSCA+ACE",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
+      "content_hash": "7ed84157aa4955f6",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "CoE Brazil 2026 Wet 6위 87.50 (기관)",
+      "source_grade": "기관 공식(BSCA/ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/ ; https://farmdirectory.cupofexcellence.org/listing/6-fazenda-tijuco-brazil-2026-wet/",
+      "verify_note": "BSCA 표와 ACE 일치(쪼잉 실접속 확인). BSCA·ACE 동일 대회 공동 주관이라 독립 1곳",
+      "candidate_note": "BSCA 표와 ACE 일치(쪼잉 실접속 확인). BSCA·ACE 동일 대회 공동 주관이라 독립 1곳",
+      "next_step": "L1 유지: 농장 공식 출처 확보 시 재검증"
+    },
+    {
+      "id": "br-fazenda-recreio",
+      "major": "🇧🇷 브라질",
+      "country": "브라질",
+      "flag": "🇧🇷",
+      "medium": "발리 다 그라마",
+      "minor": "Fazenda Recreio",
+      "minor_kind": "farm",
+      "region_farm": "Vale da Grama (Região Vulcânica), São Sebastião da Grama, São Paulo · Fazenda Recreio",
+      "farm_station": "Fazenda Recreio",
+      "altitude_m": "1000~1350 (ACE 소개문 농장 범위; 2024 랏 1300)",
+      "varieties": "미확인 (농장 상시 품종 미확인; Geisha는 2024 CoE 랏·IAC 협력 시험 품종)",
+      "processes": "미확인 (Natural은 2024 CoE 랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 발리 다 그라마 fazenda recreio farm vale da grama (região vulcânica), são sebastião da grama, são paulo · fazenda recreio 1000~1350 (ace 소개문 농장 범위; 2024 랏 1300) 미확인 (농장 상시 품종 미확인; geisha는 2024 coe 랏·iac 협력 시험 품종) 미확인 (natural은 2024 coe 랏 기준) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "br|sao-sebastiao-da-grama-vale-da-grama|fazenda-recreio",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(ACE)] https://farmdirectory.cupofexcellence.org/listing/9-fazenda-recreio-brazil-2024-dry/",
+      "field_sources": "등급=ACE 2024 랏 / 고도 범위=ACE 소개문 / 품종·가공=미확인(랏 값 분리)",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
+      "content_hash": "d37676591b1e3acd",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "CoE Brazil 2024 Dry 9위 88.39 (기관)",
+      "source_grade": "기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://farmdirectory.cupofexcellence.org/listing/9-fazenda-recreio-brazil-2024-dry/",
+      "verify_note": "농장 공식 도메인 cafefazendarecreio.com.br은 HTTP 200이나 본문 스펙 미노출(JS 렌더링). 소개문 고도 1,000–1,350m는 농장 범위, 랏 1,300과 구분. 소개문 과거 순위 나열은 농장 진술이라 기관 기록으로 쓰지 않음",
+      "candidate_note": "농장 공식 도메인 cafefazendarecreio.com.br은 HTTP 200이나 본문 스펙 미노출(JS 렌더링). 소개문 고도 1,000–1,350m는 농장 범위, 랏 1,300과 구분. 소개문 과거 순위 나열은 농장 진술이라 기관 기록으로 쓰지 않음",
+      "next_step": "L1 유지: 농장 공식 스펙 페이지 확보 시 재검증"
+    },
+    {
+      "id": "co-finca-montreal",
+      "major": "🇨🇴 콜롬비아",
+      "country": "콜롬비아",
+      "flag": "🇨🇴",
+      "medium": "톨리마",
+      "minor": "Montreal",
+      "minor_kind": "farm",
+      "region_farm": "Planadas, Tolima · Montreal",
+      "farm_station": "Montreal",
+      "altitude_m": "미확인",
+      "varieties": "Geisha (2023 CoE 랏 기준)",
+      "processes": "Washed (2023 CoE 랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇴 콜롬비아 콜롬비아 🇨🇴 톨리마 montreal farm planadas, tolima · montreal 미확인 geisha (2023 coe 랏 기준) washed (2023 coe 랏 기준) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "co|planadas-tolima|montreal-duberney-cifuentes",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/colombia-2023/\n[1차|기관 공식(ACE)] https://farmdirectory.cupofexcellence.org/listing/1-montreal-colombia-2023/",
+      "field_sources": "등급·품종·가공=ACE 2023 랏 / 지역=ACE / 고도=미확인",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
+      "content_hash": "f7d91459b5cc3235",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Montreal Farm",
+      "grade_score": "CoE Colombia 2023 1A/1B 90.61 Presidential (기관, 1a/1b 동일 커피 분할)",
+      "source_grade": "기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/colombia-2023/ ; https://farmdirectory.cupofexcellence.org/listing/1-montreal-colombia-2023/",
+      "verify_note": "공식명은 Montreal(Finca는 ID에만). 생산자 다른 농장 La España와 분리. 생산자 철자 Duberney/Duverney 병기 차이. 고도 미기재",
+      "candidate_note": "공식명은 Montreal(Finca는 ID에만). 생산자 다른 농장 La España와 분리. 생산자 철자 Duberney/Duverney 병기 차이. 고도 미기재",
+      "next_step": "L1 유지: 농장 공식 출처·고도 확보 시 재검증"
+    },
+    {
+      "id": "ec-finca-nostrum",
+      "major": "🇪🇨 에콰도르",
+      "country": "에콰도르",
+      "flag": "🇪🇨",
+      "medium": "엘 오로",
+      "minor": "Finca Nostrum",
+      "minor_kind": "farm",
+      "region_farm": "Zaruma, El Oro · Finca Nostrum",
+      "farm_station": "Finca Nostrum",
+      "altitude_m": "미확인",
+      "varieties": "Sidra (Taza Dorada 2026 랏 기준)",
+      "processes": "Honey Doble Fermentación (Taza Dorada 2026 랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇨 에콰도르 에콰도르 🇪🇨 엘 오로 finca nostrum farm zaruma, el oro · finca nostrum 미확인 sidra (taza dorada 2026 랏 기준) honey doble fermentación (taza dorada 2026 랏 기준) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ec|zaruma-el-oro|finca-nostrum",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|국가 협회 공식(ANECAFÉ)] https://anecafe-ecuador.com/taza-dorada",
+      "field_sources": "등급·품종·가공=ANECAFÉ 2026 랏 / 고도=미확인",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
+      "content_hash": "ec35c6e5d708008a",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "ANECAFÉ Taza Dorada 2026 우승 90.17 (기관, Lote TDA-022)",
+      "source_grade": "국가 협회 공식(ANECAFÉ)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://anecafe-ecuador.com/taza-dorada",
+      "verify_note": "쪼잉 실접속으로 우승·점수·품종·가공 확인. 고도 미기재. 경매가 USD 105/lb는 등급 근거 아니라 비고 기록만",
+      "candidate_note": "쪼잉 실접속으로 우승·점수·품종·가공 확인. 고도 미기재. 경매가 USD 105/lb는 등급 근거 아니라 비고 기록만",
+      "next_step": "L1 유지: 농장 공식 출처·고도 확보 시 재검증"
+    },
+    {
+      "id": "ec-la-noria",
+      "major": "🇪🇨 에콰도르",
+      "country": "에콰도르",
+      "flag": "🇪🇨",
+      "medium": "로하",
+      "minor": "La Noria",
+      "minor_kind": "farm",
+      "region_farm": "Loja · La Noria",
+      "farm_station": "La Noria",
+      "altitude_m": "2100 (2023 CoE 랏 기준)",
+      "varieties": "Geisha (2023 CoE 랏 기준)",
+      "processes": "Lavado / Washed (2023 CoE 랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇨 에콰도르 에콰도르 🇪🇨 로하 la noria farm loja · la noria 2100 (2023 coe 랏 기준) geisha (2023 coe 랏 기준) lavado / washed (2023 coe 랏 기준) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ec|loja|la-noria-maria-del-pilar-burneo",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/ecuador-2023/\n[1차|기관 공식(ACE)] https://farmdirectory.cupofexcellence.org/listing/1-la-noria-ecuador-2023/",
+      "field_sources": "등급·고도·품종·가공=ACE 2023 랏 / 지역=ACE",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
+      "content_hash": "f417088175b21ceb",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "La Noria Coffee Farm",
+      "grade_score": "CoE Ecuador 2023 1A/1B 91.22 Presidential (기관, 1a/1b 동일 커피 분할)",
+      "source_grade": "기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ecuador-2023/ ; https://farmdirectory.cupofexcellence.org/listing/1-la-noria-ecuador-2023/",
+      "verify_note": "ACE Farmer는 Maria Del Pilar Burneo Samaniego, 소개문 소유주 Tim Leahy(2017 매입)·운영 CVM(Bernard Uhe) 병기, 어느 쪽도 삭제 안 함",
+      "candidate_note": "ACE Farmer는 Maria Del Pilar Burneo Samaniego, 소개문 소유주 Tim Leahy(2017 매입)·운영 CVM(Bernard Uhe) 병기, 어느 쪽도 삭제 안 함",
+      "next_step": "L1 유지: 농장 공식 출처 확보 시 재검증"
+    },
+    {
+      "id": "pe-la-catarata",
+      "major": "🇵🇪 페루",
+      "country": "페루",
+      "flag": "🇵🇪",
+      "medium": "카하마르카",
+      "minor": "La Catarata",
+      "minor_kind": "farm",
+      "region_farm": "Cajamarca (ACE 표기 Cajamarca, Cajamarca; 소개문 La Cascarilla 마을) · La Catarata",
+      "farm_station": "La Catarata",
+      "altitude_m": "미확정 (ACE Farm Info 1600 vs 소개문 1943)",
+      "varieties": "Geisha (2025 CoE 랏 기준)",
+      "processes": "Washed (2025 CoE 랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇪 페루 페루 🇵🇪 카하마르카 la catarata farm cajamarca (ace 표기 cajamarca, cajamarca; 소개문 la cascarilla 마을) · la catarata 미확정 (ace farm info 1600 vs 소개문 1943) geisha (2025 coe 랏 기준) washed (2025 coe 랏 기준) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "pe|cajamarca|la-catarata-angel-antonio-manosalva",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/peru-2025/\n[1차|기관 공식(ACE)] https://farmdirectory.cupofexcellence.org/listing/1-la-catarata-peru-2025/",
+      "field_sources": "등급·품종·가공=ACE 2025 랏 / 고도=충돌 병기",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
+      "content_hash": "b8c332902235d101",
+      "conflict_flag": "CONFLICT_FLAG: 고도 ACE Farm Info 1600 vs 소개문 1943, 지역 세부 미확인",
+      "image_source": "fallback",
+      "alias": "La Catarata (Angel Antonio Manosalva Palomino)",
+      "grade_score": "CoE Peru 2025 1A/1B 90.64 Presidential (기관, 1a/1b 동일 커피 분할)",
+      "source_grade": "기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/peru-2025/ ; https://farmdirectory.cupofexcellence.org/listing/1-la-catarata-peru-2025/",
+      "verify_note": "고도 충돌: ACE Farm Information 1600 vs 소개문 1,943m. 확정하지 않고 병기, 마스터 판단 대기. 2020 임차 시작·2023 매입·1.75ha 신생 농장. La Cascarilla 소속 구와 기존 pe-chirinos 중첩 가능성은 비정본 단서뿐이라 미검증, 병합 금지",
+      "candidate_note": "고도 충돌: ACE Farm Information 1600 vs 소개문 1,943m. 확정하지 않고 병기, 마스터 확정: 충돌 병기·conflict_flag 유지(2026-12-25). 2020 임차 시작·2023 매입·1.75ha 신생 농장. La Cascarilla 소속 구와 기존 pe-chirinos 중첩 가능성은 비정본 단서뿐이라 미검증, 병합 금지",
+      "next_step": "L1 유지: 고도·지역 충돌(ACE 1600 vs 소개문 1943) 병기 — 농장 공식 출처 확보·고도 판단 시 재검증"
+    },
+    {
+      "id": "pe-cenfrocafe",
+      "major": "🇵🇪 페루",
+      "country": "페루",
+      "flag": "🇵🇪",
+      "medium": "하엔",
+      "minor": "CENFROCAFÉ",
+      "minor_kind": "farm",
+      "region_farm": "Jaén, San Ignacio, Bagua (provincia, 공식 페이지 표기 그대로; 소속 주는 페이지 미기재) · CENFROCAFÉ (Central Fronteriza del Norte de Cafetaleros)",
+      "farm_station": "CENFROCAFÉ (Central Fronteriza del Norte de Cafetaleros)",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇪 페루 페루 🇵🇪 하엔 cenfrocafé farm jaén, san ignacio, bagua (provincia, 공식 페이지 표기 그대로; 소속 주는 페이지 미기재) · cenfrocafé (central fronteriza del norte de cafetaleros) cenfrocafé (central fronteriza del norte de cafetaleros) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "pe|jaen-san-ignacio-bagua|cenfrocafe",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|협동조합 공식] https://www.cenfrocafe.com.pe/\n[1차|협동조합 공식] https://www.cenfrocafe.com.pe/nosotros",
+      "field_sources": "지역·조직=협동조합 공식 / 고도·품종·가공·등급=미확인",
+      "last_checked_at": "2026-12-25",
+      "next_check_at": "2027-01-24",
+      "content_hash": "e200e8add97b1e00",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "CENFROCAFE",
+      "grade_score": "미확인 (공식 연혁상 2007 Comercio Justo 인증 자기 서술, 인증기관 원본 아님)",
+      "source_grade": "협동조합 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.cenfrocafe.com.pe/ ; https://www.cenfrocafe.com.pe/nosotros",
+      "verify_note": "단위유형: 광역 협동조합(2차 조직, 124개 기초 조합·11개 네트워크·2,800가구 연합) — 개별 농장 아님. 2026-12-24 허용 범위(마을 공동체·소농 협회)를 넘는 규모인지 마스터 판단 필요. 가구 수 홈 2,794 vs Nosotros 2,800 표기 차이. 고도·품종·가공 없음",
+      "candidate_note": "단위유형: 광역 협동조합(2차 조직) — 124개 기초 조합·11개 네트워크·2,794가구(홈 표기; Nosotros 2,800가구) 연합, 개별 농장 아님(마스터 확정 반영 2026-12-25). 고도·품종·가공·점수 미확인. 2007 Comercio Justo 인증은 공식 연혁의 자기 서술로 인증기관 원본 아님. 가구 수 홈 2,794 vs Nosotros 2,800 표기 차이.",
+      "next_step": "L1 유지: 고도·품종·가공·점수·농장 공식 출처 확보 시 재검증"
     }
   ]
 }

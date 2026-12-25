@@ -1,6 +1,7 @@
-/* POUR ARCHIVE 서비스워커 v65 (2026-12-24)
+/* POUR ARCHIVE 서비스워커 v66 (2026-12-25)
+ *  v66 — 2026-12-25 DB 반영: 장비 628종(그라인더·드리퍼 +8) · 원두 340종(+8) · 로스터리 블렌딩 67종(+15) · 생수 27종(+1) · 추천 프로파일 24건(+4)
+ *        실기기가 새 DB JSON 을 받아오도록 캐시 버전 갱신(v66-2026-12-25)
  *  v65 — 2026-12-24 로스터리 블렌딩 반영: 인도네시아 Anomali Coffee 2종(콥수스 블렌드 · 블랙 펄) — 로스터리 블렌딩 50→52종
- *        실기기가 새 DB JSON 을 받아오도록 캐시 버전 갱신(v65-2026-12-24)
  *  v64 — 2026-12-24 원두 DB 반영: 원두 332종(남미 33 + 아시아·오세아니아 6 + `et-alo-coffee-coe2021` 랏) · 추천 프로파일 20건
  *  v63 — 가로 계기판 오른쪽 단계 칸(.ed-side)의 `g` 디센더 잘림 수정: .ed-target line-height 1.32·padding-bottom 2px·overflow-y visible,
  *        .ed-stepname/.ed-hnd line-height 여유, .ed-side 우측 12px 안쪽 여백
@@ -21,8 +22,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v65-2026-12-24';
-var CACHE_NAME = CACHE_PREFIX + 'v65-2026-12-24';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v66-2026-12-25';
+var CACHE_NAME = CACHE_PREFIX + 'v66-2026-12-25';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

@@ -14,9 +14,9 @@
       "minor": "소분류 — name(제품명)"
     },
     "counts": {
-      "total": 26,
+      "total": 27,
       "by_major": {
-        "시판 생수": 21,
+        "시판 생수": 22,
         "가정 정수물": 1,
         "조합 기준수": 4
       }
@@ -70,7 +70,7 @@
   "taxonomy": [
     {
       "major": "시판 생수",
-      "count": 21,
+      "count": 22,
       "mediums": [
         {
           "medium": "(주)아워홈 (제조원: (주)화인바이오)",
@@ -249,6 +249,16 @@
             {
               "minor": "스파클 (SPARKLE)",
               "id": "sparkle"
+            }
+          ]
+        },
+        {
+          "medium": "오리온 (Orion)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "닥터유 제주용암수 (Dr.You Jeju Yongamsoo)",
+              "id": "dr-you-jeju-yongamsoo"
             }
           ]
         },
@@ -1442,6 +1452,40 @@
       },
       "notes": "2025 Water Analysis Report(BlueTriton Brands) Spring Water 컬럼 기준. Ca 4.2–11·Mg 0.92–2.3·Na 1.5–9.7·K 0.48–1.5·TDS 27–84·pH 6.2–7.5·총경도 14–38 as CaCO3·총알칼리도 ND·황산염 2.9–7.6·염화물 ND–17·비전도도 42–100·불소 ND–0.21·질산염(as N) 0.02–0.8. HCO3는 공식 미보고이고 알칼리도 ND라 미확인(추정 금지). 스파클링 컬럼: Ca 6.6·Mg 1.1·Na 8.4·K 0.74·TDS 70·pH 4.4·알칼리도 17·경도 21. 메인주 스프링 10곳 혼용으로 수원지별 편차. 출처: Poland Spring 2025 Water Analysis Report PDF(polandspring.com 링크, BlueTriton).",
       "search_text": "시판 생수 poland spring (bluetriton brands) 폴란드 스프링 (poland spring) 미국 메인주 스프링 다수(poland spring·clear spring·evergreen·spruce·garden·bradbury·white cedar·ellis·bella luna·cold spring 등) 4.2~11 0.92~2.3 1.5~9.7 0.48~1.5 미확인 14~38 미확인 (총알칼리도 nd) 27~84 6.2~7.5 다수 수원지(스프링별·공장별 편차) true water_blending_formulas.json gh_from_ca_mg mixing_weighted_average 2025 water analysis report(bluetriton brands) spring water 컬럼 기준. ca 4.2–11·mg 0.92–2.3·na 1.5–9.7·k 0.48–1.5·tds 27–84·ph 6.2–7.5·총경도 14–38 as caco3·총알칼리도 nd·황산염 2.9–7.6·염화물 nd–17·비전도도 42–100·불소 nd–0.21·질산염(as n) 0.02–0.8. hco3는 공식 미보고이고 알칼리도 nd라 미확인(추정 금지). 스파클링 컬럼: ca 6.6·mg 1.1·na 8.4·k 0.74·tds 70·ph 4.4·알칼리도 17·경도 21. 메인주 스프링 10곳 혼용으로 수원지별 편차. 출처: poland spring 2025 water analysis report pdf(polandspring.com 링크, bluetriton)."
+    },
+    {
+      "id": "dr-you-jeju-yongamsoo",
+      "major": "시판 생수",
+      "medium": "오리온 (Orion)",
+      "minor": "닥터유 제주용암수 (Dr.You Jeju Yongamsoo)",
+      "name": "닥터유 제주용암수 (Dr.You Jeju Yongamsoo)",
+      "brand": "오리온 (Orion)",
+      "origin": "제주 용암해수(지하 암반 대수층 · 지하 150m) 기반 — 혼합음료",
+      "minerals": {
+        "ca_mg_l": "66 (2L 기준 132mg)",
+        "mg_mg_l": "9 (2L 기준 18mg)",
+        "na_mg_l": "미확인",
+        "k_mg_l": "22 (2L 기준 44mg)",
+        "hco3_mg_l": "미확인"
+      },
+      "hardness": {
+        "gh_ppm": "200 (제조사 표기 경도)",
+        "kh_ppm": "미확인",
+        "tds_ppm": "미확인 (상충: 오리온 2021 보도자료 300mg/L 초과 ↔ 매경 칼럼 93mg/L)",
+        "ph": "8.1 (보도자료) / 8.1~8.9 (칼럼)"
+      },
+      "source_type": "용암해수 원수(혼합음료 — 먹는샘물 아님)",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "mixing_weighted_average"
+        ],
+        "presets": []
+      },
+      "notes": "오리온 공식 영문 사이트 기준 2L당 Ca 132mg·K 44mg·Mg 18mg, 경도 200mg/L(경수), 330mL·530mL·2L. 수치는 1L 환산. pH 8.1(2021 오리온 보도자료)·8.1~8.9(매경 칼럼). TDS는 보도자료 \"300mg/L 초과\" ↔ 칼럼 \"93mg/L\" 상충 → 미확인. Na·HCO3 미보고. 미네랄 보충 혼합음료로 식약처 관리(업계 보도). 출처: orionjejuyongamsoo.com(공식), oriongroup.co.kr 보도자료(2021-03-22), mk.co.kr 칼럼(2020-09-07).",
+      "search_text": "시판 생수 오리온 (orion) 닥터유 제주용암수 (dr.you jeju yongamsoo) 제주 용암해수(지하 암반 대수층 · 지하 150m) 기반 — 혼합음료 66 (2l 기준 132mg) 9 (2l 기준 18mg) 미확인 22 (2l 기준 44mg) 미확인 200 (제조사 표기 경도) 미확인 미확인 (상충: 오리온 2021 보도자료 300mg/l 초과 ↔ 매경 칼럼 93mg/l) 8.1 (보도자료) / 8.1~8.9 (칼럼) 용암해수 원수(혼합음료 — 먹는샘물 아님) true water_blending_formulas.json gh_from_ca_mg mixing_weighted_average 오리온 공식 영문 사이트 기준 2l당 ca 132mg·k 44mg·mg 18mg, 경도 200mg/l(경수), 330ml·530ml·2l. 수치는 1l 환산. ph 8.1(2021 오리온 보도자료)·8.1~8.9(매경 칼럼). tds는 보도자료 \"300mg/l 초과\" ↔ 칼럼 \"93mg/l\" 상충 → 미확인. na·hco3 미보고. 미네랄 보충 혼합음료로 식약처 관리(업계 보도). 출처: orionjejuyongamsoo.com(공식), oriongroup.co.kr 보도자료(2021-03-22), mk.co.kr 칼럼(2020-09-07)."
     },
     {
       "id": "home-purifier",

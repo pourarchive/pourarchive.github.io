@@ -17,11 +17,11 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 620,
+      "total": 628,
       "by_major": {
-        "드리퍼": 188,
+        "드리퍼": 192,
         "침출장비": 41,
-        "그라인더": 138,
+        "그라인더": 142,
         "수동머신": 55,
         "바스켓": 42,
         "저울": 16,
@@ -273,11 +273,11 @@
   "taxonomy": [
     {
       "major": "드리퍼",
-      "count": 188,
+      "count": 192,
       "mediums": [
         {
           "medium": "HARIO",
-          "count": 40,
+          "count": 42,
           "minors": [
             {
               "minor": "하리오 V60 01 수지 (AS·PP)",
@@ -438,6 +438,14 @@
             {
               "minor": "하리오 V60 NEO 세라믹 02 (HARIO V60 Dripper NEO Ceramic 02)",
               "id": "hario-v60-neo-ceramic-02"
+            },
+            {
+              "minor": "하리오 × 노리타케 V60 透過 드리퍼 01 (HARIO×Noritake V60 Dripper 01)",
+              "id": "hario-noritake-v60-01"
+            },
+            {
+              "minor": "하리오 × 노리타케 V60 透過 드리퍼 02 (HARIO×Noritake V60 Dripper 02)",
+              "id": "hario-noritake-v60-02"
             }
           ]
         },
@@ -732,6 +740,40 @@
           ]
         },
         {
+          "medium": "ORIGAMI",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "오리가미 드리퍼 S (세라믹)",
+              "id": "origami-dripper-s"
+            },
+            {
+              "minor": "오리가미 드리퍼 M (세라믹)",
+              "id": "origami-dripper-m"
+            },
+            {
+              "minor": "오리가미 에어 S (AS 수지)",
+              "id": "origami-air-s"
+            },
+            {
+              "minor": "오리가미 에어 M (AS 수지)",
+              "id": "origami-air-m"
+            },
+            {
+              "minor": "오리가미 핀 드리퍼 (ORIGAMI Pinn)",
+              "id": "origami-pinn"
+            },
+            {
+              "minor": "오리가미 리워크 드리퍼 S (ORIGAMI ReWork Dripper S)",
+              "id": "origami-rework-dripper-s"
+            },
+            {
+              "minor": "오리가미 리워크 드리퍼 M (ORIGAMI ReWork Dripper M)",
+              "id": "origami-rework-dripper-m"
+            }
+          ]
+        },
+        {
           "medium": "UFO COFFEE TOOLS → HELLO WORLD",
           "count": 7,
           "minors": [
@@ -874,32 +916,6 @@
             {
               "minor": "고노 명문 드리퍼 MDK-41 (2016)",
               "id": "kono-mdk-41"
-            }
-          ]
-        },
-        {
-          "medium": "ORIGAMI",
-          "count": 5,
-          "minors": [
-            {
-              "minor": "오리가미 드리퍼 S (세라믹)",
-              "id": "origami-dripper-s"
-            },
-            {
-              "minor": "오리가미 드리퍼 M (세라믹)",
-              "id": "origami-dripper-m"
-            },
-            {
-              "minor": "오리가미 에어 S (AS 수지)",
-              "id": "origami-air-s"
-            },
-            {
-              "minor": "오리가미 에어 M (AS 수지)",
-              "id": "origami-air-m"
-            },
-            {
-              "minor": "오리가미 핀 드리퍼 (ORIGAMI Pinn)",
-              "id": "origami-pinn"
             }
           ]
         },
@@ -1597,7 +1613,7 @@
     },
     {
       "major": "그라인더",
-      "count": 138,
+      "count": 142,
       "mediums": [
         {
           "medium": "TIMEMORE",
@@ -1898,6 +1914,36 @@
           ]
         },
         {
+          "medium": "HARIO",
+          "count": 6,
+          "minors": [
+            {
+              "minor": "하리오 스커튼 프로 (Hario Skerton Pro)",
+              "id": "hario-skerton-pro"
+            },
+            {
+              "minor": "하리오 미니슬림 플러스 (Hario Mini-Slim+)",
+              "id": "hario-mini-slim-plus"
+            },
+            {
+              "minor": "하리오 세라믹 커피밀 슬림 (Hario Ceramic Coffee Mill Slim MSS-1B)",
+              "id": "hario-ceramic-slim"
+            },
+            {
+              "minor": "하리오 세라믹 커피밀 우드 N (Hario Ceramic Coffee Mill Wood N MCWN-2-OV)",
+              "id": "hario-ceramic-wood-n"
+            },
+            {
+              "minor": "하리오 커피 그라인더 PRO (HARIO Coffee Grinder PRO)",
+              "id": "hario-coffee-grinder-pro"
+            },
+            {
+              "minor": "하리오 일렉트릭 커피 그라인더 시즈카 (HARIO Electric Coffee Grinder SHIZUKA)",
+              "id": "hario-electric-grinder-shizuka"
+            }
+          ]
+        },
+        {
           "medium": "Option-O",
           "count": 6,
           "minors": [
@@ -1972,28 +2018,6 @@
             {
               "minor": "유레카 미뇽 제로 (Eureka Mignon Zero)",
               "id": "eureka-mignon-zero"
-            }
-          ]
-        },
-        {
-          "medium": "HARIO",
-          "count": 4,
-          "minors": [
-            {
-              "minor": "하리오 스커튼 프로 (Hario Skerton Pro)",
-              "id": "hario-skerton-pro"
-            },
-            {
-              "minor": "하리오 미니슬림 플러스 (Hario Mini-Slim+)",
-              "id": "hario-mini-slim-plus"
-            },
-            {
-              "minor": "하리오 세라믹 커피밀 슬림 (Hario Ceramic Coffee Mill Slim MSS-1B)",
-              "id": "hario-ceramic-slim"
-            },
-            {
-              "minor": "하리오 세라믹 커피밀 우드 N (Hario Ceramic Coffee Mill Wood N MCWN-2-OV)",
-              "id": "hario-ceramic-wood-n"
             }
           ]
         },
@@ -2322,12 +2346,32 @@
           ]
         },
         {
+          "medium": "Cores",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "코레스 포터블 커피 그라인더 C351 (Cores Portable Coffee Grinder C351)",
+              "id": "cores-c351"
+            }
+          ]
+        },
+        {
           "medium": "DF64 Coffee / Turin",
           "count": 1,
           "minors": [
             {
               "minor": "DF83V (Turin DF83V)",
               "id": "df83v"
+            }
+          ]
+        },
+        {
+          "medium": "EPEIOS",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "에페이오스 에센스 듀오 (EPEIOS Essence Duo · 2-WAY 커피 그라인더)",
+              "id": "epeios-essence-duo"
             }
           ]
         },
@@ -4815,7 +4859,7 @@
       "material": "도자기(ADC) / PCT·트라이탄(ADT)",
       "compatible_filters": "하리오 V60 01 필터",
       "flow_profile": "빠름",
-      "notes": "V60 60° 원뿔 유지 + 음각 리브 24개(상단 12·하단 24, 아래로 갈수록 깊어짐). 트라이탄 약 138g. 알파는 순수 드리퍼(01)와 스위치 일체형 02(알파 스위치 세라믹 02, ASDC-200-B)로 나뉜다 — 01은 SWITCH 베이스 호환 안 됨, 02는 스위치가 드리퍼에 일체형이라 별도 베이스를 붙이지 않는다(2026-12-18 갱신).",
+      "notes": "V60 60° 원뿔 유지 + 음각 리브 24개(상단 12·하단 24, 아래로 갈수록 깊어짐). 트라이탄 약 138g. 알파는 순수 드리퍼(01)와 스위치 일체형 02(알파 스위치 세라믹 02, ASDC-200-B)로 나뉜다 — 01은 SWITCH 베이스 호환 안 됨, 02는 스위치가 드리퍼에 일체형이라 별도 베이스를 붙이지 않는다(2026-12-18 갱신). ALPHA DRIPPER TRITAN(ADT-01-B): 하리오 재팬 넷숍 ¥6,600 · 119×100×89mm·약 138g·1~2컵·대만 제 · 국내 카페뮤제오 2026-01 출시 표기 60,000원(할인 54,000원) · 2026 신제품 목록 등재.",
       "img_side_slot": "assets/db/drippers/hario-v60-alpha-01_side.png",
       "img_top_slot": "assets/db/drippers/hario-v60-alpha-01_top.png",
       "shape": "원뿔",
@@ -4828,7 +4872,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "드리퍼 hario 하리오 v60 알파 01 (alpha series) 신형(alpha, 하리오 타이완) adc-01-b(세라믹 블랙) / adt-01 시리즈(트라이탄) 블랙 무광(세라믹) 트라이탄 블랙·클리어·블루그린·앰버 블랙 무광(세라믹), 트라이탄 블랙·클리어·블루그린·앰버 01 (1~2컵) φ95mm×h82mm, 세라믹 119×100×82mm 도자기(adc) / pct·트라이탄(adt) 하리오 v60 01 필터 빠름 v60 60° 원뿔 유지 + 음각 리브 24개(상단 12·하단 24, 아래로 갈수록 깊어짐). 트라이탄 약 138g. 알파는 순수 드리퍼(01)와 스위치 일체형 02(알파 스위치 세라믹 02, asdc-200-b)로 나뉜다 — 01은 switch 베이스 호환 안 됨, 02는 스위치가 드리퍼에 일체형이라 별도 베이스를 붙이지 않는다(2026-12-18 갱신). 원뿔 60 스위치 베이스(하리오) 장착 불가 — 하리오 알파 드리퍼는 스위치 베이스 비호환(제조사 표기) 비호환 비호환 장착 불가 제조사 공식(하리오 uk·제품 표기) 별도 'alpha switch ceramic 02(하리오 대만, asdc-200-b)'는 스위치 일체형 제품. v60 알파 01 — 스위치 베이스 비호환. https://www.hario.co.uk/blogs/news/hario-switch-and-match-guide https://www.hario-usa.com/products/alpha-ceramic-switch-immerssion-coffee-dripper"
+      "search_text": "드리퍼 hario 하리오 v60 알파 01 (alpha series) 신형(alpha, 하리오 타이완) adc-01-b(세라믹 블랙) / adt-01 시리즈(트라이탄) 블랙 무광(세라믹) 트라이탄 블랙·클리어·블루그린·앰버 블랙 무광(세라믹), 트라이탄 블랙·클리어·블루그린·앰버 01 (1~2컵) φ95mm×h82mm, 세라믹 119×100×82mm 도자기(adc) / pct·트라이탄(adt) 하리오 v60 01 필터 빠름 v60 60° 원뿔 유지 + 음각 리브 24개(상단 12·하단 24, 아래로 갈수록 깊어짐). 트라이탄 약 138g. 알파는 순수 드리퍼(01)와 스위치 일체형 02(알파 스위치 세라믹 02, asdc-200-b)로 나뉜다 — 01은 switch 베이스 호환 안 됨, 02는 스위치가 드리퍼에 일체형이라 별도 베이스를 붙이지 않는다(2026-12-18 갱신). alpha dripper tritan(adt-01-b): 하리오 재팬 넷숍 ¥6,600 · 119×100×89mm·약 138g·1~2컵·대만 제 · 국내 카페뮤제오 2026-01 출시 표기 60,000원(할인 54,000원) · 2026 신제품 목록 등재. 원뿔 60 스위치 베이스(하리오) 장착 불가 — 하리오 알파 드리퍼는 스위치 베이스 비호환(제조사 표기) 비호환 비호환 장착 불가 제조사 공식(하리오 uk·제품 표기) 별도 'alpha switch ceramic 02(하리오 대만, asdc-200-b)'는 스위치 일체형 제품. v60 알파 01 — 스위치 베이스 비호환. https://www.hario.co.uk/blogs/news/hario-switch-and-match-guide https://www.hario-usa.com/products/alpha-ceramic-switch-immerssion-coffee-dripper"
     },
     {
       "id": "hario-pegasus-01",
@@ -5700,7 +5744,7 @@
       "material": "아크릴 수지",
       "compatible_filters": "고노 명문 필터 MD-25(1~2인용)",
       "flow_profile": "보통",
-      "notes": "리브 길이·배출구 모두 중간. MD보다 추출 효율을 높이고 어느 정도 기술로 깔끔한 맛을 내도록 조정. 하단 원형이 MD보다 커져 컵·서버에 따라 뜨는 경우가 있음. 4인용(MDN-41)은 공식 라인업에 없음.",
+      "notes": "리브 길이·배출구 모두 중간. MD보다 추출 효율을 높이고 어느 정도 기술로 깔끔한 맛을 내도록 조정. 하단 원형이 MD보다 커져 컵·서버에 따라 뜨는 경우가 있음. 4인용(MDN-41)은 공식 라인업에 없음. 2026 한정 컬러 Milky Blue(MDN-21MBL, 2026-11-28 발매, ¥1,650) · Milky Lemon · Milky Lavender(2026-11-17) · 2025 창업 100주년 한정 로고(MDN-21) — 신모델이 아닌 색상 한정판.",
       "img_side_slot": "assets/db/drippers/kono-mdn-21_side.png",
       "img_top_slot": "assets/db/drippers/kono-mdn-21_top.png",
       "shape": "원뿔",
@@ -5713,7 +5757,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "드리퍼 kono 고노 명문 드리퍼 mdn-21 (2010, 신형) 신형(mdn, 2010) mdn-21 (kono meimon 로고) 클리어(투명) 컬러 모델 일부 클리어(투명), 컬러 모델 일부 1~2인용 아크릴 수지 고노 명문 필터 md-25(1~2인용) 보통 리브 길이·배출구 모두 중간. md보다 추출 효율을 높이고 어느 정도 기술로 깔끔한 맛을 내도록 조정. 하단 원형이 md보다 커져 컵·서버에 따라 뜨는 경우가 있음. 4인용(mdn-41)은 공식 라인업에 없음. 원뿔 스위치 베이스(하리오) 호환 — 사용자 보고(kono 명문 일부, 열팽창으로 헐거워질 수 있음) 조건부 호환 조건부 호환 직접 장착 — 사용자 보고 사용자 보고(lance hedrick 2023; robert asami) lance hedrick이 kono를 스위치 베이스에 얹어 사용. 일부 버전은 열팽창으로 끼워맞춤이 헐거워질 수 있어 장기 사용 비권장(robert asami). 고노 명문(1~2인) — 하리오 스위치 베이스 사용자 보고. https://www.youtube.com/watch?v=pfcsiiqadl8 https://www.robertasami.com/drippers"
+      "search_text": "드리퍼 kono 고노 명문 드리퍼 mdn-21 (2010, 신형) 신형(mdn, 2010) mdn-21 (kono meimon 로고) 클리어(투명) 컬러 모델 일부 클리어(투명), 컬러 모델 일부 1~2인용 아크릴 수지 고노 명문 필터 md-25(1~2인용) 보통 리브 길이·배출구 모두 중간. md보다 추출 효율을 높이고 어느 정도 기술로 깔끔한 맛을 내도록 조정. 하단 원형이 md보다 커져 컵·서버에 따라 뜨는 경우가 있음. 4인용(mdn-41)은 공식 라인업에 없음. 2026 한정 컬러 milky blue(mdn-21mbl, 2026-11-28 발매, ¥1,650) · milky lemon · milky lavender(2026-11-17) · 2025 창업 100주년 한정 로고(mdn-21) — 신모델이 아닌 색상 한정판. 원뿔 스위치 베이스(하리오) 호환 — 사용자 보고(kono 명문 일부, 열팽창으로 헐거워질 수 있음) 조건부 호환 조건부 호환 직접 장착 — 사용자 보고 사용자 보고(lance hedrick 2023; robert asami) lance hedrick이 kono를 스위치 베이스에 얹어 사용. 일부 버전은 열팽창으로 끼워맞춤이 헐거워질 수 있어 장기 사용 비권장(robert asami). 고노 명문(1~2인) — 하리오 스위치 베이스 사용자 보고. https://www.youtube.com/watch?v=pfcsiiqadl8 https://www.robertasami.com/drippers"
     },
     {
       "id": "kono-mdk-21",
@@ -5958,7 +6002,7 @@
       "material": "자기(磁器) — 일본 제작, 내열 120°C",
       "compatible_filters": "1~2컵 원뿔형 종이 필터 전반(오리가미 콘 필터 2컵 등) — 전용 지그로 55°에 맞춰 접어 사용",
       "flow_profile": "빠름",
-      "notes": "ORIGAMI × LEAVES COFFEE ROASTERS 공동 개발(2026-04-10 출시, 4,950엔). 일반 오리가미보다 외경 18mm·내경 17mm 작은 Φ100·높이 60mm의 55° 원뿔로 베드를 좁혀 주수 시간차를 줄였고, 부채꼴 리브 10개·터치포인트 20곳, 오리가미보다 약 5mm 큰 바닥구 내경 Φ28mm로 물 고임·막힘을 줄임. 두꺼운 자기는 초반 온도 상승을 늦추고 후반 보온을 지켜 1분 30초 추출(2분 이내 권장)에 맞춤. 화이트는 매끈해 흐름이 깔끔하고 매트 블랙은 거친 질감으로 미세한 제동이 걸린다는 것이 제조사 설명. 지그는 낱개 판매 없음, 나무 홀더(아카시아·사쿠라) 별매. 식세기·전자레인지 가능.",
+      "notes": "ORIGAMI × LEAVES COFFEE ROASTERS 공동 개발(2026-04-10 출시, 4,950엔). 일반 오리가미보다 외경 18mm·내경 17mm 작은 Φ100·높이 60mm의 55° 원뿔로 베드를 좁혀 주수 시간차를 줄였고, 부채꼴 리브 10개·터치포인트 20곳, 오리가미보다 약 5mm 큰 바닥구 내경 Φ28mm로 물 고임·막힘을 줄임. 두꺼운 자기는 초반 온도 상승을 늦추고 후반 보온을 지켜 1분 30초 추출(2분 이내 권장)에 맞춤. 화이트는 매끈해 흐름이 깔끔하고 매트 블랙은 거친 질감으로 미세한 제동이 걸린다는 것이 제조사 설명. 지그는 낱개 판매 없음, 나무 홀더(아카시아·사쿠라) 별매. 식세기·전자레인지 가능. 2026-12-25 10:00(JST) ORIGAMI 전 품목 가격 개정으로 Pinn Dripper＋Jig 4,950엔 → 5,500엔(공식 공지 2026-11-16). 기존 4,950엔은 2026-12-25 이전 가격.",
       "img_side_slot": "assets/db/drippers/origami-pinn_side.png",
       "img_top_slot": "assets/db/drippers/origami-pinn_top.png",
       "shape": "원뿔",
@@ -5971,7 +6015,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "드리퍼 origami 오리가미 핀 드리퍼 (origami pinn) 핀(55° 자기 · leaves 콜라보) origami pinn dripper + jig (품번 화이트 78023174 / 블랙 78023181) 화이트(광택 유약) 매트 블랙(무광·거친 질감) 화이트(광택 유약), 매트 블랙(무광·거친 질감) 단일 (1~2컵) φ100×h60mm, 바닥구 내경 φ28mm(외경 φ30mm), 약 135g (+전용 지그 20g) 자기(磁器) — 일본 제작, 내열 120°c 1~2컵 원뿔형 종이 필터 전반(오리가미 콘 필터 2컵 등) — 전용 지그로 55°에 맞춰 접어 사용 빠름 origami × leaves coffee roasters 공동 개발(2026-04-10 출시, 4,950엔). 일반 오리가미보다 외경 18mm·내경 17mm 작은 φ100·높이 60mm의 55° 원뿔로 베드를 좁혀 주수 시간차를 줄였고, 부채꼴 리브 10개·터치포인트 20곳, 오리가미보다 약 5mm 큰 바닥구 내경 φ28mm로 물 고임·막힘을 줄임. 두꺼운 자기는 초반 온도 상승을 늦추고 후반 보온을 지켜 1분 30초 추출(2분 이내 권장)에 맞춤. 화이트는 매끈해 흐름이 깔끔하고 매트 블랙은 거친 질감으로 미세한 제동이 걸린다는 것이 제조사 설명. 지그는 낱개 판매 없음, 나무 홀더(아카시아·사쿠라) 별매. 식세기·전자레인지 가능. 원뿔 스위치·델타 베이스 호환 — 타임모어 델타 실측 장착(사용자 보고). 하리오 스위치 베이스는 미확인 미확인 조건부 호환 직접 장착 — 사용자 실측 사용자 보고(smzdm 2026-10-28) smzdm 실측 목록: 'origami滤杯配泰摩delta滤杯底托也不违和'. 오리가미 — 하리오 스위치 베이스는 미확인, 타임모어 델타는 사용자 실측 호환. https://post.smzdm.com/p/a70p5wp9/"
+      "search_text": "드리퍼 origami 오리가미 핀 드리퍼 (origami pinn) 핀(55° 자기 · leaves 콜라보) origami pinn dripper + jig (품번 화이트 78023174 / 블랙 78023181) 화이트(광택 유약) 매트 블랙(무광·거친 질감) 화이트(광택 유약), 매트 블랙(무광·거친 질감) 단일 (1~2컵) φ100×h60mm, 바닥구 내경 φ28mm(외경 φ30mm), 약 135g (+전용 지그 20g) 자기(磁器) — 일본 제작, 내열 120°c 1~2컵 원뿔형 종이 필터 전반(오리가미 콘 필터 2컵 등) — 전용 지그로 55°에 맞춰 접어 사용 빠름 origami × leaves coffee roasters 공동 개발(2026-04-10 출시, 4,950엔). 일반 오리가미보다 외경 18mm·내경 17mm 작은 φ100·높이 60mm의 55° 원뿔로 베드를 좁혀 주수 시간차를 줄였고, 부채꼴 리브 10개·터치포인트 20곳, 오리가미보다 약 5mm 큰 바닥구 내경 φ28mm로 물 고임·막힘을 줄임. 두꺼운 자기는 초반 온도 상승을 늦추고 후반 보온을 지켜 1분 30초 추출(2분 이내 권장)에 맞춤. 화이트는 매끈해 흐름이 깔끔하고 매트 블랙은 거친 질감으로 미세한 제동이 걸린다는 것이 제조사 설명. 지그는 낱개 판매 없음, 나무 홀더(아카시아·사쿠라) 별매. 식세기·전자레인지 가능. 2026-12-25 10:00(jst) origami 전 품목 가격 개정으로 pinn dripper＋jig 4,950엔 → 5,500엔(공식 공지 2026-11-16). 기존 4,950엔은 2026-12-25 이전 가격. 원뿔 스위치·델타 베이스 호환 — 타임모어 델타 실측 장착(사용자 보고). 하리오 스위치 베이스는 미확인 미확인 조건부 호환 직접 장착 — 사용자 실측 사용자 보고(smzdm 2026-10-28) smzdm 실측 목록: 'origami滤杯配泰摩delta滤杯底托也不违和'. 오리가미 — 하리오 스위치 베이스는 미확인, 타임모어 델타는 사용자 실측 호환. https://post.smzdm.com/p/a70p5wp9/"
     },
     {
       "id": "orea-v3-small",
@@ -9021,7 +9065,7 @@
       "material": "트라이탄",
       "compatible_filters": "전용 Abaca+ Deep 27 필터",
       "flow_profile": "느림 (27° 깊은 원뿔)",
-      "notes": "27° 깊은 원뿔로 소량(1컵) 추출용. 전용 Abaca+ Deep27 필터 사용.",
+      "notes": "27° 깊은 원뿔로 소량(1컵) 추출용. 전용 Abaca+ Deep27 필터 사용. CAFEC 10주년 기념 오렌지(DEEP27, 2026-10-14, ¥2,090 한정) · 새 컬러 시리즈 My Botanical Garden(Raspberry/Lilac/Lime, 2027-01-06, ¥1,760, 온라인 예약 2026-12-24 시작).",
       "img_side_slot": "assets/db/drippers/cafec-deep-27_side.png",
       "img_top_slot": "assets/db/drippers/cafec-deep-27_top.png",
       "shape": "원뿔",
@@ -9034,7 +9078,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "드리퍼 cafec 카펙 플라워 드리퍼 딥 27 (cafec flower dripper deep 27) deep 27° · 1컵 fdd-27 클리어 등 (색상명 미확인) 1컵 — w104×d103×h131mm, 145g 트라이탄 전용 abaca+ deep 27 필터 느림 (27° 깊은 원뿔) 27° 깊은 원뿔로 소량(1컵) 추출용. 전용 abaca+ deep27 필터 사용. 원뿔 스위치 베이스(하리오) 적합 미확인 — cafec 플라워는 확인 자료 없음(장착 불가 확인된 것은 아님) 미확인 cafec 플라워 시리즈 — 스위치·델타 베이스 확인 자료 없음."
+      "search_text": "드리퍼 cafec 카펙 플라워 드리퍼 딥 27 (cafec flower dripper deep 27) deep 27° · 1컵 fdd-27 클리어 등 (색상명 미확인) 1컵 — w104×d103×h131mm, 145g 트라이탄 전용 abaca+ deep 27 필터 느림 (27° 깊은 원뿔) 27° 깊은 원뿔로 소량(1컵) 추출용. 전용 abaca+ deep27 필터 사용. cafec 10주년 기념 오렌지(deep27, 2026-10-14, ¥2,090 한정) · 새 컬러 시리즈 my botanical garden(raspberry/lilac/lime, 2027-01-06, ¥1,760, 온라인 예약 2026-12-24 시작). 원뿔 스위치 베이스(하리오) 적합 미확인 — cafec 플라워는 확인 자료 없음(장착 불가 확인된 것은 아님) 미확인 cafec 플라워 시리즈 — 스위치·델타 베이스 확인 자료 없음."
     },
     {
       "id": "cafec-deep-45",
@@ -10344,6 +10388,144 @@
       "owned": false,
       "app_default": false,
       "search_text": "드리퍼 mark ceramic 마크 세라믹 시그니처 핸드메이드 드리퍼 (mark ceramic signature series handmade dripper · 태국 람빵) signature series (핸드메이드 · 1~2컵 · 2026-05 공개) 미확인 시그니처 글레이즈 갤러리(개체별 유약 상이) 1~2컵 스페클드 스톤웨어(1,200℃ 이상 고온 소성) 원뿔형(v60) 필터 정밀 리브 설계(깊이·각도를 조정한 내부 리브로 공기 흐름 균형) 원뿔 스위치 베이스 미확인 태국 람빵(lampang) 도자기 공방 \"มาร์คเซรามิค(mark ceramic)\"의 핸드메이드 시그니처 드리퍼. 100% 수작업 성형(개체마다 흔적 상이), 1,200℃ 이상 고온 소성으로 열보존, v60 원뿔 필터 호환, 1~2컵, 스페클드 스톤웨어. 가격·치수·각도 미표기. 출처: markceramic.com/shop/ceramicdripper."
+    },
+    {
+      "id": "origami-rework-dripper-s",
+      "major": "드리퍼",
+      "medium": "ORIGAMI",
+      "minor": "오리가미 리워크 드리퍼 S (ORIGAMI ReWork Dripper S)",
+      "name": "오리가미 리워크 드리퍼 S (ORIGAMI ReWork Dripper S)",
+      "category": "드리퍼",
+      "brand": "ORIGAMI",
+      "generation_variant": "ReWork S (2025-01-31 · 재활용 자기 20%)",
+      "model_code": "ReWork Dripper S",
+      "colors": [
+        "무유 무광(회색빛 도자기 지문 — 단일)"
+      ],
+      "colors_text": "무유 무광(회색빛 도자기 지문 — 단일)",
+      "spec_size": "S (1~2컵) — 기존 ORIGAMI Dripper S보다 수 mm 큼(정확 치수 미표기)",
+      "material": "도자기(미노야키) — 분쇄한 재활용 자기 20% 혼합, 무유(無釉)",
+      "compatible_filters": "기존 ORIGAMI Dripper S와 같은 필터·홀더 호환 (제조사: 기존 페이퍼필터·홀더 공용)",
+      "flow_profile": "보통",
+      "shape": "원뿔·플랫 겸용",
+      "angle_deg": "",
+      "compatibility": "기존 ORIGAMI 드리퍼 홀더·필터 호환(제조사). 스위치·델타 베이스 호환 미확인",
+      "img_side_slot": "assets/db/drippers/origami-rework-dripper-s_side.png",
+      "img_top_slot": "assets/db/drippers/origami-rework-dripper-s_top.png",
+      "notes": "ORIGAMI \"ReWork\" 프로젝트 1탄(2025-01-31 ORIGAMI 온라인 스토어 발매, ¥3,300 세금 포함 — 쿠라수 표기 ¥2,970). 기존 ORIGAMI 드리퍼와 같은 형상·리브 20개, 제조 시 분쇄 재활용 자기 20% 사용·무유 마트 마감. 리사이클 도토 때문에 기존보다 수 mm 큼. 2026-12-25 10:00(JST) ORIGAMI 전 품목 가격 개정(개정 후 가격 별도 확인 필요). 출처: origami-kai.com/products/rework-dripper-s, PR TIMES(2025-01-09), ORIGAMI YouTube(2025-02-01).",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/origami-rework-dripper-s_side.png",
+        "top": "assets/db/drippers/origami-rework-dripper-s_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 origami 오리가미 리워크 드리퍼 s (origami rework dripper s) rework s (2025-01-31 · 재활용 자기 20%) rework dripper s 무유 무광(회색빛 도자기 지문 — 단일) s (1~2컵) — 기존 origami dripper s보다 수 mm 큼(정확 치수 미표기) 도자기(미노야키) — 분쇄한 재활용 자기 20% 혼합, 무유(無釉) 기존 origami dripper s와 같은 필터·홀더 호환 (제조사: 기존 페이퍼필터·홀더 공용) 보통 원뿔·플랫 겸용 기존 origami 드리퍼 홀더·필터 호환(제조사). 스위치·델타 베이스 호환 미확인 origami \"rework\" 프로젝트 1탄(2025-01-31 origami 온라인 스토어 발매, ¥3,300 세금 포함 — 쿠라수 표기 ¥2,970). 기존 origami 드리퍼와 같은 형상·리브 20개, 제조 시 분쇄 재활용 자기 20% 사용·무유 마트 마감. 리사이클 도토 때문에 기존보다 수 mm 큼. 2026-12-25 10:00(jst) origami 전 품목 가격 개정(개정 후 가격 별도 확인 필요). 출처: origami-kai.com/products/rework-dripper-s, pr times(2025-01-09), origami youtube(2025-02-01). 미확인"
+    },
+    {
+      "id": "origami-rework-dripper-m",
+      "major": "드리퍼",
+      "medium": "ORIGAMI",
+      "minor": "오리가미 리워크 드리퍼 M (ORIGAMI ReWork Dripper M)",
+      "name": "오리가미 리워크 드리퍼 M (ORIGAMI ReWork Dripper M)",
+      "category": "드리퍼",
+      "brand": "ORIGAMI",
+      "generation_variant": "ReWork M (2025-01-31 · 재활용 자기 20%)",
+      "model_code": "ReWork Dripper M",
+      "colors": [
+        "무유 무광(회색빛 도자기 지문 — 단일)"
+      ],
+      "colors_text": "무유 무광(회색빛 도자기 지문 — 단일)",
+      "spec_size": "M (2~4컵) — 기존 ORIGAMI Dripper M보다 수 mm 큼(정확 치수 미표기)",
+      "material": "도자기(미노야키) — 분쇄한 재활용 자기 20% 혼합, 무유(無釉)",
+      "compatible_filters": "기존 ORIGAMI Dripper M과 같은 필터·홀더 호환",
+      "flow_profile": "보통",
+      "shape": "원뿔·플랫 겸용",
+      "angle_deg": "",
+      "compatibility": "기존 ORIGAMI 드리퍼 홀더·필터 호환(제조사). 스위치·델타 베이스 호환 미확인",
+      "img_side_slot": "assets/db/drippers/origami-rework-dripper-m_side.png",
+      "img_top_slot": "assets/db/drippers/origami-rework-dripper-m_top.png",
+      "notes": "ORIGAMI ReWork 프로젝트 1탄 M 사이즈(2025-01-31 발매, ¥3,630 세금 포함). 2026-12-25 10:00(JST) ORIGAMI 전 품목 가격 개정. 출처: origami-kai.com/products/rework-dripper-m, PR TIMES(2025-01-09).",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/origami-rework-dripper-m_side.png",
+        "top": "assets/db/drippers/origami-rework-dripper-m_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 origami 오리가미 리워크 드리퍼 m (origami rework dripper m) rework m (2025-01-31 · 재활용 자기 20%) rework dripper m 무유 무광(회색빛 도자기 지문 — 단일) m (2~4컵) — 기존 origami dripper m보다 수 mm 큼(정확 치수 미표기) 도자기(미노야키) — 분쇄한 재활용 자기 20% 혼합, 무유(無釉) 기존 origami dripper m과 같은 필터·홀더 호환 보통 원뿔·플랫 겸용 기존 origami 드리퍼 홀더·필터 호환(제조사). 스위치·델타 베이스 호환 미확인 origami rework 프로젝트 1탄 m 사이즈(2025-01-31 발매, ¥3,630 세금 포함). 2026-12-25 10:00(jst) origami 전 품목 가격 개정. 출처: origami-kai.com/products/rework-dripper-m, pr times(2025-01-09). 미확인"
+    },
+    {
+      "id": "hario-noritake-v60-01",
+      "major": "드리퍼",
+      "medium": "HARIO",
+      "minor": "하리오 × 노리타케 V60 透過 드리퍼 01 (HARIO×Noritake V60 Dripper 01)",
+      "name": "하리오 × 노리타케 V60 透過 드리퍼 01 (HARIO×Noritake V60 Dripper 01)",
+      "category": "드리퍼",
+      "brand": "HARIO",
+      "generation_variant": "노리타케 콜라보 01 (2026-06-11 발매)",
+      "model_code": "NR-VDC-01 (색상별 품번 접미사 미확인)",
+      "colors": [
+        "햄프셔 골드",
+        "햄프셔 플래티나",
+        "레이스우드 골드 블루",
+        "레이스우드 골드 베이지 (4종)"
+      ],
+      "colors_text": "햄프셔 골드, 햄프셔 플래티나, 레이스우드 골드 블루, 레이스우드 골드 베이지 (4종)",
+      "spec_size": "01 (1~2컵) W119×D100×H85mm",
+      "material": "파인 포슬린(자기) — 스리랑카 제",
+      "compatible_filters": "하리오 V60 01 필터",
+      "flow_profile": "빠름",
+      "shape": "원뿔",
+      "angle_deg": "60",
+      "compatibility": "하리오 스위치 베이스 호환 미확인 (V60 透過 드리퍼 표준 형상)",
+      "img_side_slot": "assets/db/drippers/hario-noritake-v60-01_side.png",
+      "img_top_slot": "assets/db/drippers/hario-noritake-v60-01_top.png",
+      "notes": "HARIO × 노리타케(1904년 창립) 협업 V60 透過 드리퍼. 2026-06-11 발매(유통 표기). 01 ¥12,100 / 02 ¥13,200 (하리오 일본 넷숍 2026 신제품). 노리타케 특유의 푸른빛 흰 자기·금彩·백성(白盛) 장식 4종. 필터 미포함. 출처: shop.hariocorp.co.jp/products/nr-vdc-02(01·02 사이즈 목록), tonya.co.jp(2026-06-11), HARIO NETSHOP 2026新製品.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/hario-noritake-v60-01_side.png",
+        "top": "assets/db/drippers/hario-noritake-v60-01_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 hario 하리오 × 노리타케 v60 透過 드리퍼 01 (hario×noritake v60 dripper 01) 노리타케 콜라보 01 (2026-06-11 발매) nr-vdc-01 (색상별 품번 접미사 미확인) 햄프셔 골드 햄프셔 플래티나 레이스우드 골드 블루 레이스우드 골드 베이지 (4종) 햄프셔 골드, 햄프셔 플래티나, 레이스우드 골드 블루, 레이스우드 골드 베이지 (4종) 01 (1~2컵) w119×d100×h85mm 파인 포슬린(자기) — 스리랑카 제 하리오 v60 01 필터 빠름 원뿔 60 하리오 스위치 베이스 호환 미확인 (v60 透過 드리퍼 표준 형상) hario × 노리타케(1904년 창립) 협업 v60 透過 드리퍼. 2026-06-11 발매(유통 표기). 01 ¥12,100 / 02 ¥13,200 (하리오 일본 넷숍 2026 신제품). 노리타케 특유의 푸른빛 흰 자기·금彩·백성(白盛) 장식 4종. 필터 미포함. 출처: shop.hariocorp.co.jp/products/nr-vdc-02(01·02 사이즈 목록), tonya.co.jp(2026-06-11), hario netshop 2026新製品. 미확인"
+    },
+    {
+      "id": "hario-noritake-v60-02",
+      "major": "드리퍼",
+      "medium": "HARIO",
+      "minor": "하리오 × 노리타케 V60 透過 드리퍼 02 (HARIO×Noritake V60 Dripper 02)",
+      "name": "하리오 × 노리타케 V60 透過 드리퍼 02 (HARIO×Noritake V60 Dripper 02)",
+      "category": "드리퍼",
+      "brand": "HARIO",
+      "generation_variant": "노리타케 콜라보 02 (2026-06-11 발매)",
+      "model_code": "NR-VDC-02-HG / -HP / -LGB / -LGBE",
+      "colors": [
+        "햄프셔 골드(HG)",
+        "햄프셔 플래티나(HP)",
+        "레이스우드 골드 블루(LGB)",
+        "레이스우드 골드 베이지(LGBE)"
+      ],
+      "colors_text": "햄프셔 골드(HG), 햄프셔 플래티나(HP), 레이스우드 골드 블루(LGB), 레이스우드 골드 베이지(LGBE)",
+      "spec_size": "02 (1~4컵) W140×D113×H98mm, 약 360g(개별박스 포함 435g)",
+      "material": "파인 포슬린(자기) — 스리랑카 제",
+      "compatible_filters": "하리오 V60 02 필터",
+      "flow_profile": "빠름",
+      "shape": "원뿔",
+      "angle_deg": "60",
+      "compatibility": "하리오 스위치 베이스 호환 미확인 (V60 透過 드리퍼 표준 형상)",
+      "img_side_slot": "assets/db/drippers/hario-noritake-v60-02_side.png",
+      "img_top_slot": "assets/db/drippers/hario-noritake-v60-02_top.png",
+      "notes": "HARIO × 노리타케(1904년 창립) 협업 V60 透過 드리퍼 02. 2026-06-11 발매(유통 표기), ¥13,200(세금 포함). 노리타케의 푸른빛 흰 자기·금彩·백성(白盛) 장식 4종. 필터 미포함. 출처: shop.hariocorp.co.jp/products/nr-vdc-02, tonya.co.jp(2026-06-11), coffee-station.jp(2026-06-07).",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/hario-noritake-v60-02_side.png",
+        "top": "assets/db/drippers/hario-noritake-v60-02_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 hario 하리오 × 노리타케 v60 透過 드리퍼 02 (hario×noritake v60 dripper 02) 노리타케 콜라보 02 (2026-06-11 발매) nr-vdc-02-hg / -hp / -lgb / -lgbe 햄프셔 골드(hg) 햄프셔 플래티나(hp) 레이스우드 골드 블루(lgb) 레이스우드 골드 베이지(lgbe) 햄프셔 골드(hg), 햄프셔 플래티나(hp), 레이스우드 골드 블루(lgb), 레이스우드 골드 베이지(lgbe) 02 (1~4컵) w140×d113×h98mm, 약 360g(개별박스 포함 435g) 파인 포슬린(자기) — 스리랑카 제 하리오 v60 02 필터 빠름 원뿔 60 하리오 스위치 베이스 호환 미확인 (v60 透過 드리퍼 표준 형상) hario × 노리타케(1904년 창립) 협업 v60 透過 드리퍼 02. 2026-06-11 발매(유통 표기), ¥13,200(세금 포함). 노리타케의 푸른빛 흰 자기·금彩·백성(白盛) 장식 4종. 필터 미포함. 출처: shop.hariocorp.co.jp/products/nr-vdc-02, tonya.co.jp(2026-06-11), coffee-station.jp(2026-06-07). 미확인"
     },
     {
       "id": "hario-v60-switch-02-glass",
@@ -20253,6 +20435,249 @@
       "owned": false,
       "app_default": false,
       "search_text": "그라인더 bincoo 빙쿠 dm11 전동 그라인더 (bincoo dm11 electric coffee grinder) dm11 (2026-10-14 공개 · kickstarter) dm11 미확인 전동 코니컬 38mm 6성(六星) cnc 스틸 전 금속 바디 전자식 조절 (연속 미세 조절 + 속도 조절) 전자식 없음 2026-10-14 bincoo 신제품 뉴스·kickstarter 런칭. 38mm 6성 cnc 스틸 버, 72w 브러시리스 모터, 전자식 분쇄도 조절 + 가변 속도, 수직 배출 구조, 플라즈마 정전기 방지, 상단 누름식 원두 투입, 통합 디스플레이. 약 275mm 높이·180×105mm·2.95kg, 원두통 80~100g, 분쇄통 약 70g. 가격·출시일 미정(kickstarter) → 보류. 출처: bincoo.com 발표 블로그(2026-10-14). 0 1 [] 아니오 보류 제조사 공식 블로그 확인. kickstarter 단계라 가격·출시일·방법별 수치 미공개 → 보류. 2026-12-23 false"
+    },
+    {
+      "id": "hario-coffee-grinder-pro",
+      "major": "그라인더",
+      "medium": "HARIO",
+      "minor": "하리오 커피 그라인더 PRO (HARIO Coffee Grinder PRO)",
+      "name": "하리오 커피 그라인더 PRO (HARIO Coffee Grinder PRO)",
+      "category": "그라인더",
+      "brand": "HARIO",
+      "generation_variant": "Coffee Grinder PRO (CGP-2 · 2025-06-19 일본 발매 · 2026 WoC 브뤼셀 유럽 소개)",
+      "model_code": "CGP-2-B (일본·글로벌) / CGP-2-B-EU (유럽)",
+      "colors": [
+        "블랙"
+      ],
+      "colors_text": "블랙",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 Ghost Tooth(鬼歯) 스테인리스 버 (지름 미표기 · 입자 분포 ±15μm 표기 · 일본 발매 보도: 티타늄 코팅)",
+      "material": "알루미늄(뚜껑·바디)·스테인리스(핸들·뚜껑 노브·축·베어링·버·스프링·와셔)·월넛(핸들 노브)·실리콘(미끄럼 방지 커버·패킹). 중국 제조.",
+      "step_unit": "클릭 (0~90클릭 · 90단계 · 0클릭=상·하 ●(흰 점) 정렬 지점, 시계 방향으로 클릭 수 계산)",
+      "adjust_style": "외부 조절식",
+      "micron_per_step": "미확인 (제조사 μm/클릭 미표기 — 2차 가이드 사이트 15μm/클릭 주장)",
+      "espresso_range": "12~25클릭 (제조사 매뉴얼 Superfine — Espresso)",
+      "brew_range": "종이 필터 25~60 · 워터드리퍼(V60) 25~45 · 천 필터·사이폰 35~60 · 커피메이커 25~35·45~60 · 프렌치프레스 45~90 · 페이퍼리스 45~90클릭 (매뉴얼 도해)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "12~25클릭 (Superfine)",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "25~45클릭 (워터드리퍼 = Fine+Medium-Fine) · 종이 필터 25~60클릭",
+      "grind_french_press": "45~90클릭 (Medium+Coarse)",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "입자 분포 ±15μm (제조사 표기)",
+      "grind_step_um": "미확인",
+      "grind_source_note": "HARIO Europe 매뉴얼 PDF(EU2609) 5쪽 도해를 클릭 등급표에 대조해 환산. 0클릭=상·하 ● 정렬 지점, 시계 방향 클릭 계산, 90클릭까지. 조절 다이얼은 몸통 중앙 외부에 노출된 숫자 링(FINE ● COARSE, 30·40·50·60 숫자 눈금) — 제품 사진·매뉴얼 2쪽 도해 확인 → 외부 조절식.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/hario-coffee-grinder-pro_side.png",
+      "notes": "2026 World of Coffee Brussels(2026-06 말)에서 유럽 시장에 소개된 HARIO 고급 핸드 그라인더. 실제 일본 발매는 2025-06-19(家電 Watch), ¥41,800. Ghost Tooth(鬼歯) 코니컬 스테인리스 버, 90단 클릭 설정, 베어링 중축, 원터치 분해 세척, 고무 그립 옵션. 원두 24g. 가격 €199.90 / £199 / ¥41,800. 흰 점(●) 정렬이 0클릭. 추출기구별 클릭 차트 확인 완료(매뉴얼 도해). ※ 외형 치수·무게·티타늄 코팅 표기는 출처 간 상충 → conflicts 참조. 출처: hario-europe.com(제품·About·매뉴얼·WoC 블로그), hario.com CGP.html, global.hario.com, shop.hariocorp.co.jp, kaden.watch(2025-06-19).",
+      "correction_confidence": "하",
+      "sample_count": 1,
+      "source_url_count": 9,
+      "rejected_sources": "[\"Beeancoffee·Pourist·CuppaCrafts — 2차 집계·가이드 사이트(독립 출처 수 제외, 인용 경로로만)\", \"hario-official.net·tonya.co.kr 등 유통 페이지 — 가격·스펙 대조용\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 매뉴얼 PDF·About 페이지에서 adjust_style(외부 조절식 — 몸통 중앙 외부 숫자 클릭 다이얼)·추출기구별 클릭 차트·0클릭 기준 확인. adjust_style 미확인 → 외부 조절식으로 확정. 공식 micron/클릭 없음. 출처 간 치수·무게·Ti 코팅 상충 → conflicts.",
+      "modified_date": "2026-12-25",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"12~25클릭 (제조사 매뉴얼 Superfine = Espresso)","brew_range":"종이 필터 25~60 · 워터드리퍼(V60) 25~45 · 천 필터·사이폰 35~60 · 커피메이커 25~35·45~60 · 프렌치프레스 45~90 · 페이퍼리스 45~90클릭 (매뉴얼 도해)"},"methods":{"turkish":null,"espresso":{"norm":[12,25],"u":["12","25"],"unit":"clicks","raw":"Superfine 12~25 (Espresso 점)","basis":"제조사 공식 매뉴얼·제품 페이지","confidence":"공식(제조사 원문 URL 확인)","url_confirmed":true},"moka":null,"aeropress":null,"pourover":{"norm":[25,45],"u":["25","45"],"unit":"clicks","raw":"Water dripper: Fine(25~35)+Medium-Fine(35~45). 종이 필터(Paper filter)는 25~60.","basis":"제조사 공식 매뉴얼·제품 페이지","confidence":"공식(제조사 원문 URL 확인)","url_confirmed":true},"french_press":{"norm":[45,90],"u":["45","90"],"unit":"clicks","raw":"Medium(45~60)+Coarse(60~90)","basis":"제조사 공식 매뉴얼·제품 페이지","confidence":"공식(제조사 원문 URL 확인)","url_confirmed":true},"cold_brew":null,"v60":{"norm":[25,45],"u":["25","45"],"unit":"clicks","raw":"Water dripper 행 = V60 등 워터드리퍼","basis":"제조사 공식 매뉴얼·제품 페이지","confidence":"공식(제조사 원문 URL 확인)","url_confirmed":true}},"confirmed_methods":3,"url_confirmed_methods":3,"note":"매뉴얼 EU2609 p5 'Choosing the Correct Coarseness' 도해(추출기구별 점 표기)를 클릭 등급표(Superfine 12~25·Fine 25~35·Medium-Fine 35~45·Medium 45~60·Coarse 60~90)에 대조해 추출법별 클릭 구간으로 환산. 0클릭=상·하 ●(흰 점) 정렬, 시계 방향 클릭 계산, 90클릭 초과 조절 가능하나 90까지 사용 권장."},
+      "community_correction": {"collected_at":"2026-12-25","methods":{"pourover":{"range":{"u":["40","50"],"n":[40,50],"norm":[40,50],"unit":"clicks"},"confidence":"하","sample_count":1,"sources":[],"aggregator_names":["Beeancoffee"],"evidence":"Beeancoffee(2026-10-23): V60·Origami·Switch·Kalita 40~50클릭(기준 45). 라이트 로스팅은 높은 쪽.","collected_at":"2026-12-25"},"espresso":{"range":{"u":["12","20"],"n":[12,20],"norm":[12,20],"unit":"clicks"},"confidence":"하","sample_count":1,"sources":[],"aggregator_names":["Beeancoffee"],"evidence":"Beeancoffee: 에스프레소 12~20클릭(기준 16), 20~30초 샷 기준 조정.","collected_at":"2026-12-25"},"aeropress":{"range":{"u":["20","25"],"n":[20,25],"norm":[20,25],"unit":"clicks"},"confidence":"하","sample_count":1,"sources":[],"aggregator_names":["Beeancoffee"],"evidence":"Beeancoffee: 표준 에어로프레스 20~25클릭.","collected_at":"2026-12-25"},"french_press":{"range":{"u":["70","70"],"n":[70,70],"norm":[70,70],"unit":"clicks"},"confidence":"하","sample_count":1,"sources":[],"aggregator_names":["Beeancoffee"],"evidence":"Beeancoffee: 프렌치프레스 약 70클릭 시작.","collected_at":"2026-12-25"}},"micron_per_click_claim":{"value_um":15,"source":"Beeancoffee (2차 집계 사이트 — 제조사 미표기)","confidence":"하"},"note":"2차 집계 사이트(Beeancoffee) 수치만 존재 — 독립 출처 수 제외. 제조사 공식 도해(V60 25~45)보다 굵게 제시(40~50)는 점이라 충돌 보고."},
+      "recommended_range": {"espresso":{"norm":[12,25],"unit":"clicks","basis":"제조사 매뉴얼 기준(보정 없음)","confidence":"참고"},"pourover":{"norm":[25,45],"unit":"clicks","basis":"제조사 매뉴얼 기준(보정 없음)","confidence":"참고"},"french_press":{"norm":[45,90],"unit":"clicks","basis":"제조사 매뉴얼 기준(보정 없음)","confidence":"참고"}},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"clicks","method_units":{"espresso":"clicks","pourover":"clicks","french_press":"clicks"},"display_notation":"clicks","display_unit":"클릭","clicks_per_turn":null,"clicks_per_dial":90,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 버튼 단계(단계 표기), μm(마이크론 표기)."},
+      "source_urls": [{"url":"https://www.hario-europe.com/products/coffee-grinder-pro","domain":"hario-europe.com","kind":"제조사 공식(유럽) 제품 페이지","source":"Coffee Grinder PRO — €199.90, CGP-2-B-EU"},{"url":"https://www.hario-europe.com/pages/about-hario-coffee-grinder-pro","domain":"hario-europe.com","kind":"제조사 공식(유럽) About·FAQ — 0클릭 기준·권장 클릭","source":"About Coffee Grinder PRO"},{"url":"https://www.hario-europe.com/cdn/shop/files/HARIO_Coffee_Grinder_PRO_Manual_EU2609.pdf","domain":"hario-europe.com","kind":"제조사 공식 매뉴얼 PDF EU2609 (p5 추출기구별 도해)","source":"HARIO Coffee Grinder PRO Manual EU2609"},{"url":"https://www.hario-europe.com/blogs/hario-community/new-hario-items-world-of-coffee-2026","domain":"hario-europe.com","kind":"제조사 공식 블로그(2026-07-01 · WoC 2026 유럽 소개)","source":"New HARIO items launched - World of Coffee 2026"},{"url":"https://www.hario.com/product/coffee/grinder/CGP.html","domain":"hario.com","kind":"제조사 공식 제품 페이지(일본) — CGP-2-B, ¥41,800","source":"Coffee Grinder・PRO"},{"url":"https://global.hario.com/product/coffee/grinder/CGP.html","domain":"global.hario.com","kind":"제조사 공식 글로벌 제품 페이지","source":"Coffee Grinder・PRO CGP-2-B"},{"url":"https://shop.hariocorp.co.jp/products/cgp-2-b","domain":"shop.hariocorp.co.jp","kind":"제조사 공식 일본 넷숍 — ¥41,800","source":"コーヒーグラインダー・PRO"},{"url":"https://kaden.watch.impress.co.jp/docs/news/2022578.html","domain":"kaden.watch.impress.co.jp","kind":"미디어 발매 보도(2025-06-19 · 家電 Watch) — 발매일·티타늄 코팅·약 613g","source":"ハリオ、粒度の美しさにこだわった高級コーヒーグラインダー"},{"url":"https://www.hario.co.uk/products/hario-pro-coffee-ss-black-grinder","domain":"hario.co.uk","kind":"제조사 공식(영국) — £199","source":"Hario PRO Coffee SS Black Grinder"}],
+      "aggregator_paths": [{"name":"Beeancoffee","url":"https://www.beeancoffee.com/hario-coffee-grinder-pro-grind-settings/","via":"url"},{"name":"Pourist","url":"https://pourist.app/en/grinders/hario-coffee-grinder-pro","via":"url"}],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/hario-coffee-grinder-pro_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 hario 하리오 커피 그라인더 pro (hario coffee grinder pro) coffee grinder pro (cgp-2 · 2025-06-19 일본 발매 · 2026 woc 브뤼셀 유럽 소개) cgp-2-b (일본·글로벌) / cgp-2-b-eu (유럽) 블랙 핸드 코니컬 ghost tooth(鬼歯) 스테인리스 버 (지름 미표기 · 입자 분포 ±15μm 표기 · 일본 발매 보도: 티타늄 코팅) 알루미늄(뚜껑·바디)·스테인리스(핸들·뚜껑 노브·축·베어링·버·스프링·와셔)·월넛(핸들 노브)·실리콘(미끄럼 방지 커버·패킹). 중국 제조. 클릭 (0~90클릭 · 90단계 · 0클릭=상·하 ●(흰 점) 정렬 지점, 시계 방향으로 클릭 수 계산) 외부 조절식 미확인 (제조사 μm/클릭 미표기 — 2차 가이드 사이트 15μm/클릭 주장) 12~25클릭 (제조사 매뉴얼 superfine — espresso) 종이 필터 25~60 · 워터드리퍼(v60) 25~45 · 천 필터·사이폰 35~60 · 커피메이커 25~35·45~60 · 프렌치프레스 45~90 · 페이퍼리스 45~90클릭 (매뉴얼 도해) 없음 2026 world of coffee brussels(2026-06 말)에서 유럽 시장에 소개된 hario 고급 핸드 그라인더. 실제 일본 발매는 2025-06-19(家電 watch), ¥41,800. ghost tooth(鬼歯) 코니컬 스테인리스 버, 90단 클릭 설정, 베어링 중축, 원터치 분해 세척, 고무 그립 옵션. 원두 24g. 가격 €199.90 / £199 / ¥41,800. 흰 점(●) 정렬이 0클릭. 추출기구별 클릭 차트 확인 완료(매뉴얼 도해). ※ 외형 치수·무게·티타늄 코팅 표기는 출처 간 상충 → conflicts 참조. 출처: hario-europe.com(제품·about·매뉴얼·woc 블로그), hario.com cgp.html, global.hario.com, shop.hariocorp.co.jp, kaden.watch(2025-06-19). 하 1 9 [\"beeancoffee·pourist·cuppacrafts — 2차 집계·가이드 사이트(독립 출처 수 제외, 인용 경로로만)\", \"hario-official.net·tonya.co.kr 등 유통 페이지 — 가격·스펙 대조용\"] 아니오 미검증 제조사 매뉴얼 pdf·about 페이지에서 adjust_style(외부 조절식 — 몸통 중앙 외부 숫자 클릭 다이얼)·추출기구별 클릭 차트·0클릭 기준 확인. adjust_style 미확인 → 외부 조절식으로 확정. 공식 micron/클릭 없음. 출처 간 치수·무게·ti 코팅 상충 → conflicts. 2026-12-25 false"
+    },
+    {
+      "id": "hario-electric-grinder-shizuka",
+      "major": "그라인더",
+      "medium": "HARIO",
+      "minor": "하리오 일렉트릭 커피 그라인더 시즈카 (HARIO Electric Coffee Grinder SHIZUKA)",
+      "name": "하리오 일렉트릭 커피 그라인더 시즈카 (HARIO Electric Coffee Grinder SHIZUKA)",
+      "category": "그라인더",
+      "brand": "HARIO",
+      "generation_variant": "SHIZUKA (ECG-3-B · 2025-05-23 일본 판매 개시 · 2026 WoC 유럽 소개)",
+      "model_code": "ECG-3-B",
+      "colors": [
+        "블랙"
+      ],
+      "colors_text": "블랙",
+      "type": "전동",
+      "burr_type_mm": "코니컬 스테인리스 버 (지름 미표기 · 고경도 스테인리스)",
+      "material": "알루미늄(본체·분말받이·뚜껑)·스테인리스(버)·내열유리 렌즈(HARIO Glass®)·실리콘(커버·미끄럼 방지·미분 제거용 뚜껑). 중국 제조.",
+      "step_unit": "단계 180 (다이얼 눈금 1~9 = 10단계씩 · 1회전 최대 9 = 90단계 · 2회전으로 180단계 — 제조사 매뉴얼)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인",
+      "espresso_range": "11~30 (제조사 매뉴얼 極細挽き)",
+      "brew_range": "V60 31~150 · 워터드리퍼 31~120 · 종이 없는 드리퍼 121~180 · 넬드립 61~150 · 사이폰 61~150 · 커피메이커 61~150 · 프레스 121~180 · 에스프레소 11~30 (매뉴얼 도해)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "11~30 (極細挽き)",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "V60 31~150 (細挽き 31~60 · 中細挽き 61~120 · 中挽き 121~150) · 워터드리퍼 31~120",
+      "grind_french_press": "121~180 (中挽き 121~150 · 粗挽き 151~180)",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "취급설명서 ECG-3.pdf 6쪽: \"表示の1は10段階目になります。2=20段階/3=30段階、と10段階ずつ数字で表記しています。9=90段階以上は2周目となります。2周目の8=180段階\". 등급표 極細挽き 11~30 / 細挽き 31~60 / 中細挽き 61~120 / 中挽き 121~150 / 粗挽き 151~180. 추출기구별 점 표기: V60(細·中細·中), 페이퍼리스(中·粗), 넬드립(中細·中), 사이폰(中細·中), 워터드리퍼(細·中細), 커피메이커(中細·中), 프레스(中·粗), 에스프레소(極細).",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/hario-electric-grinder-shizuka_side.png",
+      "notes": "저속 회전(정음 설계) 전동 그라인더. 180단계 분쇄 조절(1회전 90단계 × 2회전 — 매뉴얼로 상충 해소), 고경도 스테인리스 버, 분쇄 입자 확인용 내열유리 렌즈, 분말 미분 제거용 실리콘 뚜껑, 브러시 포함. W71×D103×H271mm, 호퍼 40g·분말받이 40g, 약 1,900g, AC100~240V 50/60Hz, 코드 1.5m, 정격소비전력 67W(매뉴얼 스펙표·요도바시), ¥88,000. 판매 개시 2025-05-23(요도바시). ※ hario.com 제품 페이지 스펙란에는 \"150W\"로 적혀 있음 → conflicts. 조절 방식: 호퍼 하단 외부 숫자 다이얼(호퍼를 돌려 조절, 매뉴얼 p4 \"粒度調整\"). 출처: hario.com ECG.html·ECG-3.pdf, shop.hariocorp.co.jp, hario-europe.com WoC 2026 블로그, yodobashi.com.",
+      "correction_confidence": "하",
+      "sample_count": 0,
+      "source_url_count": 5,
+      "rejected_sources": "[\"mocomo.co(국내 유통 표기 가격 898,000원 — 공식 ¥88,000과 환산 불일치, 참고만)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 취급설명서 PDF에서 180단계·1회전 90단계·등급표·추출기구별 차트·정격소비전력 67W 확인. adjust_style: 호퍼 하단 외부 다이얼 → 외부 다이얼. 90↔180 상충 해소(총 180단계), 150W↔67W는 매뉴얼·유통 67W 채택(제품 페이지 150W 잔존). μm 미표기. 커뮤니티 독립 출처 없음 → 하.",
+      "modified_date": "2026-12-25",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"11~30 (제조사 매뉴얼 極細挽き)","brew_range":"V60 31~150 · 워터드리퍼 31~120 · 종이 없는 드리퍼 121~180 · 넬드립 61~150 · 사이폰 61~150 · 커피메이커 61~150 · 프레스 121~180 · 에스프레소 11~30 (매뉴얼 추출기구별 점 표기)"},"methods":{"turkish":null,"espresso":{"norm":[11,30],"u":["11","30"],"unit":"steps","raw":"極細挽き 11~30 (에스프레소 점)","basis":"제조사 공식 매뉴얼·제품 페이지","confidence":"공식(제조사 원문 URL 확인)","url_confirmed":true},"moka":null,"aeropress":null,"pourover":{"norm":[31,150],"u":["31","150"],"unit":"steps","raw":"V60ドリッパー: 細挽き 31~60 + 中細挽き 61~120 + 中挽き 121~150. 워터드리퍼는 31~120.","basis":"제조사 공식 매뉴얼·제품 페이지","confidence":"공식(제조사 원문 URL 확인)","url_confirmed":true},"french_press":{"norm":[121,180],"u":["121","180"],"unit":"steps","raw":"プレス式: 中挽き 121~150 + 粗挽き 151~180","basis":"제조사 공식 매뉴얼·제품 페이지","confidence":"공식(제조사 원문 URL 확인)","url_confirmed":true},"cold_brew":null,"v60":{"norm":[31,150],"u":["31","150"],"unit":"steps","raw":"V60ドリッパー 점 표기 3개(細·中細·中)","basis":"제조사 공식 매뉴얼·제품 페이지","confidence":"공식(제조사 원문 URL 확인)","url_confirmed":true}},"confirmed_methods":3,"url_confirmed_methods":3,"note":"취급설명서 ECG-3.pdf 6쪽: 눈금 1 = 10단계째, 2=20단계, 3=30단계 … 9=90단계 이상은 2회전째, 2회전째 8 = 180단계. 등급표 極細挽き 11~30 · 細挽き 31~60 · 中細挽き 61~120 · 中挽き 121~150 · 粗挽き 151~180. 추출기구별 점 표기를 클릭(단계) 구간에 대조. → 90↔180 상충 해소: 1회전 90단계, 총 180단계(2회전)."},
+      "community_correction": null,
+      "recommended_range": {"espresso":{"norm":[11,30],"unit":"steps","basis":"제조사 매뉴얼 기준(보정 없음)","confidence":"참고"},"pourover":{"norm":[31,150],"unit":"steps","basis":"제조사 매뉴얼 기준(V60)","confidence":"참고"},"french_press":{"norm":[121,180],"unit":"steps","basis":"제조사 매뉴얼 기준(보정 없음)","confidence":"참고"}},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"steps","method_units":{"espresso":"steps","pourover":"steps","french_press":"steps"},"display_notation":"steps","display_unit":"단계","clicks_per_turn":90,"clicks_per_dial":180,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 버튼 단계(단계 표기), μm(마이크론 표기)."},
+      "source_urls": [{"url":"https://www.hario.com/product/coffee/grinder/ECG.html","domain":"hario.com","kind":"제조사 공식 제품 페이지(일본) — 180段階調節 본문·AC100~240V 150W 표기","source":"Electric Coffee Grinder SHIZUKA ECG-3-B"},{"url":"https://www.hario.com/product/ECG-3.pdf","domain":"hario.com","kind":"제조사 공식 취급설명서 PDF (p6 단계표·p13 스펙 定格消費電力 67W)","source":"Electric Coffee Grinder SHIZUKA 取扱説明書 ECG-3"},{"url":"https://shop.hariocorp.co.jp/products/ecg-3-b","domain":"shop.hariocorp.co.jp","kind":"제조사 공식 일본 넷숍 — ¥88,000","source":"ELECTRIC COFFEE GRINDER・SHIZUKA"},{"url":"https://www.hario-europe.com/blogs/hario-community/new-hario-items-world-of-coffee-2026","domain":"hario-europe.com","kind":"제조사 공식 블로그(2026-07-01 · WoC 2026 · 90 grind increments)","source":"New HARIO items launched - World of Coffee 2026"},{"url":"https://www.yodobashi.com/product/100000001009114275/","domain":"yodobashi.com","kind":"일본 대형 유통(판매 개시 2025-05-23 · 67W)","source":"HARIO SHIZUKA ECG-3-B"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/hario-electric-grinder-shizuka_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 hario 하리오 일렉트릭 커피 그라인더 시즈카 (hario electric coffee grinder shizuka) shizuka (ecg-3-b · 2025-05-23 일본 판매 개시 · 2026 woc 유럽 소개) ecg-3-b 블랙 전동 코니컬 스테인리스 버 (지름 미표기 · 고경도 스테인리스) 알루미늄(본체·분말받이·뚜껑)·스테인리스(버)·내열유리 렌즈(hario glass®)·실리콘(커버·미끄럼 방지·미분 제거용 뚜껑). 중국 제조. 단계 180 (다이얼 눈금 1~9 = 10단계씩 · 1회전 최대 9 = 90단계 · 2회전으로 180단계 — 제조사 매뉴얼) 외부 다이얼 미확인 11~30 (제조사 매뉴얼 極細挽き) v60 31~150 · 워터드리퍼 31~120 · 종이 없는 드리퍼 121~180 · 넬드립 61~150 · 사이폰 61~150 · 커피메이커 61~150 · 프레스 121~180 · 에스프레소 11~30 (매뉴얼 도해) 없음 저속 회전(정음 설계) 전동 그라인더. 180단계 분쇄 조절(1회전 90단계 × 2회전 — 매뉴얼로 상충 해소), 고경도 스테인리스 버, 분쇄 입자 확인용 내열유리 렌즈, 분말 미분 제거용 실리콘 뚜껑, 브러시 포함. w71×d103×h271mm, 호퍼 40g·분말받이 40g, 약 1,900g, ac100~240v 50/60hz, 코드 1.5m, 정격소비전력 67w(매뉴얼 스펙표·요도바시), ¥88,000. 판매 개시 2025-05-23(요도바시). ※ hario.com 제품 페이지 스펙란에는 \"150w\"로 적혀 있음 → conflicts. 조절 방식: 호퍼 하단 외부 숫자 다이얼(호퍼를 돌려 조절, 매뉴얼 p4 \"粒度調整\"). 출처: hario.com ecg.html·ecg-3.pdf, shop.hariocorp.co.jp, hario-europe.com woc 2026 블로그, yodobashi.com. 하 0 5 [\"mocomo.co(국내 유통 표기 가격 898,000원 — 공식 ¥88,000과 환산 불일치, 참고만)\"] 아니오 미검증 제조사 취급설명서 pdf에서 180단계·1회전 90단계·등급표·추출기구별 차트·정격소비전력 67w 확인. adjust_style: 호퍼 하단 외부 다이얼 → 외부 다이얼. 90↔180 상충 해소(총 180단계), 150w↔67w는 매뉴얼·유통 67w 채택(제품 페이지 150w 잔존). μm 미표기. 커뮤니티 독립 출처 없음 → 하. 2026-12-25 false"
+    },
+    {
+      "id": "epeios-essence-duo",
+      "major": "그라인더",
+      "medium": "EPEIOS",
+      "minor": "에페이오스 에센스 듀오 (EPEIOS Essence Duo · 2-WAY 커피 그라인더)",
+      "name": "에페이오스 에센스 듀오 (EPEIOS Essence Duo · 2-WAY 커피 그라인더)",
+      "category": "그라인더",
+      "brand": "EPEIOS",
+      "generation_variant": "Essence Duo (2-way: 핸디+스탠드 전동 · 2026-03-09 발매)",
+      "model_code": "Essence Duo (D38)",
+      "colors": [
+        "고야 블랙(Goya Black·다크 우드 핸들)",
+        "모란디 화이트(Morandi White·내추럴 우드 핸들)"
+      ],
+      "colors_text": "고야 블랙(Goya Black·다크 우드 핸들), 모란디 화이트(Morandi White·내추럴 우드 핸들)",
+      "type": "전동",
+      "burr_type_mm": "코니컬 38mm 스테인리스 10날(10枚刃)",
+      "material": "알루미늄·스테인리스 버·우드 핸들·마그네틱 파우더컵·실리콘 패드",
+      "step_unit": "단계 80 (0~80단계 · 외부 눈금)",
+      "adjust_style": "외부 조절식",
+      "micron_per_step": "미확인",
+      "espresso_range": "미확인 (제조사: 에스프레소~프렌치프레스 80단계 대응 표기, 방법별 수치 미공개 — 핸들·스탠드에 目安 눈금)",
+      "brew_range": "미확인 (제조사: 0~80단계 · 방법별 수치 미공개 — 핸들·스탠드에 目安 눈금)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "EPEIOS 공식 제품 페이지·보도자료: 0~80단계·외부 눈금(外付け目盛)·38mm 10날 코니컬 스테인리스 버·\"ダイヤル式調整機構\". 방법별 단계 표는 미공개(핸들·스탠드에 새겨진 目安 눈금을 기준으로 조절). 커뮤니티(every coffee, Art de Paris 모델) 0~15 에스프레소·15~35 모카·65~80 프렌치프레스.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/epeios-essence-duo_side.png",
+      "notes": "베스트셀러 핸드밀 Essence Go(2024-06)·Essence Duo Art de Paris(2025-02 한정·鬼刃 버)의 2-WAY 후속. 2026-03-09 발매. 핸디밀 + 스탠드 전동 그라인더(모터 유닛 단독 판매 없음). Essence Go·Essence Gold와 모터 유닛 호환. 세계 바리스타 챔피언 이즈키 히데노리(井崎英典) 감수. 38mm 10날 코니컬 스테인리스 버, 0~80단계 외부 눈금, 마그네틱 파우더컵·분해 세척, 전용 세미하드 케이스. 핸디 약 190×65×65mm(핸들 125mm)·약 870g, 스탠드 275×145×86mm·약 1,230g. 내장 리튬 배터리 800mAh·USB Type-C·입력 5V/2A·충전 약 2시간, 호퍼 최대 30g. 정가 ¥33,880(세일 ¥28,798, 2026-12-25 확인). ※ DB type 값은 핸드/전동/액세서리뿐 → 2WAY 겸용이라 전동으로 분류 제안(마스터 판단 요청, conflicts). 출처: epeios.jp/products/essence_duo, epeios.jp/blogs/information/20260309, PR TIMES, Coffee Reverb 리뷰.",
+      "correction_confidence": "하",
+      "sample_count": 1,
+      "source_url_count": 4,
+      "rejected_sources": "[\"EPEIOS 모니터 후기(제품 페이지 내) — 참고만, 독립 출처 수에 미포함\", \"tonya.co.jp(출시일 2026/06/03 표기 — 공식 발매 2026-03-09와 상충, 참고만)\"]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 공식 페이지·보도자료에서 38mm 10날·0~80단계·외부 눈금·800mAh USB-C·30g·870/1,230g·¥33,880 확인. type은 2WAY(핸드+스탠드 전동)로 전동 분류 제안. 방법별 단계 차트 미공개 → 커뮤니티(Art de Paris 기준)만 존재·하.",
+      "modified_date": "2026-12-25",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인 (0~80단계, 방법별 차트 미공개)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 0~80단계·외부 눈금·38mm 10날만 확인. 방법별 단계 미공개(핸들·스탠드 目安 눈금 표기)."},
+      "community_correction": {"collected_at":"2026-12-25","methods":{"espresso":{"range":{"u":["0","15"],"n":[0,15],"norm":[0,15],"unit":"steps"},"confidence":"하","sample_count":1,"sources":["every coffee (2025-02-19) — Essence Duo Art de Paris(鬼刃 상위 버전)"],"aggregator_names":[],"evidence":"every coffee: 0 최소=에스프레소(0~15). ※ 표준 Duo(10매날)가 아닌 2025년 한정 Art de Paris(鬼刃 10매+64정밀날) 기준.","collected_at":"2026-12-25"},"moka":{"range":{"u":["15","35"],"n":[15,35],"norm":[15,35],"unit":"steps"},"confidence":"하","sample_count":1,"sources":["every coffee (2025-02-19) — Art de Paris"],"aggregator_names":[],"evidence":"30=細挽き 모카포트(15~35).","collected_at":"2026-12-25"},"pourover":{"range":{"u":["50","80"],"n":[50,80],"norm":[50,80],"unit":"steps"},"confidence":"하","sample_count":1,"sources":["every coffee (2025-02-19) — Art de Paris"],"aggregator_names":[],"evidence":"50=中挽き 푸어오버 / 80 최대=프렌치프레스(65~80) — 원문 표기상 푸어오버·프렌치프레스 구간이 겹쳐 판독 불가. 70클릭=중간굵기(中粗挽き) 사용.","collected_at":"2026-12-25"},"french_press":{"range":{"u":["65","80"],"n":[65,80],"norm":[65,80],"unit":"steps"},"confidence":"하","sample_count":1,"sources":["every coffee (2025-02-19) — Art de Paris"],"aggregator_names":[],"evidence":"80 최대 = 프렌치프레스(65~80).","collected_at":"2026-12-25"}},"other":"Coffee Reverb(2026-08): 13g 분쇄 약 1분(코만단테·타임모어·키누의 약 2배), 전동 소음 매우 작음, 10매날로 모터 부담 적음, 2WAY에서 모터 유닛은 스탠드에 결합해 사용.","note":"모든 커뮤니티 수치는 2025년 한정 Essence Duo Art de Paris(鬼刃 버) 리뷰 기준 — 표준 Essence Duo의 10매날과 버 사양이 달라 직접 환산 금지."},
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"steps","method_units":{},"display_notation":"steps","display_unit":"단계","clicks_per_turn":null,"clicks_per_dial":80,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 버튼 단계(단계 표기), μm(마이크론 표기)."},
+      "source_urls": [{"url":"https://epeios.jp/products/essence_duo","domain":"epeios.jp","kind":"제조사 공식 제품 페이지(일본) — ¥33,880(세일 ¥28,798), 세부 스펙","source":"2WAYコーヒーグラインダー｜Essence Duo"},{"url":"https://epeios.jp/blogs/information/20260309","domain":"epeios.jp","kind":"제조사 공식 발표(2026-03-09)","source":"世界一バリスタ監修グラインダーが待望の2WAYタイプになって登場"},{"url":"https://prtimes.jp/main/html/rd/p/000000150.000059893.html","domain":"prtimes.jp","kind":"제조사 공식 보도자료(2026-03-09) — 다이얼식 조절·핸들/스탠드 눈금 안내","source":"EPEIOS Essence Duo 발표"},{"url":"https://coffee-reverb.com/essence_duo_review2/","domain":"coffee-reverb.com","kind":"커뮤니티 리뷰(2026-08-22 · 로스터리 Coffee Reverb) — 2WAY·무게·소음·분쇄 시간","source":"EPEIOS Essence Duo ロースターによる忖度無しレビュー②"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/epeios-essence-duo_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 epeios 에페이오스 에센스 듀오 (epeios essence duo · 2-way 커피 그라인더) essence duo (2-way: 핸디+스탠드 전동 · 2026-03-09 발매) essence duo (d38) 고야 블랙(goya black·다크 우드 핸들) 모란디 화이트(morandi white·내추럴 우드 핸들) 고야 블랙(goya black·다크 우드 핸들), 모란디 화이트(morandi white·내추럴 우드 핸들) 전동 코니컬 38mm 스테인리스 10날(10枚刃) 알루미늄·스테인리스 버·우드 핸들·마그네틱 파우더컵·실리콘 패드 단계 80 (0~80단계 · 외부 눈금) 외부 조절식 미확인 미확인 (제조사: 에스프레소~프렌치프레스 80단계 대응 표기, 방법별 수치 미공개 — 핸들·스탠드에 目安 눈금) 미확인 (제조사: 0~80단계 · 방법별 수치 미공개 — 핸들·스탠드에 目安 눈금) 없음 베스트셀러 핸드밀 essence go(2024-06)·essence duo art de paris(2025-02 한정·鬼刃 버)의 2-way 후속. 2026-03-09 발매. 핸디밀 + 스탠드 전동 그라인더(모터 유닛 단독 판매 없음). essence go·essence gold와 모터 유닛 호환. 세계 바리스타 챔피언 이즈키 히데노리(井崎英典) 감수. 38mm 10날 코니컬 스테인리스 버, 0~80단계 외부 눈금, 마그네틱 파우더컵·분해 세척, 전용 세미하드 케이스. 핸디 약 190×65×65mm(핸들 125mm)·약 870g, 스탠드 275×145×86mm·약 1,230g. 내장 리튬 배터리 800mah·usb type-c·입력 5v/2a·충전 약 2시간, 호퍼 최대 30g. 정가 ¥33,880(세일 ¥28,798, 2026-12-25 확인). ※ db type 값은 핸드/전동/액세서리뿐 → 2way 겸용이라 전동으로 분류 제안(마스터 판단 요청, conflicts). 출처: epeios.jp/products/essence_duo, epeios.jp/blogs/information/20260309, pr times, coffee reverb 리뷰. 하 1 4 [\"epeios 모니터 후기(제품 페이지 내) — 참고만, 독립 출처 수에 미포함\", \"tonya.co.jp(출시일 2026/06/03 표기 — 공식 발매 2026-03-09와 상충, 참고만)\"] 아니오 미검증 제조사 공식 페이지·보도자료에서 38mm 10날·0~80단계·외부 눈금·800mah usb-c·30g·870/1,230g·¥33,880 확인. type은 2way(핸드+스탠드 전동)로 전동 분류 제안. 방법별 단계 차트 미공개 → 커뮤니티(art de paris 기준)만 존재·하. 2026-12-25 false"
+    },
+    {
+      "id": "cores-c351",
+      "major": "그라인더",
+      "medium": "Cores",
+      "minor": "코레스 포터블 커피 그라인더 C351 (Cores Portable Coffee Grinder C351)",
+      "name": "코레스 포터블 커피 그라인더 C351 (Cores Portable Coffee Grinder C351)",
+      "category": "그라인더",
+      "brand": "Cores",
+      "generation_variant": "C351 (C350 리뉴얼 · 2025-07 Makuake 선행판매)",
+      "model_code": "C351",
+      "colors": [],
+      "colors_text": "미확인 (스트라이프 본체 — 공식 색상 표기 미확인)",
+      "type": "전동",
+      "burr_type_mm": "코니컬 스테인리스 버 (지름 미표기)",
+      "material": "알루미늄·스테인리스·ABS 수지·PCTG 수지. 중국 제조.",
+      "step_unit": "미확인 (본체 바닥면 다이얼 회전 — 클릭·단계 수 미공개)",
+      "adjust_style": "미확인",
+      "micron_per_step": "미확인",
+      "espresso_range": "미확인 (제조사: 에스프레소용 극세~프렌치프레스용 굵게 조절 가능, 수치 미공개)",
+      "brew_range": "미확인 (제조사: 프렌치프레스 굵게~에스프레소 극세 조절, 수치 미공개)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Cores 공식 C351 페이지: \"挽き目はカバーを外した底面にあるダイヤルを回して調整します。時計回しで細引きに、反時計に回すと粗挽き\". 단계·μm 숫자 미공개. 전신 C350 Makuake 페이지: 6단계(1회전 에스프레소~5-6회전 굵게) 표기 — C351과 동일 여부 미확인.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/cores-c351_side.png",
+      "notes": "Cores(대표: 大石洋介 · 東京都渋谷区)의 USB-C 충전식 휴대용 전동 그라인더. 2025-07-09~08-17 Makuake 선행판매 후 정식 판매, ¥17,600(세금 포함). 약 W5.5×D5.5×H15.5cm·약 420g, 원두 25g(C350 대비 +5g), 리튬이온 7.4V 800mAh, 풀충전 약 3시간, 연속 20~30회, 스테인리스 원뿔 버, 신축식 컵·전용 파우치·브러시. 리뉴얼 포인트: 중앙 로고, 배터리 잔량 표시 메모리, 용량 5g 증가. ※ 조절 다이얼이 본체 바닥(하단)에 있어 \"하단 조절식(클릭)\" 후보이나 클릭(스텝) 여부가 공식 자료에서 확인되지 않아 adjust_style 미확인으로 둠. 출처: cores.coffee/product/c351, PR TIMES(2025-07-08), Makuake. ※ C350(2023)은 DB 미등재.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 4,
+      "rejected_sources": "[]",
+      "is_composite_range": "아니오",
+      "verification_status": "미검증",
+      "verification_note": "제조사 공식 페이지에서 가격·크기·무게·용량·배터리·바닥 다이얼 확인. 단계·클릭·μm 미공개 → adjust_style 미확인. 독립 출처 없음.",
+      "modified_date": "2026-12-25",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인 (수치 미공개)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 다이얼식 하단 조절·스테인리스 코니컬 버만 확인. 단계·μm 미공개."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 버튼 단계(단계 표기), μm(마이크론 표기)."},
+      "source_urls": [{"url":"https://cores.coffee/product/c351","domain":"cores.coffee","kind":"제조사 공식 제품 페이지 — ¥17,600, 스펙·바닥 다이얼","source":"PORTABLE COFFEE GRINDER C351"},{"url":"https://prtimes.jp/main/html/rd/p/000000069.000003172.html","domain":"prtimes.jp","kind":"제조사 공식 보도자료(2025-07-08) — Makuake 선행판매·리뉴얼 포인트","source":"Cores ポータブルコーヒーグラインダー C351がMakuakeにて先行販売"},{"url":"https://www.makuake.com/project/cores-coffee-c351/","domain":"makuake.com","kind":"선행판매 페이지(2025-07-09~08-17)","source":"Cores C351 Makuake"},{"url":"https://cores.coffee/","domain":"cores.coffee","kind":"제조사 공식 브랜드 사이트","source":"Cores"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/cores-c351_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 cores 코레스 포터블 커피 그라인더 c351 (cores portable coffee grinder c351) c351 (c350 리뉴얼 · 2025-07 makuake 선행판매) c351 미확인 (스트라이프 본체 — 공식 색상 표기 미확인) 전동 코니컬 스테인리스 버 (지름 미표기) 알루미늄·스테인리스·abs 수지·pctg 수지. 중국 제조. 미확인 (본체 바닥면 다이얼 회전 — 클릭·단계 수 미공개) 미확인 미확인 (제조사: 에스프레소용 극세~프렌치프레스용 굵게 조절 가능, 수치 미공개) 미확인 (제조사: 프렌치프레스 굵게~에스프레소 극세 조절, 수치 미공개) 없음 cores(대표: 大石洋介 · 東京都渋谷区)의 usb-c 충전식 휴대용 전동 그라인더. 2025-07-09~08-17 makuake 선행판매 후 정식 판매, ¥17,600(세금 포함). 약 w5.5×d5.5×h15.5cm·약 420g, 원두 25g(c350 대비 +5g), 리튬이온 7.4v 800mah, 풀충전 약 3시간, 연속 20~30회, 스테인리스 원뿔 버, 신축식 컵·전용 파우치·브러시. 리뉴얼 포인트: 중앙 로고, 배터리 잔량 표시 메모리, 용량 5g 증가. ※ 조절 다이얼이 본체 바닥(하단)에 있어 \"하단 조절식(클릭)\" 후보이나 클릭(스텝) 여부가 공식 자료에서 확인되지 않아 adjust_style 미확인으로 둠. 출처: cores.coffee/product/c351, pr times(2025-07-08), makuake. ※ c350(2023)은 db 미등재. 0 4 [] 아니오 미검증 제조사 공식 페이지에서 가격·크기·무게·용량·배터리·바닥 다이얼 확인. 단계·클릭·μm 미공개 → adjust_style 미확인. 독립 출처 없음. 2026-12-25 false"
     },
     {
       "id": "ikape-alkaid-i9",

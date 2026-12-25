@@ -13,7 +13,7 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 52,
+      "total": 67,
       "by_major": {
         "나무사이로 (Namusairo)": 5,
         "모모스커피 (Momos Coffee)": 4,
@@ -23,6 +23,10 @@
         "프릳츠 (Fritz Coffee Company)": 4,
         "180커피로스터스 (180 Coffee Roasters)": 3,
         "502커피로스터스 (502 Coffee Roasters)": 3,
+        "ONA Coffee (오나 커피 · 캔버라)": 3,
+        "Proud Mary Coffee (프라우드 메리 · 멜버른)": 3,
+        "ST. ALi (에스티.알라이 · 멜버른)": 3,
+        "나무사이로 (Namusairo) × 홈바리스타클럽 (HBC 전용)": 3,
         "블랙업커피 (BLACKUP COFFEE)": 3,
         "센터커피 (Center Coffee)": 3,
         "커피몽타주 (Coffee Montage)": 3,
@@ -31,22 +35,25 @@
         "아노말리 커피 (Anomali Coffee · 인도네시아)": 2,
         "커피리브레 (Coffee Libre)": 2,
         "펠트커피 (FELT Coffee)": 2,
+        "Kurasu Kyoto (쿠라스 교토)": 1,
+        "Market Lane Coffee (마켓 레인 · 멜버른)": 1,
+        "Maruyama Coffee (마루야마 커피 · 나가노 가루이자와)": 1,
         "다운트커피 (DAUNT Coffee · 부산 광안동)": 1
       },
       "by_roast_group": {
         "라이트": 2,
         "미디엄라이트": 6,
-        "미디엄": 10,
+        "미디엄": 15,
         "미디엄다크": 12,
-        "다크": 8,
-        "미확인": 14
+        "다크": 10,
+        "미확인": 22
       },
-      "composition_disclosed": 42,
+      "composition_disclosed": 54,
       "by_disclosure_level": {
-        "full_ratio": 29,
-        "undisclosed": 10,
+        "full_ratio": 35,
+        "undisclosed": 13,
         "partial_other": 2,
-        "components_only": 11
+        "components_only": 17
       }
     },
     "fields": {
@@ -382,6 +389,108 @@
       ]
     },
     {
+      "major": "ONA Coffee (오나 커피 · 캔버라)",
+      "count": 3,
+      "mediums": [
+        {
+          "medium": "미디엄",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Maple (메이플 — 구 Hitman)",
+              "id": "ona-maple"
+            },
+            {
+              "minor": "Aspen (아스펜 — 구 Black Betty)",
+              "id": "ona-aspen"
+            },
+            {
+              "minor": "Raspberry Candy (라즈베리 캔디)",
+              "id": "ona-raspberry-candy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Proud Mary Coffee (프라우드 메리 · 멜버른)",
+      "count": 3,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Humbler (험블러 — 시즌 블렌드)",
+              "id": "proud-mary-humbler"
+            },
+            {
+              "minor": "Ghost Rider (고스트 라이더)",
+              "id": "proud-mary-ghost-rider"
+            },
+            {
+              "minor": "Angel Wings (엔젤 윙스)",
+              "id": "proud-mary-angel-wings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "ST. ALi (에스티.알라이 · 멜버른)",
+      "count": 3,
+      "mediums": [
+        {
+          "medium": "다크",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Wide Awake (와이드 어웨이크 — 스트롱 에스프레소 블렌드)",
+              "id": "st-ali-wide-awake"
+            },
+            {
+              "minor": "Italo Disco (이탈로 디스코 — 이탈리안 에스프레소 블렌드)",
+              "id": "st-ali-italo-disco"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Orthodox (정통 하우스 에스프레소 블렌드)",
+              "id": "st-ali-orthodox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "나무사이로 (Namusairo) × 홈바리스타클럽 (HBC 전용)",
+      "count": 3,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "성탄제 (HBC 전용 블렌드, 2026)",
+              "id": "namusairo-hbc-seongtanje"
+            },
+            {
+              "minor": "2027, 양들은 한가로이 풀을 뜯고 (HBC 전용 블렌드)",
+              "id": "namusairo-hbc-2027-sheep"
+            },
+            {
+              "minor": "오 홀리 나잇 (O Holy Night, HBC 전용 블렌드)",
+              "id": "namusairo-hbc-o-holy-night"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "블랙업커피 (BLACKUP COFFEE)",
       "count": 3,
       "mediums": [
@@ -594,6 +703,54 @@
             {
               "minor": "시즈널 에스프레소 블렌드 (Seasonal Espresso Blend)",
               "id": "felt-seasonal-espresso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Kurasu Kyoto (쿠라스 교토)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미디엄",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Seasonal Blend 冬萌 2026 (Fuyu Moe — 겨울 한정)",
+              "id": "kurasu-fuyu-moe-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Market Lane Coffee (마켓 레인 · 멜버른)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미디엄",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Seasonal Blend (시즌 블렌드 — 에스프레소 로스트)",
+              "id": "market-lane-seasonal-blend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Maruyama Coffee (마루야마 커피 · 나가노 가루이자와)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "丸山珈琲のブレンド (Maruyama Coffee Blend)",
+              "id": "maruyama-coffee-blend"
             }
           ]
         }
@@ -2708,6 +2865,528 @@
       "official_url": "https://www.anomalicoffee.com/catalog/anomali-coffee-biji-kopi-black-pearl-200-gram",
       "notes": "공식 판매 페이지(anomalicoffee.com, 2026-12-24 확인): Sumatra 100% · Region Humbang Has Dolok Sanggul(돌록상굴) · Height 1,300~1,400 mdpl · Processing Semi Wash · Variety Sigarar Utang & Ateng · Tasting Notes Dark Chocolate, Caramel, Hazelnut Finish · Medium Acidity · Medium to High Body · 'Anomali Coffee House Blend' · 주 용도 Espresso · 200g Rp 168,000 · 추천 추출 Dripper·Plunger·Cafflano Kompact. 품종 Typica 병기·배전도(풀시티 — 에스프레소 로스트)는 마스터 실물 확인(2026-12-24).",
       "search_text": "아노말리 커피 (anomali coffee · 인도네시아) 미디엄다크 블랙 펄 (black pearl) 풀시티 (에스프레소 로스트) 인도네시아 수마트라 아라비카 100% (돌록상굴 1,300~1,400m · typica / sigarar utang & ateng · semi wash) true 다크 초콜릿, 카라멜, 헤이즐넛 에스프레소 · 아이스 아메리카노 · 핸드드립 바디 중강 · 산미 중 공식 판매 페이지(anomalicoffee.com, 2026-12-24 확인): sumatra 100% · region humbang has dolok sanggul(돌록상굴) · height 1,300~1,400 mdpl · processing semi wash · variety sigarar utang & ateng · tasting notes dark chocolate, caramel, hazelnut finish · medium acidity · medium to high body · 'anomali coffee house blend' · 주 용도 espresso · 200g rp 168,000 · 추천 추출 dripper·plunger·cafflano kompact. 품종 typica 병기·배전도(풀시티 — 에스프레소 로스트)는 마스터 실물 확인(2026-12-24)."
+    },
+    {
+      "id": "namusairo-hbc-seongtanje",
+      "major": "나무사이로 (Namusairo) × 홈바리스타클럽 (HBC 전용)",
+      "medium": "미확인",
+      "minor": "성탄제 (HBC 전용 블렌드, 2026)",
+      "roastery": "나무사이로 (Namusairo) × 홈바리스타클럽 (HBC 전용)",
+      "blend_name": "성탄제 (HBC 전용 블렌드, 2026)",
+      "roast_level": "미확인",
+      "composition": "미확인",
+      "composition_disclosed": false,
+      "components": [],
+      "disclosure_level": "undisclosed",
+      "tasting_notes": "미확인",
+      "recommended_use": "미확인",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.homebaristashop.com/goods/goods_view.php?goodsNo=1000000682",
+      "notes": "2026-12 홈바리스타클럽(HomeBaristaClub) 공동구매 전용 블렌드(12월 1일 공개), 200g. HBC 공식 샵 상품 목옵션에 \"HBC블렌드 성탄제 200g\" 존재. 성분·향미·가격은 공식 상세 페이지(이미지)에서 판독 실패 → 미확인. 2026-12-25 기준 판매 중. 출처: homebaristashop.com goodsNo=1000000682, 카카오톡채널 홈바리스타클럽.",
+      "search_text": "나무사이로 (namusairo) × 홈바리스타클럽 (hbc 전용) 미확인 성탄제 (hbc 전용 블렌드, 2026) false 2026-12 홈바리스타클럽(homebaristaclub) 공동구매 전용 블렌드(12월 1일 공개), 200g. hbc 공식 샵 상품 목옵션에 \"hbc블렌드 성탄제 200g\" 존재. 성분·향미·가격은 공식 상세 페이지(이미지)에서 판독 실패 → 미확인. 2026-12-25 기준 판매 중. 출처: homebaristashop.com goodsno=1000000682, 카카오톡채널 홈바리스타클럽."
+    },
+    {
+      "id": "namusairo-hbc-2027-sheep",
+      "major": "나무사이로 (Namusairo) × 홈바리스타클럽 (HBC 전용)",
+      "medium": "미확인",
+      "minor": "2027, 양들은 한가로이 풀을 뜯고 (HBC 전용 블렌드)",
+      "roastery": "나무사이로 (Namusairo) × 홈바리스타클럽 (HBC 전용)",
+      "blend_name": "2027, 양들은 한가로이 풀을 뜯고 (HBC 전용 블렌드)",
+      "roast_level": "미확인",
+      "composition": "에티오피아 분초(Buncho) 허니 + 콜롬비아 게샤 (비율 미공개)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "분초",
+          "process": "허니",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "게샤",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "살구, 엘더베리, 사탕처럼 맑은 단맛",
+      "recommended_use": "미확인",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.homebaristashop.com/goods/goods_view.php?goodsNo=1000000682",
+      "notes": "2026-12-11 공개, 200g 21,000원. 2027 양의 해를 맞아 바흐 칸타타 곡명에서 이름. 출처: HBC Threads(2026-12-14), HBC 카카오채널, HBC 샵.",
+      "search_text": "나무사이로 (namusairo) × 홈바리스타클럽 (hbc 전용) 미확인 2027, 양들은 한가로이 풀을 뜯고 (hbc 전용 블렌드) 에티오피아 분초(buncho) 허니 + 콜롬비아 게샤 (비율 미공개) true 살구, 엘더베리, 사탕처럼 맑은 단맛 2026-12-11 공개, 200g 21,000원. 2027 양의 해를 맞아 바흐 칸타타 곡명에서 이름. 출처: hbc threads(2026-12-14), hbc 카카오채널, hbc 샵."
+    },
+    {
+      "id": "namusairo-hbc-o-holy-night",
+      "major": "나무사이로 (Namusairo) × 홈바리스타클럽 (HBC 전용)",
+      "medium": "미확인",
+      "minor": "오 홀리 나잇 (O Holy Night, HBC 전용 블렌드)",
+      "roastery": "나무사이로 (Namusairo) × 홈바리스타클럽 (HBC 전용)",
+      "blend_name": "오 홀리 나잇 (O Holy Night, HBC 전용 블렌드)",
+      "roast_level": "미확인",
+      "composition": "미확인",
+      "composition_disclosed": false,
+      "components": [],
+      "disclosure_level": "undisclosed",
+      "tasting_notes": "붉은 과실, 귤, 풍부한 단맛",
+      "recommended_use": "에스프레소·라떼 추천 (우유와 잘 어울림 — HBC)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.homebaristashop.com/goods/goods_view.php?goodsNo=1000000682",
+      "notes": "200g 16,000원 · 1kg 51,500원. 2026-12-25 기준 판매 중. 출처: HBC Threads(2026-12-14), HBC 샵.",
+      "search_text": "나무사이로 (namusairo) × 홈바리스타클럽 (hbc 전용) 미확인 오 홀리 나잇 (o holy night, hbc 전용 블렌드) false 붉은 과실, 귤, 풍부한 단맛 에스프레소·라떼 추천 (우유와 잘 어울림 — hbc) 200g 16,000원 · 1kg 51,500원. 2026-12-25 기준 판매 중. 출처: hbc threads(2026-12-14), hbc 샵."
+    },
+    {
+      "id": "kurasu-fuyu-moe-2026",
+      "major": "Kurasu Kyoto (쿠라스 교토)",
+      "medium": "미디엄",
+      "minor": "Seasonal Blend 冬萌 2026 (Fuyu Moe — 겨울 한정)",
+      "roastery": "Kurasu Kyoto (쿠라스 교토)",
+      "blend_name": "Seasonal Blend 冬萌 2026 (Fuyu Moe — 겨울 한정)",
+      "roast_level": "미디엄 (Medium roast)",
+      "composition": "온두라스 벨라르미노 콘트레라스 파카스 워시드 30% · 과테말라 케이손 카스티요 부르봉 워시드 30% · 에티오피아 할로 하르투메 내추럴 40%",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "온두라스",
+          "region": "",
+          "farm": "벨라르미노 콘트레라스 파카스",
+          "process": "워시드",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "케이손 카스티요 부르봉",
+          "process": "워시드",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "할로 하르투메",
+          "process": "내추럴",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "사과, 살구, 적포도, 마카다미아, 캐러멜의 단맛과 여운",
+      "recommended_use": "미확인 (필터 브루잉 중심 표기)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://kurasu.kyoto/products/seasonal-blend-fuyu-moe-2026-medium-roast",
+      "notes": "2026 겨울 시즌 블렌드(가을 秋うらら 2026 다음). 250g/1kg. 가격 표기 상충: 제품 스니펫 US$33 ↔ 컬렉션 표기 US$36.30 / JP 스토어 ¥2,100(품절 표기) → 미확인. 출처: kurasu.kyoto 제품 페이지·컬렉션(라이트·미디엄 로스팅).",
+      "search_text": "kurasu kyoto (쿠라스 교토) 미디엄 seasonal blend 冬萌 2026 (fuyu moe — 겨울 한정) 미디엄 (medium roast) 온두라스 벨라르미노 콘트레라스 파카스 워시드 30% · 과테말라 케이손 카스티요 부르봉 워시드 30% · 에티오피아 할로 하르투메 내추럴 40% true 사과, 살구, 적포도, 마카다미아, 캐러멜의 단맛과 여운 미확인 (필터 브루잉 중심 표기) 미확인 2026 겨울 시즌 블렌드(가을 秋うらら 2026 다음). 250g/1kg. 가격 표기 상충: 제품 스니펫 us$33 ↔ 컬렉션 표기 us$36.30 / jp 스토어 ¥2,100(품절 표기) → 미확인. 출처: kurasu.kyoto 제품 페이지·컬렉션(라이트·미디엄 로스팅)."
+    },
+    {
+      "id": "maruyama-coffee-blend",
+      "major": "Maruyama Coffee (마루야마 커피 · 나가노 가루이자와)",
+      "medium": "미확인",
+      "minor": "丸山珈琲のブレンド (Maruyama Coffee Blend)",
+      "roastery": "Maruyama Coffee (마루야마 커피 · 나가노 가루이자와)",
+      "blend_name": "丸山珈琲のブレンド (Maruyama Coffee Blend)",
+      "roast_level": "미확인",
+      "composition": "미확인",
+      "composition_disclosed": false,
+      "components": [],
+      "disclosure_level": "undisclosed",
+      "tasting_notes": "다크 초콜릿 같은 풍미, 깊은 바디",
+      "recommended_use": "미확인",
+      "body_acidity_balance": "미확인 (공식 상품 목록에 苦味·酸味·コク·香り 지표만 표기)",
+      "official_url": "https://official.maruyamacoffee.com/product/",
+      "notes": "마루야마 커피 대표 블렌드(공식 상품 목록 등재). 영문 상세 페이지(official.maruyamacoffee.com/lineup/en/maruyama-coffee-blend/)는 공통 안내만 노출되어 구성·로스팅도·가격 미확인. 출처: official.maruyamacoffee.com/product(블렌드 목록).",
+      "search_text": "maruyama coffee (마루야마 커피 · 나가노 가루이자와) 미확인 丸山珈琲のブレンド (maruyama coffee blend) false 다크 초콜릿 같은 풍미, 깊은 바디 미확인 (공식 상품 목록에 苦味·酸味·コク·香り 지표만 표기) 마루야마 커피 대표 블렌드(공식 상품 목록 등재). 영문 상세 페이지(official.maruyamacoffee.com/lineup/en/maruyama-coffee-blend/)는 공통 안내만 노출되어 구성·로스팅도·가격 미확인. 출처: official.maruyamacoffee.com/product(블렌드 목록)."
+    },
+    {
+      "id": "proud-mary-humbler",
+      "major": "Proud Mary Coffee (프라우드 메리 · 멜버른)",
+      "medium": "미확인",
+      "minor": "Humbler (험블러 — 시즌 블렌드)",
+      "roastery": "Proud Mary Coffee (프라우드 메리 · 멜버른)",
+      "blend_name": "Humbler (험블러 — 시즌 블렌드)",
+      "roast_level": "미확인",
+      "composition": "브라질 Rio Brilhante Red Catuaí & Mundo Novo 내추럴 100%",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "Rio Brilhante Red Catuaí & Mundo Novo",
+          "process": "내추럴",
+          "ratioPct": 100.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "초콜릿 퍼지, 캐러멜, 대추야자, 시럽 같은 질감",
+      "recommended_use": "에스프레소 1:2 · 필터 1:16",
+      "body_acidity_balance": "바디 강한 시즌 블렌드 · 우유를 뚫고 초콜릿 라테·시럽 같은 에스프레소",
+      "official_url": "https://www.proudmarycoffee.com.au/collections/blend-coffees/products/blend-humbler",
+      "notes": "2026-12 기준 구성(시즌 컴포넌트 로테이션 — 컵 프로파일 유지). 250g~2kg, 컬렉션 표기 AUD $22~. 출처: Proud Mary 제품 페이지(2026-12-25 확인).",
+      "search_text": "proud mary coffee (프라우드 메리 · 멜버른) 미확인 humbler (험블러 — 시즌 블렌드) 브라질 rio brilhante red catuaí & mundo novo 내추럴 100% true 초콜릿 퍼지, 캐러멜, 대추야자, 시럽 같은 질감 에스프레소 1:2 · 필터 1:16 바디 강한 시즌 블렌드 · 우유를 뚫고 초콜릿 라테·시럽 같은 에스프레소 2026-12 기준 구성(시즌 컴포넌트 로테이션 — 컵 프로파일 유지). 250g~2kg, 컬렉션 표기 aud $22~. 출처: proud mary 제품 페이지(2026-12-25 확인)."
+    },
+    {
+      "id": "proud-mary-ghost-rider",
+      "major": "Proud Mary Coffee (프라우드 메리 · 멜버른)",
+      "medium": "미확인",
+      "minor": "Ghost Rider (고스트 라이더)",
+      "roastery": "Proud Mary Coffee (프라우드 메리 · 멜버른)",
+      "blend_name": "Ghost Rider (고스트 라이더)",
+      "roast_level": "미확인",
+      "composition": "브라질 + 에티오피아 내추럴 (호주 유통 표기: 브라질 Mantiqueira de Minas 50% · 에티오피아 Harosema 50% — 시즌 로테이션)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "내추럴",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "밀크초콜릿, 적포도, 블루베리, 시럽",
+      "recommended_use": "에스프레소 1:2",
+      "body_acidity_balance": "달콤·과일감 · 우유를 뚫는 라테·에스프레소",
+      "official_url": "https://www.proudmarycoffee.com.au/collections/blend-coffees/products/ghost-rider",
+      "notes": "Golden Bean Award 메달 5회(연속 3회 골드). 컬렉션 표기 AUD $24~. 출처: Proud Mary 컬렉션, ordermentum 유통 설명, Direct Coffee 구성 표기.",
+      "search_text": "proud mary coffee (프라우드 메리 · 멜버른) 미확인 ghost rider (고스트 라이더) 브라질 + 에티오피아 내추럴 (호주 유통 표기: 브라질 mantiqueira de minas 50% · 에티오피아 harosema 50% — 시즌 로테이션) true 밀크초콜릿, 적포도, 블루베리, 시럽 에스프레소 1:2 달콤·과일감 · 우유를 뚫는 라테·에스프레소 golden bean award 메달 5회(연속 3회 골드). 컬렉션 표기 aud $24~. 출처: proud mary 컬렉션, ordermentum 유통 설명, direct coffee 구성 표기."
+    },
+    {
+      "id": "proud-mary-angel-wings",
+      "major": "Proud Mary Coffee (프라우드 메리 · 멜버른)",
+      "medium": "미확인",
+      "minor": "Angel Wings (엔젤 윙스)",
+      "roastery": "Proud Mary Coffee (프라우드 메리 · 멜버른)",
+      "blend_name": "Angel Wings (엔젤 윙스)",
+      "roast_level": "미확인",
+      "composition": "엘살바도르 + 과테말라 워시드 (중남미 워시드 — 시즌 로테이션)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "엘살바도르",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "캐러멜, 오렌지 시트러스, 스톤프루트, 버터 같은 질감",
+      "recommended_use": "에스프레소·라테 (블랙도 가능)",
+      "body_acidity_balance": "단맛 중심 · 캐러멜",
+      "official_url": "https://www.proudmarycoffee.com.au/collections/blend-coffees/products/blend-angel-wings",
+      "notes": "컬렉션 표기 AUD $24~. 출처: Proud Mary 컬렉션·ordermentum 설명, Proud Mary USA 구독 설명.",
+      "search_text": "proud mary coffee (프라우드 메리 · 멜버른) 미확인 angel wings (엔젤 윙스) 엘살바도르 + 과테말라 워시드 (중남미 워시드 — 시즌 로테이션) true 캐러멜, 오렌지 시트러스, 스톤프루트, 버터 같은 질감 에스프레소·라테 (블랙도 가능) 단맛 중심 · 캐러멜 컬렉션 표기 aud $24~. 출처: proud mary 컬렉션·ordermentum 설명, proud mary usa 구독 설명."
+    },
+    {
+      "id": "ona-maple",
+      "major": "ONA Coffee (오나 커피 · 캔버라)",
+      "medium": "미디엄",
+      "minor": "Maple (메이플 — 구 Hitman)",
+      "roastery": "ONA Coffee (오나 커피 · 캔버라)",
+      "blend_name": "Maple (메이플 — 구 Hitman)",
+      "roast_level": "미디엄 추정 (밀크 베이스 — 로스터 표기 없음)",
+      "composition": "에티오피아 Lekempti 내추럴 · 에티오피아 Keffa G2 워시드 · 브라질 Samba 내추럴 (인스턴트 Maple 페이지 기준 — 원두 페이지 구성 미확인)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "Lekempti",
+          "process": "내추럴",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "Keffa G2",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "Samba",
+          "process": "내추럴",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "캐러멜, 비스킷, 견과, 향신료",
+      "recommended_use": "밀크 베이스 에스프레소",
+      "body_acidity_balance": "전통적 밀크 커피 · 바디 강함",
+      "official_url": "https://onacoffee.com.au/blogs/brewguides/maple",
+      "notes": "2021년 리브랜딩으로 The Hitman → Maple. 가격 $17.50~19 (200g/1kg 옵션). 출처: onacoffee.com.au 브루가이드·컬렉션, 인스턴트 Maple 제품 페이지, Canberra Times 리브랜딩 기사(2021-07).",
+      "search_text": "ona coffee (오나 커피 · 캔버라) 미디엄 maple (메이플 — 구 hitman) 미디엄 추정 (밀크 베이스 — 로스터 표기 없음) 에티오피아 lekempti 내추럴 · 에티오피아 keffa g2 워시드 · 브라질 samba 내추럴 (인스턴트 maple 페이지 기준 — 원두 페이지 구성 미확인) true 캐러멜, 비스킷, 견과, 향신료 밀크 베이스 에스프레소 전통적 밀크 커피 · 바디 강함 2021년 리브랜딩으로 the hitman → maple. 가격 $17.50~19 (200g/1kg 옵션). 출처: onacoffee.com.au 브루가이드·컬렉션, 인스턴트 maple 제품 페이지, canberra times 리브랜딩 기사(2021-07)."
+    },
+    {
+      "id": "ona-aspen",
+      "major": "ONA Coffee (오나 커피 · 캔버라)",
+      "medium": "미디엄",
+      "minor": "Aspen (아스펜 — 구 Black Betty)",
+      "roastery": "ONA Coffee (오나 커피 · 캔버라)",
+      "blend_name": "Aspen (아스펜 — 구 Black Betty)",
+      "roast_level": "미디엄 추정 (밀크 베이스)",
+      "composition": "브라질 미나스 · 파푸아뉴기니 Arokara · 에티오피아 이르가체페 (Everybean 2026-12-23 확인 기준 — 2차)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "미나스",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "파푸아뉴기니",
+          "region": "",
+          "farm": "Arokara",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "이르가체페",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "초콜릿, 헤이즐넛, 맥아",
+      "recommended_use": "밀크 베이스 에스프레소",
+      "body_acidity_balance": "초콜릿 러버용 · 풍부하고 부드러움",
+      "official_url": "https://onacoffee.com.au/blogs/brewguides/aspen",
+      "notes": "2021년 Black Betty → Aspen 리브랜딩(창업자 Saša Šestić의 캔버라 포플러 길 기억). 원산지 조합은 2차(Everybean) 확인 — 공식 페이지에는 원산지 미노출. 가격 $19~. 출처: onacoffee.com.au 브루가이드·컬렉션.",
+      "search_text": "ona coffee (오나 커피 · 캔버라) 미디엄 aspen (아스펜 — 구 black betty) 미디엄 추정 (밀크 베이스) 브라질 미나스 · 파푸아뉴기니 arokara · 에티오피아 이르가체페 (everybean 2026-12-23 확인 기준 — 2차) true 초콜릿, 헤이즐넛, 맥아 밀크 베이스 에스프레소 초콜릿 러버용 · 풍부하고 부드러움 2021년 black betty → aspen 리브랜딩(창업자 saša šestić의 캔버라 포플러 길 기억). 원산지 조합은 2차(everybean) 확인 — 공식 페이지에는 원산지 미노출. 가격 $19~. 출처: onacoffee.com.au 브루가이드·컬렉션."
+    },
+    {
+      "id": "ona-raspberry-candy",
+      "major": "ONA Coffee (오나 커피 · 캔버라)",
+      "medium": "미디엄",
+      "minor": "Raspberry Candy (라즈베리 캔디)",
+      "roastery": "ONA Coffee (오나 커피 · 캔버라)",
+      "blend_name": "Raspberry Candy (라즈베리 캔디)",
+      "roast_level": "미디엄 추정 (밀크 베이스)",
+      "composition": "에티오피아 중심 블렌드 (수확기마다 컴포넌트 교체 — 비율 미공개)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "중심 블렌드",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "달콤한 베리, 크리미한 화이트초콜릿",
+      "recommended_use": "밀크 베이스 에스프레소 (2025년 10주년 필터 버전 출시)",
+      "body_acidity_balance": "달콤한 베리 · 화이트초콜릿",
+      "official_url": "https://onacoffee.com.au/collections/all-coffee",
+      "notes": "2015 WBC 우승 루틴에서 영감(창업자 Saša Šestić, 2015 월드 바리스타 챔피언). 2025년 10주년 기념 필터 버전 출시. 가격 $24. 출처: onacoffee.com.au 컬렉션·milk-based 컬렉션 설명, coffeedash.",
+      "search_text": "ona coffee (오나 커피 · 캔버라) 미디엄 raspberry candy (라즈베리 캔디) 미디엄 추정 (밀크 베이스) 에티오피아 중심 블렌드 (수확기마다 컴포넌트 교체 — 비율 미공개) true 달콤한 베리, 크리미한 화이트초콜릿 밀크 베이스 에스프레소 (2025년 10주년 필터 버전 출시) 달콤한 베리 · 화이트초콜릿 2015 wbc 우승 루틴에서 영감(창업자 saša šestić, 2015 월드 바리스타 챔피언). 2025년 10주년 기념 필터 버전 출시. 가격 $24. 출처: onacoffee.com.au 컬렉션·milk-based 컬렉션 설명, coffeedash."
+    },
+    {
+      "id": "market-lane-seasonal-blend",
+      "major": "Market Lane Coffee (마켓 레인 · 멜버른)",
+      "medium": "미디엄",
+      "minor": "Seasonal Blend (시즌 블렌드 — 에스프레소 로스트)",
+      "roastery": "Market Lane Coffee (마켓 레인 · 멜버른)",
+      "blend_name": "Seasonal Blend (시즌 블렌드 — 에스프레소 로스트)",
+      "roast_level": "미디엄 추정 (로스터 표기 없음)",
+      "composition": "현행(2026-12): 콜롬비아 AMACA Women's Coffee(카우카, 워시드) 80% + 에티오피아 Ayla(벤사 시다마, 내추럴) 20%",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "현행:  AMACA Women's Coffee",
+          "process": "",
+          "ratioPct": 80.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "Ayla",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "캔디드 오렌지, 라이프 체리(익은 체리), 라운드하고 시럽 같은 단맛",
+      "recommended_use": "에스프레소 (블랙·밀크)",
+      "body_acidity_balance": "달콤·크리미·다용도",
+      "official_url": "https://marketlane.com.au/products/seasonal-blend",
+      "notes": "AUD $24 / 250g. 같은 페이지에 이전 로테이션(라 솔레다드 80% + 하데소 20% — 라즈베리·복숭아·밀크초콜릿) 설명도 병기 → 시즌마다 구성 교체. 과거 로테이션(산타 클라라 85% + 키앙군도 15%)도 별도 유통 페이지에 잔존. 출처: marketlane.com.au 제품 페이지.",
+      "search_text": "market lane coffee (마켓 레인 · 멜버른) 미디엄 seasonal blend (시즌 블렌드 — 에스프레소 로스트) 미디엄 추정 (로스터 표기 없음) 현행(2026-12): 콜롬비아 amaca women's coffee(카우카, 워시드) 80% + 에티오피아 ayla(벤사 시다마, 내추럴) 20% true 캔디드 오렌지, 라이프 체리(익은 체리), 라운드하고 시럽 같은 단맛 에스프레소 (블랙·밀크) 달콤·크리미·다용도 aud $24 / 250g. 같은 페이지에 이전 로테이션(라 솔레다드 80% + 하데소 20% — 라즈베리·복숭아·밀크초콜릿) 설명도 병기 → 시즌마다 구성 교체. 과거 로테이션(산타 클라라 85% + 키앙군도 15%)도 별도 유통 페이지에 잔존. 출처: marketlane.com.au 제품 페이지."
+    },
+    {
+      "id": "st-ali-orthodox",
+      "major": "ST. ALi (에스티.알라이 · 멜버른)",
+      "medium": "미확인",
+      "minor": "Orthodox (정통 하우스 에스프레소 블렌드)",
+      "roastery": "ST. ALi (에스티.알라이 · 멜버른)",
+      "blend_name": "Orthodox (정통 하우스 에스프레소 블렌드)",
+      "roast_level": "미확인",
+      "composition": "콜롬비아 50% + 브라질 50% (워시드·내추럴)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "사과 잼, 퍼지, 초콜릿 (제품 설명: 초콜릿·캐러멜 버터스카치·사과)",
+      "recommended_use": "에스프레소·스토브탑·플런저 (블랙·밀크)",
+      "body_acidity_balance": "균형 · 가장 다용도 (하우스 블렌드 20년)",
+      "official_url": "https://stali.com.au/products/st-ali-orthodox",
+      "notes": "2005년 시작한 ST. ALi 최초 하우스 블렌드. 1kg AUD $79, 225g/500g/1kg. 출처: stali.com.au 제품 페이지·도매 목록(wholesalelist), Gorgias 도움말(2026-05).",
+      "search_text": "st. ali (에스티.알라이 · 멜버른) 미확인 orthodox (정통 하우스 에스프레소 블렌드) 콜롬비아 50% + 브라질 50% (워시드·내추럴) true 사과 잼, 퍼지, 초콜릿 (제품 설명: 초콜릿·캐러멜 버터스카치·사과) 에스프레소·스토브탑·플런저 (블랙·밀크) 균형 · 가장 다용도 (하우스 블렌드 20년) 2005년 시작한 st. ali 최초 하우스 블렌드. 1kg aud $79, 225g/500g/1kg. 출처: stali.com.au 제품 페이지·도매 목록(wholesalelist), gorgias 도움말(2026-05)."
+    },
+    {
+      "id": "st-ali-wide-awake",
+      "major": "ST. ALi (에스티.알라이 · 멜버른)",
+      "medium": "다크",
+      "minor": "Wide Awake (와이드 어웨이크 — 스트롱 에스프레소 블렌드)",
+      "roastery": "ST. ALi (에스티.알라이 · 멜버른)",
+      "blend_name": "Wide Awake (와이드 어웨이크 — 스트롱 에스프레소 블렌드)",
+      "roast_level": "다크 성향 (브랜드 설명: 더 어두운 블렌드)",
+      "composition": "브라질 67% + 중국 33% (워시드·내추럴) — 도움말 페이지 70% Brazil·30% China 표기",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 67.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "중국",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 33.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "초콜릿, 헤이즐넛, 토피, 마멀레이드 (도매 목록: 초콜릿·버터스카치·프랄린)",
+      "recommended_use": "우유 많은 라테·스토브탑 에스프레소",
+      "body_acidity_balance": "시럽 같은 바디 · 강한 커피",
+      "official_url": "https://stali.com.au/pages/our-coffee",
+      "notes": "1kg AUD $79. 출처: stali.com.au 도매 목록(wholesalelist)·Gorgias 도움말(2026-05).",
+      "search_text": "st. ali (에스티.알라이 · 멜버른) 다크 wide awake (와이드 어웨이크 — 스트롱 에스프레소 블렌드) 다크 성향 (브랜드 설명: 더 어두운 블렌드) 브라질 67% + 중국 33% (워시드·내추럴) — 도움말 페이지 70% brazil·30% china 표기 true 초콜릿, 헤이즐넛, 토피, 마멀레이드 (도매 목록: 초콜릿·버터스카치·프랄린) 우유 많은 라테·스토브탑 에스프레소 시럽 같은 바디 · 강한 커피 1kg aud $79. 출처: stali.com.au 도매 목록(wholesalelist)·gorgias 도움말(2026-05)."
+    },
+    {
+      "id": "st-ali-italo-disco",
+      "major": "ST. ALi (에스티.알라이 · 멜버른)",
+      "medium": "다크",
+      "minor": "Italo Disco (이탈로 디스코 — 이탈리안 에스프레소 블렌드)",
+      "roastery": "ST. ALi (에스티.알라이 · 멜버른)",
+      "blend_name": "Italo Disco (이탈로 디스코 — 이탈리안 에스프레소 블렌드)",
+      "roast_level": "다크 (브랜드 설명: 가장 강한 블렌드)",
+      "composition": "브라질 아라비카 90% + 인도 로부스타 10% (워시드·내추럴)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "아라비카",
+          "process": "",
+          "ratioPct": 90.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "로부스타",
+          "process": "",
+          "ratioPct": 10.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "다크초콜릿, 스파이스, 토스트 아몬드",
+      "recommended_use": "숏블랙·스토브탑 (우유도 견딤)",
+      "body_acidity_balance": "강렬·바디감 · 이탈리안 전통",
+      "official_url": "https://stali.com.au/pages/our-coffee",
+      "notes": "1kg AUD $79. 출처: stali.co.nz 제품 페이지·stali.com.au 도매 목록, Gorgias 도움말(2026-05).",
+      "search_text": "st. ali (에스티.알라이 · 멜버른) 다크 italo disco (이탈로 디스코 — 이탈리안 에스프레소 블렌드) 다크 (브랜드 설명: 가장 강한 블렌드) 브라질 아라비카 90% + 인도 로부스타 10% (워시드·내추럴) true 다크초콜릿, 스파이스, 토스트 아몬드 숏블랙·스토브탑 (우유도 견딤) 강렬·바디감 · 이탈리안 전통 1kg aud $79. 출처: stali.co.nz 제품 페이지·stali.com.au 도매 목록, gorgias 도움말(2026-05)."
     }
   ]
 }
