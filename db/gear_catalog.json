@@ -17,9 +17,9 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 639,
+      "total": 641,
       "by_major": {
-        "드리퍼": 192,
+        "드리퍼": 194,
         "침출장비": 41,
         "그라인더": 142,
         "수동머신": 55,
@@ -273,7 +273,7 @@
   "taxonomy": [
     {
       "major": "드리퍼",
-      "count": 192,
+      "count": 194,
       "mediums": [
         {
           "medium": "HARIO",
@@ -451,7 +451,7 @@
         },
         {
           "medium": "Kalita",
-          "count": 26,
+          "count": 28,
           "minors": [
             {
               "minor": "칼리타 웨이브 155 스틸 츠바메 (WDS-155, TSUBAME)",
@@ -460,6 +460,14 @@
             {
               "minor": "칼리타 웨이브 185 스틸 츠바메 (WDS-185, TSUBAME)",
               "id": "kalita-wave-185-steel"
+            },
+            {
+              "minor": "칼리타 웨이브 드리퍼 155 S (Kalita Wave 155 S, 일반 스틸)",
+              "id": "kalita-wave-155-s"
+            },
+            {
+              "minor": "칼리타 웨이브 드리퍼 185 S (Kalita Wave 185 S, 일반 스틸)",
+              "id": "kalita-wave-185-s"
             },
             {
               "minor": "칼리타 웨이브 155 글래스",
@@ -5100,6 +5108,72 @@
       "owned": true,
       "app_default": false,
       "search_text": "드리퍼 kalita 칼리타 웨이브 185 스틸 츠바메 (wds-185, tsubame) 스테인리스(185) · 츠바메(tsubame) wds-185 스테인리스(광택) 185 (3~4잔/2~4인용, 138×115×70mm, 160g) 스테인리스 18-8 칼리타 웨이브 185 필터 느림 평평한 바닥·3구(삼각 배수구)·웨이브 필터. 츠바메(tsubame) 라인에서 만든 18-8 스테인리스. ★ 마스터 보유(2026-12 기준, 커피 토픽). 플랫바텀 스위치 베이스(하리오) 장착 불가 — 플랫바텀(웨이브 필터) 구조(스위치 대응 아님) 비호환 비호환 장착 불가 — 플랫바텀 구조 웨이브·플랫 필터 전용 드리퍼. https://www.hario.co.uk/blogs/news/hario-switch-and-match-guide"
+    },
+    {
+      "id": "kalita-wave-155-s",
+      "major": "드리퍼",
+      "medium": "Kalita",
+      "minor": "칼리타 웨이브 드리퍼 155 S (Kalita Wave 155 S, 일반 스틸)",
+      "name": "칼리타 웨이브 드리퍼 155 S (Kalita Wave 155 S, 일반 스틸)",
+      "category": "드리퍼",
+      "brand": "Kalita",
+      "generation_variant": "스테인리스(155) · 일반형(S)",
+      "model_code": "04151 (JAN 4901369041511)",
+      "colors": [
+        "스테인리스(광택)"
+      ],
+      "colors_text": "스테인리스(광택)",
+      "spec_size": "155 (1~2인용) · 중량 138g(상품 중량) · 박스 110×110×70mm",
+      "material": "스테인리스(일본 제)",
+      "compatible_filters": "칼리타 웨이브 155 필터",
+      "flow_profile": "느림",
+      "notes": "평평한 바닥·3구·20웨이브. 츠바메(WDS-155)와 달리 일반 프레스 성형 스틸 모델. 검색어: 칼리타 웨이브 스틸 · 155S · 일반 스틸.",
+      "img_side_slot": "assets/db/drippers/kalita-wave-155-s_side.png",
+      "img_top_slot": "assets/db/drippers/kalita-wave-155-s_top.png",
+      "shape": "플랫바텀",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스(하리오) 장착 불가 — 플랫바텀(웨이브 필터) 구조(스위치 대응 아님)",
+      "switch_compat": {"status":"비호환","by_base":{"hario-switch-base":{"status":"비호환","how":"장착 불가 — 플랫바텀","evidence":"구조","note":"웨이브·플랫 필터 전용 드리퍼."}},"sources":["https://www.hario.co.uk/blogs/news/hario-switch-and-match-guide"]},
+      "images": {
+        "side": "assets/db/drippers/kalita-wave-155-s_side.png",
+        "top": "assets/db/drippers/kalita-wave-155-s_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 kalita 칼리타 웨이브 드리퍼 155 s (kalita wave 155 s, 일반 스틸) 스테인리스(155) · 일반형(s) 04151 (jan 4901369041511) 스테인리스(광택) 155 (1~2인용) · 중량 138g(상품 중량) · 박스 110×110×70mm 스테인리스(일본 제) 칼리타 웨이브 155 필터 느림 평평한 바닥·3구·20웨이브. 츠바메(wds-155)와 달리 일반 프레스 성형 스틸 모델. 검색어: 칼리타 웨이브 스틸 · 155s · 일반 스틸. 플랫바텀 스위치 베이스(하리오) 장착 불가 — 플랫바텀(웨이브 필터) 구조(스위치 대응 아님) 비호환 비호환 장착 불가 — 플랫바텀 구조 웨이브·플랫 필터 전용 드리퍼. https://www.hario.co.uk/blogs/news/hario-switch-and-match-guide"
+    },
+    {
+      "id": "kalita-wave-185-s",
+      "major": "드리퍼",
+      "medium": "Kalita",
+      "minor": "칼리타 웨이브 드리퍼 185 S (Kalita Wave 185 S, 일반 스틸)",
+      "name": "칼리타 웨이브 드리퍼 185 S (Kalita Wave 185 S, 일반 스틸)",
+      "category": "드리퍼",
+      "brand": "Kalita",
+      "generation_variant": "스테인리스(185) · 일반형(S)",
+      "model_code": "05151 (JAN 4901369051510)",
+      "colors": [
+        "스테인리스(광택)"
+      ],
+      "colors_text": "스테인리스(광택)",
+      "spec_size": "185 (2~4인용) · 중량 175g(상품 중량) · 박스 120×120×80mm",
+      "material": "스테인리스(일본 제)",
+      "compatible_filters": "칼리타 웨이브 185 필터",
+      "flow_profile": "느림",
+      "notes": "평평한 바닥·3구·20웨이브. 츠바메(WDS-185)와 달리 일반 프레스 성형 스틸 모델. 검색어: 칼리타 웨이브 스틸 · 185S · 일반 스틸.",
+      "img_side_slot": "assets/db/drippers/kalita-wave-185-s_side.png",
+      "img_top_slot": "assets/db/drippers/kalita-wave-185-s_top.png",
+      "shape": "플랫바텀",
+      "angle_deg": "",
+      "compatibility": "스위치 베이스(하리오) 장착 불가 — 플랫바텀(웨이브 필터) 구조(스위치 대응 아님)",
+      "switch_compat": {"status":"비호환","by_base":{"hario-switch-base":{"status":"비호환","how":"장착 불가 — 플랫바텀","evidence":"구조","note":"웨이브·플랫 필터 전용 드리퍼."}},"sources":["https://www.hario.co.uk/blogs/news/hario-switch-and-match-guide"]},
+      "images": {
+        "side": "assets/db/drippers/kalita-wave-185-s_side.png",
+        "top": "assets/db/drippers/kalita-wave-185-s_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 kalita 칼리타 웨이브 드리퍼 185 s (kalita wave 185 s, 일반 스틸) 스테인리스(185) · 일반형(s) 05151 (jan 4901369051510) 스테인리스(광택) 185 (2~4인용) · 중량 175g(상품 중량) · 박스 120×120×80mm 스테인리스(일본 제) 칼리타 웨이브 185 필터 느림 평평한 바닥·3구·20웨이브. 츠바메(wds-185)와 달리 일반 프레스 성형 스틸 모델. 검색어: 칼리타 웨이브 스틸 · 185s · 일반 스틸. 플랫바텀 스위치 베이스(하리오) 장착 불가 — 플랫바텀(웨이브 필터) 구조(스위치 대응 아님) 비호환 비호환 장착 불가 — 플랫바텀 구조 웨이브·플랫 필터 전용 드리퍼. https://www.hario.co.uk/blogs/news/hario-switch-and-match-guide"
     },
     {
       "id": "kalita-wave-155-glass",
