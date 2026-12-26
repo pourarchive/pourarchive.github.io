@@ -1,4 +1,6 @@
-/* POUR ARCHIVE 서비스워커 v73 (2026-12-26)
+/* POUR ARCHIVE 서비스워커 v74 (2026-12-26)
+ *  v74 — 2026-12-26 세로 푸어(브루잉) 화면 레이아웃 개편 — 드리퍼 원 min(88vw, 332px) 1:1 확대(상단 중앙), 드리퍼 아래 3열 지표 밴드(왼쪽 유량·푸어높이 / 가운데 추출량 / 오른쪽 시간·단계), 라벨 '물높이' → '푸어높이', 가운데 추출량 아래 목표량(/ 145g)은 전 스킨 공통 두 줄 가운데 정렬, 전 스킨 11종 호환(색·발광은 스킨 기존 규칙 유지, neon-tokyo·amber-terminal 넓은 폰트 크기 보정) · 가로 계기판·에스프레소 화면 무영향
+ *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v74-2026-12-26)
  *  v73 — 2026-12-26 원두 미선택 레시피 표시(`—`) — 기본 원두가 남아 있어도 자동 표시하지 않고, 시트에서 원두를 비우면 noBean:true · 추천 메모 '원두 미선택 — 배전도 기준 추천'
  *        스마트 추천 물높이를 드리퍼 고정값 대신 배전도·드리퍼(원추형/평면형)·핸들링 계산식으로 산출(라이트 4~5cm · 풀시티 2~3cm · 드로다운 —)
  *        에스프레소 PI 초 ↔ 압력 프로파일링 연동 — #rPiSec 입력 시 PI 구간·PI 압력(3 bar)·lateSec 보정·요약 즉시 갱신, 아래 #rPpPiSec 수정 시 위 PI 초 동기화(양방향), 저장 시 r.piSec = pressureProfile.piSec, 추출 화면 압력 곡선 반영
@@ -41,8 +43,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v73-2026-12-26';
-var CACHE_NAME = CACHE_PREFIX + 'v73-2026-12-26';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v74-2026-12-26';
+var CACHE_NAME = CACHE_PREFIX + 'v74-2026-12-26';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

@@ -706,6 +706,39 @@ html[data-theme="red-sheep-2027"] .pst-temp-chip.changed{color:#8A1C1C}
   .cut-actions .btn{min-height:40px;font-size:13.5px}
 }
 
+/* ---- v74 (2026-12-26) 세로 브루잉(푸어): 큰 드리퍼 원(1:1) + 3열 지표 밴드 ----
+   시안 draft-v74-dripper-row3-390.png. 색·발광은 스킨별 기존 .dial-corner / .weight-big / .weight-target /
+   .flow-target-readout 규칙을 그대로 쓰고(고정 색 지정 없음) 여기서는 배치·크기만 바꾼다.
+   #view-brew 의 .pour-stage · .metrics-band 에만 걸려 가로 계기판(#expertDash)·에스프레소 원(.esp-stage)에는 영향 없음. */
+.dial-stage.pour-stage{width:min(94vw,370px);height:auto;aspect-ratio:auto;margin:clamp(8px,1.9dvh,18px) auto 0}
+.brew-stage .ring-wrap.dripper{width:min(88vw,332px);height:min(88vw,332px);aspect-ratio:1/1}
+.brew-stage .metrics-band{
+  display:grid;grid-template-columns:minmax(76px,1fr) auto minmax(88px,1fr);
+  align-items:center;gap:6px;margin-top:-16px;width:100%;padding-top:12px;
+}
+.brew-stage .metrics-band .mb-col{display:flex;flex-direction:column;min-width:0;gap:2px}
+.brew-stage .metrics-band .mb-left{align-items:flex-start;text-align:left}
+.brew-stage .metrics-band .mb-right{align-items:flex-end;text-align:right}
+.brew-stage .metrics-band .dial-corner{position:static;top:auto;right:auto;bottom:auto;left:auto;max-width:none;min-width:0}
+.brew-stage .metrics-band .mb-left .dial-corner{align-items:flex-start;text-align:left}
+.brew-stage .metrics-band .mb-right .dial-corner{align-items:flex-end;text-align:right}
+.brew-stage .metrics-band .mb-left .dial-corner .v{font-size:clamp(20px,5.6vw,25px)}
+.brew-stage .metrics-band .step-badge{max-width:none;align-items:flex-end;text-align:right}
+.brew-stage .metrics-band .step-badge .step-line{justify-content:flex-end;text-align:right}
+.brew-stage .metrics-band .weight-line{margin-top:0;flex-direction:column;flex-wrap:nowrap;align-items:center;justify-content:center;gap:0;min-width:0;max-width:100%}
+.brew-stage .metrics-band .weight-line .weight-target{text-align:center}
+.brew-stage .metrics-band #pourWeight{font-size:clamp(44px,12.8vw,54px)}
+.brew-stage .metrics-band #pourTimer{font-size:clamp(36px,10.5vw,46px)}
+/* 넓은 디스플레이 폰트 스킨(Orbitron · Doto)은 같은 크기에서도 글자가 넓어
+   3자리 무게(250.0g)·유량(12.5g/s)·타이머가 밴드 열이나 이웃 글자를 침범하므로 열 안에 들어오게만 줄인다. */
+html[data-theme="neon-tokyo"] .brew-stage .metrics-band #pourWeight{font-size:clamp(34px,10.8vw,46px)}
+html[data-theme="neon-tokyo"] .brew-stage .metrics-band #pourTimer{font-size:clamp(26px,7.6vw,34px)}
+html[data-theme="neon-tokyo"] .brew-stage .metrics-band .mb-left .dial-corner .v{font-size:clamp(15px,4.2vw,20px)}
+html[data-theme="amber-terminal"] .brew-stage .metrics-band #pourWeight{font-size:clamp(42px,12vw,52px)}
+html[data-theme="amber-terminal"] .brew-stage .metrics-band #pourTimer{font-size:clamp(30px,8.8vw,38px)}
+html[data-theme="amber-terminal"] .brew-stage .metrics-band .mb-left .dial-corner .v{font-size:clamp(16px,4.6vw,21px)}
+html[data-theme="amber-terminal"] .brew-stage .metrics-band .flow-target-readout{font-size:10px}
+
 /* tablet brew layout */
 /* 태블릿 모드는 앱 폭을 넓혀 2열이 실제로 숨 쉬게 한다 — 폭이 600px에 묶이면 원(300px)이 왼쪽 칸을
    꽉 채워 11·2·5·7시 값이 림 위에 겹치고, 드리퍼 그림(칼리타 1.3775배)이 옆 칸 아래로 잘린다. */
@@ -7143,7 +7176,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
 
       <div class="brew-main">
         <div class="brew-stage">
-          <div class="dial-stage" id="dialStage">
+          <div class="dial-stage pour-stage" id="dialStage">
             <div class="ring-wrap dripper" id="ringWrap" data-dripper="hario-v60-neo">
               <img class="dripper-img" id="dripperImg" alt="하리오 V60 네오 드리퍼 · 원두 베드" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
               <svg id="ringDisc" class="dripper-svg" viewBox="0 0 200 200" aria-hidden="true">
@@ -7196,28 +7229,35 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
                 <div class="rs-shortage hidden" id="ringShortage" aria-live="polite"></div>
               </div>
             </div>
-            <div class="dial-corner pos-11">
-              <span class="k">시간</span>
-              <span id="pourTimer" class="v green mono">0:00</span>
-            </div>
-            <div class="dial-corner pos-2">
-              <span class="k">유량</span>
-              <span id="pourFlow" class="v red mono">0.0g/s</span>
-              <span id="flowTargetReadout" class="flow-target-readout mono hidden"></span>
-            </div>
-            <div class="dial-corner pos-5">
-              <span class="k">물높이</span>
-              <span id="pourHeight" class="v red mono">0cm</span>
-            </div>
-            <div id="stepBadge" class="dial-corner pos-7 step-badge hidden">
-              <span class="k">단계</span>
-              <span class="step-line"><span id="stepName">뜸들이기</span><span class="dot">·</span><span id="stepHandling" class="hnd">뜸들이기</span></span>
-            </div>
           </div>
 
-          <div class="weight-line">
-            <div id="pourWeight" class="weight-big mono">0.0<span class="u">g</span></div>
-            <span id="pourTargetInline" class="weight-target mono hidden">/ 40g</span>
+          <!-- v74 — 드리퍼 아래 3열 지표 밴드: 왼쪽 유량·푸어높이 / 가운데 추출량 / 오른쪽 시간·단계 -->
+          <div class="metrics-band" id="metricsBand">
+            <div class="mb-col mb-left">
+              <div class="dial-corner pos-2">
+                <span class="k">유량</span>
+                <span id="pourFlow" class="v red mono">0.0g/s</span>
+                <span id="flowTargetReadout" class="flow-target-readout mono hidden"></span>
+              </div>
+              <div class="dial-corner pos-5">
+                <span class="k">푸어높이</span>
+                <span id="pourHeight" class="v red mono">0cm</span>
+              </div>
+            </div>
+            <div class="weight-line">
+              <div id="pourWeight" class="weight-big mono">0.0<span class="u">g</span></div>
+              <span id="pourTargetInline" class="weight-target mono hidden">/ 40g</span>
+            </div>
+            <div class="mb-col mb-right">
+              <div class="dial-corner pos-11">
+                <span class="k">시간</span>
+                <span id="pourTimer" class="v green mono">0:00</span>
+              </div>
+              <div id="stepBadge" class="dial-corner pos-7 step-badge hidden">
+                <span class="k">단계</span>
+                <span class="step-line"><span id="stepName">뜸들이기</span><span class="dot">·</span><span id="stepHandling" class="hnd">뜸들이기</span></span>
+              </div>
+            </div>
           </div>
           <div class="shortage-msg hidden" id="pourShortageMsg" aria-live="polite"></div>
           <div class="target-signal-msg hidden" id="pourSignalMsg" data-target-signal-msg aria-live="polite"></div>
