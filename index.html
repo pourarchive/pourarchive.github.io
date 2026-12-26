@@ -6840,6 +6840,282 @@ html[data-theme="white-paper"] .logo .lo-pour{color:#101010!important;text-shado
 html[data-theme="aurora-glass"] .logo .lo-pour{color:#7CF7D4!important;text-shadow:0 0 14px rgba(124,247,212,.55),0 0 28px rgba(45,212,191,.30)!important}
 html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-shadow:0 1px 0 rgba(201,162,75,.35)!important}
 
+
+/* ============ 15번: 계정 — 간편 회원가입 · 내 정보 · 계정코드 · 복구 카드 (v71 · 2026-12-26) ============
+   승인 시안(draft-v71-*.png)을 앱 CSS 변수(--sheet-bg · --surface · --line · --text · --muted · --dim ·
+   --green · --point · --point-ink · --point-soft)로 구현한다. 11종 스킨에서 배경·테두리·글자·강조색이
+   스킨 토큰을 따라가고, 상태색(초록 확인 · 빨강 오류 · 앰버 경고)만 고정이다. */
+.acct-sheet{
+  background:
+    radial-gradient(120% 52% at 50% 0%, var(--point-soft), transparent 62%),
+    var(--sheet-bg);
+  border-color: var(--line);
+  color: var(--text);
+}
+.acct-head{align-items:flex-start;gap:10px;margin-bottom:11px}
+.acct-head h2{font-size:20px;font-weight:900;letter-spacing:-.02em;line-height:1.25;color:var(--text)}
+.acct-sub{margin-top:4px;font-size:12.5px;color:var(--muted);line-height:1.4;font-weight:600}
+
+/* 설정 시트 최상단 내 정보 / 계정 진입 배너 */
+.acct-entry{margin:0 0 2px}
+.acct-entry-btn{
+  display:flex;align-items:center;gap:10px;width:100%;
+  padding:10px 11px;border:1px solid var(--line);border-radius:15px;
+  background:linear-gradient(150deg, var(--point-soft), transparent 58%), var(--surface);
+  color:var(--text);text-align:left;
+}
+.acct-entry-btn:active{transform:scale(.99)}
+.acct-entry-avatar{
+  flex:none;width:38px;height:38px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;font-weight:900;line-height:1;
+  border:1px solid var(--line);background:var(--surface2);color:var(--muted);
+}
+.acct-entry-avatar.on{
+  border-color:transparent;color:var(--point-ink);
+  background:radial-gradient(circle at 32% 26%, var(--green), var(--point));
+}
+.acct-entry-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.acct-entry-title{font-size:14.5px;font-weight:900;letter-spacing:-.01em;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acct-entry-sub{font-size:11px;font-weight:600;color:var(--dim);line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acct-entry-badge{
+  flex:none;display:inline-flex;align-items:center;padding:3px 8px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface2);color:var(--muted);
+  font-size:10px;font-weight:800;white-space:nowrap;letter-spacing:-.01em;
+}
+.acct-entry-badge.on{border-color:var(--green);background:var(--green-soft);color:var(--green)}
+.acct-entry-badge[hidden]{display:none}
+.acct-entry-chev{flex:none;color:var(--dim);font-size:18px;line-height:1;font-weight:800}
+
+/* ---------- 공통 폼 ---------- */
+.acct-form{display:flex;flex-direction:column;gap:9px}
+.acct-field{min-width:0}
+.acct-label-row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:5px}
+.acct-label-row label{font-size:12.5px;font-weight:800;color:var(--text);letter-spacing:-.01em}
+.acct-hint{font-size:10.5px;color:var(--dim);font-weight:600;letter-spacing:.01em}
+.acct-hint.mono{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Roboto Mono",monospace;letter-spacing:.02em}
+.acct-input-wrap{position:relative;display:flex;align-items:center}
+.acct-input{
+  width:100%;height:46px;min-height:46px;padding:0 13px;
+  background:var(--el-bg-2);border:1px solid var(--line);border-radius:12px;
+  color:var(--text);font-size:15px;font-weight:600;outline:none;letter-spacing:-.01em;
+}
+.acct-input::placeholder{color:var(--dim);font-weight:500}
+.acct-input.mono{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Roboto Mono",monospace;letter-spacing:.04em;font-size:15px}
+.acct-input:focus{border-color:var(--green);box-shadow:0 0 0 3px var(--point-soft)}
+.acct-input-wrap.has-btn .acct-input{padding-right:108px}
+.acct-input-wrap.has-icon .acct-input{padding-right:46px}
+.acct-input-wrap.ok .acct-input{border-color:var(--green);box-shadow:0 0 0 3px var(--point-soft)}
+.acct-input-wrap.bad .acct-input{border-color:var(--bad)}
+.acct-inline-btn{
+  position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  height:34px;padding:0 10px;border-radius:9px;
+  border:1px solid var(--green);background:var(--green-soft);color:var(--green);
+  font-size:12px;font-weight:800;letter-spacing:-.01em;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:3px;
+}
+.acct-inline-btn svg{width:12px;height:12px;display:block;flex:none}
+.acct-eye{
+  position:absolute;right:5px;top:50%;transform:translateY(-50%);
+  width:36px;height:36px;border-radius:9px;border:0;background:transparent;
+  color:var(--dim);display:flex;align-items:center;justify-content:center;padding:0;
+}
+.acct-eye.off{color:var(--green)}
+.acct-eye svg{display:block}
+.acct-status{display:flex;align-items:center;gap:4px;margin-top:5px;font-size:11.5px;font-weight:700;line-height:1.35;min-height:0}
+.acct-status:empty{display:none}
+.acct-status.ok{color:var(--green)}
+.acct-status.err{color:var(--bad)}
+.acct-status.info{color:var(--muted)}
+.acct-status-block{margin-top:9px}
+
+/* ---------- 약관 동의 ---------- */
+.acct-terms{
+  margin-top:12px;padding:2px 12px 4px;
+  border:1px solid var(--line);border-radius:15px;
+  background:var(--surface);
+}
+.acct-term{display:flex;align-items:flex-start;gap:9px;padding:7px 0}
+.acct-term-all{align-items:center;padding:11px 0 9px}
+.acct-term-all .acct-term-name{font-size:14.5px;font-weight:900;letter-spacing:-.01em;color:var(--text)}
+.acct-term-all-sub{margin-left:auto;font-size:10.5px;font-weight:600;color:var(--dim);white-space:nowrap}
+.acct-term-sep{height:1px;background:var(--line-soft);margin:0 -2px}
+.acct-check{
+  flex:none;width:20px;height:20px;margin-top:1px;padding:0;border-radius:6px;
+  border:1.5px solid var(--edge);background:var(--surface2);
+  display:flex;align-items:center;justify-content:center;color:transparent;
+}
+.acct-check svg{width:12px;height:12px;display:block}
+.acct-check.on{background:var(--green);border-color:var(--green);color:var(--point-ink);box-shadow:0 0 10px var(--point-soft)}
+.acct-term-all .acct-check{width:22px;height:22px;border-radius:7px;margin-top:0}
+.acct-term-body{flex:1;min-width:0}
+.acct-term-line{display:flex;align-items:center;gap:6px;min-height:20px}
+.acct-tag{
+  flex:none;font-size:9.5px;font-weight:800;line-height:1.5;padding:0 5px;border-radius:5px;
+  letter-spacing:.02em;
+}
+.acct-tag.req{color:var(--green);background:var(--green-soft);border:1px solid var(--green)}
+.acct-tag.opt{color:var(--muted);background:var(--surface3);border:1px solid var(--line)}
+.acct-term-name{font-size:12.5px;font-weight:700;color:var(--text);letter-spacing:-.01em;line-height:1.35}
+.acct-view{
+  margin-left:auto;flex:none;padding:2px 5px;border:0;background:none;
+  font-size:11.5px;font-weight:700;color:var(--muted);
+  text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--dim);
+}
+.acct-term-sub{margin-top:3px;font-size:11px;line-height:1.45;color:var(--muted);font-weight:500}
+.acct-scope{
+  margin-top:6px;padding:8px 10px 9px;border-radius:11px;
+  background:var(--green-soft);border:1px solid var(--green);
+  font-size:11px;line-height:1.52;color:var(--text);font-weight:500;letter-spacing:-.005em;
+  word-break:keep-all;
+}
+.acct-scope b{display:block;margin-bottom:2px;font-size:10px;font-weight:800;letter-spacing:.06em;color:var(--green)}
+.acct-scope em{font-style:normal;color:var(--text);font-weight:800}
+
+/* ---------- CTA · 하단 링크 ---------- */
+.acct-cta{
+  width:100%;min-height:52px;margin-top:13px;padding:0 14px;
+  border-radius:14px;border:1px solid var(--green);
+  background:var(--green);
+  color:var(--point-ink);font-size:16px;font-weight:900;letter-spacing:-.01em;
+  box-shadow:0 8px 22px var(--point-soft);
+  display:flex;align-items:center;justify-content:center;gap:6px;
+}
+.acct-cta:active{transform:scale(.985)}
+.acct-cta[disabled]{opacity:.55;pointer-events:none}
+.acct-footlink{margin-top:11px;text-align:center;font-size:12.5px;color:var(--dim);font-weight:500}
+.acct-footlink button{
+  border:0;background:none;padding:2px 3px;color:var(--green);
+  font-size:12.5px;font-weight:800;text-decoration:underline;text-underline-offset:2px;
+}
+
+/* ---------- 내 정보 ---------- */
+.acct-profile{
+  display:flex;align-items:center;gap:12px;padding:12px 12px 12px 13px;
+  border:1px solid var(--line);border-radius:16px;
+  background:linear-gradient(150deg, var(--point-soft), transparent 58%), var(--surface);
+}
+.acct-avatar{
+  flex:none;width:48px;height:48px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:19px;font-weight:900;color:var(--point-ink);
+  background:radial-gradient(circle at 32% 26%, var(--green), var(--point));
+  box-shadow:0 0 0 3px var(--point-soft);
+}
+.acct-profile-main{flex:1;min-width:0}
+.acct-nick{font-size:17.5px;font-weight:900;letter-spacing:-.015em;line-height:1.25;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acct-joined{margin-top:3px;font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:.01em}
+.acct-badge{
+  flex:none;display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface2);color:var(--muted);
+  font-size:10px;font-weight:800;white-space:nowrap;letter-spacing:-.01em;
+}
+.acct-badge.on{border-color:var(--green);background:var(--green-soft);color:var(--green)}
+.acct-badge i{width:6px;height:6px;border-radius:50%;background:currentColor;flex:none}
+.acct-sec{margin-top:11px;padding:12px 12px 11px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.acct-sec-title{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:900;letter-spacing:-.01em;color:var(--text)}
+.acct-sec-title svg{color:var(--green);display:block}
+.acct-sec-desc{margin-top:3px;font-size:11.5px;line-height:1.45;color:var(--muted);font-weight:500}
+.acct-codebox{
+  margin-top:9px;display:flex;align-items:center;gap:5px;
+  padding:7px 6px 7px 11px;
+  border:1px solid var(--green);border-radius:13px;
+  background:var(--green-soft);
+}
+.acct-code{
+  flex:1;min-width:0;font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Roboto Mono",monospace;
+  font-size:16px;font-weight:700;letter-spacing:0;color:var(--green);white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis;
+}
+.acct-copy{
+  flex:none;display:inline-flex;align-items:center;gap:3px;height:34px;padding:0 9px;border-radius:9px;
+  border:1px solid var(--green);background:transparent;color:var(--green);
+  font-size:11.5px;font-weight:800;white-space:nowrap;
+}
+.acct-copy svg{display:block}
+.acct-icobtn{
+  flex:none;width:34px;height:34px;border-radius:9px;
+  border:1px solid var(--line);background:var(--surface2);color:var(--muted);
+  display:flex;align-items:center;justify-content:center;padding:0;
+}
+.acct-icobtn.off{color:var(--green);border-color:var(--green)}
+.acct-icobtn svg{display:block}
+.acct-code-actions{display:grid;grid-template-columns:1fr 1.22fr;gap:7px;margin-top:8px}
+.acct-act{
+  min-height:44px;padding:0 6px;border-radius:12px;
+  font-size:12.5px;font-weight:800;letter-spacing:-.025em;white-space:nowrap;
+  display:flex;align-items:center;justify-content:center;gap:4px;width:100%;
+}
+.acct-act .em{font-size:13.5px;line-height:1}
+.acct-act.soft{border:1px solid var(--line);background:var(--surface2);color:var(--text)}
+.acct-act.green{border:1px solid var(--green);background:var(--green);color:var(--point-ink);box-shadow:0 4px 14px var(--point-soft)}
+.acct-act.wide{margin-top:8px}
+.acct-note{margin-top:8px;font-size:10.5px;line-height:1.5;color:var(--dim);font-weight:500}
+.acct-menu{margin-top:11px;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.acct-mrow{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;
+  padding:12px 13px;border:0;border-bottom:1px solid var(--line-soft);
+  background:none;text-align:left;color:var(--text);
+}
+.acct-mrow:last-child{border-bottom:0}
+.acct-mname{font-size:13px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.acct-msub{margin-top:2px;font-size:10.5px;line-height:1.4;color:var(--dim);font-weight:500}
+.acct-msub b{color:var(--green);font-weight:800}
+.acct-mright{display:flex;align-items:center;gap:5px;flex:none}
+.acct-chev{color:var(--dim);display:block;font-size:17px;line-height:1;font-weight:800;transition:transform .15s}
+.acct-mrow[aria-expanded="true"] .acct-chev{transform:rotate(90deg)}
+.acct-mrow.danger .acct-mname{color:var(--bad)}
+.acct-panel{padding:10px 13px 13px;border-bottom:1px solid var(--line-soft);background:var(--el-bg-2)}
+.acct-panel.hidden{display:none}
+.acct-datarow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.acct-datarow b{font-size:12.5px;font-weight:800;color:var(--text)}
+.acct-datasub{font-size:11px;color:var(--muted);margin-top:2px}
+.acct-panel .acct-status{margin-top:7px}
+
+/* ---------- 로그인 · 계정코드 복구 ---------- */
+.acct-tabs{
+  display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;
+  background:var(--el-bg);border:1px solid var(--line);border-radius:13px;
+}
+.acct-tab{
+  min-height:40px;border:0;border-radius:10px;background:transparent;
+  color:var(--muted);font-size:13px;font-weight:800;letter-spacing:-.015em;
+  display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;
+}
+.acct-tab.on{background:var(--green);color:var(--point-ink);box-shadow:0 2px 10px var(--point-soft)}
+.acct-tab-note{
+  margin:9px 1px 11px;padding:8px 10px;border-radius:11px;
+  background:var(--green-soft);border:1px solid var(--green);
+  font-size:11px;line-height:1.5;color:var(--text);font-weight:500;word-break:keep-all;
+}
+.acct-tab-note b{color:var(--text);font-weight:800}
+.acct-tabs ~ .acct-form{margin-top:11px}
+
+/* ---------- 약관 전문 모달 ---------- */
+.terms-sheet{max-height:88vh}
+.terms-body{
+  max-height:58vh;overflow:auto;padding:2px 2px 4px;
+  font-size:12.5px;line-height:1.65;color:var(--text);word-break:keep-all;
+}
+.terms-body h3{margin:14px 0 4px;font-size:12.5px;font-weight:900;color:var(--green);letter-spacing:-.01em}
+.terms-body h3:first-child{margin-top:2px}
+.terms-body p{margin:0 0 6px;color:var(--text)}
+.terms-body ul{margin:2px 0 8px;padding-left:14px;list-style:disc;color:var(--text)}
+.terms-body li{margin:2px 0}
+.terms-body .tb-lead{margin:0 0 8px;padding:8px 10px;border-radius:11px;background:var(--green-soft);border:1px solid var(--green);font-size:11.5px;line-height:1.55}
+.terms-body .tb-foot{margin-top:10px;font-size:11px;color:var(--dim)}
+
+/* ---------- 계정 복구 카드 미리보기 ---------- */
+.acct-card-preview{
+  display:flex;justify-content:center;align-items:center;
+  background:#000;border:1px solid var(--line);border-radius:14px;padding:8px;
+}
+.acct-card-preview canvas{
+  display:block;width:auto;height:auto;max-width:100%;max-height:56vh;
+  border-radius:10px;background:#0b0d0e;
+}
+.acct-card-sheet .sheet-foot{margin-top:12px}
+
 </style>
 
     <!-- ================= BREWING EXTRACTION ================= -->
@@ -8049,6 +8325,19 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
       <button class="btn iconbtn ghost" id="btnSettingsClose" type="button">✕</button>
     </div>
     <div class="stack">
+      <!-- v71 계정 — 설정 시트 최상단 내 정보 / 계정 진입 배너 (미가입: 간편 회원가입/로그인 · 로그인: 닉네임 + 데이터 활용 ON/OFF) -->
+      <div class="acct-entry" id="acctSettingsEntry">
+        <button type="button" class="acct-entry-btn" id="btnAccountEntry" aria-label="내 정보 / 계정">
+          <span class="acct-entry-avatar" id="acctEntryAvatar" aria-hidden="true">👤</span>
+          <span class="acct-entry-main">
+            <span class="acct-entry-title" id="acctEntryTitle">간편 회원가입 / 로그인</span>
+            <span class="acct-entry-sub" id="acctEntrySub">이메일·전화번호 없이 닉네임만으로 시작</span>
+          </span>
+          <span class="acct-entry-badge" id="acctEntryBadge" hidden></span>
+          <span class="acct-entry-chev" aria-hidden="true">›</span>
+        </button>
+      </div>
+
       <div class="setting-block">
         <div class="setting-label">화면 모드</div>
         <div class="seg" id="layoutToggle">
@@ -8169,6 +8458,283 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
     </div>
   </div>
 </div>
+
+<!-- ================= ACCOUNT: 간편 회원가입 (v71) ================= -->
+<div class="modal" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+  <div class="sheet acct-sheet" id="signupSheet">
+    <div class="sheet-head acct-head">
+      <div>
+        <h2 id="signupTitle">간편 회원가입</h2>
+        <p class="acct-sub">이메일·전화번호 없이 닉네임만으로 시작</p>
+      </div>
+      <button class="btn iconbtn ghost" id="btnSignupClose" type="button" aria-label="닫기">✕</button>
+    </div>
+    <div class="acct-form">
+      <div class="acct-field">
+        <div class="acct-label-row"><label for="suNickname">닉네임</label><span class="acct-hint">2~16자</span></div>
+        <div class="acct-input-wrap has-btn" id="suNickWrap">
+          <input class="acct-input" id="suNickname" type="text" maxlength="16" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="예: 마스터바리스타" aria-label="닉네임">
+          <button class="acct-inline-btn" id="btnSuNickCheck" type="button"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.1 6.4 4.9 9.2 9.9 3.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> 중복 확인</button>
+        </div>
+        <div class="acct-status" id="suNickStatus" role="status" aria-live="polite"></div>
+      </div>
+      <div class="acct-field">
+        <div class="acct-label-row"><label for="suPassword">비밀번호</label><span class="acct-hint">6자 이상</span></div>
+        <div class="acct-input-wrap has-icon" id="suPwWrap">
+          <input class="acct-input" id="suPassword" type="password" autocomplete="new-password" placeholder="비밀번호" aria-label="비밀번호">
+          <button class="acct-eye" type="button" data-eye="suPassword" aria-label="비밀번호 보기" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12S5.6 5.6 12 5.6 21.8 12 21.8 12 18.4 18.4 12 18.4 2.2 12 2.2 12Z"/><circle cx="12" cy="12" r="2.9"/></svg></button>
+        </div>
+      </div>
+      <div class="acct-field">
+        <div class="acct-label-row"><label for="suPassword2">비밀번호 확인</label><span class="acct-hint">한 번 더 입력</span></div>
+        <div class="acct-input-wrap has-icon" id="suPw2Wrap">
+          <input class="acct-input" id="suPassword2" type="password" autocomplete="new-password" placeholder="비밀번호 확인" aria-label="비밀번호 확인">
+          <button class="acct-eye" type="button" data-eye="suPassword2" aria-label="비밀번호 확인 보기" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12S5.6 5.6 12 5.6 21.8 12 21.8 12 18.4 18.4 12 18.4 2.2 12 2.2 12Z"/><circle cx="12" cy="12" r="2.9"/></svg></button>
+        </div>
+        <div class="acct-status" id="suPwStatus" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="acct-terms">
+      <div class="acct-term acct-term-all">
+        <button class="acct-check" id="suAllTerms" type="button" role="checkbox" aria-checked="false" aria-label="전체 동의"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.1 6.4 4.9 9.2 9.9 3.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <span class="acct-term-name">전체 동의</span>
+        <span class="acct-term-all-sub">필수 2 · 선택 1</span>
+      </div>
+      <div class="acct-term-sep"></div>
+      <div class="acct-term">
+        <button class="acct-check" id="suTermTerms" type="button" role="checkbox" aria-checked="false" aria-label="서비스 이용약관 동의"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.1 6.4 4.9 9.2 9.9 3.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="acct-term-body"><div class="acct-term-line">
+          <span class="acct-tag req">필수</span><span class="acct-term-name">서비스 이용약관</span>
+          <button class="acct-view" type="button" data-term="terms">보기</button>
+        </div></div>
+      </div>
+      <div class="acct-term">
+        <button class="acct-check" id="suTermPrivacy" type="button" role="checkbox" aria-checked="false" aria-label="개인정보 처리방침 동의"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.1 6.4 4.9 9.2 9.9 3.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="acct-term-body"><div class="acct-term-line">
+          <span class="acct-tag req">필수</span><span class="acct-term-name">개인정보 처리방침</span>
+          <button class="acct-view" type="button" data-term="privacy">보기</button>
+        </div></div>
+      </div>
+      <div class="acct-term">
+        <button class="acct-check" id="suTermData" type="button" role="checkbox" aria-checked="false" aria-label="추출·저울 데이터 활용 약관 동의"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.1 6.4 4.9 9.2 9.9 3.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="acct-term-body">
+          <div class="acct-term-line">
+            <span class="acct-tag opt">선택</span><span class="acct-term-name">추출·저울 데이터 활용 약관</span>
+            <button class="acct-view" type="button" data-term="data">보기</button>
+          </div>
+          <div class="acct-term-sub">익명 추출 통계 · 저울 실측 랭킹 · 커뮤니티 품질 개선에 활용</div>
+          <div class="acct-scope">
+            <b>데이터 활용 범위</b>
+            <em>원두</em> · <em>그라인더(분쇄도)</em> · <em>드리퍼/머신/도구 등 등록 장비</em> · <em>물</em> · <em>레시피</em> · <em>저울 실측 그래프/결과</em>까지 — 앱 내 모든 추출·장비 데이터 전반
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="acct-status acct-status-block" id="suFormStatus" role="status" aria-live="polite"></div>
+    <button class="acct-cta" id="btnSignupSubmit" type="button">가입하고 시작하기</button>
+    <div class="acct-footlink">이미 계정이 있나요? <button type="button" id="btnGoLogin">로그인</button></div>
+  </div>
+</div>
+
+<!-- ================= ACCOUNT: 로그인 / 계정코드로 복구 (v71) ================= -->
+<div class="modal" id="accountLoginModal" role="dialog" aria-modal="true" aria-labelledby="accountLoginTitle">
+  <div class="sheet acct-sheet" id="accountLoginSheet">
+    <div class="sheet-head acct-head">
+      <div>
+        <h2 id="accountLoginTitle">로그인</h2>
+        <p class="acct-sub">비밀번호 또는 계정코드로 로그인합니다</p>
+      </div>
+      <button class="btn iconbtn ghost" id="btnAccountLoginClose" type="button" aria-label="닫기">✕</button>
+    </div>
+
+    <div class="acct-tabs" role="tablist" aria-label="로그인 방식">
+      <button class="acct-tab on" id="tabLoginPw" type="button" role="tab" aria-selected="true" aria-controls="loginPwPanel">비밀번호 로그인</button>
+      <button class="acct-tab" id="tabLoginCode" type="button" role="tab" aria-selected="false" aria-controls="loginCodePanel">계정코드로 복구</button>
+    </div>
+
+    <div class="acct-tab-note" id="acctLoginCodeNote" hidden>계정코드는 <b>설정 › 내 정보</b> 또는 내보낸 <b>계정 복구 카드</b>에서 확인할 수 있습니다. 카드의 QR을 찍어도 됩니다.</div>
+
+    <div class="acct-form" id="loginPwPanel" role="tabpanel" aria-labelledby="tabLoginPw">
+      <div class="acct-field">
+        <div class="acct-label-row"><label for="lgPwNick">닉네임</label><span class="acct-hint">2~16자</span></div>
+        <div class="acct-input-wrap">
+          <input class="acct-input" id="lgPwNick" type="text" maxlength="16" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="가입한 닉네임" aria-label="닉네임">
+        </div>
+      </div>
+      <div class="acct-field">
+        <div class="acct-label-row"><label for="lgPwPassword">비밀번호</label><span class="acct-hint">6자 이상</span></div>
+        <div class="acct-input-wrap has-icon">
+          <input class="acct-input" id="lgPwPassword" type="password" autocomplete="current-password" placeholder="비밀번호" aria-label="비밀번호">
+          <button class="acct-eye" type="button" data-eye="lgPwPassword" aria-label="비밀번호 보기" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12S5.6 5.6 12 5.6 21.8 12 21.8 12 18.4 18.4 12 18.4 2.2 12 2.2 12Z"/><circle cx="12" cy="12" r="2.9"/></svg></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="acct-form hidden" id="loginCodePanel" role="tabpanel" aria-labelledby="tabLoginCode">
+      <div class="acct-field">
+        <div class="acct-label-row"><label for="lgCodeNick">닉네임</label><span class="acct-hint">2~16자</span></div>
+        <div class="acct-input-wrap">
+          <input class="acct-input" id="lgCodeNick" type="text" maxlength="16" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="가입한 닉네임" aria-label="닉네임">
+        </div>
+      </div>
+      <div class="acct-field">
+        <div class="acct-label-row"><label for="lgCode">계정코드</label><span class="acct-hint mono">PA-XXXX-XXXX-XXXX</span></div>
+        <div class="acct-input-wrap">
+          <input class="acct-input mono" id="lgCode" type="text" maxlength="17" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PA-XXXX-XXXX-XXXX" aria-label="계정코드">
+        </div>
+      </div>
+      <div class="acct-field">
+        <div class="acct-label-row"><label for="lgNewPw">새 비밀번호</label><span class="acct-hint">6자 이상</span></div>
+        <div class="acct-input-wrap has-icon">
+          <input class="acct-input" id="lgNewPw" type="password" autocomplete="new-password" placeholder="새 비밀번호" aria-label="새 비밀번호">
+          <button class="acct-eye" type="button" data-eye="lgNewPw" aria-label="새 비밀번호 보기" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12S5.6 5.6 12 5.6 21.8 12 21.8 12 18.4 18.4 12 18.4 2.2 12 2.2 12Z"/><circle cx="12" cy="12" r="2.9"/></svg></button>
+        </div>
+      </div>
+      <div class="acct-field">
+        <div class="acct-label-row"><label for="lgNewPw2">새 비밀번호 확인</label><span class="acct-hint">한 번 더 입력</span></div>
+        <div class="acct-input-wrap has-icon">
+          <input class="acct-input" id="lgNewPw2" type="password" autocomplete="new-password" placeholder="새 비밀번호 확인" aria-label="새 비밀번호 확인">
+          <button class="acct-eye" type="button" data-eye="lgNewPw2" aria-label="새 비밀번호 확인 보기" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12S5.6 5.6 12 5.6 21.8 12 21.8 12 18.4 18.4 12 18.4 2.2 12 2.2 12Z"/><circle cx="12" cy="12" r="2.9"/></svg></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="acct-status acct-status-block" id="loginStatus" role="status" aria-live="polite"></div>
+    <button class="acct-cta" id="btnLoginSubmit" type="button">로그인</button>
+    <div class="acct-footlink">계정코드가 없나요? <button type="button" id="btnGoSignup">간편 회원가입</button></div>
+  </div>
+</div>
+
+<!-- ================= ACCOUNT: 내 정보 (v71) ================= -->
+<div class="modal" id="myInfoModal" role="dialog" aria-modal="true" aria-labelledby="myInfoTitle">
+  <div class="sheet acct-sheet" id="myInfoSheet">
+    <div class="sheet-head acct-head">
+      <div>
+        <h2 id="myInfoTitle">내 정보</h2>
+        <p class="acct-sub">닉네임 · 계정코드 · 약관 동의를 관리합니다</p>
+      </div>
+      <button class="btn iconbtn ghost" id="btnMyInfoClose" type="button" aria-label="닫기">✕</button>
+    </div>
+
+    <div class="acct-profile">
+      <div class="acct-avatar" id="miAvatar" aria-hidden="true">?</div>
+      <div class="acct-profile-main">
+        <div class="acct-nick" id="miNick">—</div>
+        <div class="acct-joined" id="miJoined">가입일 —</div>
+      </div>
+      <span class="acct-badge" id="miDataBadge"><i></i><span id="miDataBadgeText">데이터 활용 동의 ON</span></span>
+    </div>
+
+    <div class="acct-sec">
+      <div class="acct-sec-title"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.4c0 4.5 3.2 8.1 7.5 9.6 4.3-1.5 7.5-5.1 7.5-9.6V6L12 3Z"/><path d="m9 12.2 2.1 2.1 4-4.2"/></svg>계정코드</div>
+      <p class="acct-sec-desc">비밀번호를 잊었을 때 계정을 복구하는 고유 코드입니다.</p>
+      <div class="acct-codebox">
+        <span class="acct-code" id="miCode">PA-••••-••••-••••</span>
+        <button class="acct-copy" id="btnMiCopy" type="button" aria-label="계정코드 복사"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="8.6" y="8.6" width="11" height="11" rx="2.2"/><path d="M15.4 8.6V6.7a2 2 0 0 0-2-2H6.7a2 2 0 0 0-2 2v6.7a2 2 0 0 0 2 2h1.9"/></svg>복사</button>
+        <button class="acct-icobtn" id="btnMiEye" type="button" aria-label="계정코드 숨김/보기" aria-pressed="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12S5.6 5.6 12 5.6 21.8 12 21.8 12 18.4 18.4 12 18.4 2.2 12 2.2 12Z"/><circle cx="12" cy="12" r="2.9"/></svg></button>
+      </div>
+      <div class="acct-code-actions">
+        <button class="acct-act soft" id="btnMiReissue" type="button"><span class="em">🔄</span>코드 재발행</button>
+        <button class="acct-act green" id="btnMiExport" type="button"><span class="em">🖼️</span>이미지로 내보내기</button>
+      </div>
+      <p class="acct-note">재발행하면 이전 코드는 즉시 만료됩니다 · 내보낸 이미지에는 비밀번호가 포함되지 않습니다.</p>
+    </div>
+
+    <div class="acct-menu">
+      <button class="acct-mrow" id="btnMiPwToggle" type="button" aria-expanded="false" aria-controls="miPwPanel">
+        <span class="acct-mname">비밀번호 변경</span>
+        <span class="acct-mright"><span class="acct-chev" aria-hidden="true">›</span></span>
+      </button>
+      <div class="acct-panel hidden" id="miPwPanel">
+        <div class="acct-form">
+          <div class="acct-field">
+            <div class="acct-label-row"><label for="miPwCur">현재 비밀번호</label><span class="acct-hint">본인 확인</span></div>
+            <div class="acct-input-wrap has-icon">
+              <input class="acct-input" id="miPwCur" type="password" autocomplete="current-password" placeholder="현재 비밀번호" aria-label="현재 비밀번호">
+              <button class="acct-eye" type="button" data-eye="miPwCur" aria-label="현재 비밀번호 보기" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12S5.6 5.6 12 5.6 21.8 12 21.8 12 18.4 18.4 12 18.4 2.2 12 2.2 12Z"/><circle cx="12" cy="12" r="2.9"/></svg></button>
+            </div>
+          </div>
+          <div class="acct-field">
+            <div class="acct-label-row"><label for="miPwNew">새 비밀번호</label><span class="acct-hint">6자 이상</span></div>
+            <div class="acct-input-wrap has-icon">
+              <input class="acct-input" id="miPwNew" type="password" autocomplete="new-password" placeholder="새 비밀번호" aria-label="새 비밀번호">
+              <button class="acct-eye" type="button" data-eye="miPwNew" aria-label="새 비밀번호 보기" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12S5.6 5.6 12 5.6 21.8 12 21.8 12 18.4 18.4 12 18.4 2.2 12 2.2 12Z"/><circle cx="12" cy="12" r="2.9"/></svg></button>
+            </div>
+          </div>
+          <div class="acct-field">
+            <div class="acct-label-row"><label for="miPwNew2">새 비밀번호 확인</label><span class="acct-hint">한 번 더 입력</span></div>
+            <div class="acct-input-wrap has-icon">
+              <input class="acct-input" id="miPwNew2" type="password" autocomplete="new-password" placeholder="새 비밀번호 확인" aria-label="새 비밀번호 확인">
+              <button class="acct-eye" type="button" data-eye="miPwNew2" aria-label="새 비밀번호 확인 보기" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 12S5.6 5.6 12 5.6 21.8 12 21.8 12 18.4 18.4 12 18.4 2.2 12 2.2 12Z"/><circle cx="12" cy="12" r="2.9"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <div class="acct-status" id="miPwStatus" role="status" aria-live="polite"></div>
+        <button class="acct-act green wide" id="btnMiPwSave" type="button">비밀번호 변경</button>
+      </div>
+      <button class="acct-mrow" id="btnMiDataToggle" type="button" aria-expanded="false" aria-controls="miDataPanel">
+        <span><span class="acct-mname">데이터 활용 약관 설정</span>
+        <div class="acct-msub" id="miDataSub"><b>동의 중</b> · 원두·그라인더(분쇄도)·드리퍼/머신/도구 등 등록 장비·물·레시피·저울 실측 그래프/결과</div></span>
+        <span class="acct-mright"><span class="acct-chev" aria-hidden="true">›</span></span>
+      </button>
+      <div class="acct-panel hidden" id="miDataPanel">
+        <div class="acct-datarow">
+          <div>
+            <b>추출·저울 데이터 활용 동의</b>
+            <div class="acct-datasub" id="miDataStateText">현재: 동의 ON</div>
+          </div>
+          <button class="switch" id="toggleMiData" type="button" role="switch" aria-checked="true" aria-label="데이터 활용 동의 켜기/끄기"><i></i></button>
+        </div>
+        <div class="acct-datasub" id="miDataUpdatedText"></div>
+        <button class="acct-act soft wide" id="btnMiDataTerm" type="button">활용 약관 전문 보기</button>
+      </div>
+      <button class="acct-mrow danger" id="btnMiLogout" type="button">
+        <span class="acct-mname">로그아웃</span>
+        <span class="acct-mright"><span class="acct-chev" aria-hidden="true">›</span></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= ACCOUNT: 계정 복구 카드 미리보기 · PNG 저장 (v71) ================= -->
+<div class="modal" id="accountCardModal" role="dialog" aria-modal="true" aria-labelledby="acctCardTitle">
+  <div class="sheet acct-sheet acct-card-sheet">
+    <div class="sheet-head acct-head">
+      <div>
+        <h2 id="acctCardTitle">계정 복구 카드</h2>
+        <p class="acct-sub">이미지로 저장해 안전한 곳에 보관하세요 · 비밀번호는 포함되지 않습니다</p>
+      </div>
+      <button class="btn iconbtn ghost" id="btnAccountCardClose" type="button" aria-label="닫기">✕</button>
+    </div>
+    <div class="acct-card-preview">
+      <canvas id="acctCardCanvas" width="780" height="980" role="img" aria-label="계정 복구 카드 미리보기"></canvas>
+    </div>
+    <div class="sheet-foot">
+      <button class="btn ghost" id="btnAccountCardCancel" type="button">닫기</button>
+      <button class="btn primary" id="btnAccountCardSave" type="button">저장하기 (PNG)</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= ACCOUNT: 약관 전문 모달 (v71) ================= -->
+<div class="modal" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+  <div class="sheet acct-sheet terms-sheet">
+    <div class="sheet-head acct-head">
+      <div>
+        <h2 id="termsTitle">약관</h2>
+        <p class="acct-sub" id="termsSub"></p>
+      </div>
+      <button class="btn iconbtn ghost" id="btnTermsClose" type="button" aria-label="닫기">✕</button>
+    </div>
+    <div class="terms-body" id="termsBody"></div>
+    <div class="sheet-foot">
+      <button class="btn primary" id="btnTermsOk" type="button">확인</button>
+    </div>
+  </div>
+</div>
+
 
 <!-- ================= APP CONFIRM MODAL (브라우저 confirm 대체 · P0) ================= -->
 <div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
@@ -8398,7 +8964,7 @@ const SCORE_DEFS = [
 /* ---------------------------------------------------------------------
    상태
    --------------------------------------------------------------------- */
-const DB = { beans: [], waters: [], gear: [], recipes: [], logs: [], prefs: {} };
+const DB = { beans: [], waters: [], gear: [], recipes: [], logs: [], prefs: {}, account: null };
 
 function clone(o){ return JSON.parse(JSON.stringify(o)); }
 
@@ -8444,6 +9010,7 @@ function normalizeDB(raw){
   if (Array.isArray(raw.logs)) out.logs = raw.logs.filter(function(l){ return l && typeof l === 'object' && !Array.isArray(l) && typeof l.id === 'string' && l.id; })
     .map(function(l){ if (Array.isArray(l.points)) l.points = l.points.filter(function(pt){ return pt && typeof pt === 'object'; }); return l; });
   out.prefs = normalizePrefs(raw.prefs);
+  out.account = (typeof normalizeAccountState === 'function') ? normalizeAccountState(raw.account) : null;
   if (raw._rev != null && isFinite(Number(raw._rev))) out._rev = Number(raw._rev);
   if (raw._savedAt != null && isFinite(Number(raw._savedAt))) out._savedAt = Number(raw._savedAt);
   return out;
@@ -9050,6 +9617,7 @@ function loadDB(){
     const parsed = normalizeDB(obj);
     DB.beans = parsed.beans; DB.waters = parsed.waters; DB.gear = parsed.gear; DB.recipes = parsed.recipes;
     DB.logs = (parsed.logs || []).map(stripLogCopies); DB.prefs = parsed.prefs;
+    DB.account = parsed.account || null;
     DB._rev = parsed._rev || 0; DB._savedAt = parsed._savedAt || 0;
     normalizeMainGrinder();   /* 옛 데이터: 둘 이상 켜졌으면 하나만, 그라인더 아닌 장비의 isMain 은 지움 */
   } catch (e){
@@ -9163,6 +9731,7 @@ function seedDB(skipSave){
   DB.gear = [];
   DB.recipes = clone(SEED_RECIPES);
   DB.logs = [];
+  DB.account = null;
   DB.prefs = defaultPrefs();
   DB.prefs.seedClearedV1 = true;
   DB.prefs.immersionGearV1 = true;
@@ -12004,6 +12573,7 @@ function updateSettingsUI(){
   applyLayout();
   applyTheme();
   if (typeof updateStorageGauge === 'function') updateStorageGauge();
+  if (typeof updateAccountUI === 'function') updateAccountUI();
 }
 function updateConnUI(){
   /* 저울이 연결되면 '저울을 연결해야 시작할 수 있어요' 안내를 즉시 닫는다 (P0) */
@@ -29542,6 +30112,1415 @@ if ('serviceWorker' in navigator) {
     });
   });
 }
+</script>
+<script id="accountModule">
+
+/* =====================================================================
+   POUR ARCHIVE — v71 계정 모듈 (2026-12-26)
+   간편 회원가입(닉네임·비밀번호·약관) · 내 정보 · 계정코드 발행/재발행 ·
+   계정 복구 카드 PNG(순수 JS QR + Canvas, 외부 CDN 없음) · 로그인 / 계정코드로 복구
+
+   · 비로그인 상태에서도 기존 추출·장비·원두·레시피·기록 기능은 그대로 동작한다.
+   · 저장 위치: DB.account = { accounts: [ { id, nickname, nicknameKey, salt, hash,
+     code, prevCodes, createdAt, codeIssuedAt, termsAccepted, privacyAccepted,
+     dataUsageConsent, consentUpdatedAt, ... } ], currentId }
+     미가입이면 DB.account === null.
+   · 비밀번호 평문 저장 금지 — 솔트 + SHA-256(반복) 해시. Web Crypto(crypto.subtle.digest)가
+     있으면 그것을 쓰고, jsdom·구형 환경에서는 같은 알고리즘의 순수 JS 폴백을 쓴다(해시 값 동일).
+   · 계정코드: PA-XXXX-XXXX-XXXX (0/O/1/I 제외 영문 대문자+숫자 32자, crypto.getRandomValues 기반)
+   ===================================================================== */
+'use strict';
+
+const ACCT_CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';   /* 0 · O · 1 · I 제외 32자 */
+const ACCT_CODE_RE = /^PA-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}-[A-HJ-NP-Z2-9]{4}$/;
+const ACCT_NICK_MIN = 2;
+const ACCT_NICK_MAX = 16;
+const ACCT_PW_MIN = 6;
+const ACCT_HASH_ITER = 300;
+
+/* ---------- UTF-8 · SHA-256 (Web Crypto 없을 때 폴백) ---------- */
+function accountUtf8Bytes(str){
+  const s = String(str == null ? '' : str);
+  const out = [];
+  for (let i = 0; i < s.length; i++){
+    let c = s.charCodeAt(i);
+    if (c < 0x80) out.push(c);
+    else if (c < 0x800){ out.push(0xC0 | (c >> 6), 0x80 | (c & 63)); }
+    else if (c >= 0xD800 && c <= 0xDBFF && i + 1 < s.length){
+      const c2 = s.charCodeAt(i + 1);
+      if (c2 >= 0xDC00 && c2 <= 0xDFFF){
+        c = 0x10000 + ((c - 0xD800) << 10) + (c2 - 0xDC00);
+        i++;
+        out.push(0xF0 | (c >> 18), 0x80 | ((c >> 12) & 63), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+      } else out.push(0xEF, 0xBF, 0xBD);
+    } else if (c >= 0xD800 && c <= 0xDFFF) out.push(0xEF, 0xBF, 0xBD);
+    else out.push(0xE0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+  }
+  return out;
+}
+const ACCT_SHA256_K = [
+  0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+  0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+  0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+  0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+  0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+  0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+  0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+  0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2
+];
+function accountSha256Hex(str){
+  const bytes = accountUtf8Bytes(str);
+  const bitLen = bytes.length * 8;
+  bytes.push(0x80);
+  while (bytes.length % 64 !== 56) bytes.push(0);
+  bytes.push(0, 0, 0, 0, (bitLen >>> 24) & 255, (bitLen >>> 16) & 255, (bitLen >>> 8) & 255, bitLen & 255);
+  const H = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+  const rotr = function(x, n){ return (x >>> n) | (x << (32 - n)); };
+  const w = new Array(64);
+  for (let off = 0; off < bytes.length; off += 64){
+    for (let i = 0; i < 16; i++){
+      w[i] = ((bytes[off + i * 4] << 24) | (bytes[off + i * 4 + 1] << 16) | (bytes[off + i * 4 + 2] << 8) | bytes[off + i * 4 + 3]) | 0;
+    }
+    for (let i = 16; i < 64; i++){
+      const s0 = rotr(w[i - 15], 7) ^ rotr(w[i - 15], 18) ^ (w[i - 15] >>> 3);
+      const s1 = rotr(w[i - 2], 17) ^ rotr(w[i - 2], 19) ^ (w[i - 2] >>> 10);
+      w[i] = (w[i - 16] + s0 + w[i - 7] + s1) | 0;
+    }
+    let a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];
+    for (let i = 0; i < 64; i++){
+      const S1 = rotr(e, 6) ^ rotr(e, 11) ^ rotr(e, 25);
+      const ch = (e & f) ^ (~e & g);
+      const t1 = (h + S1 + ch + ACCT_SHA256_K[i] + w[i]) | 0;
+      const S0 = rotr(a, 2) ^ rotr(a, 13) ^ rotr(a, 22);
+      const maj = (a & b) ^ (a & c) ^ (b & c);
+      const t2 = (S0 + maj) | 0;
+      h = g; g = f; f = e; e = (d + t1) | 0;
+      d = c; c = b; b = a; a = (t1 + t2) | 0;
+    }
+    H[0] = (H[0] + a) | 0; H[1] = (H[1] + b) | 0; H[2] = (H[2] + c) | 0; H[3] = (H[3] + d) | 0;
+    H[4] = (H[4] + e) | 0; H[5] = (H[5] + f) | 0; H[6] = (H[6] + g) | 0; H[7] = (H[7] + h) | 0;
+  }
+  let out = '';
+  for (let i = 0; i < 8; i++) out += ('00000000' + (H[i] >>> 0).toString(16)).slice(-8);
+  return out;
+}
+function accountBytesToHex(arr){
+  let out = '';
+  for (let i = 0; i < arr.length; i++) out += (arr[i] < 16 ? '0' : '') + arr[i].toString(16);
+  return out;
+}
+/* SHA-256 hex — Web Crypto(crypto.subtle.digest) 우선, 없으면 순수 JS 폴백(같은 값) */
+async function accountHashHex(str){
+  try {
+    if (typeof crypto !== 'undefined' && crypto && crypto.subtle && typeof crypto.subtle.digest === 'function'){
+      const data = (typeof TextEncoder !== 'undefined') ? new TextEncoder().encode(String(str)) : new Uint8Array(accountUtf8Bytes(str));
+      const buf = await crypto.subtle.digest('SHA-256', data);
+      return accountBytesToHex(new Uint8Array(buf));
+    }
+  } catch (e){}
+  return accountSha256Hex(str);
+}
+/* 솔트 + 비밀번호 → 반복 SHA-256 (평문은 절대 저장하지 않는다) */
+async function accountDeriveHash(password, salt){
+  let h = await accountHashHex(String(salt) + ':' + String(password));
+  for (let i = 1; i < ACCT_HASH_ITER; i++) h = await accountHashHex(String(salt) + ':' + h);
+  return h;
+}
+function accountRandomHex(nBytes){
+  const arr = new Uint8Array(nBytes);
+  try {
+    if (typeof crypto !== 'undefined' && crypto && typeof crypto.getRandomValues === 'function') crypto.getRandomValues(arr);
+    else { for (let i = 0; i < nBytes; i++) arr[i] = Math.floor(Math.random() * 256); }
+  } catch (e){ for (let i = 0; i < nBytes; i++) arr[i] = Math.floor(Math.random() * 256); }
+  return accountBytesToHex(arr);
+}
+
+/* ---------- 계정 상태 (DB.account) ---------- */
+function accountNickKey(nick){ return String(nick == null ? '' : nick).trim().toLowerCase(); }
+function accountNicknameError(nick){
+  const n = String(nick == null ? '' : nick).trim();
+  if (n.length < ACCT_NICK_MIN) return '닉네임은 2자 이상이어야 합니다';
+  if (n.length > ACCT_NICK_MAX) return '닉네임은 16자 이하이어야 합니다';
+  return '';
+}
+function dbAccountState(){
+  return (typeof DB !== 'undefined' && DB && DB.account && typeof DB.account === 'object' && Array.isArray(DB.account.accounts)) ? DB.account : null;
+}
+function ensureAccountStore(){
+  if (!dbAccountState()) DB.account = { accounts: [], currentId: null };
+  return DB.account;
+}
+function accountList(){ const s = dbAccountState(); return s ? s.accounts : []; }
+function accountFindByNickname(nick){
+  const k = accountNickKey(nick);
+  if (!k) return null;
+  const list = accountList();
+  for (let i = 0; i < list.length; i++) if (list[i] && list[i].nicknameKey === k) return list[i];
+  return null;
+}
+function currentAccount(){
+  const s = dbAccountState();
+  if (!s || !s.currentId) return null;
+  for (let i = 0; i < s.accounts.length; i++) if (s.accounts[i] && s.accounts[i].id === s.currentId) return s.accounts[i];
+  return null;
+}
+/* 저장본 → 안전한 형태 (깨진 항목은 버린다). 구조는 DB.account 그대로. */
+function normalizeAccountState(raw){
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return null;   /* 계정이 없으면 미가입(null) 유지 */
+  const out = { accounts: [], currentId: null };
+  const list = Array.isArray(raw.accounts) ? raw.accounts : [];
+  list.forEach(function(a){
+    if (!a || typeof a !== 'object' || Array.isArray(a)) return;
+    const nick = String(a.nickname == null ? '' : a.nickname).trim();
+    if (!nick || nick.length > 40) return;
+    const salt = String(a.salt || '');
+    const hash = String(a.hash || '');
+    if (!salt || !hash) return;
+    const numOr = function(v, d){ return (typeof v === 'number' && isFinite(v)) ? v : d; };
+    const item = {
+      id: String(a.id || ('acct_' + accountRandomHex(6))),
+      nickname: nick,
+      nicknameKey: accountNickKey(nick),
+      salt: salt,
+      hash: hash,
+      hashIter: numOr(a.hashIter, ACCT_HASH_ITER),
+      code: ACCT_CODE_RE.test(String(a.code || '')) ? String(a.code) : '',
+      prevCodes: Array.isArray(a.prevCodes) ? a.prevCodes.filter(function(c){ return typeof c === 'string' && ACCT_CODE_RE.test(c); }) : [],
+      createdAt: numOr(a.createdAt, 0),
+      codeIssuedAt: numOr(a.codeIssuedAt, numOr(a.createdAt, 0)),
+      pwUpdatedAt: numOr(a.pwUpdatedAt, 0),
+      termsAccepted: a.termsAccepted === true,
+      privacyAccepted: a.privacyAccepted === true,
+      termsAcceptedAt: numOr(a.termsAcceptedAt, 0),
+      dataUsageConsent: a.dataUsageConsent === true,
+      consentUpdatedAt: numOr(a.consentUpdatedAt, 0)
+    };
+    out.accounts.push(item);
+  });
+  if (!out.accounts.length) return null;
+  const cid = raw.currentId;
+  out.currentId = (cid && out.accounts.some(function(a){ return a.id === cid; })) ? String(cid) : null;
+  return out;
+}
+
+/* ---------- 계정코드 ---------- */
+function generateAccountCode(){
+  const bytes = new Uint8Array(12);
+  try {
+    if (typeof crypto !== 'undefined' && crypto && typeof crypto.getRandomValues === 'function') crypto.getRandomValues(bytes);
+    else { for (let i = 0; i < 12; i++) bytes[i] = Math.floor(Math.random() * 256); }
+  } catch (e){ for (let i = 0; i < 12; i++) bytes[i] = Math.floor(Math.random() * 256); }
+  let s = '';
+  for (let i = 0; i < 12; i++) s += ACCT_CODE_ALPHABET.charAt(bytes[i] % 32);
+  return 'PA-' + s.slice(0, 4) + '-' + s.slice(4, 8) + '-' + s.slice(8, 12);
+}
+function generateUniqueAccountCode(){
+  const used = {};
+  accountList().forEach(function(a){
+    if (a.code) used[a.code] = 1;
+    (a.prevCodes || []).forEach(function(c){ used[c] = 1; });
+  });
+  for (let i = 0; i < 24; i++){
+    const c = generateAccountCode();
+    if (!used[c]) return c;
+  }
+  return generateAccountCode();
+}
+/* 사용자가 입력한 계정코드 → PA-XXXX-XXXX-XXXX 정규형 (형식이 틀리면 '') */
+function normalizeAccountCode(raw){
+  let s = String(raw == null ? '' : raw).toUpperCase().replace(/[^A-Z0-9]/g, '');
+  if (s.length === 14 && s.slice(0, 2) === 'PA') s = s.slice(2);
+  if (s.length !== 12) return '';
+  const out = 'PA-' + s.slice(0, 4) + '-' + s.slice(4, 8) + '-' + s.slice(8, 12);
+  return ACCT_CODE_RE.test(out) ? out : '';
+}
+
+/* ---------- 핵심 동작 (화면과 분리된 순수 함수) ---------- */
+async function accountSignup(opts){
+  opts = opts || {};
+  const nick = String(opts.nickname == null ? '' : opts.nickname).trim();
+  const pw = String(opts.password == null ? '' : opts.password);
+  const pw2 = String(opts.password2 == null ? opts.password : opts.password2);
+  const err = accountNicknameError(nick);
+  if (err) return { ok: false, error: err };
+  if (accountFindByNickname(nick)) return { ok: false, error: '이미 사용 중인 닉네임입니다' };
+  if (pw.length < ACCT_PW_MIN) return { ok: false, error: '비밀번호는 6자 이상이어야 합니다' };
+  if (pw !== pw2) return { ok: false, error: '비밀번호가 일치하지 않습니다' };
+  if (opts.termsAccepted !== true || opts.privacyAccepted !== true) return { ok: false, error: '필수 약관(서비스 이용약관 · 개인정보 처리방침)에 동의해 주세요' };
+  const salt = accountRandomHex(16);
+  const hash = await accountDeriveHash(pw, salt);
+  const now = Date.now();
+  const acct = {
+    id: 'acct_' + accountRandomHex(6),
+    nickname: nick,
+    nicknameKey: accountNickKey(nick),
+    salt: salt,
+    hash: hash,
+    hashIter: ACCT_HASH_ITER,
+    code: generateUniqueAccountCode(),
+    prevCodes: [],
+    createdAt: now,
+    codeIssuedAt: now,
+    pwUpdatedAt: 0,
+    termsAccepted: true,
+    privacyAccepted: true,
+    termsAcceptedAt: now,
+    dataUsageConsent: opts.dataUsageConsent === true,
+    consentUpdatedAt: now
+  };
+  const store = ensureAccountStore();
+  store.accounts.push(acct);
+  store.currentId = acct.id;
+  saveDB();
+  return { ok: true, error: '', account: acct };
+}
+async function accountLoginWithPassword(nickname, password){
+  const acct = accountFindByNickname(nickname);
+  if (!acct) return { ok: false, error: '등록되지 않은 닉네임입니다' };
+  const hash = await accountDeriveHash(String(password == null ? '' : password), acct.salt);
+  if (hash !== acct.hash) return { ok: false, error: '비밀번호가 일치하지 않습니다' };
+  const store = ensureAccountStore();
+  store.currentId = acct.id;
+  saveDB();
+  return { ok: true, error: '', account: acct };
+}
+async function accountRecoverWithCode(nickname, code, newPw, newPw2){
+  const acct = accountFindByNickname(nickname);
+  const norm = normalizeAccountCode(code);
+  if (!acct || !norm || acct.code !== norm) return { ok: false, error: '닉네임 또는 계정코드가 일치하지 않습니다' };
+  if (String(newPw == null ? '' : newPw).length < ACCT_PW_MIN) return { ok: false, error: '새 비밀번호는 6자 이상이어야 합니다' };
+  if (String(newPw) !== String(newPw2 == null ? '' : newPw2)) return { ok: false, error: '새 비밀번호가 일치하지 않습니다' };
+  const salt = accountRandomHex(16);
+  acct.salt = salt;
+  acct.hash = await accountDeriveHash(String(newPw), salt);
+  acct.hashIter = ACCT_HASH_ITER;
+  acct.pwUpdatedAt = Date.now();
+  const store = ensureAccountStore();
+  store.currentId = acct.id;
+  saveDB();
+  return { ok: true, error: '', account: acct };
+}
+async function accountChangePassword(currentPw, newPw, newPw2){
+  const acct = currentAccount();
+  if (!acct) return { ok: false, error: '로그인 상태가 아닙니다' };
+  const cur = await accountDeriveHash(String(currentPw == null ? '' : currentPw), acct.salt);
+  if (cur !== acct.hash) return { ok: false, error: '현재 비밀번호가 일치하지 않습니다' };
+  if (String(newPw == null ? '' : newPw).length < ACCT_PW_MIN) return { ok: false, error: '새 비밀번호는 6자 이상이어야 합니다' };
+  if (String(newPw) !== String(newPw2 == null ? '' : newPw2)) return { ok: false, error: '새 비밀번호가 일치하지 않습니다' };
+  const salt = accountRandomHex(16);
+  acct.salt = salt;
+  acct.hash = await accountDeriveHash(String(newPw), salt);
+  acct.hashIter = ACCT_HASH_ITER;
+  acct.pwUpdatedAt = Date.now();
+  saveDB();
+  return { ok: true, error: '' };
+}
+/* 코드 재발행 — 이전 코드는 prevCodes 로만 남겨 즉시 무효화(복구 검증은 acct.code 만 본다) */
+function accountReissueCode(){
+  const acct = currentAccount();
+  if (!acct) return null;
+  const prev = acct.code || '';
+  const next = generateUniqueAccountCode();
+  acct.prevCodes = (acct.prevCodes || []).concat(prev ? [prev] : []);
+  acct.code = next;
+  acct.codeIssuedAt = Date.now();
+  saveDB();
+  return { prev: prev, code: next };
+}
+function accountSetDataConsent(on){
+  const acct = currentAccount();
+  if (!acct) return false;
+  acct.dataUsageConsent = !!on;
+  acct.consentUpdatedAt = Date.now();
+  saveDB();
+  return true;
+}
+function accountLogout(){
+  const s = dbAccountState();
+  if (s) s.currentId = null;
+  saveDB();
+  return true;
+}
+function accountCardFilename(nickname){
+  const safe = String(nickname == null ? '' : nickname).trim().replace(/[\\/:*?"<>|]+/g, '_').replace(/\s+/g, '_') || 'account';
+  return 'pour-archive-account-code-' + safe + '.png';
+}
+
+/* ---------- 약관 전문 ---------- */
+const ACCT_TERMS_DOCS = {
+  terms: {
+    title: '서비스 이용약관', tag: '필수', effective: '2026-12-26',
+    html: '' +
+      '<div class="tb-lead">POUR ARCHIVE(이하 “서비스”)의 계정과 커피 추출 기록 기능을 이용하기 위한 기본 약관입니다.</div>' +
+      '<h3>제1조 (목적)</h3><p>이 약관은 서비스가 제공하는 커피 추출 기록, 레시피·원두·장비·물 관리, 저울 연동 기능의 이용 조건과 절차, 이용자와 서비스의 권리·의무를 정합니다.</p>' +
+      '<h3>제2조 (계정)</h3><p>서비스는 이메일·전화번호 없이 <b>닉네임과 비밀번호만으로 간편 계정</b>을 만들 수 있습니다. 비밀번호는 기기에 복호화할 수 없는 해시(솔트 + SHA-256)로만 저장되며, 계정코드(PA-XXXX-XXXX-XXXX)는 비밀번호를 잊었을 때 계정을 복구하는 용도로만 쓰입니다.</p>' +
+      '<h3>제3조 (데이터 보관)</h3><p>레시피·원두·장비·물·추출 기록은 이용자의 브라우저(기기)에 저장됩니다. 기기 변경, 브라우저 데이터 삭제, 앱 삭제 시 사라질 수 있으므로 중요한 데이터는 백업 내보내기를 권장합니다.</p>' +
+      '<h3>제4조 (계정코드의 관리)</h3><p>계정코드는 타인에게 공유해서는 안 됩니다. 코드를 재발행하면 <b>이전 코드는 즉시 만료</b>되어 더 이상 계정 복구에 사용할 수 없습니다.</p>' +
+      '<h3>제5조 (금지 행위)</h3><ul><li>타인의 계정코드·닉네임을 도용하는 행위</li><li>서비스의 정상 운영을 방해하거나 비정상적인 방법으로 접근하는 행위</li></ul>' +
+      '<h3>제6조 (약관의 변경)</h3><p>약관이 바뀌면 앱 안 공지로 알립니다. 개정 내용에 동의하지 않는 경우 이용을 중단하고 로그아웃할 수 있습니다.</p>' +
+      '<h3>제7조 (책임의 한계)</h3><p>서비스의 추출 기록·추천 정보는 참고용이며 실제 커피의 맛이나 장비의 동작을 보증하지 않습니다.</p>' +
+      '<div class="tb-foot">부칙 — 이 약관은 2026년 12월 26일부터 적용됩니다.</div>'
+  },
+  privacy: {
+    title: '개인정보 처리방침', tag: '필수', effective: '2026-12-26',
+    html: '' +
+      '<div class="tb-lead">서비스가 어떤 정보를 어떤 목적으로, 어디에 보관하는지 안내합니다.</div>' +
+      '<h3>1. 수집하는 항목</h3><ul><li>닉네임, 비밀번호 해시(원문은 저장하지 않음), 계정코드</li><li>약관 동의 여부와 동의·변경 일시</li><li>이 기기의 브라우저에 저장된 추출·장비·원두·물·레시피 데이터</li></ul>' +
+      '<h3>2. 수집 목적</h3><p>본인 확인과 로그인, 계정 복구, 내 정보 관리, 그리고 <b>동의한 경우에 한한</b> 추출 데이터 활용(선택 약관)입니다.</p>' +
+      '<h3>3. 보관 장소와 기간</h3><p>입력한 정보는 <b>이 기기의 브라우저 저장소</b>에만 보관됩니다. 로그아웃해도 계정 정보는 지워지지 않으며, 계정을 없애려면 브라우저의 사이트 데이터를 직접 삭제하면 됩니다.</p>' +
+      '<h3>4. 제3자 제공</h3><p>서비스는 이메일·전화번호를 받지 않으며, 법령에 근거하지 않는 한 개인을 특정할 수 있는 정보를 제3자에게 제공하지 않습니다.</p>' +
+      '<h3>5. 이용자의 권리</h3><p>설정 › 내 정보에서 계정코드 재발행, 비밀번호 변경, 데이터 활용 동의 철회·재동의, 로그아웃을 언제든 할 수 있습니다.</p>' +
+      '<h3>6. 안전성 확보 조치</h3><p>비밀번호는 솔트를 더한 SHA-256 해시로만 저장하고 원문을 저장하지 않습니다. 계정코드를 이미지로 내보낼 때도 비밀번호는 포함되지 않습니다.</p>' +
+      '<h3>7. 문의</h3><p>문의는 앱 내 [설정 › 내 정보] 또는 서비스 배포처 문의 채널로 연락할 수 있습니다.</p>' +
+      '<div class="tb-foot">시행일 — 2026년 12월 26일.</div>'
+  },
+  data: {
+    title: '추출·저울 데이터 활용 약관', tag: '선택', effective: '2026-12-26',
+    html: '' +
+      '<div class="tb-lead">이 약관은 <b>선택</b> 사항입니다. 동의하지 않아도 앱의 모든 추출·기록 기능을 그대로 이용할 수 있습니다.</div>' +
+      '<h3>제1조 (활용 목적)</h3><p>동의한 경우에 한하여 다음 목적으로만 추출 데이터를 <b>익명화</b>해 활용할 수 있습니다: 익명 추출 통계, 저울 실측 랭킹, 커뮤니티 품질 개선(추천 정확도·레시피 품질 개선).</p>' +
+      '<h3>제2조 (활용 범위)</h3><p>앱 안에서 등록·기록한 <b>모든 추출·장비 데이터 전반</b>이 대상입니다.</p><ul><li><b>원두</b> — 등록한 원두·블렌딩 정보와 평가</li><li><b>그라인더(분쇄도)</b> — 그라인더와 분쇄도 설정</li><li><b>드리퍼 · 머신 · 도구 등 등록 장비</b></li><li><b>물</b> — 등록한 물 정보(TDS·pH 등)</li><li><b>레시피</b> — 단계·시간·유량·온도·도징</li><li><b>저울 실측 그래프/결과</b> — 무게·유속·시간·추출 결과</li></ul>' +
+      '<h3>제3조 (익명 처리)</h3><p>닉네임·계정코드·비밀번호처럼 개인을 특정할 수 있는 정보는 통계·랭킹에서 분리합니다. 특정 개인의 추출 기록을 그대로 공개하지 않습니다.</p>' +
+      '<h3>제4조 (동의의 철회·재동의)</h3><p>이 동의는 선택 사항입니다. <b>설정 › 내 정보 › 데이터 활용 약관 설정</b>에서 언제든 ON/OFF로 철회하거나 다시 동의할 수 있습니다. 철회한 때부터 해당 데이터는 위 활용 목적에 사용하지 않습니다.</p>' +
+      '<h3>제5조 (동의 일시 기록)</h3><p>동의·철회한 때와 그 결과를 계정 정보에 기록합니다.</p>' +
+      '<div class="tb-foot">시행일 — 2026년 12월 26일.</div>'
+  }
+};
+
+/* ---------- 공통 UI 도우미 ---------- */
+function acctSetStatus(el, kind, msg){
+  if (!el) return;
+  el.classList.remove('ok', 'err', 'info');
+  if (kind) el.classList.add(kind);
+  el.textContent = msg || '';
+}
+function acctIsChecked(id){
+  const b = document.getElementById(id);
+  return !!(b && b.classList.contains('on'));
+}
+function acctSetChecked(id, on){
+  const b = document.getElementById(id);
+  if (!b) return;
+  b.classList.toggle('on', !!on);
+  b.setAttribute('aria-checked', on ? 'true' : 'false');
+}
+function acctDateDot(ts){
+  const d = new Date((typeof ts === 'number' && isFinite(ts) && ts > 0) ? ts : Date.now());
+  return d.getFullYear() + '.' + pad2(d.getMonth() + 1) + '.' + pad2(d.getDate());
+}
+function acctDateTime(ts){
+  const d = new Date((typeof ts === 'number' && isFinite(ts) && ts > 0) ? ts : Date.now());
+  return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+}
+
+/* ---------- 설정 시트 최상단 진입 배너 ---------- */
+function updateAccountSettingsEntry(){
+  const btn = document.getElementById('btnAccountEntry');
+  if (!btn) return;
+  const acct = currentAccount();
+  const av = document.getElementById('acctEntryAvatar');
+  const title = document.getElementById('acctEntryTitle');
+  const sub = document.getElementById('acctEntrySub');
+  const badge = document.getElementById('acctEntryBadge');
+  if (acct){
+    btn.classList.add('logged-in');
+    if (av){ av.textContent = acct.nickname.charAt(0); av.classList.add('on'); }
+    if (title) title.textContent = acct.nickname;
+    if (sub) sub.textContent = '계정코드 · 약관 동의 관리';
+    if (badge){
+      badge.hidden = false;
+      badge.textContent = '데이터 활용 ' + (acct.dataUsageConsent ? 'ON' : 'OFF');
+      badge.classList.toggle('on', !!acct.dataUsageConsent);
+    }
+  } else {
+    btn.classList.remove('logged-in');
+    if (av){ av.textContent = '👤'; av.classList.remove('on'); }
+    if (title) title.textContent = '간편 회원가입 / 로그인';
+    if (sub) sub.textContent = '이메일·전화번호 없이 닉네임만으로 시작';
+    if (badge){ badge.hidden = true; badge.textContent = ''; badge.classList.remove('on'); }
+  }
+}
+function updateAccountUI(){
+  updateAccountSettingsEntry();
+  const mi = document.getElementById('myInfoModal');
+  if (mi && mi.classList.contains('open')) renderMyInfo();
+}
+
+/* ---------- 약관 전문 모달 ---------- */
+function openTermsModal(key){
+  const doc = ACCT_TERMS_DOCS[key];
+  if (!doc) return false;
+  const title = document.getElementById('termsTitle');
+  const sub = document.getElementById('termsSub');
+  const body = document.getElementById('termsBody');
+  if (title) title.textContent = doc.title;
+  if (sub) sub.textContent = (doc.tag ? '[' + doc.tag + '] ' : '') + '시행일 ' + doc.effective;
+  if (body){ body.innerHTML = doc.html; body.scrollTop = 0; }
+  openModal('termsModal');
+  return true;
+}
+
+/* ---------- 간편 회원가입 ---------- */
+const signupUi = { nickCheckedKey: '' };
+function resetSignupForm(){
+  signupUi.nickCheckedKey = '';
+  const nick = document.getElementById('suNickname');
+  const pw = document.getElementById('suPassword');
+  const pw2 = document.getElementById('suPassword2');
+  if (nick) nick.value = '';
+  if (pw){ pw.value = ''; pw.type = 'password'; }
+  if (pw2){ pw2.value = ''; pw2.type = 'password'; }
+  $$('#signupModal .acct-eye').forEach(function(b){ b.classList.remove('off'); b.setAttribute('aria-pressed', 'false'); });
+  $$('#signupModal .acct-input-wrap').forEach(function(w){ w.classList.remove('ok', 'bad'); });
+  acctSetStatus(document.getElementById('suNickStatus'), '', '');
+  acctSetStatus(document.getElementById('suPwStatus'), '', '');
+  acctSetStatus(document.getElementById('suFormStatus'), '', '');
+  ['suAllTerms', 'suTermTerms', 'suTermPrivacy', 'suTermData'].forEach(function(id){ acctSetChecked(id, false); });
+}
+function openSignupModal(){
+  resetSignupForm();
+  openModal('signupModal');
+}
+function acctSyncSignupTermsAll(){
+  const all = acctIsChecked('suTermTerms') && acctIsChecked('suTermPrivacy') && acctIsChecked('suTermData');
+  acctSetChecked('suAllTerms', all);
+}
+function checkSignupNickname(){
+  const el = document.getElementById('suNickname');
+  const nick = el ? String(el.value || '').trim() : '';
+  const wrap = document.getElementById('suNickWrap');
+  const st = document.getElementById('suNickStatus');
+  const err = accountNicknameError(nick);
+  if (wrap){ wrap.classList.remove('ok', 'bad'); }
+  if (err){
+    if (wrap) wrap.classList.add('bad');
+    acctSetStatus(st, 'err', err);
+    signupUi.nickCheckedKey = '';
+    return false;
+  }
+  if (accountFindByNickname(nick)){
+    if (wrap) wrap.classList.add('bad');
+    acctSetStatus(st, 'err', '이미 사용 중인 닉네임입니다');
+    signupUi.nickCheckedKey = '';
+    return false;
+  }
+  if (wrap) wrap.classList.add('ok');
+  acctSetStatus(st, 'ok', '✓ 사용할 수 있는 닉네임입니다');
+  signupUi.nickCheckedKey = accountNickKey(nick);
+  return true;
+}
+function updateSignupPwIndicators(){
+  const pw = (document.getElementById('suPassword') || {}).value || '';
+  const pw2 = (document.getElementById('suPassword2') || {}).value || '';
+  const w1 = document.getElementById('suPwWrap'), w2 = document.getElementById('suPw2Wrap');
+  const st = document.getElementById('suPwStatus');
+  if (w1) w1.classList.toggle('ok', pw.length >= ACCT_PW_MIN);
+  if (!w2) return;
+  if (!pw2){ w2.classList.remove('ok', 'bad'); acctSetStatus(st, '', ''); return; }
+  if (pw === pw2 && pw.length >= ACCT_PW_MIN){
+    w2.classList.add('ok'); w2.classList.remove('bad');
+    acctSetStatus(st, 'ok', '✓ 비밀번호가 일치합니다');
+  } else {
+    w2.classList.add('bad'); w2.classList.remove('ok');
+    acctSetStatus(st, 'err', pw !== pw2 ? '비밀번호가 일치하지 않습니다' : '비밀번호는 6자 이상이어야 합니다');
+  }
+}
+async function submitSignup(){
+  const nickEl = document.getElementById('suNickname');
+  const pwEl = document.getElementById('suPassword');
+  const pw2El = document.getElementById('suPassword2');
+  const nick = nickEl ? String(nickEl.value || '').trim() : '';
+  const pw = pwEl ? String(pwEl.value || '') : '';
+  const pw2 = pw2El ? String(pw2El.value || '') : '';
+  const formSt = document.getElementById('suFormStatus');
+  acctSetStatus(formSt, '', '');
+  let err = accountNicknameError(nick);
+  if (err){ acctSetStatus(document.getElementById('suNickStatus'), 'err', err); acctSetStatus(formSt, 'err', err); return false; }
+  if (signupUi.nickCheckedKey !== accountNickKey(nick)){
+    acctSetStatus(document.getElementById('suNickStatus'), 'err', '닉네임 중복 확인을 먼저 눌러 주세요');
+    return false;
+  }
+  if (accountFindByNickname(nick)){
+    signupUi.nickCheckedKey = '';
+    acctSetStatus(document.getElementById('suNickStatus'), 'err', '이미 사용 중인 닉네임입니다');
+    return false;
+  }
+  if (pw.length < ACCT_PW_MIN){ acctSetStatus(formSt, 'err', '비밀번호는 6자 이상이어야 합니다'); return false; }
+  if (pw !== pw2){ acctSetStatus(formSt, 'err', '비밀번호가 일치하지 않습니다'); return false; }
+  const tTerms = acctIsChecked('suTermTerms'), tPriv = acctIsChecked('suTermPrivacy'), tData = acctIsChecked('suTermData');
+  if (!tTerms || !tPriv){
+    acctSetStatus(formSt, 'err', '필수 약관(서비스 이용약관 · 개인정보 처리방침)에 동의해 주세요');
+    return false;
+  }
+  const btn = document.getElementById('btnSignupSubmit');
+  if (btn) btn.disabled = true;
+  try {
+    const res = await accountSignup({ nickname: nick, password: pw, password2: pw2, termsAccepted: tTerms, privacyAccepted: tPriv, dataUsageConsent: tData });
+    if (!res.ok){ acctSetStatus(formSt, 'err', res.error); return false; }
+    closeModal('signupModal');
+    resetSignupForm();
+    updateAccountUI();
+    toast(nick + ' 님, 가입이 완료되었습니다');
+    return true;
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+
+/* ---------- 로그인 / 계정코드로 복구 ---------- */
+const loginUi = { tab: 'pw' };
+function setLoginTab(tab){
+  loginUi.tab = (tab === 'code') ? 'code' : 'pw';
+  const pwTab = document.getElementById('tabLoginPw'), codeTab = document.getElementById('tabLoginCode');
+  const pwPanel = document.getElementById('loginPwPanel'), codePanel = document.getElementById('loginCodePanel');
+  const note = document.getElementById('acctLoginCodeNote');
+  const cta = document.getElementById('btnLoginSubmit');
+  const isCode = loginUi.tab === 'code';
+  if (pwTab){ pwTab.classList.toggle('on', !isCode); pwTab.setAttribute('aria-selected', !isCode ? 'true' : 'false'); }
+  if (codeTab){ codeTab.classList.toggle('on', isCode); codeTab.setAttribute('aria-selected', isCode ? 'true' : 'false'); }
+  if (pwPanel) pwPanel.classList.toggle('hidden', isCode);
+  if (codePanel) codePanel.classList.toggle('hidden', !isCode);
+  if (note) note.hidden = !isCode;
+  if (cta) cta.textContent = isCode ? '계정 복구 및 로그인' : '로그인';
+  acctSetStatus(document.getElementById('loginStatus'), '', '');
+}
+function resetLoginForm(tab){
+  ['lgPwNick', 'lgPwPassword', 'lgCodeNick', 'lgCode', 'lgNewPw', 'lgNewPw2'].forEach(function(id){
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.value = '';
+    if (el.type === 'text' && el.classList.contains('acct-input') && /^lg(NewPw|NewPw2|PwPassword)$/.test(id)) el.type = 'password';
+  });
+  $$('#accountLoginModal .acct-eye').forEach(function(b){ b.classList.remove('off'); b.setAttribute('aria-pressed', 'false'); });
+  setLoginTab(tab || 'pw');
+}
+function openAccountLogin(tab){
+  resetLoginForm(tab === 'code' ? 'code' : 'pw');
+  openModal('accountLoginModal');
+}
+async function submitLogin(){
+  const st = document.getElementById('loginStatus');
+  acctSetStatus(st, '', '');
+  const btn = document.getElementById('btnLoginSubmit');
+  if (btn) btn.disabled = true;
+  try {
+    if (loginUi.tab === 'code'){
+      const nick = (document.getElementById('lgCodeNick') || {}).value || '';
+      const code = (document.getElementById('lgCode') || {}).value || '';
+      const np = (document.getElementById('lgNewPw') || {}).value || '';
+      const np2 = (document.getElementById('lgNewPw2') || {}).value || '';
+      if (!String(nick).trim()){ acctSetStatus(st, 'err', '닉네임을 입력해 주세요'); return false; }
+      if (!normalizeAccountCode(code)){ acctSetStatus(st, 'err', '계정코드 형식이 올바르지 않습니다 (PA-XXXX-XXXX-XXXX)'); return false; }
+      const res = await accountRecoverWithCode(nick, code, np, np2);
+      if (!res.ok){ acctSetStatus(st, 'err', res.error); return false; }
+      closeModal('accountLoginModal');
+      updateAccountUI();
+      toast('계정을 복구하고 로그인했습니다 — 새 비밀번호로 로그인됩니다', 3000);
+      return true;
+    }
+    const nick = (document.getElementById('lgPwNick') || {}).value || '';
+    const pw = (document.getElementById('lgPwPassword') || {}).value || '';
+    if (!String(nick).trim()){ acctSetStatus(st, 'err', '닉네임을 입력해 주세요'); return false; }
+    if (!String(pw)){ acctSetStatus(st, 'err', '비밀번호를 입력해 주세요'); return false; }
+    const res = await accountLoginWithPassword(nick, pw);
+    if (!res.ok){ acctSetStatus(st, 'err', res.error); return false; }
+    closeModal('accountLoginModal');
+    updateAccountUI();
+    toast(res.account.nickname + ' 님, 로그인되었습니다');
+    return true;
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+
+/* ---------- 내 정보 ---------- */
+const myInfoUi = { codeVisible: true };
+function maskAccountCode(){
+  return 'PA-••••-••••-••••';
+}
+function renderMyInfo(){
+  const acct = currentAccount();
+  if (!acct) return;
+  const setText = function(id, t){ const el = document.getElementById(id); if (el) el.textContent = t; };
+  setText('miAvatar', acct.nickname.charAt(0) || '?');
+  setText('miNick', acct.nickname);
+  setText('miJoined', '가입일 ' + acctDateDot(acct.createdAt));
+  setText('miDataBadgeText', '데이터 활용 동의 ' + (acct.dataUsageConsent ? 'ON' : 'OFF'));
+  const badge = document.getElementById('miDataBadge');
+  if (badge) badge.classList.toggle('on', !!acct.dataUsageConsent);
+  setText('miCode', myInfoUi.codeVisible ? acct.code : maskAccountCode());
+  const eye = document.getElementById('btnMiEye');
+  if (eye){
+    eye.setAttribute('aria-pressed', myInfoUi.codeVisible ? 'true' : 'false');
+    eye.classList.toggle('off', !myInfoUi.codeVisible);
+  }
+  const sub = document.getElementById('miDataSub');
+  if (sub){
+    sub.innerHTML = '<b>' + (acct.dataUsageConsent ? '동의 중' : '동의 안 함') + '</b> · 원두·그라인더(분쇄도)·드리퍼/머신/도구 등 등록 장비·물·레시피·저울 실측 그래프/결과';
+  }
+  const sw = document.getElementById('toggleMiData');
+  if (sw){ sw.classList.toggle('on', !!acct.dataUsageConsent); sw.setAttribute('aria-checked', acct.dataUsageConsent ? 'true' : 'false'); }
+  setText('miDataStateText', '현재: ' + (acct.dataUsageConsent ? '동의 ON' : '동의 OFF'));
+  setText('miDataUpdatedText', acct.consentUpdatedAt ? ('최근 변경 ' + acctDateTime(acct.consentUpdatedAt)) : '');
+  updateAccountSettingsEntry();
+}
+function openMyInfo(){
+  if (!currentAccount()){ openAccountLogin('pw'); return; }
+  myInfoUi.codeVisible = true;
+  renderMyInfo();
+  openModal('myInfoModal');
+}
+function acctCopyText(text, okMsg){
+  const done = function(){ toast(okMsg || '복사했습니다'); };
+  const fallback = function(){
+    let ok = false;
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.left = '-9999px'; ta.style.top = '0';
+      document.body.appendChild(ta);
+      ta.focus(); ta.select();
+      try { ok = !!(document.execCommand && document.execCommand('copy')); } catch (e){ ok = false; }
+      document.body.removeChild(ta);
+    } catch (e){ ok = false; }
+    if (ok) done();
+    else toast('복사할 수 없어 코드를 표시합니다: ' + text, 3200);
+  };
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function'){
+      navigator.clipboard.writeText(text).then(done, fallback);
+      return;
+    }
+  } catch (e){}
+  fallback();
+}
+function requestReissueAccountCode(){
+  openConfirmModal({
+    kind: 'warn',
+    title: '계정코드 재발행',
+    message: '새 계정코드를 발행할까요? 이전 코드는 즉시 만료되어 더 이상 계정 복구에 쓸 수 없습니다.',
+    sub: '새 코드는 [이미지로 내보내기]로 다시 저장해 두는 것이 좋습니다.',
+    okText: '재발행',
+    cancelText: '취소',
+    onOk: function(){
+      const r = accountReissueCode();
+      if (!r) return;
+      renderMyInfo();
+      toast('새 계정코드가 발행되었습니다 · 이전 코드는 만료되었습니다', 2800);
+    }
+  });
+}
+async function submitMyInfoPassword(){
+  const cur = (document.getElementById('miPwCur') || {}).value || '';
+  const np = (document.getElementById('miPwNew') || {}).value || '';
+  const np2 = (document.getElementById('miPwNew2') || {}).value || '';
+  const st = document.getElementById('miPwStatus');
+  acctSetStatus(st, '', '');
+  const btn = document.getElementById('btnMiPwSave');
+  if (btn) btn.disabled = true;
+  try {
+    const res = await accountChangePassword(cur, np, np2);
+    if (!res.ok){ acctSetStatus(st, 'err', res.error); return false; }
+    acctSetStatus(st, 'ok', '✓ 비밀번호가 변경되었습니다');
+    ['miPwCur', 'miPwNew', 'miPwNew2'].forEach(function(id){ const el = document.getElementById(id); if (el) el.value = ''; });
+    toast('비밀번호가 변경되었습니다');
+    return true;
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+
+/* =====================================================================
+   계정 복구 카드 — 순수 JS QR + Canvas (780×980 PNG)
+   ===================================================================== */
+/* ---------- QR 코드 (Byte 모드 · ECC M · 버전 1~10 · 외부 라이브러리 없음) ---------- */
+const ACCT_QR_ECC_PER_BLOCK = {
+  L: [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18],
+  M: [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26]
+};
+const ACCT_QR_NUM_BLOCKS = {
+  L: [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4],
+  M: [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5]
+};
+function acctQrRawModules(ver){
+  let result = (16 * ver + 128) * ver + 64;
+  if (ver >= 2){
+    const numAlign = Math.floor(ver / 7) + 2;
+    result -= (25 * numAlign - 10) * numAlign - 55;
+    if (ver >= 7) result -= 36;
+  }
+  return result;
+}
+function acctQrNumDataCodewords(ver, ecl){
+  return (acctQrRawModules(ver) >> 3) - ACCT_QR_ECC_PER_BLOCK[ecl][ver] * ACCT_QR_NUM_BLOCKS[ecl][ver];
+}
+function acctQrCharCountBits(ver){ return ver <= 9 ? 8 : 16; }
+function acctQrAlignPositions(ver){
+  if (ver === 1) return [];
+  const numAlign = Math.floor(ver / 7) + 2;
+  const step = (ver === 32) ? 26 : Math.ceil((ver * 4 + 4) / (numAlign * 2 - 2)) * 2;
+  const result = [6];
+  for (let pos = ver * 4 + 10; result.length < numAlign; pos -= step) result.splice(1, 0, pos);
+  return result;
+}
+function acctQrMul(x, y){
+  let z = 0;
+  for (let i = 7; i >= 0; i--){
+    z = (z << 1) ^ ((z >>> 7) * 0x11D);
+    z ^= ((y >>> i) & 1) * x;
+  }
+  return z;
+}
+function acctQrRsDivisor(degree){
+  const result = new Array(degree).fill(0);
+  result[degree - 1] = 1;
+  let root = 1;
+  for (let i = 0; i < degree; i++){
+    for (let j = 0; j < degree; j++){
+      result[j] = acctQrMul(result[j], root);
+      if (j + 1 < degree) result[j] ^= result[j + 1];
+    }
+    root = acctQrMul(root, 0x02);
+  }
+  return result;
+}
+function acctQrRsRemainder(data, divisor){
+  const result = divisor.map(function(){ return 0; });
+  for (let i = 0; i < data.length; i++){
+    const factor = data[i] ^ result.shift();
+    result.push(0);
+    for (let j = 0; j < divisor.length; j++) result[j] ^= acctQrMul(divisor[j], factor);
+  }
+  return result;
+}
+function acctQrAddEccAndInterleave(data, version, ecl){
+  const numBlocks = ACCT_QR_NUM_BLOCKS[ecl][version];
+  const blockEccLen = ACCT_QR_ECC_PER_BLOCK[ecl][version];
+  const rawCodewords = acctQrRawModules(version) >> 3;
+  const numShortBlocks = numBlocks - (rawCodewords % numBlocks);
+  const shortBlockLen = Math.floor(rawCodewords / numBlocks);
+  const blocks = [];
+  const rsDiv = acctQrRsDivisor(blockEccLen);
+  for (let i = 0, k = 0; i < numBlocks; i++){
+    const dat = data.slice(k, k + shortBlockLen - blockEccLen + (i < numShortBlocks ? 0 : 1));
+    k += dat.length;
+    const ecc = acctQrRsRemainder(dat, rsDiv);
+    if (i < numShortBlocks) dat.push(0);
+    blocks.push(dat.concat(ecc));
+  }
+  const result = [];
+  for (let i = 0; i < blocks[0].length; i++){
+    for (let j = 0; j < blocks.length; j++){
+      if (i !== shortBlockLen - blockEccLen || j >= numShortBlocks) result.push(blocks[j][i]);
+    }
+  }
+  return result;
+}
+function acctQrPenaltyScore(mod){
+  const n = mod.length;
+  let score = 0;
+  for (let y = 0; y < n; y++){
+    let col = mod[y][0], run = 1;
+    for (let x = 1; x < n; x++){
+      if (mod[y][x] === col) run++;
+      else { if (run >= 5) score += 3 + (run - 5); col = mod[y][x]; run = 1; }
+    }
+    if (run >= 5) score += 3 + (run - 5);
+  }
+  for (let x = 0; x < n; x++){
+    let col = mod[0][x], run = 1;
+    for (let y = 1; y < n; y++){
+      if (mod[y][x] === col) run++;
+      else { if (run >= 5) score += 3 + (run - 5); col = mod[y][x]; run = 1; }
+    }
+    if (run >= 5) score += 3 + (run - 5);
+  }
+  for (let y = 0; y < n - 1; y++) for (let x = 0; x < n - 1; x++){
+    const c = mod[y][x];
+    if (c === mod[y][x + 1] && c === mod[y + 1][x] && c === mod[y + 1][x + 1]) score += 3;
+  }
+  let dark = 0;
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (mod[y][x]) dark++;
+  score += Math.floor(Math.abs(dark * 100 / (n * n) - 50) / 5) * 10;
+  return score;
+}
+/* text → { size, version, ecl, mask, modules: boolean[][] } (true = 검은 모듈) */
+function acctQrEncode(text, ecl){
+  ecl = (ecl === 'L') ? 'L' : 'M';
+  const bytes = accountUtf8Bytes(String(text == null ? '' : text));
+  let version = 0, dataCapBits = 0;
+  for (let v = 1; v <= 10; v++){
+    const cap = acctQrNumDataCodewords(v, ecl) * 8;
+    const need = 4 + acctQrCharCountBits(v) + bytes.length * 8;
+    if (need <= cap){ version = v; dataCapBits = cap; break; }
+  }
+  if (!version) throw new Error('QR: data too long');
+  const bits = [];
+  const appendBits = function(val, len){ for (let i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1); };
+  appendBits(4, 4);                                              /* Byte 모드 */
+  appendBits(bytes.length, acctQrCharCountBits(version));
+  for (let i = 0; i < bytes.length; i++) appendBits(bytes[i], 8);
+  appendBits(0, Math.min(4, dataCapBits - bits.length));         /* 종료자 */
+  while (bits.length % 8 !== 0) bits.push(0);
+  const dataCw = [];
+  for (let i = 0; i < bits.length; i += 8){
+    let b = 0;
+    for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j];
+    dataCw.push(b);
+  }
+  const totalDataCw = dataCapBits >> 3;
+  let padN = 0;
+  while (dataCw.length < totalDataCw){ dataCw.push((padN % 2 === 0) ? 0xEC : 0x11); padN++; }
+  const allCw = acctQrAddEccAndInterleave(dataCw, version, ecl);
+
+  const size = version * 4 + 17;
+  const modules = [], isFn = [];
+  for (let y = 0; y < size; y++){
+    modules.push(new Array(size).fill(false));
+    isFn.push(new Array(size).fill(false));
+  }
+  const setFn = function(x, y, dark){
+    if (x < 0 || y < 0 || x >= size || y >= size) return;
+    modules[y][x] = !!dark;
+    isFn[y][x] = true;
+  };
+  /* 타이밍 패턴 */
+  for (let i = 0; i < size; i++){ setFn(6, i, i % 2 === 0); setFn(i, 6, i % 2 === 0); }
+  /* 파인더 패턴 3개 (7×7 + 1칸 여백) */
+  const drawFinder = function(cx, cy){
+    for (let dy = -4; dy <= 4; dy++) for (let dx = -4; dx <= 4; dx++){
+      const dist = Math.max(Math.abs(dx), Math.abs(dy));
+      setFn(cx + dx, cy + dy, dist !== 2 && dist !== 4);
+    }
+  };
+  drawFinder(3, 3); drawFinder(size - 4, 3); drawFinder(3, size - 4);
+  /* 정렬 패턴 */
+  const align = acctQrAlignPositions(version);
+  for (let i = 0; i < align.length; i++) for (let j = 0; j < align.length; j++){
+    if ((i === 0 && j === 0) || (i === 0 && j === align.length - 1) || (i === align.length - 1 && j === 0)) continue;
+    const cx = align[i], cy = align[j];
+    for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) setFn(cx + dx, cy + dy, Math.max(Math.abs(dx), Math.abs(dy)) !== 1);
+  }
+  /* 포맷 정보 (15비트 · BCH) */
+  const drawFormat = function(mask){
+    const data = ((ecl === 'L' ? 1 : 0) << 3) | mask;
+    let rem = data;
+    for (let i = 0; i < 10; i++) rem = (rem << 1) ^ ((rem >>> 9) * 0x537);
+    const bitsF = ((data << 10) | rem) ^ 0x5412;
+    const gb = function(i){ return ((bitsF >>> i) & 1) !== 0; };
+    for (let i = 0; i <= 5; i++) setFn(8, i, gb(i));
+    setFn(8, 7, gb(6));
+    setFn(8, 8, gb(7));
+    setFn(7, 8, gb(8));
+    for (let i = 9; i < 15; i++) setFn(14 - i, 8, gb(i));
+    for (let i = 0; i < 8; i++) setFn(size - 1 - i, 8, gb(i));
+    for (let i = 8; i < 15; i++) setFn(8, size - 15 + i, gb(i));
+    setFn(8, size - 8, true);                                  /* 다크 모듈 */
+  };
+  drawFormat(0);
+  /* 버전 정보 (v7 이상) */
+  if (version >= 7){
+    let rem = version;
+    for (let i = 0; i < 12; i++) rem = (rem << 1) ^ ((rem >>> 11) * 0x1F25);
+    const bitsV = (version << 12) | rem;
+    for (let i = 0; i < 18; i++){
+      const bit = ((bitsV >>> i) & 1) !== 0;
+      const a = size - 11 + (i % 3), b = Math.floor(i / 3);
+      setFn(a, b, bit); setFn(b, a, bit);
+    }
+  }
+  /* 코드워드 배치 (지그재그) */
+  let bitIdx = 0;
+  const totalBits = allCw.length * 8;
+  for (let right = size - 1; right >= 1; right -= 2){
+    if (right === 6) right = 5;
+    for (let vert = 0; vert < size; vert++){
+      for (let j = 0; j < 2; j++){
+        const x = right - j;
+        const upward = ((right + 1) & 2) === 0;
+        const y = upward ? size - 1 - vert : vert;
+        if (!isFn[y][x] && bitIdx < totalBits){
+          modules[y][x] = ((allCw[bitIdx >>> 3] >>> (7 - (bitIdx & 7))) & 1) !== 0;
+          bitIdx++;
+        }
+      }
+    }
+  }
+  const applyMask = function(mask){
+    for (let y = 0; y < size; y++) for (let x = 0; x < size; x++){
+      if (isFn[y][x]) continue;
+      let inv;
+      switch (mask){
+        case 0: inv = (x + y) % 2 === 0; break;
+        case 1: inv = y % 2 === 0; break;
+        case 2: inv = x % 3 === 0; break;
+        case 3: inv = (x + y) % 3 === 0; break;
+        case 4: inv = (Math.floor(x / 3) + Math.floor(y / 2)) % 2 === 0; break;
+        case 5: inv = ((x * y) % 2) + ((x * y) % 3) === 0; break;
+        case 6: inv = (((x * y) % 2) + ((x * y) % 3)) % 2 === 0; break;
+        default: inv = (((x + y) % 2) + ((x * y) % 3)) % 2 === 0;
+      }
+      if (inv) modules[y][x] = !modules[y][x];
+    }
+  };
+  let bestMask = 0, bestScore = Infinity, bestModules = null;
+  for (let m = 0; m < 8; m++){
+    applyMask(m);
+    drawFormat(m);
+    const score = acctQrPenaltyScore(modules);
+    if (score < bestScore){
+      bestScore = score; bestMask = m;
+      bestModules = modules.map(function(row){ return row.slice(); });
+    }
+    applyMask(m);                                              /* 되돌리기(XOR) */
+  }
+  drawFormat(bestMask);
+  return { size: size, version: version, ecl: ecl, mask: bestMask, modules: bestModules };
+}
+/* 조용한 영역(quiet zone)을 포함한 그리기용 매트릭스 */
+function acctQrPadded(qr, quiet){
+  const q = (quiet == null) ? 2 : quiet;
+  const n = qr.size + q * 2;
+  const m = [];
+  for (let y = 0; y < n; y++){
+    const row = new Array(n).fill(false);
+    if (y >= q && y < q + qr.size) for (let x = 0; x < qr.size; x++) row[x + q] = qr.modules[y - q][x];
+    m.push(row);
+  }
+  return { size: n, modules: m, quiet: q, qr: qr };
+}
+function acctQrMatrix(text, ecl){
+  try { return acctQrEncode(text, ecl || 'M'); } catch (e){ return null; }
+}
+
+/* ---------- Canvas 그리기 도우미 (jsdom 최소 mock ctx 에서도 오류 없이) ---------- */
+function acctRoundRectPath(ctx, x, y, w, h, r){
+  r = Math.max(0, Math.min(r, w / 2, h / 2));
+  ctx.beginPath();
+  if (typeof ctx.roundRect === 'function'){ ctx.roundRect(x, y, w, h, r); return; }
+  if (typeof ctx.arcTo === 'function'){
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+    return;
+  }
+  if (typeof ctx.rect === 'function') ctx.rect(x, y, w, h);
+}
+function acctLinear(ctx, x0, y0, x1, y1, stops, fallback){
+  try {
+    if (typeof ctx.createLinearGradient === 'function'){
+      const g = ctx.createLinearGradient(x0, y0, x1, y1);
+      stops.forEach(function(s){ g.addColorStop(s[0], s[1]); });
+      return g;
+    }
+  } catch (e){}
+  return fallback;
+}
+function acctRadial(ctx, x0, y0, r0, x1, y1, r1, stops, fallback){
+  try {
+    if (typeof ctx.createRadialGradient === 'function'){
+      const g = ctx.createRadialGradient(x0, y0, r0, x1, y1, r1);
+      stops.forEach(function(s){ g.addColorStop(s[0], s[1]); });
+      return g;
+    }
+  } catch (e){}
+  return fallback;
+}
+function acctWithLetterSpacing(ctx, ls, fn){
+  let has = false;
+  try { has = ('letterSpacing' in ctx); } catch (e){ has = false; }
+  const prev = has ? (ctx.letterSpacing || '0px') : '';   /* Chrome: font 를 바꾸면 letterSpacing 이 '' 로 읽혀 '' 대입은 무시된다 → '0px' 로 되돌린다 */
+  if (has){ try { ctx.letterSpacing = ls; } catch (e){} }
+  try { fn(); } finally { if (has){ try { ctx.letterSpacing = prev || '0px'; } catch (e){} } }
+}
+function acctWrapText(ctx, text, font, maxW){
+  ctx.font = font;
+  const s = String(text == null ? '' : text);
+  const lines = [];
+  let cur = '';
+  for (let i = 0; i < s.length; i++){
+    const ch = s.charAt(i);
+    if (ch === '\n'){ lines.push(cur); cur = ''; continue; }
+    const test = cur + ch;
+    if (cur && ctx.measureText(test).width > maxW){
+      if (ch === ' '){ lines.push(cur); cur = ''; continue; }
+      lines.push(cur); cur = ch;
+    } else cur = test;
+  }
+  if (cur) lines.push(cur);
+  if (!lines.length) lines.push('');
+  return lines;
+}
+function acctLoadImage(src, timeoutMs){
+  return new Promise(function(resolve){
+    if (typeof Image !== 'function'){ resolve(null); return; }
+    let done = false;
+    const finish = function(v){ if (done) return; done = true; clearTimeout(timer); resolve(v); };
+    const timer = setTimeout(function(){ finish(null); }, timeoutMs || 500);
+    let img;
+    try { img = new Image(); } catch (e){ finish(null); return; }
+    img.onload = function(){ finish(img); };
+    img.onerror = function(){ finish(null); };
+    try { img.src = src; } catch (e){ finish(null); }
+  });
+}
+const ACCT_BRAND_IMG = {};
+function acctLoadBrandImages(){
+  const srcs = { symbol: 'assets/brand/symbol-mask.png', pour: 'assets/brand/pour-mask.png', archive: 'assets/brand/archive-mask.png' };
+  const keys = ['symbol', 'pour', 'archive'];
+  return Promise.all(keys.map(function(k){
+    if (ACCT_BRAND_IMG[k]) return Promise.resolve(ACCT_BRAND_IMG[k]);
+    return acctLoadImage(srcs[k], 500).then(function(img){
+      if (img) ACCT_BRAND_IMG[k] = img;
+      return img;
+    });
+  })).then(function(list){
+    return { symbol: list[0] || null, pour: list[1] || null, archive: list[2] || null };
+  });
+}
+/* 브랜드 마스크 PNG(알파)를 색으로 채워 그린다 (CSS mask-image 와 같은 방식) */
+function acctDrawMasked(ctx, img, x, y, w, h, color){
+  if (!img || typeof ctx.drawImage !== 'function') return false;
+  try {
+    const off = document.createElement('canvas');
+    off.width = Math.max(1, Math.round(w));
+    off.height = Math.max(1, Math.round(h));
+    const octx = off.getContext('2d');
+    if (!octx || typeof octx.drawImage !== 'function') return false;
+    octx.drawImage(img, 0, 0, off.width, off.height);
+    octx.globalCompositeOperation = 'source-in';
+    octx.fillStyle = color;
+    octx.fillRect(0, 0, off.width, off.height);
+    ctx.drawImage(off, x, y, w, h);
+    return true;
+  } catch (e){ return false; }
+}
+function acctCardText(ctx, text, x, y, font, color, align, baseline){
+  ctx.font = font; ctx.fillStyle = color;
+  ctx.textAlign = align || 'center'; ctx.textBaseline = baseline || 'top';
+  ctx.fillText(String(text), x, y);
+}
+
+/* 780×980 계정 복구 카드 본체 — 시안 draft-v71-account-code-card.png 기반 */
+function acctDrawRecoveryCard(ctx, acct, imgs){
+  const W = 780, H = 980;
+  const GREEN = '#25f46a', INK = '#0b0d0e';
+  const SANS = '"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
+  const MONO = '"Roboto Mono","Liberation Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';
+  ctx.save();
+  /* 배경 + 위쪽 초록 글로우 */
+  ctx.fillStyle = INK; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = acctRadial(ctx, 390, 0, 0, 390, 0, 500, [[0, 'rgba(37,244,106,0.13)'], [0.42, 'rgba(37,244,106,0.045)'], [0.72, 'rgba(11,13,14,0)']], 'rgba(37,244,106,0.045)');
+  ctx.fillRect(0, 0, W, H);
+  /* 프레임 */
+  acctRoundRectPath(ctx, 20, 20, 740, 940, 34);
+  ctx.fillStyle = acctLinear(ctx, 0, 20, 0, 960, [[0, 'rgba(18,25,23,0.94)'], [0.46, 'rgba(11,13,14,0.6)'], [1, 'rgba(11,13,14,0.2)']], '#0e1513');
+  ctx.fill();
+  acctRoundRectPath(ctx, 20, 20, 740, 940, 34);
+  ctx.strokeStyle = 'rgba(37,244,106,0.34)'; ctx.lineWidth = 1.5; ctx.stroke();
+  /* 상단 동심원 장식 */
+  ctx.strokeStyle = 'rgba(37,244,106,0.085)';
+  [118, 190, 266, 348].forEach(function(r){ ctx.beginPath(); ctx.arc(390, 150, r, 0, Math.PI * 2); ctx.stroke(); });
+
+  /* 로고 (POUR ARCHIVE) */
+  const logoTop = 54, logoH = 84;
+  const symW = 84 * 653 / 704;
+  const pourH = 42, pourW = 42 * 965 / 252;
+  const archH = 26, archW = 26 * 1656 / 168;
+  const gap = 16;
+  const lockW = symW + gap + archW;
+  const lx = (W - lockW) / 2;
+  let drew = false;
+  if (imgs && imgs.symbol && imgs.pour && imgs.archive){
+    const a = acctDrawMasked(ctx, imgs.symbol, lx, logoTop, symW, logoH, '#ffffff');
+    const b = acctDrawMasked(ctx, imgs.pour, lx + symW + gap, logoTop + 4.5, pourW, pourH, GREEN);
+    const c = acctDrawMasked(ctx, imgs.archive, lx + symW + gap, logoTop + 53.5, archW, archH, '#ffffff');
+    drew = !!(a && b && c);
+  }
+  if (!drew){
+    acctCardText(ctx, 'POUR', lx + symW + gap, logoTop + 4, '900 46px ' + SANS, GREEN, 'left', 'top');
+    acctWithLetterSpacing(ctx, '8px', function(){ acctCardText(ctx, 'ARCHIVE', lx + symW + gap, logoTop + 52, '600 26px ' + SANS, '#ffffff', 'left', 'top'); });
+    ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.arc(lx + symW / 2, logoTop + 44, 30, 0, Math.PI * 2); ctx.stroke();
+    ctx.beginPath(); ctx.arc(lx + symW / 2, logoTop + 44, 17, 0, Math.PI * 2); ctx.stroke();
+    ctx.fillStyle = '#ffffff';
+    ctx.beginPath(); ctx.arc(lx + symW / 2, logoTop + 48, 7, 0, Math.PI * 2); ctx.fill();
+  }
+
+  let y = logoTop + logoH + 14;                               /* 152 */
+  acctWithLetterSpacing(ctx, '8px', function(){ acctCardText(ctx, 'ACCOUNT RECOVERY', W / 2, y, '600 19px ' + MONO, GREEN, 'center', 'top'); });
+  y += 30;
+  acctCardText(ctx, '계정 복구 카드', W / 2, y, '900 52px ' + SANS, '#ffffff', 'center', 'top');
+  y += 64;
+  acctCardText(ctx, '비밀번호를 잊었을 때 이 코드로 계정을 복구합니다', W / 2, y, '500 19px ' + SANS, '#98a5a2', 'center', 'top');
+  y += 38;
+  acctCardText(ctx, '닉네임', W / 2, y, '700 15px ' + SANS, '#74807d', 'center', 'top');
+  y += 22;
+  let nick = String(acct.nickname || '');
+  ctx.font = '900 42px ' + SANS;
+  while (nick.length > 1 && ctx.measureText(nick).width > 620) nick = nick.slice(0, -1);
+  acctCardText(ctx, nick, W / 2, y, '900 42px ' + SANS, '#ffffff', 'center', 'top');
+  y += 66;
+
+  /* 계정코드 박스 */
+  const bx = 62, bw = 656, bh = 118;
+  acctRoundRectPath(ctx, bx, y, bw, bh, 24);
+  ctx.fillStyle = acctLinear(ctx, 0, y, 0, y + bh, [[0, 'rgba(37,244,106,0.115)'], [1, 'rgba(37,244,106,0.045)']], 'rgba(37,244,106,0.08)');
+  ctx.fill();
+  acctRoundRectPath(ctx, bx, y, bw, bh, 24);
+  ctx.strokeStyle = 'rgba(37,244,106,0.58)'; ctx.lineWidth = 2; ctx.stroke();
+  acctWithLetterSpacing(ctx, '2.2px', function(){ acctCardText(ctx, 'ACCOUNT CODE · 계정코드', W / 2, y + 15, '700 14px ' + SANS, '#74807d', 'center', 'top'); });
+  acctCardText(ctx, acct.code, W / 2, y + 42, '700 56px ' + MONO, GREEN, 'center', 'top');
+  y += bh + 18;
+
+  /* QR (조용한 영역 2모듈 포함 · 정수 배율로 또렷하게) */
+  const tile = 192, pad = 9, inner = tile - pad * 2;
+  const tx = (W - tile) / 2;
+  acctRoundRectPath(ctx, tx, y, tile, tile, 20);
+  ctx.fillStyle = '#f3f7f4'; ctx.fill();
+  acctRoundRectPath(ctx, tx, y, tile, tile, 20);
+  ctx.strokeStyle = 'rgba(37,244,106,0.35)'; ctx.lineWidth = 1; ctx.stroke();
+  const qr = acctQrMatrix(acct.code, 'M');
+  if (qr){
+    const padded = acctQrPadded(qr, 2);
+    const qrMod = Math.max(1, Math.floor(inner / padded.size));
+    const drawSize = qrMod * padded.size;
+    const qx = tx + (tile - drawSize) / 2, qy = y + (tile - drawSize) / 2;
+    ctx.fillStyle = '#08110c';
+    for (let r = 0; r < padded.size; r++) for (let c = 0; c < padded.size; c++){
+      if (padded.modules[r][c]) ctx.fillRect(qx + c * qrMod, qy + r * qrMod, qrMod, qrMod);
+    }
+  }
+  y += tile + 8;
+  acctCardText(ctx, 'QR 스캔으로 계정코드 확인', W / 2, y, '600 15px ' + SANS, '#74807d', 'center', 'top');
+  y += 28;
+
+  /* 경고 상자 */
+  const warnText = '※ 비밀번호는 포함되지 않습니다. 이 코드를 타인에게 공유하지 마시고 안전한 곳에 보관하세요. 새 코드 재발행 시 이전 코드는 즉시 만료됩니다.';
+  const warnFont = '500 16px ' + SANS;
+  const lines = acctWrapText(ctx, warnText, warnFont, bw - 34);
+  const lineH = 24;
+  const wh = 22 + lines.length * lineH;
+  acctRoundRectPath(ctx, bx, y, bw, wh, 15);
+  ctx.fillStyle = 'rgba(245,158,11,0.075)'; ctx.fill();
+  acctRoundRectPath(ctx, bx, y, bw, wh, 15);
+  ctx.strokeStyle = 'rgba(245,158,11,0.34)'; ctx.lineWidth = 1; ctx.stroke();
+  ctx.font = warnFont; ctx.fillStyle = '#f7d08a'; ctx.textAlign = 'center'; ctx.textBaseline = 'top';
+  for (let i = 0; i < lines.length; i++) ctx.fillText(lines[i], W / 2, y + 11 + i * lineH);
+
+  /* 발급일시 · POUR ARCHIVE (하단) */
+  const footerTop = 898;
+  const parts = [
+    { t: '발급일시', f: '600 16px ' + SANS, c: '#8b9794' },
+    { t: acctDateTime(acct.codeIssuedAt || acct.createdAt), f: '700 16px ' + MONO, c: '#e6eae9' },
+    { t: '·', f: '700 17px ' + SANS, c: '#3a4442' },
+    { t: 'POUR ARCHIVE', f: '600 16px ' + SANS, c: '#8b9794' }
+  ];
+  const gapF = 10;
+  const widths = parts.map(function(p){ ctx.font = p.f; return ctx.measureText(p.t).width; });
+  let totW = gapF * (parts.length - 1);
+  widths.forEach(function(w){ totW += w; });
+  let px = (W - totW) / 2;
+  parts.forEach(function(p, i){
+    ctx.font = p.f; ctx.fillStyle = p.c; ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+    ctx.fillText(p.t, px, footerTop);
+    px += widths[i] + gapF;
+  });
+  ctx.restore();
+}
+async function renderAccountCardCanvas(canvas, account){
+  const acct = account || currentAccount();
+  if (!acct || !canvas) return null;
+  canvas.width = 780; canvas.height = 980;
+  const ctx = (typeof canvas.getContext === 'function') ? canvas.getContext('2d') : null;
+  if (!ctx) return canvas;
+  const imgs = await acctLoadBrandImages();
+  acctDrawRecoveryCard(ctx, acct, imgs);
+  return canvas;
+}
+let accountCardBuildToken = 0;
+async function openAccountCardModal(){
+  const acct = currentAccount();
+  if (!acct) return false;
+  const cv = document.getElementById('acctCardCanvas');
+  if (cv){ try { cv.width = 780; cv.height = 980; } catch (e){} }
+  openModal('accountCardModal');
+  const token = ++accountCardBuildToken;
+  if (cv){
+    try { await renderAccountCardCanvas(cv, acct); } catch (e){}
+  }
+  return token === accountCardBuildToken;
+}
+function accountTriggerDownload(url, name, revoke){
+  try {
+    const a = document.createElement('a');
+    a.href = url; a.download = name; a.rel = 'noopener'; a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){
+      try { document.body.removeChild(a); } catch (e){}
+      if (revoke){ try { URL.revokeObjectURL(url); } catch (e){} }
+    }, 60);
+    toast('계정 복구 카드 이미지를 저장했습니다 — ' + name, 2800);
+    return true;
+  } catch (e){ toast('이미지를 저장하지 못했습니다'); return false; }
+}
+function accountCardDownload(){
+  const cv = document.getElementById('acctCardCanvas');
+  const acct = currentAccount();
+  if (!cv || !acct) return false;
+  const name = accountCardFilename(acct.nickname);
+  try {
+    if (typeof cv.toBlob === 'function'){
+      cv.toBlob(function(blob){
+        if (blob){
+          try { accountTriggerDownload(URL.createObjectURL(blob), name, true); }
+          catch (e){ accountCardDownloadDataUrl(cv, name); }
+        } else accountCardDownloadDataUrl(cv, name);
+      }, 'image/png');
+      return true;
+    }
+  } catch (e){}
+  return accountCardDownloadDataUrl(cv, name);
+}
+function accountCardDownloadDataUrl(cv, name){
+  try {
+    const url = cv.toDataURL('image/png');
+    return accountTriggerDownload(url, name, false);
+  } catch (e){ toast('이미지를 저장하지 못했습니다'); return false; }
+}
+
+/* ---------- 이벤트 연결 ---------- */
+function acctOn(id, evName, fn){
+  const el = document.getElementById(id);
+  if (el) el.addEventListener(evName, fn);
+}
+function bindAccountEvents(){
+  /* 설정 배너 → 미가입: 회원가입 시트 · 로그인: 내 정보 시트 */
+  acctOn('btnAccountEntry', 'click', function(){
+    if (currentAccount()) openMyInfo(); else openSignupModal();
+  });
+
+  /* 모달 닫기 (✕ · 바깥 클릭) — .modal.open 규칙 그대로(안드로이드 뒤로가기 브리지가 최상위 .modal.open 을 닫는다) */
+  acctOn('btnSignupClose', 'click', function(){ closeModal('signupModal'); });
+  acctOn('btnAccountLoginClose', 'click', function(){ closeModal('accountLoginModal'); });
+  acctOn('btnMyInfoClose', 'click', function(){ closeModal('myInfoModal'); });
+  acctOn('btnAccountCardClose', 'click', function(){ closeModal('accountCardModal'); });
+  acctOn('btnAccountCardCancel', 'click', function(){ closeModal('accountCardModal'); });
+  acctOn('btnTermsClose', 'click', function(){ closeModal('termsModal'); });
+  acctOn('btnTermsOk', 'click', function(){ closeModal('termsModal'); });
+  ['signupModal', 'accountLoginModal', 'myInfoModal', 'accountCardModal', 'termsModal'].forEach(function(id){
+    const m = document.getElementById(id);
+    if (m) m.addEventListener('click', function(e){ if (e.target === this) closeModal(id); });
+  });
+
+  /* 비밀번호 눈 토글 (모든 .acct-eye[data-eye]) */
+  $$('.acct-eye').forEach(function(b){
+    b.addEventListener('click', function(){
+      const input = document.getElementById(b.getAttribute('data-eye'));
+      if (!input) return;
+      const show = input.type === 'password';
+      input.type = show ? 'text' : 'password';
+      b.classList.toggle('off', show);
+      b.setAttribute('aria-pressed', show ? 'true' : 'false');
+    });
+  });
+
+  /* 약관 [보기] */
+  $$('.acct-view[data-term]').forEach(function(b){
+    b.addEventListener('click', function(){ openTermsModal(b.getAttribute('data-term')); });
+  });
+
+  /* --- 회원가입 --- */
+  acctOn('suNickname', 'input', function(){
+    signupUi.nickCheckedKey = '';
+    const wrap = document.getElementById('suNickWrap');
+    if (wrap) wrap.classList.remove('ok', 'bad');
+    acctSetStatus(document.getElementById('suNickStatus'), '', '');
+    acctSetStatus(document.getElementById('suFormStatus'), '', '');
+  });
+  acctOn('btnSuNickCheck', 'click', checkSignupNickname);
+  acctOn('suPassword', 'input', updateSignupPwIndicators);
+  acctOn('suPassword2', 'input', updateSignupPwIndicators);
+  acctOn('suAllTerms', 'click', function(){
+    const on = !acctIsChecked('suAllTerms');
+    ['suAllTerms', 'suTermTerms', 'suTermPrivacy', 'suTermData'].forEach(function(id){ acctSetChecked(id, on); });
+  });
+  ['suTermTerms', 'suTermPrivacy', 'suTermData'].forEach(function(id){
+    acctOn(id, 'click', function(){ acctSetChecked(id, !acctIsChecked(id)); acctSyncSignupTermsAll(); });
+  });
+  acctOn('btnSignupSubmit', 'click', function(){ submitSignup(); });
+  acctOn('btnGoLogin', 'click', function(){ closeModal('signupModal'); openAccountLogin('pw'); });
+
+  /* --- 로그인 / 복구 --- */
+  acctOn('tabLoginPw', 'click', function(){ setLoginTab('pw'); });
+  acctOn('tabLoginCode', 'click', function(){ setLoginTab('code'); });
+  acctOn('btnLoginSubmit', 'click', function(){ submitLogin(); });
+  acctOn('btnGoSignup', 'click', function(){ closeModal('accountLoginModal'); openSignupModal(); });
+  acctOn('lgCode', 'input', function(){
+    const el = document.getElementById('lgCode');
+    if (el) el.value = String(el.value || '').toUpperCase();
+  });
+
+  /* --- 내 정보 --- */
+  acctOn('btnMiCopy', 'click', function(){
+    const acct = currentAccount();
+    if (acct) acctCopyText(acct.code, '계정코드를 복사했습니다');
+  });
+  acctOn('btnMiEye', 'click', function(){
+    myInfoUi.codeVisible = !myInfoUi.codeVisible;
+    renderMyInfo();
+  });
+  acctOn('btnMiReissue', 'click', requestReissueAccountCode);
+  acctOn('btnMiExport', 'click', function(){ openAccountCardModal(); });
+  acctOn('btnMiPwToggle', 'click', function(){
+    const p = document.getElementById('miPwPanel');
+    if (!p) return;
+    const show = p.classList.contains('hidden');
+    p.classList.toggle('hidden', !show);
+    const b = document.getElementById('btnMiPwToggle');
+    if (b) b.setAttribute('aria-expanded', show ? 'true' : 'false');
+    if (!show){
+      ['miPwCur', 'miPwNew', 'miPwNew2'].forEach(function(id){ const el = document.getElementById(id); if (el) el.value = ''; });
+      acctSetStatus(document.getElementById('miPwStatus'), '', '');
+    }
+  });
+  acctOn('btnMiPwSave', 'click', function(){ submitMyInfoPassword(); });
+  acctOn('btnMiDataToggle', 'click', function(){
+    const p = document.getElementById('miDataPanel');
+    if (!p) return;
+    const show = p.classList.contains('hidden');
+    p.classList.toggle('hidden', !show);
+    const b = document.getElementById('btnMiDataToggle');
+    if (b) b.setAttribute('aria-expanded', show ? 'true' : 'false');
+  });
+  acctOn('toggleMiData', 'click', function(){
+    const acct = currentAccount();
+    if (!acct) return;
+    const next = !acct.dataUsageConsent;
+    accountSetDataConsent(next);
+    renderMyInfo();
+    toast(next ? '데이터 활용에 다시 동의했습니다' : '데이터 활용 동의를 철회했습니다 — 이후 데이터는 활용하지 않습니다', 2800);
+  });
+  acctOn('btnMiDataTerm', 'click', function(){ openTermsModal('data'); });
+  acctOn('btnMiLogout', 'click', function(){
+    accountLogout();
+    closeModal('myInfoModal');
+    updateAccountUI();
+    toast('로그아웃되었습니다');
+  });
+
+  /* --- 복구 카드 저장 --- */
+  acctOn('btnAccountCardSave', 'click', function(){ accountCardDownload(); });
+
+  updateAccountSettingsEntry();
+}
+bindAccountEvents();
+
 </script>
 </body>
 </html>
