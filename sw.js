@@ -1,4 +1,7 @@
-/* POUR ARCHIVE 서비스워커 v69 (2026-12-26)
+/* POUR ARCHIVE 서비스워커 v70 (2026-12-26)
+ *  v70 — 2026-12-26 안정성 P0 3건: ① 기록 IDB 로드 완료 전 저장 시 기록 전체 소실 방지(로드 게이트) ② 워치독 리베이스 시 푸어 누적 무게 0 리셋 방지(표시 무게 보존)
+ *        ③ 손상 JSON 격리 실패 시 원본 보호(내보내기/새로 시작 선택까지 저장 중단) — 기본 원두 0종·기본 정수물 1종(가정용 정수기) · 네이티브 앱 안내 문구 분기
+ *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v70-2026-12-26)
  *  v69 — 2026-12-26 공유 엑셀 반영: 원두 408종(+12 — 브라질 2·과테말라 3·파나마 2·코스타리카 2·콜롬비아 1·페루 1·미국 1 · L3 1·L2 2·L1 9) — 장비 639·로스터리 블렌딩 68·추천 프로파일 26·생수 27 변동 없음
  *        실기기가 새 DB JSON 을 받아오도록 캐시 버전 갱신(v69-2026-12-26)
  *  v68 — 2026-12-26 DB 반영: 장비 639종(기타도구 +11 — SIBARIST BOOSTER 5종 · SOY 세즈베 4종 · STC I Pro 2종) · 원두 396종(+56 — 르완다 15·에티오피아 10·예멘 9·DRC 8·부룬디 6·우간다 4·탄자니아 3·케냐 1) · 로스터리 블렌딩 68종(+1 Tasty Coffee Christmas Blend 2027) · 추천 프로파일 26건(+2 세즈베/이브릭)
@@ -29,8 +32,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v69-2026-12-26';
-var CACHE_NAME = CACHE_PREFIX + 'v69-2026-12-26';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v70-2026-12-26';
+var CACHE_NAME = CACHE_PREFIX + 'v70-2026-12-26';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

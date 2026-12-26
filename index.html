@@ -816,6 +816,9 @@ html[data-layout="mobile"] .app{max-width:600px}
 .sg-note.warn{color:#FCD34D}
 #storageAlert{position:fixed;left:12px;right:12px;bottom:calc(16px + var(--safe-b));z-index:97;padding:10px 14px;border-radius:12px;background:rgba(127,29,29,.96);border:1px solid #FCA5A5;color:#FEE2E2;font-size:12.5px;font-weight:700;line-height:1.45;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 #corruptDbNotice{position:fixed;left:12px;right:12px;top:calc(12px + var(--safe-t,0px));z-index:98;padding:11px 14px;border-radius:12px;background:rgba(120,53,15,.97);border:1px solid #FBBF24;color:#FEF3C7;font-size:12.5px;font-weight:700;line-height:1.5;box-shadow:0 10px 30px rgba(0,0,0,.55);word-break:break-all}
+#corruptDbNotice .corrupt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+#corruptDbNotice .corrupt-actions button{flex:1 1 auto;min-height:36px;padding:8px 10px;border-radius:9px;border:1px solid #FBBF24;background:rgba(254,243,199,.14);color:#FEF3C7;font-size:12px;font-weight:800;cursor:pointer}
+#corruptDbNotice .corrupt-actions button:active{transform:scale(.98)}
 
 /* v47 — 그라인더 분쇄도 성향(%) 보정 UI */
 .gd-adj{margin-top:8px}
@@ -7361,8 +7364,8 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
 
         <div class="card tight">
           <div class="card-title">데이터</div>
-          <button class="btn small wide" id="btnRestore" type="button">기본 원두·장비 복원</button>
-          <div class="hint" style="margin-top:8px">기록과 노트는 그대로 두고, 에센티아 17종 원두와 기본 장비 목록만 다시 채웁니다.</div>
+          <button class="btn small wide" id="btnRestore" type="button">기본 장비 복원</button>
+          <div class="hint" style="margin-top:8px">기록과 노트는 그대로 두고, 기본 장비 목록만 다시 채웁니다.</div>
         </div>
       </div>
     </section>
@@ -8263,40 +8266,16 @@ function todayISO(){
 }
 
 /* ---------------------------------------------------------------------
-   기본 원두 — 에센티아 팩토리 싱글오리진 17종 (2026-12-14 로스팅 · 20g 소분)
+   기본 원두 — 2026-12-26부터 새 설치에는 기본 원두·블렌딩 샘플을 넣지 않는다(빈 목록 시작).
+   기존 기기에 저장해 둔 원두(DB.beans)는 그대로 유지된다.
    --------------------------------------------------------------------- */
-const DEFAULT_ROAST_DATE = '2026-12-14';
-const DEFAULT_BEANS = [
-  { no:'01', name:'#01 에티오피아 구지 안페라라 G1', roast:'시티', process:'내추럴', notes:'쥬시한 질감, 밀크초콜릿 단맛' },
-  { no:'02', name:'#02 에티오피아 아바야 게이샤 G1', roast:'시티', process:'내추럴', notes:'딸기 상큼함, 달콤함' },
-  { no:'03', name:'#03 에티오피아 아리차 G1', roast:'시티', process:'워시드', notes:'밀크티, 살구, 자두' },
-  { no:'04', name:'#04 에티오피아 구지 모모라 G1', roast:'시티', process:'내추럴', notes:'베리 쥬시함, 크림 바디, 꿀' },
-  { no:'05', name:'#05 에티오피아 코케허니 G1', roast:'시티', process:'내추럴', notes:'블루베리, 꿀 바디감, 오렌지' },
-  { no:'06', name:'#06 과테말라 안티구아 SHB', roast:'풀시티', process:'워시드', notes:'구운 빵, 진한 초콜릿, 묵직한 단맛' },
-  { no:'07', name:'#07 니카라과 세고비아 SHG EP', roast:'풀시티', process:'워시드', notes:'바닐라, 복숭아, 고소함' },
-  { no:'08', name:'#08 코스타리카 따라주 SHB', roast:'풀시티', process:'워시드', notes:'감귤 단맛, 아몬드' },
-  { no:'09', name:'#09 브라질 레드버번 NY2', roast:'시티', process:'내추럴', notes:'달콤함, 고소한 너트' },
-  { no:'10', name:'#10 브라질 옐로우버번 NY2', roast:'풀시티', process:'내추럴', notes:'진한 초콜릿, 아몬드, 흑설탕' },
-  { no:'11', name:'#11 파푸아뉴기니 블루마운틴', roast:'풀시티', process:'워시드', notes:'부드러운 산미, 깊은 단맛' },
-  { no:'12', name:'#12 온두라스 마르칼라 산타바바라 SHG', roast:'풀시티', process:'워시드', notes:'오렌지, 풍부한 단맛, 초콜릿' },
-  { no:'13', name:'#13 에티오피아 코체레 G1', roast:'시티', process:'워시드', notes:'백도, 레몬사탕' },
-  { no:'14', name:'#14 에티오피아 콩가 G1', roast:'시티', process:'워시드', notes:'블루베리, 라즈베리' },
-  { no:'15', name:'#15 콜롬비아 수프리모', roast:'풀시티', process:'워시드', notes:'감귤, 아몬드' },
-  { no:'16', name:'#16 인도네시아 만델링 G1', roast:'풀시티', process:'워시드', notes:'스모키, 실크 부드러움, 초콜릿 바디' },
-  { no:'17', name:'#17 디카페인 오리지널 블렌딩', roast:'풀시티', process:'슈가케인 디카페인', notes:'콜롬비아 50 + 브라질 50' }
-].map(function(b){
-  return {
-    id: 'bean_' + b.no, no: b.no, name: b.name, roast: b.roast, process: b.process, notes: b.notes,
-    roastDate: DEFAULT_ROAST_DATE, grams: 20, kind: 'pour', custom: false
-  };
-});
+const DEFAULT_BEANS = [];
 
 const ESPRESSO_BEANS = [
   { id:'bean_e1', no:'E1', name:'꼬소 초콜렛', roast:'', process:'에스프레소 블렌드', notes:'다크초콜릿, 고소함, 묵직한 단맛', roastDate:'', grams:0, kind:'espresso', custom:false },
   { id:'bean_e2', no:'E2', name:'오렌지 코코넛카라멜', roast:'', process:'에스프레소 블렌드', notes:'오렌지, 코코넛, 카라멜', roastDate:'', grams:0, kind:'espresso', custom:false },
   { id:'bean_e3', no:'E3', name:'체리 카라멜', roast:'', process:'에스프레소 블렌드', notes:'체리, 카라멜, 달콤함', roastDate:'', grams:0, kind:'espresso', custom:false }
 ];
-ESPRESSO_BEANS.forEach(function(b){ DEFAULT_BEANS.push(b); });
 
 const DEFAULT_GEAR = [
   { id:'gear_dripper1', cat:'드리퍼', name:'칼리타 웨이브 185 (스틸)', memo:'2~4잔 · 웨이브 필터' },
@@ -8654,6 +8633,14 @@ let storageLastSize = 0;
 let storageLastError = '';
 let storageWarnedAt = 0;
 let logIdbTimer = null;
+/* P0-1 — 기록 IDB 로드 게이트: 로드/이관이 끝나기 전에는 IDB 전체 교체(replaceAll)를 하지 않는다 */
+let logsIdbReady = true;            /* false = 로드/이관 진행 중 (게이트 닫힘) */
+let logsIdbWritePending = false;    /* 게이트가 닫힌 동안 들어온 저장 요청 — 완료 뒤 한 번 플러시 */
+let logsIdbReplaceBlocked = false;  /* getAll 실패 세션 — 읽지 못한 IDB 를 빈 배열로 덮지 않는다 */
+/* P0-3 — 손상 JSON 격리 실패 세션: LS_KEY 원본 덮어쓰기 금지 */
+let corruptOriginalProtected = false;
+let corruptProtectedRaw = '';       /* 격리 실패한 손상 원본 원문(내보내기용) */
+const LOGS_IDB_READ_FAIL_ALERT = '추출 기록을 IndexedDB에서 읽지 못했습니다 — 원본 보호를 위해 이번 세션에서는 기록 저장을 멈춥니다. 새로고침 후 다시 열어 주세요.';
 
 /* =====================================================================
    P1-5 — 추출 기록(logs) IndexedDB 분리
@@ -8748,22 +8735,24 @@ async function logsMigrateToIdbWith(adapter, snapshot){
   }
 }
 async function logsMigrateToIdb(){
-  if (!DB.prefs || DB.prefs.logsInIdb) return false;
-  if (!LogIDB.available() || !(DB.logs && DB.logs.length)) return false;
-  if (window.__logsMigrating) return false;
+  if (!DB.prefs || DB.prefs.logsInIdb){ logsIdbGateOpen(); return false; }
+  if (!LogIDB.available() || !(DB.logs && DB.logs.length)){ logsIdbGateOpen(); return false; }
+  if (window.__logsMigrating){ logsIdbGateOpen(); return false; }
   window.__logsMigrating = true;
   const r = await logsMigrateToIdbWith(LogIDB.adapter(), DB.logs);
   window.__logsMigrating = false;
   if (r.ok){
     DB.prefs.logsInIdb = true;     /* 확인이 끝난 뒤에만 LS 에서 기록을 뺀다 */
+    logsIdbGateOpen();             /* P0-1 — 이관이 끝난 뒤에만 IDB 쓰기 게이트를 연다 */
     saveDB();
     if (typeof toast === 'function') toast('추출 기록 ' + r.count + '건을 IndexedDB 로 옮겼습니다', 1600);
     return true;
   }
+  logsIdbGateOpen();               /* 이관 실패 — LS 기록은 그대로 남아 있고, 이후 저장이 막히지 않게 게이트를 연다 */
   return false;
 }
 async function logsLoadFromIdb(){
-  if (!LogIDB.available()) return false;
+  if (!LogIDB.available()){ logsIdbGateOpen(); return false; }
   try {
     const list = await LogIDB.adapter().getAll();
     if (Array.isArray(list) && list.length){
@@ -8775,23 +8764,60 @@ async function logsLoadFromIdb(){
       if (typeof renderHistory === 'function') renderHistory();
       if (typeof renderLogs === 'function') renderLogs();
     }
+    logsIdbGateOpen();             /* P0-1 — 성공: 게이트를 열고 그동안의 쓰기 요청을 한 번 플러시한다 */
     return true;
   } catch (e){
+    /* P0-1 — 읽지 못한 IDB 를 빈 배열로 덮지 않는다: 이 세션은 replaceAll 금지, 실패를 사용자에게 알린다 */
+    logsIdbReplaceBlocked = true;
+    logsIdbGateOpen();
+    if (typeof toast === 'function') toast(LOGS_IDB_READ_FAIL_ALERT, 4500);
+    setStorageAlert(LOGS_IDB_READ_FAIL_ALERT);
+    updateStorageGauge();
     return false;
   }
 }
 /* 명시적 롤백 — 기록을 다시 localStorage 로 되돌리고 IDB 분리를 해제한다 */
 function logsRollbackToLocal(){
   DB.prefs.logsInIdb = false;
+  logsIdbReplaceBlocked = false;
   saveDB();
   return true;
 }
+/* P0-1 — 기록 로드 게이트.
+   loadDB 는 IDB 기록을 기다리지 않고 화면을 먼저 연다(블로킹 스플래시 없음).
+   그 사이 saveDB→scheduleLogsIdbWrite 가 빈 DB.logs 로 replaceAll(전체 교체)하면 IDB 기록이 통째로 사라진다.
+   그래서 로드/이관이 끝날 때까지(성공·실패 모두) IDB 쓰기를 닫아 두고, 그동안 들어온 요청은
+   로드 완료 뒤 최신 DB.logs 로 한 번만 플러시한다. */
+function logsIdbGateClose(){
+  logsIdbReady = false;
+  logsIdbWritePending = false;
+  logsIdbReplaceBlocked = false;
+  if (logIdbTimer){ clearTimeout(logIdbTimer); logIdbTimer = null; }
+}
+function logsIdbGateOpen(){
+  logsIdbReady = true;
+  if (logsIdbWritePending){
+    logsIdbWritePending = false;
+    if (!logsIdbReplaceBlocked) scheduleLogsIdbWrite();
+  }
+}
 function scheduleLogsIdbWrite(){
   if (!DB.prefs || !DB.prefs.logsInIdb || !LogIDB.available()) return;
+  /* P0-1 — 로드/이관 완료 전에는 IDB 전체 교체 금지. 요청을 남겼다가 완료 직후 한 번 플러시한다 */
+  if (!logsIdbReady){ logsIdbWritePending = true; return; }
+  /* P0-1 — getAll 실패 세션: 읽지 못한 IDB 를 덮지 않는다 */
+  if (logsIdbReplaceBlocked) return;
   if (logIdbTimer) clearTimeout(logIdbTimer);
   logIdbTimer = setTimeout(function(){
     logIdbTimer = null;
-    try { LogIDB.adapter().replaceAll(DB.logs || []).catch(function(){}); } catch (e){}
+    if (!logsIdbReady || logsIdbReplaceBlocked) return;
+    try {
+      LogIDB.adapter().replaceAll(DB.logs || []).catch(function(e){
+        storageLastError = 'idb: ' + String((e && e.message) || e || 'error');
+      });
+    } catch (e){
+      storageLastError = 'idb: ' + String((e && e.message) || e || 'error');
+    }
   }, 150);
 }
 
@@ -8825,10 +8851,14 @@ function updateStorageGauge(){
   if (bar){ bar.classList.toggle('warn', info.warn && !info.bad); bar.classList.toggle('bad', info.bad); }
   if (note){
     note.className = 'sg-note' + (info.warn || info.bad ? ' warn' : '');
-    if (!info.ok) note.textContent = '저장 실패 — 지금은 메모리 모드입니다. 새로고침하면 사라지니 JSON으로 내보내 주세요 (기록 ' + DB.logs.length + '건 · 레시피 ' + DB.recipes.length + '개 메모리 보관 중)';
+    if (!info.ok){
+      note.textContent = corruptOriginalProtected
+        ? '손상 원본 보호 중 — 새 변경은 메모리 모드입니다. 원본 내보내기 또는 새로 시작을 선택하면 저장이 재개됩니다 (기록 ' + DB.logs.length + '건 · 레시피 ' + DB.recipes.length + '개 메모리 보관 중)'
+        : '저장 실패 — 지금은 메모리 모드입니다. 새로고침하면 사라지니 JSON으로 내보내 주세요 (기록 ' + DB.logs.length + '건 · 레시피 ' + DB.recipes.length + '개 메모리 보관 중)';
+    }
     else if (info.bad) note.textContent = '한도 임박 — 백업 후 오래된 기록을 정리하세요.';
     else if (info.warn) note.textContent = '저장 한도 80% 이상 — 백업(내보내기)을 권장합니다.';
-    else note.textContent = '기록 ' + DB.logs.length + '건' + (DB.prefs && DB.prefs.logsInIdb ? ' · IndexedDB 보관 중' : '') + (info.corrupt ? ' · 손상 격리본 ' + info.corrupt + '개' : '');
+    else note.textContent = '기록 ' + DB.logs.length + '건' + (DB.prefs && DB.prefs.logsInIdb ? (logsIdbReplaceBlocked ? ' · IndexedDB 읽기 실패(기록 저장 멈춤)' : ' · IndexedDB 보관 중') : '') + (info.corrupt ? ' · 손상 격리본 ' + info.corrupt + '개' : '');
   }
 }
 function setStorageAlert(text){
@@ -8844,7 +8874,9 @@ function setStorageAlert(text){
 }
 function notifyStorageFailure(e){
   storageLastError = String((e && e.message) || e || 'quota');
-  const msg = '저장 실패 — 지금은 메모리에만 남아 있습니다 (기록 ' + DB.logs.length + '건 · 레시피 ' + DB.recipes.length + '개 · 새로고침하면 사라짐). JSON으로 내보내 주세요.';
+  const msg = corruptOriginalProtected
+    ? '손상된 원본을 덮어쓰지 않도록 저장을 중단했습니다 — 지금은 메모리에만 남아 있습니다 (기록 ' + DB.logs.length + '건 · 레시피 ' + DB.recipes.length + '개 · 새로고침하면 사라짐). 화면 위 안내에서 원본을 내보내거나 새로 시작을 선택하세요.'
+    : '저장 실패 — 지금은 메모리에만 남아 있습니다 (기록 ' + DB.logs.length + '건 · 레시피 ' + DB.recipes.length + '개 · 새로고침하면 사라짐). JSON으로 내보내 주세요.';
   setStorageAlert(msg);
   if (typeof toast === 'function') toast(msg, 3500);
   updateStorageGauge();
@@ -8857,16 +8889,92 @@ function quarantineCorruptDB(raw, err){
     window.__corruptQuarantineKey = saved ? key : '';
     window.__corruptRawSize = String(raw || '').length;
   } catch (e){}
+  if (!saved){
+    /* P0-3 — 격리 실패: 이 세션은 손상 원본을 지키기 위해 LS_KEY 저장을 실제로 중단한다.
+       새로고침해도 LS_KEY 에 손상 원문이 남아 있으므로 다시 이 보호 상태로 들어온다. */
+    corruptOriginalProtected = true;
+    corruptProtectedRaw = String(raw == null ? '' : raw);
+  }
   if (typeof document !== 'undefined' && document.body){
     let el = document.getElementById('corruptDbNotice');
     if (!el){ el = document.createElement('div'); el.id = 'corruptDbNotice'; el.setAttribute('role', 'alert'); document.body.appendChild(el); }
-    el.textContent = '저장 데이터를 읽지 못했습니다 (' + String((err && err.message) || err || 'JSON 오류') + '). ' +
-      (saved ? ('손상본을 별도 키에 격리했습니다: ' + key + ' — 기본값으로 새로 시작합니다. 복원하려면 이 원본을 JSON 가져오기로 불러오세요.')
-             : '손상본을 별도 키에 보관하지 못했습니다(용량 부족). 원본을 덮어쓰지 않도록 저장을 중단했습니다.');
+    el.textContent = saved
+      ? ('저장 데이터를 읽지 못했습니다 (' + String((err && err.message) || err || 'JSON 오류') + '). ' +
+         '손상본을 별도 키에 격리했습니다: ' + key + ' — 기본값으로 새로 시작합니다. 복원하려면 이 원본을 JSON 가져오기로 불러오세요.')
+      : ('저장 데이터를 읽지 못했습니다 (' + String((err && err.message) || err || 'JSON 오류') + '). ' +
+         '손상본을 별도 키에 보관하지 못했습니다(용량 부족). 원본을 덮어쓰지 않도록 저장을 중단했습니다. ' +
+         '원본을 파일로 내보내거나 「원본 버리고 새로 시작」을 선택하면 저장을 다시 시작합니다.');
+    if (!saved){
+      const row = document.createElement('div');
+      row.className = 'corrupt-actions';
+      const bExp = document.createElement('button');
+      bExp.type = 'button'; bExp.id = 'corruptRawExportBtn'; bExp.textContent = '손상 원본 내보내기';
+      bExp.addEventListener('click', function(){ exportCorruptOriginalRaw(); });
+      const bNew = document.createElement('button');
+      bNew.type = 'button'; bNew.id = 'corruptRawDiscardBtn'; bNew.textContent = '원본 버리고 새로 시작';
+      bNew.addEventListener('click', function(){ confirmDiscardCorruptOriginal(); });
+      row.appendChild(bExp); row.appendChild(bNew);
+      el.appendChild(row);
+    }
     el.classList.remove('hidden');
   }
-  if (typeof toast === 'function') toast('저장 데이터가 손상되어 격리했습니다 — 기본값으로 시작합니다', 4000);
+  if (typeof toast === 'function'){
+    toast(saved ? '저장 데이터가 손상되어 격리했습니다 — 기본값으로 시작합니다'
+                : '손상본을 격리하지 못해 원본 보호를 위해 저장을 중단했습니다 — 안내에서 원본 내보내기 또는 새로 시작을 선택하세요', 4500);
+  }
   return saved ? key : '';
+}
+/* P0-3 — 격리 실패 세션 보호 해제 도우미 */
+function hideCorruptProtectedNotice(){
+  const el = document.getElementById('corruptDbNotice');
+  if (el){ el.classList.add('hidden'); el.textContent = ''; }
+}
+function releaseCorruptOriginalProtection(){
+  corruptOriginalProtected = false;
+  corruptProtectedRaw = '';
+  hideCorruptProtectedNotice();
+  storageOK = true;
+  setStorageAlert('');
+}
+/* P0-3 — 손상 원본(raw)을 파일로 내보낸다. 내보내기가 끝나면 보호를 풀고 새 저장을 재개한다 */
+function exportCorruptOriginalRaw(){
+  if (!corruptOriginalProtected) return false;
+  const raw = corruptProtectedRaw;
+  try {
+    const blob = new Blob([raw], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'pour-archive-corrupt-original-' + todayISO() + '.json';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){ a.remove(); URL.revokeObjectURL(url); }, 1200);
+  } catch (e){
+    if (typeof toast === 'function') toast('손상 원본 내보내기 실패: ' + ((e && e.message) || e));
+    return false;
+  }
+  releaseCorruptOriginalProtection();
+  saveDB();
+  if (typeof toast === 'function') toast('손상 원본을 파일로 내보냈습니다 — 이제 새 데이터를 저장합니다', 2600);
+  return true;
+}
+/* P0-3 — 사용자가 명시적으로 "원본 버리고 새로 시작"을 고를 때만 보호를 풀고 저장을 재개한다 */
+function confirmDiscardCorruptOriginal(){
+  if (!corruptOriginalProtected) return false;
+  return openConfirmModal({
+    kind: 'danger', title: '손상 원본 버리기',
+    message: '손상된 저장 데이터를 버리고 새로 시작할까요?',
+    sub: '원본을 파일로 내보내지 않으면 되돌릴 수 없습니다. 계속하면 지금부터 새 데이터를 이 기기에 저장합니다.',
+    okText: '원본 버리고 새로 시작', cancelText: '취소',
+    onOk: function(){ discardCorruptOriginal(); }
+  });
+}
+function discardCorruptOriginal(){
+  if (!corruptOriginalProtected) return false;
+  releaseCorruptOriginalProtection();
+  saveDB();
+  if (typeof toast === 'function') toast('손상 원본을 버리고 새로 시작합니다 — 새 데이터를 저장합니다', 2400);
+  return true;
 }
 /* P1-5 — 다중 탭 동시 저장: 저장 직전 LS 의 버전을 보고, 다른 탭이 먼저 저장했으면
    그쪽 항목 중 내 메모리에 없는 것을 합쳐서 덮어쓰기를 막는다. */
@@ -8885,6 +8993,12 @@ function mergeStoredIntoDB(stored){
   return added;
 }
 function saveDB(){
+  /* P0-3 — 손상 원본 격리 실패 세션: LS_KEY 를 덮어쓰지 않고 메모리 모드로만 동작한다 */
+  if (corruptOriginalProtected){
+    storageOK = false;
+    notifyStorageFailure(new Error('corrupt-original-protected'));
+    return;
+  }
   try {
     /* 다른 탭이 더 새 버전을 썼으면 그 항목을 합친 뒤 저장한다 */
     let cur = null;
@@ -8905,7 +9019,7 @@ function saveDB(){
     storageOK = true;
     storageLastError = '';
     storageLastSize = str.length;
-    setStorageAlert('');
+    setStorageAlert(logsIdbReplaceBlocked ? LOGS_IDB_READ_FAIL_ALERT : '');
     scheduleLogsIdbWrite();
   } catch (e) {
     storageOK = false;
@@ -8943,11 +9057,12 @@ function loadDB(){
     seedDB(kept ? false : true);
     return;
   }
+  /* P0-1 — IDB 에서 기록을 읽거나 옮기기 전(이후 마이그레이션 saveDB 포함)까지 IDB 전체 교체를 막는다 */
+  if (LogIDB.available() && (DB.prefs.logsInIdb || (DB.logs && DB.logs.length))) logsIdbGateClose();
   if (!DB.prefs.seedClearedV1){
     clearLegacySampleRecipes();
     saveDB();
   }
-  if (!DB.beans.length) DB.beans = clone(DEFAULT_BEANS);
   /* 물은 카드 목록으로 관리한다 — 예전 prefs.waterName/Tds 만 있던 기기는 그 값을 물 카드로 옮긴다 */
   if (!DB.waters.length){
     const legacyName = String(DB.prefs.waterName || '').trim();
@@ -8973,7 +9088,7 @@ function loadDB(){
   /* 물은 항상 한 종이 '사용 중' — 지웠거나 비어 있으면 첫 물을 사용 중으로 둔다 */
   if (ensureWaterInUse()) saveDB();
   /* 2026-12-17 정책: 장비는 자동으로 채우지 않는다 — 새 기기는 빈 목록에서 시작하고,
-     이미 저장해 둔 장비(DB.gear)는 그대로 유지한다. 기본 장비는 '기본 원두·장비 복원'으로만 넣는다. */
+     이미 저장해 둔 장비(DB.gear)는 그대로 유지한다. 기본 장비는 '기본 장비 복원'으로만 넣는다. */
   /* 2026-12-17 '침출 장비' 카테고리 신설 — 이미 장비를 쓰던 기기에만 기본 침출 장비 4종을 한 번 채워 넣는다
      (빈 목록으로 시작한 기기에는 넣지 않는다). */
   if (!DB.prefs.immersionGearV1){
@@ -9034,6 +9149,7 @@ function loadDB(){
   if (LogIDB.available()){
     if (DB.prefs.logsInIdb) logsLoadFromIdb();
     else if (DB.logs && DB.logs.length) logsMigrateToIdb();
+    else logsIdbGateOpen();
   } else if (DB.prefs.logsInIdb){
     /* 이 환경에는 IndexedDB 가 없음 — 롤백해서 LS 기록으로 되돌린다 */
     DB.prefs.logsInIdb = false;
@@ -10707,9 +10823,41 @@ function sendScaleTimerReset(){
   writeBytes(buildFrame(0x03, 0x02, [0x03]));
 }
 
+/* 2026-12-26 — 네이티브 앱(Capacitor) 환경 판별.
+   일반 웹 브라우저 접속이면 false → 기존 웹 안내 문구를 그대로 유지한다. */
+function isNativeApp(){
+  return !!(typeof window !== 'undefined' && window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform());
+}
+/* 2026-12-26 — 네이티브 앱에서는 웹 브라우저 기준 안내를 숨기고 앱 기준 문구로 바꾼다.
+   · #iosNote (Bluefy·Chrome 안내 박스) — 앱에서는 숨김
+   · #dataNotice (데이터 보관 안내) — '이 앱(기기)에만 저장' 문구로 */
+function applyNativeCopy(){
+  if (!isNativeApp()) return;
+  const note = $('#iosNote');
+  if (note) note.classList.add('hidden');
+  const dn = $('#dataNotice');
+  if (dn){
+    const items = dn.querySelectorAll('ul li');
+    if (items[0]) items[0].textContent = '레시피·원두·장비·기록은 이 앱(기기)에만 저장됩니다.';
+    if (items[1]) items[1].textContent = '앱을 삭제하거나 기기를 바꾸면 사라질 수 있어요.';
+  }
+}
 function showBleHelp(reason){
   const box = $('#bleNotice');
   if (!box) return;
+  if (isNativeApp()){
+    /* 네이티브 앱(안드로이드) — 브라우저가 아니라 앱 권한·블루투스 설정 기준 안내 */
+    box.innerHTML =
+      '<b>저울 블루투스 연결에 실패했습니다.</b>' +
+      '<ol>' +
+        '<li>휴대폰 <b>블루투스</b>와 <b>위치</b>를 켜 주세요.</li>' +
+        '<li><b>설정 &gt; 앱 &gt; POUR ARCHIVE &gt; 권한</b>에서 <b>근처 기기(블루투스) · 위치</b>를 허용해 주세요.</li>' +
+        '<li>저울을 켜고 <b>페어링 모드</b>(버튼 길게누름)로 둔 뒤 다시 눌러 주세요.</li>' +
+      '</ol>' +
+      (reason ? '<div style="color:#7B756D;font-size:11px;margin-top:6px">진단: ' + reason + '</div>' : '');
+    box.classList.remove('hidden');
+    return;
+  }
   const insecure = (typeof window !== 'undefined' && window.isSecureContext === false);
   box.innerHTML =
     '<b>이 브라우저에서는 저울을 연결할 수 없습니다.</b><br>' +
@@ -10976,7 +11124,7 @@ function scaleDiagEventLine(ev){
   if (ev.kind === 'stall') return ev.at + ' ⚠ 무게 수신 중단[' + ev.reason + '] ' + JSON.stringify(ev.detail || {});
   if (ev.kind === 'recover') return ev.at + ' 복구[' + (ev.action || '') + '] ' + (ev.ok ? '성공' : '실패') + ' · raw ' + ev.raw + ' · 표시 ' + ev.disp + ' · off ' + ev.offset;
   if (ev.kind === 'resume') return ev.at + ' 수신 정상 복귀[' + (ev.reason || '') + '] · raw ' + ev.raw + ' · 표시 ' + ev.disp;
-  if (ev.kind === 'rebase') return ev.at + ' 기준점 재설정[' + (ev.reason || '') + '] · raw ' + ev.raw + ' → off ' + ev.offset;
+  if (ev.kind === 'rebase') return ev.at + ' 기준점 재설정[' + (ev.reason || '') + '] · raw ' + ev.raw + ' → off ' + ev.offset + (ev.preserved != null ? ' · 보존 ' + ev.preserved + 'g' : '');
   return ev.at + ' ' + ev.kind + ' ' + JSON.stringify(ev);
 }
 function scaleDiagText(){
@@ -11044,14 +11192,17 @@ function updateScaleStallUI(){
 function rebaseWeightBaseline(reason){
   if (brew.source !== 'scale') return false;
   const raw = num(brew.rawWeight, 0);
-  const yNow = (brewMode === 'espresso' && typeof espShotYield === 'function') ? espShotYield() : null;
-  brew.tareOffset = raw;
-  if (brewMode === 'espresso' && typeof espState !== 'undefined') espState.baseW = dispWeight() - num(yNow, 0);
+  /* P0-2 — 리베이스 직전 표시 무게를 보존값으로 잡는다.
+     tareOffset = raw − 보존값 → 표시 무게(raw − offset)가 리베이스 전후로 연속된다(에스프레소 yield·푸어 누적 공통).
+     표시가 0으로 clamp 된 상태(raw < offset)라면 보존값이 0이므로 offset = raw 로 잡혀 고착이 풀린다.
+     에스프레소는 dispWeight 가 그대로라 yield(disp − baseW)도 자동으로 이어진다 — baseW 이중 보정 없음. */
+  const preserved = dispWeight();
+  brew.tareOffset = raw - preserved;
   brew.prevMeasureW = dispWeight();
   brew.prevMeasureAt = Date.now();
   scaleWatch.flowSince = 0;
   scaleWatch.stallDisp = dispWeight();
-  scaleDiagLog('rebase', { reason: reason || '', raw: raw, offset: brew.tareOffset, disp: dispWeight() });
+  scaleDiagLog('rebase', { reason: reason || '', raw: raw, offset: brew.tareOffset, preserved: round(preserved, 1), disp: dispWeight() });
   return true;
 }
 async function resubscribeScaleWeight(){
@@ -22194,20 +22345,14 @@ function waterById(id){
   for (let i = 0; i < DB.waters.length; i++) if (DB.waters[i].id === id) return DB.waters[i];
   return null;
 }
-/* 기본 물 2종 — 처음 쓰는 기기도 빈 화면 대신 바로 쓸 수 있게 (DB에서 고른 것과 같은 값) */
+/* 기본 물 1종 — 처음 쓰는 기기도 빈 화면 대신 바로 쓸 수 있게 (DB에서 고른 것과 같은 값).
+   2026-12-26부터 제주 삼다수·정제수는 기본 목록에서 뺀다 — 기본 정수물(가정용 정수기) 1종만. */
 const DEFAULT_WATERS = [
-  { id: 'water_jeju', name: '제주 삼다수', brand: '제주특별자치도개발공사 (판매: 광동제약)', major: '시판 생수',
-    origin: '제주 제주시 조천읍 (한라산 화산암반수)', catalogId: 'jeju-samdasoo',
-    tds: '', ph: '7.8', ca: '2.5~4.0', mg: '1.7~3.5', gh: '13.2~24.4', kh: '',
-    notes: '부드러운 연수 · 데일리 · 물맛이 커피를 거의 가리지 않음', inUse: true, custom: false },
-  { id: 'water_purified', name: '정제수 / 증류수 (기준)', brand: '기준수', major: '조합 기준수',
-    origin: '', catalogId: 'purified', tds: '0', ph: '', ca: '0', mg: '0', gh: '0', kh: '0',
-    notes: '미네랄 없음 — 다른 물과 섞어 목표 GH·KH를 맞출 때 쓰는 기준수', inUse: false, custom: false },
   { id: 'water_purifier', name: '일반 정수물 (가정용 정수기)', brand: '가정용 정수기', major: '가정 정수물',
     origin: '수돗물을 정수기(RO·중공사막·직수)로 거른 물 — 모델·필터 상태·지역에 따라 다름',
     catalogId: 'home-purifier', tds: '20~60', ph: '6.5~7.5', ca: '1~5', mg: '0.5~3', gh: '5~20', kh: '',
     notes: '대표값 — 라벨이 없어 KH(알칼리도)는 미확인. 미네랄이 적어 산미는 또렷하지만 바디·단맛은 얇습니다.',
-    inUse: false, custom: false }
+    inUse: true, custom: false }
 ];
 
 /* =====================================================================
@@ -24881,6 +25026,15 @@ function deleteCurrentRecipe(){
 
 /* ---------------- 내보내기 / 가져오기 ---------------- */
 function exportJSON(){
+  /* P0-1 — IDB 기록 로드가 끝나기 전에 내보내면 기록 0건 파일이 되므로 안내 후 중단한다 */
+  if (!logsIdbReady){
+    toast('기록을 불러오는 중입니다 — 잠시 후 다시 내보내 주세요', 2600);
+    return false;
+  }
+  if (logsIdbReplaceBlocked){
+    toast('IndexedDB 기록을 읽지 못한 상태입니다 — 빈 기록 파일을 만들지 않도록 내보내지 않았습니다. 새로고침 후 다시 시도해 주세요', 3400);
+    return false;
+  }
   const payload = {
     app: 'pour-studio', version: 1, exportedAt: new Date().toISOString(),
     beans: DB.beans, waters: DB.waters, gear: DB.gear, recipes: DB.recipes, logs: DB.logs, prefs: DB.prefs
@@ -24895,8 +25049,10 @@ function exportJSON(){
     a.click();
     setTimeout(function(){ a.remove(); URL.revokeObjectURL(url); }, 1200);
     toast('JSON으로 내보냈습니다');
+    return true;
   } catch (e){
     toast('내보내기 실패: ' + e.message);
+    return false;
   }
 }
 function importJSONText(text){
@@ -25013,18 +25169,13 @@ function addGearFromForm(){
   toast('장비를 추가했습니다 · ' + gearTab);
 }
 function restoreDefaults(){
-  let nb = 0, ng = 0;
-  DEFAULT_BEANS.forEach(function(b){
-    if (!DB.beans.some(function(x){ return x.name === b.name; })){ DB.beans.push(clone(b)); nb++; }
-  });
+  let ng = 0;
   DEFAULT_GEAR.forEach(function(g){
     if (!DB.gear.some(function(x){ return x.name === g.name; })){ DB.gear.push(clone(g)); ng++; }
   });
   saveDB();
-  renderBeans();
   renderGear();
-  renderAllBeanSelects();
-  toast('복원 완료 — 원두 ' + nb + ' · 장비 ' + ng + ' 추가');
+  toast('복원 완료 — 장비 ' + ng + ' 추가');
 }
 
 /* ======================================================================
@@ -29301,6 +29452,7 @@ function bindEvents(){
 /* ---------------- 시작 ---------------- */
 function init(){
   loadDB();
+  applyNativeCopy();
   if (typeof scaleDiagRestore === 'function') scaleDiagRestore();
   BLE.parseMode = DB.prefs.parseMode || 'auto';
   initRingSvg();
