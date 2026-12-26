@@ -1,4 +1,8 @@
-/* POUR ARCHIVE 서비스워커 v72 (2026-12-26)
+/* POUR ARCHIVE 서비스워커 v73 (2026-12-26)
+ *  v73 — 2026-12-26 원두 미선택 레시피 표시(`—`) — 기본 원두가 남아 있어도 자동 표시하지 않고, 시트에서 원두를 비우면 noBean:true · 추천 메모 '원두 미선택 — 배전도 기준 추천'
+ *        스마트 추천 물높이를 드리퍼 고정값 대신 배전도·드리퍼(원추형/평면형)·핸들링 계산식으로 산출(라이트 4~5cm · 풀시티 2~3cm · 드로다운 —)
+ *        에스프레소 PI 초 ↔ 압력 프로파일링 연동 — #rPiSec 입력 시 PI 구간·PI 압력(3 bar)·lateSec 보정·요약 즉시 갱신, 아래 #rPpPiSec 수정 시 위 PI 초 동기화(양방향), 저장 시 r.piSec = pressureProfile.piSec, 추출 화면 압력 곡선 반영
+ *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v73-2026-12-26)
  *  v72 — 2026-12-26 일반 칼리타 웨이브 스틸 155 S(kalita-wave-155-s) · 185 S(kalita-wave-185-s) 추가 — 장비 641종(드리퍼 194)
  *        전용 측면 카툰 assets/gear/kalita-wave-s.png 신규(GEAR_SIDE_GROUPS 'kalita-wave-s' — 츠바메/동의 'kalita-wave-metal' 과 분리) · 항공뷰 'kalita-wave' 그룹에 2종 추가
  *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v72-2026-12-26)
@@ -37,8 +41,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v72-2026-12-26';
-var CACHE_NAME = CACHE_PREFIX + 'v72-2026-12-26';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v73-2026-12-26';
+var CACHE_NAME = CACHE_PREFIX + 'v73-2026-12-26';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

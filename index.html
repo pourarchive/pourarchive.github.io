@@ -13218,8 +13218,10 @@ function recipeBeanInfo(r){
     if (b) return { beanId: b.id, beanName: b.name };
   }
   if (r.beanName) return { beanId: null, beanName: r.beanName };
-  const b = beanById(selectedBeanId);
-  return { beanId: b ? b.id : null, beanName: b ? b.name : '' };
+  /* v73 — 연결 원두(beanId·beanNo)·직접 입력 이름(beanName)이 모두 비어 있는 레시피는 '원두 미선택'이다.
+     앱에 남아 있는 기본 원두(selectedBeanId)를 끌어와 채우지 않는다 — 등록한 원두 '선택 안 함 + 이름 공란'으로
+     저장한 레시피의 #metaBean·#edPfBean 등에 엉뚱한 원두 이름이 뜨던 문제. */
+  return { beanId: null, beanName: '' };
 }
 function recipeRoast(r){
   if (!r) return '';
@@ -25283,6 +25285,8 @@ function openRecipeSheet(mode, kindOpt, recipeIdOpt, opts){
   if ($('#rPiIncludeWrap')) $('#rPiIncludeWrap').classList.toggle('on', r.piInclude !== false && r.piSec != null && r.piSec !== '');
   /* v58 — 압력 프로파일링(bar): 저장된 pressureProfile 복원 · 없으면 기본 9 bar 플랫 */
   if (typeof espPpInitSheet === 'function') espPpInitSheet(isEsp ? (r.pressureProfile || null) : null, r.duration);
+  /* v73 — 레시피 PI 초(r.piSec)와 압력 프로파일 PI 초를 시트를 열 때 맞춘다 */
+  if (isEsp && typeof espSheetReconcilePiSecOnOpen === 'function') espSheetReconcilePiSecOnOpen(r);
   setv('#rMemo', r.memo || '');
   /* 레시피에 기록된 물 — 추천으로 채웠거나 저장해 둔 물 이름·수질·이유를 다시 보여 준다 */
   setv('#rWaterName', r.waterName || '');
@@ -25515,7 +25519,12 @@ function saveRecipeForm(){
       return;
     }
   }
-  if (isEsp){ data.steps = []; data.duration = data.duration || 30; data.filterType = null; data.piInclude = data.piInclude !== false; if (!data.pressureProfile) data.pressureProfile = espPpReadForm(); } else { data.piSec = null; data.piInclude = null; data.pressureProfile = null; }
+  if (isEsp){
+    data.steps = []; data.duration = data.duration || 30; data.filterType = null; data.piInclude = data.piInclude !== false;
+    data.pressureProfile = espPpAlignPiSec(data.pressureProfile || espPpReadForm(), data.piSec, data.duration);
+    /* v73 — 레시피 PI 초와 압력 프로파일 PI 초를 같은 값으로 저장 */
+    if (data.piSec == null && data.pressureProfile && data.pressureProfile.piSec > 0) data.piSec = data.pressureProfile.piSec;
+  } else { data.piSec = null; data.piInclude = null; data.pressureProfile = null; }
   /* 2026-12-20 — 라이브러리(스페셜·스탠다드) 참조 레시피는 DB.recipes가 아닌 LIB_RUNTIME에만 있다.
      · 참조를 편집해 저장하면 내 레시피로 새로 저장한다.
      · 참조·복사본에 붙어 있던 '원두 없음(noBean: true)' 표시는 원두를 고르거나 이름을 넣으면 해제한다
@@ -25529,7 +25538,9 @@ function saveRecipeForm(){
     if (inStore){
       Object.keys(data).forEach(function(k){ r[k] = data[k]; });
       r.kind = isEsp ? 'espresso' : 'pour';
-      if (hasBean){ r.noBean = false; r.beanNo = null; }
+      /* v73 — 원두 미선택(beanId·beanName 모두 빈 값)이면 noBean: true 로 의도를 남긴다 */
+      r.noBean = !hasBean;
+      if (hasBean){ r.noBean = false; r.beanNo = null; } else { r.beanNo = null; }
     } else {
       cloneLibraryRef = true;   /* 라이브러리 참조 레시피를 직접 편집 → 저장 시 내 레시피로 복제 저장 */
     }
@@ -25541,9 +25552,10 @@ function saveRecipeForm(){
       r.copiedFrom = base.copiedFrom || base.id || null;
       if (base.source) r.source = base.source;
       if (base.library) r.library = base.library;
-      r.noBean = hasBean ? false : !!base.noBean;
-    } else if (hasBean){
-      r.noBean = false;
+      r.noBean = !hasBean;
+      if (!hasBean) r.beanNo = null;
+    } else {
+      r.noBean = !hasBean;
     }
     DB.recipes.push(r);
     editingRecipeId = r.id;
@@ -26064,8 +26076,10 @@ function espPpSyncUI(){
     const card = $('#rPressureCard');
     const reco = (card && card.dataset) ? String(card.dataset.reco || '') : '';
     const def = espPpDef(preset);
+    const flatPi = (Math.abs(v.peakBar - v.piBar) < 0.05 && Math.abs(v.lateBar - v.piBar) < 0.05 && v.piSec > 0);
     note.innerHTML = (reco ? '<span class="pp-reco">✨ ' + escapeHtml(reco) + '</span> · ' : '') +
-      escapeHtml(def.hint) + '<br><b>' + escapeHtml(espPpDescribe(v, D)) + '</b>';
+      escapeHtml(def.hint) + '<br><b>' + escapeHtml(espPpDescribe(v, D)) + '</b>' +
+      (flatPi ? '<br>ℹ️ PI 압력(' + v.piBar + ' bar)이 피크·후반과 같아 곡선은 평평합니다 — PI 구간을 곡선에 보이려면 PI 프리셋을 고르거나 PI bar를 낮춰 주세요.' : '');
   }
 }
 function espPpInitSheet(pp, D){
@@ -26137,6 +26151,96 @@ function espPpApplyRecommended(pp, note, D){
   espPpWriteFields(espPpNormalizeFields(pp, D));
   const card = $('#rPressureCard'); if (card && card.dataset) card.dataset.reco = note || '추천 자동 작성';
   espPpSyncUI();
+}
+/* v73 — 프리인퓨전 PI 초(#rPiSec) ↔ 압력 프로파일링 PI 초(#rPpPiSec) 연동.
+   · 위 PI 초를 바꾸면 아래 PI 초 · lateSec 보정 · 미리보기 곡선을 즉시 다시 그린다.
+   · 플랫 프로파일에 PI 초가 들어오면 프리인퓨전 구간이 곡선에 드러나도록 PI 압력을 3 bar 로 낮추고(원래 PI 압력은 기억),
+     PI 초를 지우면 원래 PI 압력으로 되돌린다.
+   · 아래 PI 초를 직접 바꾸면 위 PI 초도 같이 맞춘다. value 를 프로그램으로 바꾸는 것은 input 이벤트를 만들지 않아 루프가 없다. */
+var espPiSyncBusy = false;
+function espPpFlatFields(v){
+  return Math.abs(v.peakBar - v.piBar) < 0.05 && Math.abs(v.lateBar - v.piBar) < 0.05;
+}
+function espPpApplyPiSync(piVal, opts){
+  opts = opts || {};
+  const D = espPpSheetDuration();
+  const card = $('#rPressureCard');
+  const cur = espPpNormalizeFields(espPpReadFieldsFromDom(), D);
+  const pi = Math.max(0, num(piVal, 0));
+  const next = Object.assign({}, cur, { piSec: pi });
+  if (pi > 0 && espPpFlatFields(cur) && cur.peakBar > 3){
+    if (card && card.dataset) card.dataset.piAutoBar = String(cur.peakBar);
+    next.piBar = 3;
+  } else if (!(pi > 0) && card && card.dataset && card.dataset.piAutoBar){
+    const restore = num(card.dataset.piAutoBar, 0);
+    if (restore > 0 && Math.abs(cur.piBar - 3) < 0.05 && Math.abs(cur.peakBar - cur.lateBar) < 0.05) next.piBar = restore;
+    delete card.dataset.piAutoBar;
+  }
+  const v = espPpNormalizeFields(next, D);   /* lateSec < piSec 면 lateSec = piSec 로 보정 */
+  espPpWriteFields(v);
+  const sel = $('#rPressurePreset');
+  if (sel) sel.value = espPpPresetForFields(v, D);
+  return v;
+}
+function espSheetPiSecChanged(){
+  if (espPiSyncBusy) return;
+  const el = $('#rPiSec'); if (!el) return;
+  espPiSyncBusy = true;
+  try {
+    const raw = String(el.value == null ? '' : el.value).trim();
+    const pi = (raw === '') ? 0 : Math.max(0, num(raw, 0));
+    espPpApplyPiSync(pi, { from:'top' });
+    espPpSyncUI();
+    if (typeof updateRecipeSummary === 'function') updateRecipeSummary();
+  } finally { espPiSyncBusy = false; }
+}
+function espSheetPpPiSecChanged(){
+  if (espPiSyncBusy) return;
+  const el = $('#rPpPiSec'); if (!el) return;
+  espPiSyncBusy = true;
+  try {
+    const raw = String(el.value == null ? '' : el.value).trim();
+    const pi = (raw === '') ? 0 : Math.max(0, num(raw, 0));
+    const top = $('#rPiSec');
+    if (top){
+      const tv = String(top.value == null ? '' : top.value).trim();
+      const tn = tv === '' ? NaN : Number(tv);
+      if (pi <= 0){ if (tv !== '') top.value = ''; }
+      else if (!(isFinite(tn) && Math.abs(tn - pi) < 1e-9)) top.value = String(pi);
+    }
+    espPpApplyPiSync(pi, { from:'bottom' });
+    espPpSyncUI();
+    if (typeof updateRecipeSummary === 'function') updateRecipeSummary();
+  } finally { espPiSyncBusy = false; }
+}
+/* 시트를 열 때: 레시피 PI 초(r.piSec)와 압력 프로파일 PI 초를 맞춘다 */
+function espSheetReconcilePiSecOnOpen(r){
+  if (!isEspSheet()) return;
+  const top = $('#rPiSec');
+  const rpi = (r && r.piSec != null && String(r.piSec).trim() !== '') ? Math.max(0, num(r.piSec, 0)) : null;
+  const ppPi = num(($('#rPpPiSec') || {}).value, 0);
+  if (rpi != null && rpi > 0){
+    if (top) top.value = String(rpi);
+    espPpApplyPiSync(rpi, { from:'open' });
+    espPpSyncUI();
+  } else if (!(rpi > 0) && ppPi > 0 && top && String(top.value || '').trim() === ''){
+    top.value = String(ppPi);
+  }
+}
+/* 저장용 — pressureProfile.piSec 과 레시피 piSec(r.piSec)를 같은 값으로 맞춘다 */
+function espPpAlignPiSec(pp, piSec, D){
+  if (!pp) return pp;
+  D = espPpDuration(D != null ? D : 30);
+  const base = espPpNormalizeFields(pp, D);
+  let pi = (piSec != null && String(piSec).trim() !== '' && isFinite(Number(piSec))) ? Math.max(0, Number(piSec)) : null;
+  if (pi == null) pi = base.piSec > 0 ? base.piSec : 0;
+  const v = espPpNormalizeFields(Object.assign({}, base, { piSec: pi }), D);
+  let preset = (pp.preset && ESP_PP_PRESETS.some(function(p){ return p.id === pp.preset; })) ? String(pp.preset) : 'custom';
+  if (preset !== 'custom'){
+    const matched = espPpPresetForFields(v, D);
+    if (matched !== preset) preset = matched;
+  }
+  return { preset: preset, piBar: v.piBar, piSec: v.piSec, peakBar: v.peakBar, lateBar: v.lateBar, lateSec: v.lateSec, points: espPpCurve(v, D) };
 }
 /* 시트 안 미리보기 — 0~12 bar 미니 곡선 */
 function drawEspPpPlot(canvas, pts, D){
@@ -26971,13 +27075,13 @@ const REC_DRIPPER_DB = [
 ];
 const REC_DRIPPER_PROFILES = [
   { key:'orea', test:/orea|오레아|z1/, type:'flat', umAdj:-5, flowAdj:0.4, heights:['5~6cm','5~6cm','4~5cm'], bypassG:15,
-    summary:'플랫 베드·빠른 배수 → 살짝 곱게(－5μm), 유량 +0.4, 물높이 높게(5~6cm), 마무리 바이패스 15g' },
+    summary:'플랫 베드·빠른 배수 → 살짝 곱게(－5μm), 유량 +0.4, 플랫바텀 물높이 보정(−1단계), 마무리 바이패스 15g' },
   /* 타임모어 백터(Crystal Eye Vector) — 60° 원추(원뿔) · 3구역(안정화·밀폐·가속) · 빠른 배수.
      델타 스위치를 붙이면 배출(밸브)을 여닫아 뜸·침출 시간을 잡을 수 있다.
      ※ '스위치'가 이름에 들어가 하리오 스위치 프로파일로 먼저 잡히지 않도록 이 항목을 switch 앞에 둔다. */
   { key:'vector', test:/백터|벡터|vector|델타|delta/, type:'cone', valve:true, umAdj:-10, flowAdj:0.25,
     heights:['4~5cm','4~5cm','3~4cm'], bypassG:0, steepSec:35, pairedSwitch:'타임모어 델타 스위치',
-    summary:'60° 원추·빠른 배수 → 곱게(－10μm), 유량 +0.25, 물높이 4~5cm, 델타 스위치로 침지·하이브리드' },
+    summary:'60° 원추·빠른 배수 → 곱게(－10μm), 유량 +0.25, 원추형 기준 물높이 계산, 델타 스위치로 침지·하이브리드' },
   { key:'switch', test:/스위치|switch/, type:'switch', umAdj:5, flowAdj:-0.3, heights:['3~4cm','3~4cm','3~4cm'], bypassG:0, steepSec:45,
     summary:'하리오 스위치 → 조금 굵게(+5μm), 낮은 유량, 스위치로 침지·하이브리드' },
   { key:'clever', test:/클레버|clever/, type:'immersion', umAdj:15, flowAdj:0, heights:['—','—','—'], bypassG:0, steepSec:90, pressSec:30,
@@ -26985,22 +27089,74 @@ const REC_DRIPPER_PROFILES = [
   { key:'gina', test:/gina|지나|고트/, type:'switch', umAdj:5, flowAdj:-0.2, heights:['3~4cm','3~4cm','3~4cm'], bypassG:0, steepSec:45,
     summary:'밸브 침출 → 낮은 유량, 밸브로 침지·하이브리드' },
   { key:'kalita', test:/칼리타|kalita|웨이브|wave/, type:'flat', umAdj:25, flowAdj:-0.4, heights:['3~4cm','3~4cm','2~3cm'], bypassG:0,
-    summary:'평평한 바닥·느린 배수 → 굵게(+25μm), 물높이 낮게(2~3cm), 유량 낮게' },
+    summary:'평평한 바닥·느린 배수 → 굵게(+25μm), 플랫바텀 물높이 보정(−1단계), 유량 낮게' },
   { key:'v60', test:/v60|브이60/, type:'cone', umAdj:-10, flowAdj:0.2, heights:['4~5cm','4~5cm','3~4cm'], bypassG:0,
-    summary:'큰 구멍의 빠른 원뿔 → 곱게(－10μm), 유량 +0.2, 물높이 4~5cm' },
+    summary:'큰 구멍의 빠른 원뿔 → 곱게(－10μm), 유량 +0.2, 원추형 기준 물높이 계산' },
   { key:'origami', test:/오리가미|origami/, type:'cone', umAdj:0, flowAdj:0, heights:['4~5cm','4~5cm','3~4cm'], bypassG:0,
-    summary:'종이 필터 원뿔 → 표준 흐름, 물높이 4~5cm' },
+    summary:'종이 필터 원뿔 → 표준 흐름, 원추형 기준 물높이 계산' },
   { key:'melitta', test:/메리타|멜리타|melitta/, type:'cone', umAdj:10, flowAdj:-0.1, heights:['4~5cm','4~5cm','3~4cm'], bypassG:0,
-    summary:'원뿔 1구 → 조금 굵게(+10μm), 물높이 4~5cm' },
+    summary:'원뿔 1구 → 조금 굵게(+10μm), 원추형 기준 물높이 계산' },
   { key:'kono', test:/고노|kono/, type:'cone', umAdj:0, flowAdj:-0.1, heights:['3~4cm','3~4cm','2~3cm'], bypassG:0,
-    summary:'원통형 추출 → 물높이를 낮게 유지(3~4cm)' },
+    summary:'원통형 추출 → 낮은 유량, 원추형 기준 물높이 계산' },
   { key:'aero', test:/에어로|aeropress/, type:'immersion', umAdj:10, flowAdj:0, heights:['—','—','—'], bypassG:0, steepSec:60, pressSec:30,
     summary:'전량 주입 후 60초 침출 → 30초에 걸쳐 압착' },
   { key:'french', test:/프렌치|french/, type:'immersion', umAdj:20, flowAdj:0, heights:['—','—','—'], bypassG:0, steepSec:240, pressSec:20,
     summary:'전량 주입 후 4분 침출 → 천천히 내림' }
 ];
 const REC_DRIPPER_DEFAULT = { key:'default', type:'cone', umAdj:0, flowAdj:0, heights:['4~5cm','4~5cm','3~4cm'], bypassG:0,
-  summary:'기본 원뿔 흐름 기준, 물높이 4~5cm' };
+  summary:'기본 원뿔 흐름 기준 (물높이는 배전도·유량·드리퍼 형태·단계 핸들링으로 계산)' };
+/* v73 — 스마트 추천 물높이(kettleHeight) 계산식.
+   드리퍼 고정 배열을 쓰지 않고 배전도 · 유량(g/s) · 드리퍼 바닥 형태 · 단계 핸들링 4가지 인과로 계산한다.
+   · 배전도 기준 하한(cm): 라이트·시나몬 4 / 미디엄·시티 3 / 풀시티·다크 2
+   · 유량 보정: ≥5.0 g/s −1 · ≤3.5 g/s +1
+   · 드리퍼 형태: flat(플랫바텀) −1 · cone(원추형) 0
+   · 단계 핸들링: bloom·circle 0 · center(센터 푸어) −1
+   · 최종 레벨 2~5 클램프 → 2:'2~3cm' · 3:'3~4cm' · 4:'4~5cm' · 5:'5~6cm' */
+const REC_KETTLE_HEIGHT_LABELS = { 2:'2~3cm', 3:'3~4cm', 4:'4~5cm', 5:'5~6cm' };
+function recKettleRoastBase(roastKeyOrSpec){
+  let raw = '';
+  if (roastKeyOrSpec && typeof roastKeyOrSpec === 'object') raw = String(roastKeyOrSpec.key || roastKeyOrSpec.label || roastKeyOrSpec.band || roastKeyOrSpec.sourceLabel || '');
+  else raw = String(roastKeyOrSpec == null ? '' : roastKeyOrSpec);
+  const s = raw.trim().toLowerCase();
+  if (!s) return 3;   /* 미확인 → 중배전 기준 */
+  if (/풀\s*시티|풀시티|다크|중강|강배전|full[\s-]*city|dark|french|italian|프렌치|이탈리안/.test(s)) return 2;
+  if (/라이트|약배전|시나몬|cinnamon|light/.test(s)) return 4;
+  if (/시티|미디엄|중약|중배전|city|medium/.test(s)) return 3;
+  return 3;
+}
+function recKettleShapeType(dripperType, filterType){
+  const ft = String(filterType == null ? '' : filterType).trim().toLowerCase();
+  if (ft === 'flat' || ft === 'cone') return ft;
+  if (dripperType && typeof dripperType === 'object') return dripperType.type || 'cone';
+  return dripperType || 'cone';
+}
+function recKettleDripperShape(dripperType){
+  const t = (dripperType && typeof dripperType === 'object') ? (dripperType.type || '') : dripperType;
+  const s = String(t == null ? '' : t).trim().toLowerCase();
+  if (/flat|플랫|평평|wave|웨이브/.test(s)) return 'flat';
+  if (/cone|원추|원뿔/.test(s)) return 'cone';
+  if (s === 'switch') return 'cone';
+  return s || 'cone';
+}
+function recKettleStepKind(stepKind){
+  const s = String(stepKind == null ? '' : stepKind).trim().toLowerCase();
+  if (/center|센터/.test(s)) return 'center';
+  if (/circle|써클/.test(s)) return 'circle';
+  if (/bloom|뜸/.test(s)) return 'bloom';
+  return '';
+}
+function recKettleHeight(roastKeyOrSpec, flowVal, dripperType, stepKind){
+  let level = recKettleRoastBase(roastKeyOrSpec);
+  const flow = Number(flowVal);
+  if (isFinite(flow) && flow > 0){
+    if (flow >= 5.0) level -= 1;
+    else if (flow <= 3.5) level += 1;
+  }
+  if (recKettleDripperShape(dripperType) === 'flat') level -= 1;
+  if (recKettleStepKind(stepKind) === 'center') level -= 1;
+  level = clamp(Math.round(level), 2, 5);
+  return REC_KETTLE_HEIGHT_LABELS[level] || '3~4cm';
+}
 function recDripperProfile(name){
   const s = String(name || '').toLowerCase();
   for (let i = 0; i < REC_DRIPPER_PROFILES.length; i++){
@@ -28199,6 +28355,8 @@ function buildRecommendation(input){
   const um = globalUm;
   const startUm = centerUm;
   const flow = Math.round(clamp(roast.flow + dripper.flowAdj, 3.0, 6.0) * 10) / 10;
+  /* v73 — 스마트 추천 물높이는 드리퍼 고정 배열 대신 계산식으로: 배전도 · 유량 · 드리퍼 형태 · 단계 핸들링 */
+  const kettleShape = recKettleShapeType(dripper, input.filterType);
   const ratio = roast.ratio + proc.ratioAdj;
   const totalLiquid = Math.max(30, Math.round(dose * ratio / 5) * 5);
   const ice = iceMode ? Math.max(0, Math.round(totalLiquid * 0.4 / 5) * 5) : 0;
@@ -28226,7 +28384,6 @@ function buildRecommendation(input){
       refId:'clever-standard-immersion', refName:'클레버 표준 침지' };
   } else if (dripper.soak){
     /* 밸브 드리퍼 — 뜸만 닫는 예전 방식 대신, 검증 DB의 침지·하이브리드 구조로 단계를 만든다. */
-    const heights = dripper.heights || ['4~5cm','4~5cm','3~4cm'];
     steps = [];
     const dd = roast.drawdown;
     const steep = Math.max(20, Math.round(dripper.steepSec || 45));
@@ -28258,9 +28415,9 @@ function buildRecommendation(input){
     } else {
       /* half-half — 뜸·1차 푸어는 열린 밸브(투과), 2차 푸어부터 밸브를 닫아 침지한 뒤 다시 연다 (50:50 · 온도 유지).
          별도의 2초 '밸브 닫기' 대기 단계 없이, ☑ 침출이 켜진 '2차 푸어 (닫힘)' 자체가 밸브를 닫고 붓는 단계다. */
-      push({ label:'뜸들이기', handling:'뜸들이기', height:heights[0], add:bloom, pour:Math.max(5, Math.round(bloom / bloomFlow)),
+      push({ label:'뜸들이기', handling:'뜸들이기', height:recKettleHeight(roast, bloomFlow, kettleShape, 'bloom'), add:bloom, pour:Math.max(5, Math.round(bloom / bloomFlow)),
         waitSec:roast.bloomWait, flow:bloomFlow, tempC:temp, target:bloom, dur:Math.max(5, Math.round(bloom / bloomFlow)) + roast.bloomWait });
-      push({ label:'1차 푸어 (투과)', handling:'써클 푸어 (원두까지)', height:heights[1], add:halfMark - bloom, pour:pourOf(halfMark - bloom),
+      push({ label:'1차 푸어 (투과)', handling:'써클 푸어 (원두까지)', height:recKettleHeight(roast, flow, kettleShape, 'circle'), add:halfMark - bloom, pour:pourOf(halfMark - bloom),
         waitSec:5, flow:flow, tempC:temp, target:halfMark, dur:pourOf(halfMark - bloom) + 5 });
       push({ label:'2차 푸어 (닫힘)', handling:'센터 푸어', height:'—', add:water - halfMark, pour:pourOf(water - halfMark),
         flow:flow, immersion:true, tempC:temp, target:water, dur:pourOf(water - halfMark) });
@@ -28290,11 +28447,11 @@ function buildRecommendation(input){
     drawdownSec = dd;
     totalTime = t4;
     steps = [
-      { label:'뜸들이기', handling:'뜸들이기', kettleHeight:soak ? '—' : dripper.heights[0], add:bloom, pour:pour1, wait:bloomWait, flow:bloomFlow,
+      { label:'뜸들이기', handling:'뜸들이기', kettleHeight:soak ? '—' : recKettleHeight(roast, bloomFlow, kettleShape, 'bloom'), add:bloom, pour:pour1, wait:bloomWait, flow:bloomFlow,
         immersion: soak ? true : undefined, targetCumulativeG:bloom, startTimeSec:0, endTimeSec:t1 },
-      { label:'1차 푸어', handling:'써클 푸어 (원두까지)', kettleHeight:dripper.heights[1], add:add2, pour:pour2, wait:wait2, flow:flow,
+      { label:'1차 푸어', handling:'써클 푸어 (원두까지)', kettleHeight:recKettleHeight(roast, flow, kettleShape, 'circle'), add:add2, pour:pour2, wait:wait2, flow:flow,
         targetCumulativeG:bloom + add2, startTimeSec:t1, endTimeSec:t2 },
-      { label:'2차 푸어', handling:'센터 푸어', kettleHeight:dripper.heights[2], add:add3, pour:pour3, wait:0, flow:flow,
+      { label:'2차 푸어', handling:'센터 푸어', kettleHeight:recKettleHeight(roast, flow, kettleShape, 'center'), add:add3, pour:pour3, wait:0, flow:flow,
         targetCumulativeG:water, startTimeSec:t2, endTimeSec:t3 },
       { label:'드로다운', handling:'드로다운', kettleHeight:'—', add:0, pour:0, wait:dd, flow:0,
         targetCumulativeG:water, startTimeSec:t3, endTimeSec:t4 }
@@ -28675,6 +28832,8 @@ function fillRecipeSheetFromRecommendation(dbReady, profReady){
     immersion: immersion,
     grinder: grinder,
     mode: mode,
+    /* v73 — 물높이 계산의 드리퍼 형태: 선택된 사용 필터 형태(flat/cone)를 우선 */
+    filterType: isEsp ? '' : String(recipeSheetFilterType || ''),
     dose: (isFinite(doseNow) && doseNow > 0) ? doseNow : (isEsp ? 18.5 : 20)
   });
   rec.bean = bean || null;   /* 메모에 '원두 미선택'을 잘못 적지 않도록 */
@@ -29198,6 +29357,17 @@ function bindEvents(){
     el.addEventListener('input', function(){ espPpOnManualEdit(); });
     el.addEventListener('change', function(){ espPpOnManualEdit(); });
   });
+  /* v73 — PI 초 양방향 연동: 위 #rPiSec ↔ 아래 #rPpPiSec */
+  const rPpPiSecEl = $('#rPpPiSec');
+  if (rPpPiSecEl){
+    rPpPiSecEl.addEventListener('input', espSheetPpPiSecChanged);
+    rPpPiSecEl.addEventListener('change', espSheetPpPiSecChanged);
+  }
+  const rPiSecSyncEl = $('#rPiSec');
+  if (rPiSecSyncEl){
+    rPiSecSyncEl.addEventListener('input', espSheetPiSecChanged);
+    rPiSecSyncEl.addEventListener('change', espSheetPiSecChanged);
+  }
   const rDurationEl = $('#rDuration');
   if (rDurationEl) rDurationEl.addEventListener('input', function(){ espPpRefreshForDuration(); });
   /* 사용 필터 칸 — 누르면 그 형태로 덮어쓰고 저장한다 (드리퍼를 다시 바꾸면 자동 선택으로 돌아간다) */
