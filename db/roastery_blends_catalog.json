@@ -13,7 +13,7 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 67,
+      "total": 68,
       "by_major": {
         "나무사이로 (Namusairo)": 5,
         "모모스커피 (Momos Coffee)": 4,
@@ -38,6 +38,7 @@
         "Kurasu Kyoto (쿠라스 교토)": 1,
         "Market Lane Coffee (마켓 레인 · 멜버른)": 1,
         "Maruyama Coffee (마루야마 커피 · 나가노 가루이자와)": 1,
+        "Tasty Coffee (러시아)": 1,
         "다운트커피 (DAUNT Coffee · 부산 광안동)": 1
       },
       "by_roast_group": {
@@ -46,11 +47,11 @@
         "미디엄": 15,
         "미디엄다크": 12,
         "다크": 10,
-        "미확인": 22
+        "미확인": 23
       },
-      "composition_disclosed": 54,
+      "composition_disclosed": 55,
       "by_disclosure_level": {
-        "full_ratio": 35,
+        "full_ratio": 36,
         "undisclosed": 13,
         "partial_other": 2,
         "components_only": 17
@@ -751,6 +752,22 @@
             {
               "minor": "丸山珈琲のブレンド (Maruyama Coffee Blend)",
               "id": "maruyama-coffee-blend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Tasty Coffee (러시아)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Christmas Blend 2027 / X-mas Blend (2026-11 발매)",
+              "id": "tasty-coffee-christmas-blend-2027"
             }
           ]
         }
@@ -3387,6 +3404,44 @@
       "official_url": "https://stali.com.au/pages/our-coffee",
       "notes": "1kg AUD $79. 출처: stali.co.nz 제품 페이지·stali.com.au 도매 목록, Gorgias 도움말(2026-05).",
       "search_text": "st. ali (에스티.알라이 · 멜버른) 다크 italo disco (이탈로 디스코 — 이탈리안 에스프레소 블렌드) 다크 (브랜드 설명: 가장 강한 블렌드) 브라질 아라비카 90% + 인도 로부스타 10% (워시드·내추럴) true 다크초콜릿, 스파이스, 토스트 아몬드 숏블랙·스토브탑 (우유도 견딤) 강렬·바디감 · 이탈리안 전통 1kg aud $79. 출처: stali.co.nz 제품 페이지·stali.com.au 도매 목록, gorgias 도움말(2026-05)."
+    },
+    {
+      "id": "tasty-coffee-christmas-blend-2027",
+      "major": "Tasty Coffee (러시아)",
+      "medium": "미확인",
+      "minor": "Christmas Blend 2027 / X-mas Blend (2026-11 발매)",
+      "roastery": "Tasty Coffee (러시아)",
+      "blend_name": "Christmas Blend 2027 / X-mas Blend (2026-11 발매)",
+      "roast_level": "옴니(Omni) — 에스프레소·필터 겸용",
+      "composition": "브라질 내추럴 50% + 과테말라 워시드 50% (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "내추럴",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "워시드",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "헤이즐넛 · 오렌지 · 코코아 파우더",
+      "recommended_use": "에스프레소 · 푸어오버 · 프렌치프레스 · 모카포트 · 에어로프레스 등 옴니(공식 추천 목록)",
+      "body_acidity_balance": "미확인 (공식 스케일만 제시)",
+      "official_url": "https://shop.tastycoffee.ru/coffee/christmas-blend-2027",
+      "notes": "Tasty Coffee가 매년 11월 내는 연말 한정 블렌드(12년 전통). 올해 이름을 'X-mas Blend'로 바꿨다고 본문에 표기(URL·상품명은 Christmas Blend 2027). 250g 919 ₽ · 드립백 5개입·Nespresso 캡슐 병행 · 로스터 LORING S70 PEREGRINE · 카페인 0.9–1.7%. 출처: shop.tastycoffee.ru/coffee/christmas-blend-2027 (2026-12-26 확인).",
+      "search_text": "tasty coffee (러시아) 미확인 christmas blend 2027 / x-mas blend (2026-11 발매) 옴니(omni) — 에스프레소·필터 겸용 브라질 내추럴 50% + 과테말라 워시드 50% (공식) true 헤이즐넛 · 오렌지 · 코코아 파우더 에스프레소 · 푸어오버 · 프렌치프레스 · 모카포트 · 에어로프레스 등 옴니(공식 추천 목록) 미확인 (공식 스케일만 제시) tasty coffee가 매년 11월 내는 연말 한정 블렌드(12년 전통). 올해 이름을 'x-mas blend'로 바꿨다고 본문에 표기(url·상품명은 christmas blend 2027). 250g 919 ₽ · 드립백 5개입·nespresso 캡슐 병행 · 로스터 loring s70 peregrine · 카페인 0.9–1.7%. 출처: shop.tastycoffee.ru/coffee/christmas-blend-2027 (2026-12-26 확인)."
     }
   ]
 }

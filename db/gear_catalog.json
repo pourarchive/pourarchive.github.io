@@ -17,7 +17,7 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 628,
+      "total": 639,
       "by_major": {
         "드리퍼": 192,
         "침출장비": 41,
@@ -30,7 +30,7 @@
         "도징/퍽스크린": 32,
         "포터필터": 8,
         "케틀": 13,
-        "기타도구": 16
+        "기타도구": 27
       }
     },
     "grind_bands_um": {
@@ -3933,8 +3933,34 @@
     },
     {
       "major": "기타도구",
-      "count": 16,
+      "count": 27,
       "mediums": [
+        {
+          "medium": "SIBARIST",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "시바리스트 부스터 45 (SIBARIST BOOSTER 45 — Precision Flow Tool)",
+              "id": "sibarist-booster-45"
+            },
+            {
+              "minor": "시바리스트 부스터 22 (SIBARIST BOOSTER 22 — 60º 드리퍼용)",
+              "id": "sibarist-booster-22"
+            },
+            {
+              "minor": "시바리스트 부스터 63 (SIBARIST BOOSTER 63 — 침출·프레스용)",
+              "id": "sibarist-booster-63"
+            },
+            {
+              "minor": "시바리스트 부스터 UFO (SIBARIST BOOSTER UFO — UFO 드리퍼 전용)",
+              "id": "sibarist-booster-ufo"
+            },
+            {
+              "minor": "시바리스트 부스터 에이프릴 (SIBARIST BOOSTER APRIL — April 드리퍼 전용)",
+              "id": "sibarist-booster-april"
+            }
+          ]
+        },
         {
           "medium": "MHW-3BOMBER",
           "count": 4,
@@ -3954,6 +3980,28 @@
             {
               "minor": "쓰리바머 아로마 커피 서버 (MHW-3BOMBER Aroma Coffee Server · WBrC Champion Collaboration)",
               "id": "mhw-3bomber-aroma-coffee-server"
+            }
+          ]
+        },
+        {
+          "medium": "SOY (Soy Türkiye)",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "소이 세즈베 C1 (SOY Cezve C1 · 터키식 커피포트)",
+              "id": "soy-cezve-c1"
+            },
+            {
+              "minor": "소이 세즈베 C2 (SOY Cezve C2 · 터키식 커피포트)",
+              "id": "soy-cezve-c2"
+            },
+            {
+              "minor": "소이 세즈베 C3 Romantic (SOY Cezve C3 · 터키식 커피포트)",
+              "id": "soy-cezve-c3"
+            },
+            {
+              "minor": "소이 세즈베 C4 Family (SOY Cezve C4 · 터키식 커피포트)",
+              "id": "soy-cezve-c4"
             }
           ]
         },
@@ -4000,6 +4048,20 @@
             {
               "minor": "페사도 모듈러 퍽 스크린 홀더 (Modular Puck Screen Holder)",
               "id": "pesado-puck-screen-holder"
+            }
+          ]
+        },
+        {
+          "medium": "STC (Specialty Turkish Coffee)",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "STC I Pro 1 수제 구리 세즈베 (Specialty Turkish Coffee · 1잔)",
+              "id": "stc-i-pro-1"
+            },
+            {
+              "minor": "STC I Pro 2 수제 구리 세즈베 (Specialty Turkish Coffee · 2잔)",
+              "id": "stc-i-pro-2"
             }
           ]
         },
@@ -27773,6 +27835,314 @@
       "owned": false,
       "app_default": false,
       "search_text": "기타도구 squeaky 스퀴키 스타게이트 커피 파티클 게이트 (squeaky stargate — the coffee particle gate · 태국) stargate (2026 신제품 · 추출 후 입자 컨트롤) stargate 미확인(실리콘 게이트 홀더) 7×7×5cm · 0.3kg ss316 메시 디스크 + 실리콘 홀더 300 교체형 ss316 메시 디스크 5종(xs·s·m·l·xl), 드립 후 커피가 통과하는 입자를 제어(clarity·texture·body), 풀세트(홀더 1 + 게이트 5), 경기용 세트(홀더 8 + 5종×4세트) 태국 squeaky의 드립 후 입자 제어 도구(\"abc technique\"). $20~399. 출처: squeaky.coffee/product/stargate/."
+    },
+    {
+      "id": "sibarist-booster-45",
+      "major": "기타도구",
+      "medium": "SIBARIST",
+      "minor": "시바리스트 부스터 45 (SIBARIST BOOSTER 45 — Precision Flow Tool)",
+      "name": "시바리스트 부스터 45 (SIBARIST BOOSTER 45 — Precision Flow Tool)",
+      "category": "기타도구",
+      "brand": "SIBARIST",
+      "generation_variant": "BOOSTER 45 (현행)",
+      "model_code": "미확인",
+      "colors": [
+        "골드 (식품용 금도금)"
+      ],
+      "colors_text": "골드 (식품용 금도금)",
+      "series": "BOOSTER",
+      "spec_size": "45 mm 플랫베드(커피 베드 지름)",
+      "material": "스테인리스 AISI 304 · 식품용 금도금",
+      "fit_mm": "45",
+      "weight_g": "미확인",
+      "spec_detail": "필터와 드리퍼 사이에 놓는 메시 디스크 · 45 mm 플랫베드 드리퍼 호환(OREA V3·O1, Kalita 155/185, Fellow, April 등) · 드로다운 가속·추출 강도↑",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "2021 WBrC 챔피언 Matt Winton과 공동 개발. 공식가 €18.50. 출처: sibarist.coffee/products/booster-45 (2026-12-26 확인). 브랜드: 스페인 바르셀로나 SIBARIST.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 sibarist 시바리스트 부스터 45 (sibarist booster 45 — precision flow tool) booster 45 (현행) 미확인 골드 (식품용 금도금) booster 45 mm 플랫베드(커피 베드 지름) 스테인리스 aisi 304 · 식품용 금도금 45 필터와 드리퍼 사이에 놓는 메시 디스크 · 45 mm 플랫베드 드리퍼 호환(orea v3·o1, kalita 155/185, fellow, april 등) · 드로다운 가속·추출 강도↑ 2021 wbrc 챔피언 matt winton과 공동 개발. 공식가 €18.50. 출처: sibarist.coffee/products/booster-45 (2026-12-26 확인). 브랜드: 스페인 바르셀로나 sibarist."
+    },
+    {
+      "id": "sibarist-booster-22",
+      "major": "기타도구",
+      "medium": "SIBARIST",
+      "minor": "시바리스트 부스터 22 (SIBARIST BOOSTER 22 — 60º 드리퍼용)",
+      "name": "시바리스트 부스터 22 (SIBARIST BOOSTER 22 — 60º 드리퍼용)",
+      "category": "기타도구",
+      "brand": "SIBARIST",
+      "generation_variant": "BOOSTER 22 (현행)",
+      "model_code": "미확인",
+      "colors": [
+        "골드 (식품용 금도금)"
+      ],
+      "colors_text": "골드 (식품용 금도금)",
+      "series": "BOOSTER",
+      "spec_size": "60º 원뿔 드리퍼 바닥용 (22 mm 표기)",
+      "material": "스테인리스 AISI 304 · 식품용 금도금",
+      "fit_mm": "22",
+      "weight_g": "미확인",
+      "spec_detail": "60º 원뿔 드리퍼(Hario V60 등)용 · SIBARIST HYBRID 필터와 함께 사용하도록 설계 · 드리퍼 맨 아래에 배치",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "Matt Winton 공동 개발·본인 애용 설정. 공식가 €18.50. 출처: sibarist.coffee/products/booster-22.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 sibarist 시바리스트 부스터 22 (sibarist booster 22 — 60º 드리퍼용) booster 22 (현행) 미확인 골드 (식품용 금도금) booster 60º 원뿔 드리퍼 바닥용 (22 mm 표기) 스테인리스 aisi 304 · 식품용 금도금 22 60º 원뿔 드리퍼(hario v60 등)용 · sibarist hybrid 필터와 함께 사용하도록 설계 · 드리퍼 맨 아래에 배치 matt winton 공동 개발·본인 애용 설정. 공식가 €18.50. 출처: sibarist.coffee/products/booster-22."
+    },
+    {
+      "id": "sibarist-booster-63",
+      "major": "기타도구",
+      "medium": "SIBARIST",
+      "minor": "시바리스트 부스터 63 (SIBARIST BOOSTER 63 — 침출·프레스용)",
+      "name": "시바리스트 부스터 63 (SIBARIST BOOSTER 63 — 침출·프레스용)",
+      "category": "기타도구",
+      "brand": "SIBARIST",
+      "generation_variant": "BOOSTER 63 (현행)",
+      "model_code": "미확인",
+      "colors": [
+        "골드 (식품용 금도금)"
+      ],
+      "colors_text": "골드 (식품용 금도금)",
+      "series": "BOOSTER",
+      "spec_size": "63 mm 필터 규격 침출·프레스 브루어용",
+      "material": "스테인리스 AISI 304 · 식품용 금도금",
+      "fit_mm": "63",
+      "weight_g": "미확인",
+      "spec_detail": "침출(immersion)·프레스 브루잉용 · 종이 필터 아래에 배치 · 63 mm 직경 필터 사용 시스템 호환",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "공식가 €18.50. 출처: sibarist.coffee/products/booster-63 (컬렉션 페이지 가격 2026-12-26 확인).",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 sibarist 시바리스트 부스터 63 (sibarist booster 63 — 침출·프레스용) booster 63 (현행) 미확인 골드 (식품용 금도금) booster 63 mm 필터 규격 침출·프레스 브루어용 스테인리스 aisi 304 · 식품용 금도금 63 침출(immersion)·프레스 브루잉용 · 종이 필터 아래에 배치 · 63 mm 직경 필터 사용 시스템 호환 공식가 €18.50. 출처: sibarist.coffee/products/booster-63 (컬렉션 페이지 가격 2026-12-26 확인)."
+    },
+    {
+      "id": "sibarist-booster-ufo",
+      "major": "기타도구",
+      "medium": "SIBARIST",
+      "minor": "시바리스트 부스터 UFO (SIBARIST BOOSTER UFO — UFO 드리퍼 전용)",
+      "name": "시바리스트 부스터 UFO (SIBARIST BOOSTER UFO — UFO 드리퍼 전용)",
+      "category": "기타도구",
+      "brand": "SIBARIST",
+      "generation_variant": "BOOSTER UFO (현행)",
+      "model_code": "미확인",
+      "colors": [
+        "골드 (식품용 금도금)"
+      ],
+      "colors_text": "골드 (식품용 금도금)",
+      "series": "BOOSTER",
+      "spec_size": "UFO 드리퍼 전용",
+      "material": "스테인리스 AISI 304 · 식품용 금도금",
+      "fit_mm": "",
+      "weight_g": "미확인",
+      "spec_detail": "UFO 드리퍼 전용 메시 디스크 · UFO FAST 또는 B3 SIBARIST 필터와 함께 사용",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "공식가 €39.70 (부스터 시리즈 중 최고가). 출처: sibarist.coffee/products/booster-ufo.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 sibarist 시바리스트 부스터 ufo (sibarist booster ufo — ufo 드리퍼 전용) booster ufo (현행) 미확인 골드 (식품용 금도금) booster ufo 드리퍼 전용 스테인리스 aisi 304 · 식품용 금도금 ufo 드리퍼 전용 메시 디스크 · ufo fast 또는 b3 sibarist 필터와 함께 사용 공식가 €39.70 (부스터 시리즈 중 최고가). 출처: sibarist.coffee/products/booster-ufo."
+    },
+    {
+      "id": "sibarist-booster-april",
+      "major": "기타도구",
+      "medium": "SIBARIST",
+      "minor": "시바리스트 부스터 에이프릴 (SIBARIST BOOSTER APRIL — April 드리퍼 전용)",
+      "name": "시바리스트 부스터 에이프릴 (SIBARIST BOOSTER APRIL — April 드리퍼 전용)",
+      "category": "기타도구",
+      "brand": "SIBARIST",
+      "generation_variant": "BOOSTER APRIL (현행)",
+      "model_code": "미확인",
+      "colors": [
+        "골드 (식품용 금도금)"
+      ],
+      "colors_text": "골드 (식품용 금도금)",
+      "series": "BOOSTER",
+      "spec_size": "April Plastic 57 mm · April Ceramic/Glass/Hybrid 55 mm",
+      "material": "스테인리스 AISI 304 · 식품용 금도금",
+      "fit_mm": "55 / 57",
+      "weight_g": "미확인",
+      "spec_detail": "April 플랫베드 드리퍼 전용 · 플라스틱은 57 mm, 세라믹·유리·하이브리드는 55 mm",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "공식가 €29.47. 출처: sibarist.coffee/products/booster-april.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 sibarist 시바리스트 부스터 에이프릴 (sibarist booster april — april 드리퍼 전용) booster april (현행) 미확인 골드 (식품용 금도금) booster april plastic 57 mm · april ceramic/glass/hybrid 55 mm 스테인리스 aisi 304 · 식품용 금도금 55 / 57 april 플랫베드 드리퍼 전용 · 플라스틱은 57 mm, 세라믹·유리·하이브리드는 55 mm 공식가 €29.47. 출처: sibarist.coffee/products/booster-april."
+    },
+    {
+      "id": "soy-cezve-c1",
+      "major": "기타도구",
+      "medium": "SOY (Soy Türkiye)",
+      "minor": "소이 세즈베 C1 (SOY Cezve C1 · 터키식 커피포트)",
+      "name": "소이 세즈베 C1 (SOY Cezve C1 · 터키식 커피포트)",
+      "category": "기타도구",
+      "brand": "SOY (Soy Türkiye)",
+      "generation_variant": "C1 (1잔용 · 85 ml)",
+      "model_code": "미확인",
+      "colors": [
+        "은도금·주석도금 선택 · 청동(Soytunç) 손잡이"
+      ],
+      "colors_text": "은도금·주석도금 선택 · 청동(Soytunç) 손잡이",
+      "series": "Cezve",
+      "spec_size": "사용 용량 85 ml · 1잔",
+      "material": "구리 1.5 mm (수제 단조) · 은/주석 도금 · 손잡이 Soytunç 청동 합금",
+      "fit_mm": "",
+      "weight_g": "미확인",
+      "spec_detail": "수제(이스탄불) · 좌손용 C1GL 옵션 · 평바닥/볼록바닥 선택 · 인덕션 사용은 문의 · 평생 Heritage Warranty(개인용)",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "가격 상충: soy.com.tr/collections/coffeeware $111.00 ↔ C1 제품 페이지 $138.00(2026-12-28 출고 예정 표기). 세계 세즈베/이브릭 챔피언 Zoltán Kis(2012)·Turgay Yıldızlı(2013)·Vadim Granovskiy 등 사용. 출처: soy.com.tr/collections/coffeeware · soy.com.tr/products/cezve-turkish-coffee-pots-soy-c1-serve-1.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 soy (soy türkiye) 소이 세즈베 c1 (soy cezve c1 · 터키식 커피포트) c1 (1잔용 · 85 ml) 미확인 은도금·주석도금 선택 · 청동(soytunç) 손잡이 cezve 사용 용량 85 ml · 1잔 구리 1.5 mm (수제 단조) · 은/주석 도금 · 손잡이 soytunç 청동 합금 수제(이스탄불) · 좌손용 c1gl 옵션 · 평바닥/볼록바닥 선택 · 인덕션 사용은 문의 · 평생 heritage warranty(개인용) 가격 상충: soy.com.tr/collections/coffeeware $111.00 ↔ c1 제품 페이지 $138.00(2026-12-28 출고 예정 표기). 세계 세즈베/이브릭 챔피언 zoltán kis(2012)·turgay yıldızlı(2013)·vadim granovskiy 등 사용. 출처: soy.com.tr/collections/coffeeware · soy.com.tr/products/cezve-turkish-coffee-pots-soy-c1-serve-1."
+    },
+    {
+      "id": "soy-cezve-c2",
+      "major": "기타도구",
+      "medium": "SOY (Soy Türkiye)",
+      "minor": "소이 세즈베 C2 (SOY Cezve C2 · 터키식 커피포트)",
+      "name": "소이 세즈베 C2 (SOY Cezve C2 · 터키식 커피포트)",
+      "category": "기타도구",
+      "brand": "SOY (Soy Türkiye)",
+      "generation_variant": "C2 (터키 기준 2인용 · 140 ml)",
+      "model_code": "미확인",
+      "colors": [
+        "은도금·주석도금 선택 · 청동(Soytunç) 손잡이"
+      ],
+      "colors_text": "은도금·주석도금 선택 · 청동(Soytunç) 손잡이",
+      "series": "Cezve",
+      "spec_size": "사용 용량 140 ml · 2잔",
+      "material": "구리 1.5 mm (수제 단조) · 은/주석 도금",
+      "fit_mm": "",
+      "weight_g": "미확인",
+      "spec_detail": "수제(이스탄불) · 좌손용 C2GL · 평바닥/볼록바닥 선택",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "가격: 공식 컬렉션 $124.00 · shop.soy.com.tr 4,460 TRY(은/주석·손 방향 옵션 가격차). 출처: soy.com.tr/collections/coffeeware · shop.soy.com.tr/products/cezve-turkish-coffee-pot-soy-c2-serves-2.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 soy (soy türkiye) 소이 세즈베 c2 (soy cezve c2 · 터키식 커피포트) c2 (터키 기준 2인용 · 140 ml) 미확인 은도금·주석도금 선택 · 청동(soytunç) 손잡이 cezve 사용 용량 140 ml · 2잔 구리 1.5 mm (수제 단조) · 은/주석 도금 수제(이스탄불) · 좌손용 c2gl · 평바닥/볼록바닥 선택 가격: 공식 컬렉션 $124.00 · shop.soy.com.tr 4,460 try(은/주석·손 방향 옵션 가격차). 출처: soy.com.tr/collections/coffeeware · shop.soy.com.tr/products/cezve-turkish-coffee-pot-soy-c2-serves-2."
+    },
+    {
+      "id": "soy-cezve-c3",
+      "major": "기타도구",
+      "medium": "SOY (Soy Türkiye)",
+      "minor": "소이 세즈베 C3 Romantic (SOY Cezve C3 · 터키식 커피포트)",
+      "name": "소이 세즈베 C3 Romantic (SOY Cezve C3 · 터키식 커피포트)",
+      "category": "기타도구",
+      "brand": "SOY (Soy Türkiye)",
+      "generation_variant": "C3 Romantic (2~3잔 · 225 ml)",
+      "model_code": "미확인",
+      "colors": [
+        "은도금·주석도금 선택 · 청동(Soytunç) 손잡이"
+      ],
+      "colors_text": "은도금·주석도금 선택 · 청동(Soytunç) 손잡이",
+      "series": "Cezve",
+      "spec_size": "사용 용량 225 ml · 2~3잔",
+      "material": "구리 1.5 mm (수제 단조) · 은/주석 도금",
+      "fit_mm": "",
+      "weight_g": "미확인",
+      "spec_detail": "수제(이스탄불) · 좌손용 C3GL · shop.soy.com.tr C3 ₺4,860",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "가격: 공식 컬렉션 $135.00 · shop.soy.com.tr 4,860 TRY. 출처: soy.com.tr/collections/coffeeware · shop.soy.com.tr/en/products/cezve-turkish-coffe-pot-soy-c3-serves-3.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 soy (soy türkiye) 소이 세즈베 c3 romantic (soy cezve c3 · 터키식 커피포트) c3 romantic (2~3잔 · 225 ml) 미확인 은도금·주석도금 선택 · 청동(soytunç) 손잡이 cezve 사용 용량 225 ml · 2~3잔 구리 1.5 mm (수제 단조) · 은/주석 도금 수제(이스탄불) · 좌손용 c3gl · shop.soy.com.tr c3 ₺4,860 가격: 공식 컬렉션 $135.00 · shop.soy.com.tr 4,860 try. 출처: soy.com.tr/collections/coffeeware · shop.soy.com.tr/en/products/cezve-turkish-coffe-pot-soy-c3-serves-3."
+    },
+    {
+      "id": "soy-cezve-c4",
+      "major": "기타도구",
+      "medium": "SOY (Soy Türkiye)",
+      "minor": "소이 세즈베 C4 Family (SOY Cezve C4 · 터키식 커피포트)",
+      "name": "소이 세즈베 C4 Family (SOY Cezve C4 · 터키식 커피포트)",
+      "category": "기타도구",
+      "brand": "SOY (Soy Türkiye)",
+      "generation_variant": "C4 Family (4잔 · 440 ml)",
+      "model_code": "미확인",
+      "colors": [
+        "은도금·주석도금 선택 · 청동(Soytunç) 손잡이"
+      ],
+      "colors_text": "은도금·주석도금 선택 · 청동(Soytunç) 손잡이",
+      "series": "Cezve",
+      "spec_size": "사용 용량 440 ml · 4잔",
+      "material": "구리 1.5 mm (수제 단조) · 은/주석 도금",
+      "fit_mm": "",
+      "weight_g": "미확인",
+      "spec_detail": "수제(이스탄불) · 좌손용 C4GL · 평바닥/볼록바닥 선택",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "가격: 공식 컬렉션 $150.00. 출처: soy.com.tr/collections/coffeeware.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 soy (soy türkiye) 소이 세즈베 c4 family (soy cezve c4 · 터키식 커피포트) c4 family (4잔 · 440 ml) 미확인 은도금·주석도금 선택 · 청동(soytunç) 손잡이 cezve 사용 용량 440 ml · 4잔 구리 1.5 mm (수제 단조) · 은/주석 도금 수제(이스탄불) · 좌손용 c4gl · 평바닥/볼록바닥 선택 가격: 공식 컬렉션 $150.00. 출처: soy.com.tr/collections/coffeeware."
+    },
+    {
+      "id": "stc-i-pro-1",
+      "major": "기타도구",
+      "medium": "STC (Specialty Turkish Coffee)",
+      "minor": "STC I Pro 1 수제 구리 세즈베 (Specialty Turkish Coffee · 1잔)",
+      "name": "STC I Pro 1 수제 구리 세즈베 (Specialty Turkish Coffee · 1잔)",
+      "category": "기타도구",
+      "brand": "STC (Specialty Turkish Coffee)",
+      "generation_variant": "STC I Pro ® 1 (1잔 · 50~90 ml 컵)",
+      "model_code": "미확인",
+      "colors": [
+        "은도금·주석도금 내부 선택 · 구리 외부"
+      ],
+      "colors_text": "은도금·주석도금 내부 선택 · 구리 외부",
+      "series": "STC I Pro",
+      "spec_size": "사용 컵 50–90 ml · Full capacity 150 ml / 5 oz",
+      "material": "수제 단조 구리 1.5 mm · 내부 은/주석 도금 · 특수 합금 손잡이",
+      "fit_mm": "",
+      "weight_g": "1 lb (제품 포장 기준)",
+      "spec_detail": "특허 출원 돔형 바닥(자연 난류 · 외부 교반 불필요) · 좁아진 목(거품 형성·끓임 없이) · 양쪽 스파우트(왼손·오른손 · 2잔 동시 추출) · 뉴올리언스 설계 · 튀르키예 수제",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "가격: $96.00–106.00 (구성 옵션 · 정가 기준 $109–119는 STC Pro 2 페이지 표기와 유사). 1년 보증(제조 결함). 출처: specialtyturkishcoffee.com/product/stcpro-1/.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 stc (specialty turkish coffee) stc i pro 1 수제 구리 세즈베 (specialty turkish coffee · 1잔) stc i pro ® 1 (1잔 · 50~90 ml 컵) 미확인 은도금·주석도금 내부 선택 · 구리 외부 stc i pro 사용 컵 50–90 ml · full capacity 150 ml / 5 oz 수제 단조 구리 1.5 mm · 내부 은/주석 도금 · 특수 합금 손잡이 1 lb (제품 포장 기준) 특허 출원 돔형 바닥(자연 난류 · 외부 교반 불필요) · 좁아진 목(거품 형성·끓임 없이) · 양쪽 스파우트(왼손·오른손 · 2잔 동시 추출) · 뉴올리언스 설계 · 튀르키예 수제 가격: $96.00–106.00 (구성 옵션 · 정가 기준 $109–119는 stc pro 2 페이지 표기와 유사). 1년 보증(제조 결함). 출처: specialtyturkishcoffee.com/product/stcpro-1/."
+    },
+    {
+      "id": "stc-i-pro-2",
+      "major": "기타도구",
+      "medium": "STC (Specialty Turkish Coffee)",
+      "minor": "STC I Pro 2 수제 구리 세즈베 (Specialty Turkish Coffee · 2잔)",
+      "name": "STC I Pro 2 수제 구리 세즈베 (Specialty Turkish Coffee · 2잔)",
+      "category": "기타도구",
+      "brand": "STC (Specialty Turkish Coffee)",
+      "generation_variant": "STC I Pro ® 2 (2잔)",
+      "model_code": "미확인",
+      "colors": [
+        "은도금·주석도금 내부 선택 · 구리 외부"
+      ],
+      "colors_text": "은도금·주석도금 내부 선택 · 구리 외부",
+      "series": "STC I Pro",
+      "spec_size": "2잔 · Full capacity 240 ml / 8 oz",
+      "material": "수제 단조 구리 1.5 mm · 내부 은/주석 도금 · 특수 합금 손잡이",
+      "fit_mm": "",
+      "weight_g": "미확인",
+      "spec_detail": "돔형 바닥·좁아진 목·양쪽 스파우트(2잔 동시) · 뉴올리언스 설계 · 튀르키예 수제",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "가격: 세일 $92.65–101.15 (원가 $109.00–119.00 표기). 출처: specialtyturkishcoffee.com/product/stcpro-2/.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 stc (specialty turkish coffee) stc i pro 2 수제 구리 세즈베 (specialty turkish coffee · 2잔) stc i pro ® 2 (2잔) 미확인 은도금·주석도금 내부 선택 · 구리 외부 stc i pro 2잔 · full capacity 240 ml / 8 oz 수제 단조 구리 1.5 mm · 내부 은/주석 도금 · 특수 합금 손잡이 돔형 바닥·좁아진 목·양쪽 스파우트(2잔 동시) · 뉴올리언스 설계 · 튀르키예 수제 가격: 세일 $92.65–101.15 (원가 $109.00–119.00 표기). 출처: specialtyturkishcoffee.com/product/stcpro-2/."
     }
   ]
 }

@@ -13,33 +13,35 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 340,
-      "farm_rows": 304,
+      "total": 396,
+      "farm_rows": 360,
       "region_rows": 36,
       "by_major": {
+        "에티오피아": 34,
         "브라질": 33,
         "콜롬비아": 27,
-        "에티오피아": 24,
+        "르완다": 26,
         "파나마": 22,
         "페루": 22,
         "코스타리카": 20,
         "인도네시아": 19,
         "대만": 16,
+        "부룬디": 15,
         "에콰도르": 14,
+        "예멘": 14,
         "과테말라": 13,
         "엘살바도르": 13,
+        "케냐": 13,
         "온두라스": 12,
         "중국": 12,
-        "케냐": 12,
-        "르완다": 11,
         "니카라과": 10,
         "멕시코": 10,
         "볼리비아": 9,
-        "부룬디": 9,
+        "탄자니아": 9,
+        "콩고민주공화국": 8,
         "인도": 7,
-        "탄자니아": 6,
-        "예멘": 5,
         "태국": 5,
+        "우간다": 4,
         "미국": 2,
         "베트남": 2,
         "동티모르": 1,
@@ -50,7 +52,7 @@
       },
       "by_verification": {
         "L3_AUTHORITATIVE": 71,
-        "L2_CROSS_CHECKED": 88,
+        "L2_CROSS_CHECKED": 144,
         "L1_UNVERIFIED": 181
       }
     },
@@ -139,6 +141,192 @@
     }
   },
   "taxonomy": [
+    {
+      "major": "🇪🇹 에티오피아",
+      "count": 34,
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "mediums": [
+        {
+          "medium": "시다마",
+          "count": 15,
+          "minors": [
+            {
+              "minor": "시다마 벤사 지역 대표",
+              "id": "et-sidama-bensa"
+            },
+            {
+              "minor": "Shantawene Washing Station",
+              "id": "et-shantawene"
+            },
+            {
+              "minor": "부라 카라모 · 하이시아 빌리지 (Haisia Village 74158)",
+              "id": "et-sidama-bura-haisia"
+            },
+            {
+              "minor": "Alo Coffee",
+              "id": "et-alo-coffee"
+            },
+            {
+              "minor": "Legesse Botasa Dikale",
+              "id": "et-legesse-botasa-dikale"
+            },
+            {
+              "minor": "Alo Coffee — CoE Ethiopia 2021 랏",
+              "id": "et-alo-coffee-coe2021"
+            },
+            {
+              "minor": "Basha",
+              "id": "et-basha-bekele"
+            },
+            {
+              "minor": "Mate",
+              "id": "et-mate-matiwos"
+            },
+            {
+              "minor": "Bukto",
+              "id": "et-bukto-dure"
+            },
+            {
+              "minor": "Bekele Yutute Gosoma",
+              "id": "et-bekele-yutute"
+            },
+            {
+              "minor": "Bekele Butusha Udumu",
+              "id": "et-bekele-butusha-udumu"
+            },
+            {
+              "minor": "Mitiku",
+              "id": "et-mitiku-kawiso"
+            },
+            {
+              "minor": "Sintayehu",
+              "id": "et-sintayehu-mesele"
+            },
+            {
+              "minor": "Samuel",
+              "id": "et-samuel-zarihun"
+            },
+            {
+              "minor": "Etenesh",
+              "id": "et-etenesh-gudura"
+            }
+          ]
+        },
+        {
+          "medium": "구지",
+          "count": 8,
+          "minors": [
+            {
+              "minor": "구지 지역 대표",
+              "id": "et-guji"
+            },
+            {
+              "minor": "Hambela Wamena Washing Station",
+              "id": "et-hambela-wamena"
+            },
+            {
+              "minor": "Uraga Washing Stations",
+              "id": "et-uraga"
+            },
+            {
+              "minor": "Ana Sora Washing Station",
+              "id": "et-anasora"
+            },
+            {
+              "minor": "Mormora Washing Station",
+              "id": "et-mormora"
+            },
+            {
+              "minor": "Shakiso Washing Station",
+              "id": "et-shakiso"
+            },
+            {
+              "minor": "Buku Abel Washing Station",
+              "id": "et-buku-abel"
+            },
+            {
+              "minor": "Raro Boda Wet Mill",
+              "id": "et-raro-boda"
+            }
+          ]
+        },
+        {
+          "medium": "게데브",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "Worka Sakaro Washing Station",
+              "id": "et-worka-sakaro"
+            },
+            {
+              "minor": "Halo Hartume Washing Station",
+              "id": "et-halo-hartume"
+            },
+            {
+              "minor": "Chelbesa Washing Station",
+              "id": "et-chelbessa"
+            },
+            {
+              "minor": "Banko Gotiti Cooperative/Washing Station",
+              "id": "et-banko-gotiti"
+            },
+            {
+              "minor": "Danche Washing Station",
+              "id": "et-danche"
+            }
+          ]
+        },
+        {
+          "medium": "예가체프",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "예가체프 지역 대표",
+              "id": "et-yirgacheffe"
+            },
+            {
+              "minor": "예가체프 코체레 지역 대표",
+              "id": "et-yirgacheffe-kochere"
+            },
+            {
+              "minor": "Konga Washing Station",
+              "id": "et-konga"
+            }
+          ]
+        },
+        {
+          "medium": "리무",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Biftu Gudina Cooperative",
+              "id": "et-biftu-gudina"
+            }
+          ]
+        },
+        {
+          "medium": "오로미야",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Mustefa",
+              "id": "et-mustefa-kediro"
+            }
+          ]
+        },
+        {
+          "medium": "웨스트 오모",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Gesha Village Coffee Estate",
+              "id": "et-gesha-village"
+            }
+          ]
+        }
+      ]
+    },
     {
       "major": "🇧🇷 브라질",
       "count": 33,
@@ -528,140 +716,196 @@
       ]
     },
     {
-      "major": "🇪🇹 에티오피아",
-      "count": 24,
-      "country": "에티오피아",
-      "flag": "🇪🇹",
+      "major": "🇷🇼 르완다",
+      "count": 26,
+      "country": "르완다",
+      "flag": "🇷🇼",
       "mediums": [
         {
-          "medium": "구지",
-          "count": 8,
-          "minors": [
-            {
-              "minor": "구지 지역 대표",
-              "id": "et-guji"
-            },
-            {
-              "minor": "Hambela Wamena Washing Station",
-              "id": "et-hambela-wamena"
-            },
-            {
-              "minor": "Uraga Washing Stations",
-              "id": "et-uraga"
-            },
-            {
-              "minor": "Ana Sora Washing Station",
-              "id": "et-anasora"
-            },
-            {
-              "minor": "Mormora Washing Station",
-              "id": "et-mormora"
-            },
-            {
-              "minor": "Shakiso Washing Station",
-              "id": "et-shakiso"
-            },
-            {
-              "minor": "Buku Abel Washing Station",
-              "id": "et-buku-abel"
-            },
-            {
-              "minor": "Raro Boda Wet Mill",
-              "id": "et-raro-boda"
-            }
-          ]
-        },
-        {
-          "medium": "시다마",
-          "count": 6,
-          "minors": [
-            {
-              "minor": "시다마 벤사 지역 대표",
-              "id": "et-sidama-bensa"
-            },
-            {
-              "minor": "Shantawene Washing Station",
-              "id": "et-shantawene"
-            },
-            {
-              "minor": "부라 카라모 · 하이시아 빌리지 (Haisia Village 74158)",
-              "id": "et-sidama-bura-haisia"
-            },
-            {
-              "minor": "Alo Coffee",
-              "id": "et-alo-coffee"
-            },
-            {
-              "minor": "Legesse Botasa Dikale",
-              "id": "et-legesse-botasa-dikale"
-            },
-            {
-              "minor": "Alo Coffee — CoE Ethiopia 2021 랏",
-              "id": "et-alo-coffee-coe2021"
-            }
-          ]
-        },
-        {
-          "medium": "게데브",
+          "medium": "서부 니야마셰케",
           "count": 5,
           "minors": [
             {
-              "minor": "Worka Sakaro Washing Station",
-              "id": "et-worka-sakaro"
+              "minor": "Kanzu 워싱스테이션",
+              "id": "rw-kanzu"
             },
             {
-              "minor": "Halo Hartume Washing Station",
-              "id": "et-halo-hartume"
+              "minor": "Nyagatare Washing Station",
+              "id": "rw-nyagatare-mahembe"
             },
             {
-              "minor": "Chelbesa Washing Station",
-              "id": "et-chelbessa"
+              "minor": "Murundo Coffee Washing Station",
+              "id": "rw-murundo"
             },
             {
-              "minor": "Banko Gotiti Cooperative/Washing Station",
-              "id": "et-banko-gotiti"
+              "minor": "Rwacof Mugonero",
+              "id": "rw-rwacof-mugonero"
             },
             {
-              "minor": "Danche Washing Station",
-              "id": "et-danche"
+              "minor": "Ngoma CWS",
+              "id": "rw-ngoma-cws"
             }
           ]
         },
         {
-          "medium": "예가체프",
-          "count": 3,
+          "medium": "남부 후예",
+          "count": 4,
           "minors": [
             {
-              "minor": "예가체프 지역 대표",
-              "id": "et-yirgacheffe"
+              "minor": "Huye Mountain Coffee",
+              "id": "rw-huye-mountain"
             },
             {
-              "minor": "예가체프 코체레 지역 대표",
-              "id": "et-yirgacheffe-kochere"
+              "minor": "K-Organics",
+              "id": "rw-k-organics"
             },
             {
-              "minor": "Konga Washing Station",
-              "id": "et-konga"
+              "minor": "Kibingo CWS",
+              "id": "rw-kibingo-cws"
+            },
+            {
+              "minor": "Rubona",
+              "id": "rw-rubona-mibirizi"
             }
           ]
         },
         {
-          "medium": "리무",
+          "medium": "남부 냐루구루",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Nyampinga Women's Cooperative",
+              "id": "rw-nyampinga"
+            },
+            {
+              "minor": "Busanze CWS",
+              "id": "rw-busanze-cws"
+            }
+          ]
+        },
+        {
+          "medium": "남부 무항가",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Cyeza Coffee Washing Station",
+              "id": "rw-cyeza-cws"
+            },
+            {
+              "minor": "Sholi CWS",
+              "id": "rw-sholi-cws"
+            }
+          ]
+        },
+        {
+          "medium": "북부 기쿰비",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Cooperative Mayogi",
+              "id": "rw-mayogi"
+            },
+            {
+              "minor": "Kalisimbi Kiwieds Coffee 2",
+              "id": "rw-kalisimbi-kiwieds"
+            }
+          ]
+        },
+        {
+          "medium": "북부 룰린도",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Buliza CWS",
+              "id": "rw-buliza-cws"
+            },
+            {
+              "minor": "Juru Coffee Rulindo",
+              "id": "rw-juru-coffee-rulindo"
+            }
+          ]
+        },
+        {
+          "medium": "서부 카롱기",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Gitesi Washing Station",
+              "id": "rw-gitesi"
+            },
+            {
+              "minor": "Twumba Coffee",
+              "id": "rw-twumba"
+            }
+          ]
+        },
+        {
+          "medium": "남부 냐마가베",
           "count": 1,
           "minors": [
             {
-              "minor": "Biftu Gudina Cooperative",
-              "id": "et-biftu-gudina"
+              "minor": "Kigeme CWS",
+              "id": "rw-kigeme-cws"
             }
           ]
         },
         {
-          "medium": "웨스트 오모",
+          "medium": "남부 카모니",
           "count": 1,
           "minors": [
             {
-              "minor": "Gesha Village Coffee Estate",
-              "id": "et-gesha-village"
+              "minor": "Kayumbu CWS",
+              "id": "rw-kayumbu-cws"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Ishema CWS",
+              "id": "rw-ishema-cws"
+            }
+          ]
+        },
+        {
+          "medium": "북부 가켄케",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Dukunde Kawa Cooperative",
+              "id": "rw-dukunde-kawa"
+            }
+          ]
+        },
+        {
+          "medium": "서부 루치로",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Mushonyi 워싱스테이션",
+              "id": "rw-mushonyi"
+            }
+          ]
+        },
+        {
+          "medium": "서부 응고로레로",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Ubuntu Ngororero CWS",
+              "id": "rw-ubuntu-ngororero-cws"
+            }
+          ]
+        },
+        {
+          "medium": "전역",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "르완다 전역",
+              "id": "rw"
             }
           ]
         }
@@ -1278,6 +1522,92 @@
       ]
     },
     {
+      "major": "🇧🇮 부룬디",
+      "count": 15,
+      "country": "부룬디",
+      "flag": "🇧🇮",
+      "mediums": [
+        {
+          "medium": "카얀자",
+          "count": 8,
+          "minors": [
+            {
+              "minor": "Heza Washing Station",
+              "id": "bi-heza"
+            },
+            {
+              "minor": "Nemba Washing Station",
+              "id": "bi-nemba"
+            },
+            {
+              "minor": "Masha 워싱스테이션",
+              "id": "bi-masha"
+            },
+            {
+              "minor": "Gahahe 워싱스테이션",
+              "id": "bi-gahahe"
+            },
+            {
+              "minor": "Gitwe 언덕",
+              "id": "bi-gitwe"
+            },
+            {
+              "minor": "Munkaze Coffee",
+              "id": "bi-munkaze"
+            },
+            {
+              "minor": "Gitwenge Coffee Washing Station",
+              "id": "bi-gitwenge"
+            },
+            {
+              "minor": "Kiririma Coffee Washing Station",
+              "id": "bi-kiririma"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 6,
+          "minors": [
+            {
+              "minor": "Horezo",
+              "id": "bi-horezo"
+            },
+            {
+              "minor": "Rugori",
+              "id": "bi-rugori"
+            },
+            {
+              "minor": "Kiryama",
+              "id": "bi-kiryama"
+            },
+            {
+              "minor": "Munyinya",
+              "id": "bi-munyinya"
+            },
+            {
+              "minor": "Kalico",
+              "id": "bi-kalico"
+            },
+            {
+              "minor": "Bugenyuzi",
+              "id": "bi-bugenyuzi"
+            }
+          ]
+        },
+        {
+          "medium": "무잉가",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Nyagishiru 워싱스테이션",
+              "id": "bi-nyagishiru-buhinyuza"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇪🇨 에콰도르",
       "count": 14,
       "country": "에콰도르",
@@ -1366,6 +1696,94 @@
             {
               "minor": "Finca Lugmapata",
               "id": "ec-finca-lugmapata"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇾🇪 예멘",
+      "count": 14,
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "mediums": [
+        {
+          "medium": "하이마",
+          "count": 8,
+          "minors": [
+            {
+              "minor": "Qima Coffee — Hayma 소농 파트너",
+              "id": "ye-al-hayma"
+            },
+            {
+              "minor": "Al Jabal Village 세군도",
+              "id": "ye-al-jabal"
+            },
+            {
+              "minor": "Aljidan",
+              "id": "ye-aljidan"
+            },
+            {
+              "minor": "Bait Yaseen",
+              "id": "ye-bait-yaseen"
+            },
+            {
+              "minor": "Maram Al-Yazji",
+              "id": "ye-maram-al-yazji"
+            },
+            {
+              "minor": "Yusuf Rumaim",
+              "id": "ye-yusuf-rumaim"
+            },
+            {
+              "minor": "Bait Alal",
+              "id": "ye-bait-alal"
+            },
+            {
+              "minor": "Yahya Al-Lahaba",
+              "id": "ye-yahya-al-lahaba"
+            }
+          ]
+        },
+        {
+          "medium": "마그립 안스",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Bani Ofair XV",
+              "id": "ye-bani-ofair"
+            },
+            {
+              "minor": "Bait Al Ofairi",
+              "id": "ye-bait-al-ofairi"
+            },
+            {
+              "minor": "Mohammed Zidan",
+              "id": "ye-mohammed-zidan"
+            }
+          ]
+        },
+        {
+          "medium": "하라즈",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Haraz",
+              "id": "ye-haraz"
+            },
+            {
+              "minor": "Bani Ismail 소농",
+              "id": "ye-ismaili"
+            }
+          ]
+        },
+        {
+          "medium": "바니 마타르",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Bani Matar 테라스 소농",
+              "id": "ye-mocha-matari"
             }
           ]
         }
@@ -1558,6 +1976,78 @@
       ]
     },
     {
+      "major": "🇰🇪 케냐",
+      "count": 13,
+      "country": "케냐",
+      "flag": "🇰🇪",
+      "mediums": [
+        {
+          "medium": "니에리",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "니에리 지역 대표",
+              "id": "ke-nyeri"
+            },
+            {
+              "minor": "Gatomboya Factory",
+              "id": "ke-gatomboya"
+            },
+            {
+              "minor": "Ndaro-ini Factory",
+              "id": "ke-ndaroini"
+            },
+            {
+              "minor": "Othaya Farmers Cooperative Society",
+              "id": "ke-othaya"
+            },
+            {
+              "minor": "Gathaithi Factory",
+              "id": "ke-gathaithi"
+            },
+            {
+              "minor": "Kagumoini Factory",
+              "id": "ke-kagumoini"
+            },
+            {
+              "minor": "Maguta Estate · Maguta Estate Mill",
+              "id": "ke-maguta-estate"
+            }
+          ]
+        },
+        {
+          "medium": "키린야가",
+          "count": 6,
+          "minors": [
+            {
+              "minor": "Karimikui Factory",
+              "id": "ke-karimikui"
+            },
+            {
+              "minor": "Kamwangi Factory",
+              "id": "ke-kamwangi"
+            },
+            {
+              "minor": "Kii Factory",
+              "id": "ke-kii"
+            },
+            {
+              "minor": "Kabare Farmers Cooperative Society",
+              "id": "ke-kabare"
+            },
+            {
+              "minor": "Kainamui Factory",
+              "id": "ke-kainamui"
+            },
+            {
+              "minor": "Guama Factory",
+              "id": "ke-guama"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇭🇳 온두라스",
       "count": 12,
       "country": "온두라스",
@@ -1718,174 +2208,6 @@
             {
               "minor": "Zuoyuan Farm",
               "id": "cn-zuoyuan-farm"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇰🇪 케냐",
-      "count": 12,
-      "country": "케냐",
-      "flag": "🇰🇪",
-      "mediums": [
-        {
-          "medium": "니에리",
-          "count": 6,
-          "minors": [
-            {
-              "minor": "니에리 지역 대표",
-              "id": "ke-nyeri"
-            },
-            {
-              "minor": "Gatomboya Factory",
-              "id": "ke-gatomboya"
-            },
-            {
-              "minor": "Ndaro-ini Factory",
-              "id": "ke-ndaroini"
-            },
-            {
-              "minor": "Othaya Farmers Cooperative Society",
-              "id": "ke-othaya"
-            },
-            {
-              "minor": "Gathaithi Factory",
-              "id": "ke-gathaithi"
-            },
-            {
-              "minor": "Kagumoini Factory",
-              "id": "ke-kagumoini"
-            }
-          ]
-        },
-        {
-          "medium": "키린야가",
-          "count": 6,
-          "minors": [
-            {
-              "minor": "Karimikui Factory",
-              "id": "ke-karimikui"
-            },
-            {
-              "minor": "Kamwangi Factory",
-              "id": "ke-kamwangi"
-            },
-            {
-              "minor": "Kii Factory",
-              "id": "ke-kii"
-            },
-            {
-              "minor": "Kabare Farmers Cooperative Society",
-              "id": "ke-kabare"
-            },
-            {
-              "minor": "Kainamui Factory",
-              "id": "ke-kainamui"
-            },
-            {
-              "minor": "Guama Factory",
-              "id": "ke-guama"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇷🇼 르완다",
-      "count": 11,
-      "country": "르완다",
-      "flag": "🇷🇼",
-      "mediums": [
-        {
-          "medium": "서부 니야마셰케",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "Kanzu 워싱스테이션",
-              "id": "rw-kanzu"
-            },
-            {
-              "minor": "Nyagatare Washing Station",
-              "id": "rw-nyagatare-mahembe"
-            },
-            {
-              "minor": "Murundo Coffee Washing Station",
-              "id": "rw-murundo"
-            }
-          ]
-        },
-        {
-          "medium": "서부 카롱기",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Gitesi Washing Station",
-              "id": "rw-gitesi"
-            },
-            {
-              "minor": "Twumba Coffee",
-              "id": "rw-twumba"
-            }
-          ]
-        },
-        {
-          "medium": "남부 냐루구루",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Nyampinga Women's Cooperative",
-              "id": "rw-nyampinga"
-            }
-          ]
-        },
-        {
-          "medium": "남부 후예",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Huye Mountain Coffee",
-              "id": "rw-huye-mountain"
-            }
-          ]
-        },
-        {
-          "medium": "북부 가켄케",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Dukunde Kawa Cooperative",
-              "id": "rw-dukunde-kawa"
-            }
-          ]
-        },
-        {
-          "medium": "북부 기쿰비",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Cooperative Mayogi",
-              "id": "rw-mayogi"
-            }
-          ]
-        },
-        {
-          "medium": "서부 루치로",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Mushonyi 워싱스테이션",
-              "id": "rw-mushonyi"
-            }
-          ]
-        },
-        {
-          "medium": "전역",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "르완다 전역",
-              "id": "rw"
             }
           ]
         }
@@ -2110,56 +2432,120 @@
       ]
     },
     {
-      "major": "🇧🇮 부룬디",
+      "major": "🇹🇿 탄자니아",
       "count": 9,
-      "country": "부룬디",
-      "flag": "🇧🇮",
+      "country": "탄자니아",
+      "flag": "🇹🇿",
       "mediums": [
         {
-          "medium": "카얀자",
-          "count": 8,
+          "medium": "카라투",
+          "count": 3,
           "minors": [
             {
-              "minor": "Heza Washing Station",
-              "id": "bi-heza"
+              "minor": "Blackburn Estate",
+              "id": "tz-blackburn"
             },
             {
-              "minor": "Nemba Washing Station",
-              "id": "bi-nemba"
+              "minor": "Edelweiss Estate",
+              "id": "tz-edelweiss"
             },
             {
-              "minor": "Masha 워싱스테이션",
-              "id": "bi-masha"
-            },
-            {
-              "minor": "Gahahe 워싱스테이션",
-              "id": "bi-gahahe"
-            },
-            {
-              "minor": "Gitwe 언덕",
-              "id": "bi-gitwe"
-            },
-            {
-              "minor": "Munkaze Coffee",
-              "id": "bi-munkaze"
-            },
-            {
-              "minor": "Gitwenge Coffee Washing Station",
-              "id": "bi-gitwenge"
-            },
-            {
-              "minor": "Kiririma Coffee Washing Station",
-              "id": "bi-kiririma"
+              "minor": "Acacia Hills Estate",
+              "id": "tz-acacia-hills"
             }
           ]
         },
         {
-          "medium": "무잉가",
+          "medium": "미확인",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Amkeni Gourmet Coffee Group",
+              "id": "tz-amkeni"
+            },
+            {
+              "minor": "Finagro",
+              "id": "tz-finagro"
+            }
+          ]
+        },
+        {
+          "medium": "킬리만자로",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Machare Coffee Estate",
+              "id": "tz-machare"
+            },
+            {
+              "minor": "Lyamungo Estate",
+              "id": "tz-lyamungo-estate"
+            }
+          ]
+        },
+        {
+          "medium": "송웨",
           "count": 1,
           "minors": [
             {
-              "minor": "Nyagishiru 워싱스테이션",
-              "id": "bi-nyagishiru-buhinyuza"
+              "minor": "Iyula AMCOS",
+              "id": "tz-iyula"
+            }
+          ]
+        },
+        {
+          "medium": "음베야",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "음베야·킬리만자로 지역 대표",
+              "id": "tz-mbeya"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇨🇩 콩고민주공화국",
+      "count": 8,
+      "country": "콩고민주공화국",
+      "flag": "🇨🇩",
+      "mediums": [
+        {
+          "medium": "북키부·남키부·이투리",
+          "count": 8,
+          "minors": [
+            {
+              "minor": "Café Izuba",
+              "id": "cd-cafe-izuba"
+            },
+            {
+              "minor": "Muungano",
+              "id": "cd-muungano"
+            },
+            {
+              "minor": "Diba",
+              "id": "cd-diba"
+            },
+            {
+              "minor": "Majirane",
+              "id": "cd-majirane"
+            },
+            {
+              "minor": "COPLACACA",
+              "id": "cd-coplacaca"
+            },
+            {
+              "minor": "Cat Kivu",
+              "id": "cd-cat-kivu"
+            },
+            {
+              "minor": "Olame",
+              "id": "cd-olame"
+            },
+            {
+              "minor": "Cookuru",
+              "id": "cd-cookuru"
             }
           ]
         }
@@ -2220,108 +2606,6 @@
       ]
     },
     {
-      "major": "🇹🇿 탄자니아",
-      "count": 6,
-      "country": "탄자니아",
-      "flag": "🇹🇿",
-      "mediums": [
-        {
-          "medium": "카라투",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "Blackburn Estate",
-              "id": "tz-blackburn"
-            },
-            {
-              "minor": "Edelweiss Estate",
-              "id": "tz-edelweiss"
-            },
-            {
-              "minor": "Acacia Hills Estate",
-              "id": "tz-acacia-hills"
-            }
-          ]
-        },
-        {
-          "medium": "송웨",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Iyula AMCOS",
-              "id": "tz-iyula"
-            }
-          ]
-        },
-        {
-          "medium": "음베야",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "음베야·킬리만자로 지역 대표",
-              "id": "tz-mbeya"
-            }
-          ]
-        },
-        {
-          "medium": "킬리만자로",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Machare Coffee Estate",
-              "id": "tz-machare"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇾🇪 예멘",
-      "count": 5,
-      "country": "예멘",
-      "flag": "🇾🇪",
-      "mediums": [
-        {
-          "medium": "하라즈",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Haraz",
-              "id": "ye-haraz"
-            },
-            {
-              "minor": "Bani Ismail 소농",
-              "id": "ye-ismaili"
-            }
-          ]
-        },
-        {
-          "medium": "하이마",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Qima Coffee — Hayma 소농 파트너",
-              "id": "ye-al-hayma"
-            },
-            {
-              "minor": "Al Jabal Village 세군도",
-              "id": "ye-al-jabal"
-            }
-          ]
-        },
-        {
-          "medium": "바니 마타르",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Bani Matar 테라스 소농",
-              "id": "ye-mocha-matari"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "major": "🇹🇭 태국",
       "count": 5,
       "country": "태국",
@@ -2362,6 +2646,54 @@
             {
               "minor": "Khun Chang Khian 고지농업연구훈련소",
               "id": "th-khun-chang-kian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇺🇬 우간다",
+      "count": 4,
+      "country": "우간다",
+      "flag": "🇺🇬",
+      "mediums": [
+        {
+          "medium": "분양가부",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "UGACOF Ltd",
+              "id": "ug-ugacof"
+            }
+          ]
+        },
+        {
+          "medium": "시론코",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Kenneth Barigye",
+              "id": "ug-kenneth-barigye"
+            }
+          ]
+        },
+        {
+          "medium": "시론코 · 르웬조리",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Mountain Harvest SMC Ltd",
+              "id": "ug-mountain-harvest"
+            }
+          ]
+        },
+        {
+          "medium": "음발레",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Darley Coffee",
+              "id": "ug-darley-coffee"
             }
           ]
         }
@@ -16842,6 +17174,2862 @@
       "verify_note": "단위유형: 광역 협동조합(2차 조직, 124개 기초 조합·11개 네트워크·2,800가구 연합) — 개별 농장 아님. 2026-12-24 허용 범위(마을 공동체·소농 협회)를 넘는 규모인지 마스터 판단 필요. 가구 수 홈 2,794 vs Nosotros 2,800 표기 차이. 고도·품종·가공 없음",
       "candidate_note": "단위유형: 광역 협동조합(2차 조직) — 124개 기초 조합·11개 네트워크·2,794가구(홈 표기; Nosotros 2,800가구) 연합, 개별 농장 아님(마스터 확정 반영 2026-12-25). 고도·품종·가공·점수 미확인. 2007 Comercio Justo 인증은 공식 연혁의 자기 서술로 인증기관 원본 아님. 가구 수 홈 2,794 vs Nosotros 2,800 표기 차이.",
       "next_step": "L1 유지: 고도·품종·가공·점수·농장 공식 출처 확보 시 재검증"
+    },
+    {
+      "id": "rw-k-organics",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "남부 후예",
+      "minor": "K-Organics",
+      "minor_kind": "farm",
+      "region_farm": "Huye District · Karama",
+      "farm_station": "K-Organics (소유 Evariste Karangwa)",
+      "altitude_m": "미확인",
+      "varieties": "Geisha (90.74 랏) · RABC15 (87.45 랏)",
+      "processes": "Anaerobic Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 남부 후예 k-organics farm huye district · karama k-organics (소유 evariste karangwa) 미확인 geisha (90.74 랏) · rabc15 (87.45 랏) anaerobic natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|huye-district-·-karama|k-organics",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/k-organics-1-A\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/k-organics---b\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/k-organics-2",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "7f632bab08129b68",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "K-Organics",
+      "grade_score": "Best of Rwanda 2026 Special Process 1위 90.74 (Geisha Anaerobic Natural) · RABC15 Anaerobic Natural 87.45",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "특별가공(Special Process) 1위. NAEB 보도: Evariste Karangwa 소유 K-Organics가 Special/Processed 부문 1위를 2년 연속 수상(2025·2026). 스페셜티 1위 랏 최고 낙찰가 $205.20/lb = 약 $452/kg(NAEB '최고 1kg당 US$452' 보도와 일치). 지역 Huye·Karama(공식 Origin). 고도·농장 규모 미기재.",
+      "candidate_note": "점수 표기: Geisha 랏 90.74(대표 score)와 RABC15 랏 87.45 병기 — RABC15 점수는 grade_score·auction 에 보존.",
+      "next_step": "",
+      "lot": {
+        "auction": "Geisha Anaerobic Natural — 랏 2026-GES-GATO A $205.20/lb(99.2 lb) · B $200.20/lb(211.6 lb) · 랏 2026-RAB-KABU-KARA(RABC15) $82.60/lb(460.8 lb)",
+        "crop_year": "2026",
+        "rank": "1",
+        "score": "90.74",
+        "lot_code": "2026-GES-GATO A/B · 2026-RAB-KABU-KARA"
+      }
+    },
+    {
+      "id": "rw-cyeza-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "남부 무항가",
+      "minor": "Cyeza Coffee Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Muhanga District · Cyeza · Kivumu · Bwiza",
+      "farm_station": "Cyeza Coffee Washing Station (Great Coffee Farmers Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Fully washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 남부 무항가 cyeza coffee washing station farm muhanga district · cyeza · kivumu · bwiza cyeza coffee washing station (great coffee farmers ltd) 미확인 red bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|muhanga-district-·-cyeza-·-kiv|cyeza-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/cyeza-cws-A",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "0b7b941c0726eee5",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Cyeza CWS",
+      "grade_score": "Best of Rwanda 2026 Fully Washed 1위 89.74 (Red Bourbon Fully Washed)",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Fully Washed 부문 1위. NAEB 보도에서도 89.74로 부문 1위 확인. Origin Muhanga-Cyeza-Kivumu-Bwiza.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 2A $51.40/lb(198.4 lb · Tomorrow Coffee Roasters) · 2B $43.40/lb(396.8 lb · Shenzhen Wugu Agricultural Products Trading)",
+        "crop_year": "2026",
+        "rank": "1",
+        "score": "89.74",
+        "lot_code": "Lot 2A / 2B"
+      }
+    },
+    {
+      "id": "rw-kibingo-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "남부 후예",
+      "minor": "Kibingo CWS",
+      "minor_kind": "farm",
+      "region_farm": "Nyesonga · Mavumba (지구 미기재)",
+      "farm_station": "Kibingo CWS (Abahuzamugambi Ba Kawa-Maraba Cooperative)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Fully washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 남부 후예 kibingo cws farm nyesonga · mavumba (지구 미기재) kibingo cws (abahuzamugambi ba kawa-maraba cooperative) 미확인 red bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|nyesonga-·-mavumba-(지구-미기재)|kibingo-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/kibingo-cws",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "386850776f7e1a02",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Kibingo CWS (Maraba)",
+      "grade_score": "Best of Rwanda 2026 Fully Washed 2위 89.48 (Nyesonga) · 7위 88.79 (Mavumba)",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "같은 이름의 부룬디 Kibingo CWS(카얀자 · 2017 CoE 1위)와 별개 — 병합 금지. 르완다는 'Abahuzamugambi Ba Kawa-Maraba Cooperative' 소속 Kibingo CWS(Origin Nyesonga·Mavumba).",
+      "candidate_note": "동명 별개: 르완다 Kibingo CWS(Abahuzamugambi Ba Kawa-Maraba Cooperative) ↔ 부룬디 Kibingo CWS(카얀자 · 2017 CoE 1위) — 병합 금지.",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 3-5A1/Lot No.1(Nyesonga) 89.48 $32.30/lb(652.6 lb · Shenzhen Wugu) · 랏 1-4A1/Lot No.2(Mavumba) 88.79 $23.20/lb(657.0 lb · Panda Coffee International)",
+        "crop_year": "2026",
+        "rank": "2",
+        "score": "89.48",
+        "lot_code": "3-5A1/Lot No.1 · 1-4A1/Lot No.2"
+      }
+    },
+    {
+      "id": "rw-rwacof-mugonero",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "서부 니야마셰케",
+      "minor": "Rwacof Mugonero",
+      "minor_kind": "farm",
+      "region_farm": "Mahembe · Mugonero (지구 미기재)",
+      "farm_station": "Rwacof Mugonero (Rwacof Exports Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Fully washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 서부 니야마셰케 rwacof mugonero farm mahembe · mugonero (지구 미기재) rwacof mugonero (rwacof exports ltd) 미확인 red bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|mahembe-·-mugonero-(지구-미기재)|rwacof-mugonero",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/rwacof-mugonero",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "9f207192875c8ef4",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Rwacof Mugonero",
+      "grade_score": "Best of Rwanda 2026 Fully Washed 3위 89.36",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Origin Mahembe 표기. 기존 DB `rw-nyagatare-mahembe`(Mahembe Coffee Washing Station)와 이름 유사하나 다른 스테이션(Rwacof Exports Mugonero) — 병합 금지.",
+      "candidate_note": "명칭 유사: Rwacof Mugonero(Mahembe) ↔ 기존 DB `rw-nyagatare-mahembe`(Nyagatare Washing Station · Mahembe Coffee) — 다른 스테이션, 병합 금지.",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 4-r1 $30.80/lb(595.2 lb · Shenzhen Wugu Agricultural Products Trading)",
+        "crop_year": "2026",
+        "rank": "3",
+        "score": "89.36",
+        "lot_code": "4-r1"
+      }
+    },
+    {
+      "id": "rw-ubuntu-ngororero-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "서부 응고로레로",
+      "minor": "Ubuntu Ngororero CWS",
+      "minor_kind": "farm",
+      "region_farm": "Ngororero (섹터 미기재)",
+      "farm_station": "Ubuntu Ngororero CWS (Ubuntu Coffee Company Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Anaerobic Honey",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 서부 응고로레로 ubuntu ngororero cws farm ngororero (섹터 미기재) ubuntu ngororero cws (ubuntu coffee company ltd) 미확인 red bourbon anaerobic honey 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|ngororero-(섹터-미기재)|ubuntu-ngororero-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/ubuntu---ngororero-cws-A",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "d3c75aac9e610855",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Ubuntu Ngororero CWS",
+      "grade_score": "Best of Rwanda 2026 Special Process 2위 90.02 (Red Bourbon Anaerobic Honey)",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "이름이 같은 `Ngororero CWS`(Rwacof Exports Ltd 소유 · Special Process 11위 88.11, Natural)와 소유사가 다른 별개 스테이션 — 병합 금지. 이번 회차 DB 후보에는 이 행만 포함(Ngororero CWS Rwacof 행 미포함).",
+      "candidate_note": "동명 별개(소유사 다름): Ubuntu Coffee Company Ltd 의 'Ubuntu Ngororero CWS'(90.02) ↔ Rwacof Exports Ltd 의 'Ngororero CWS'(88.11) — 이번 회차는 Ubuntu 행만 포함.",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 64 - A $120.60/lb(66.1 lb) · B $100.20/lb(187.4 lb) — Archers Coffee(UAE) 등",
+        "crop_year": "2026",
+        "rank": "2",
+        "score": "90.02",
+        "lot_code": "Lot 64 - A/B"
+      }
+    },
+    {
+      "id": "rw-sholi-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "남부 무항가",
+      "minor": "Sholi CWS",
+      "minor_kind": "farm",
+      "region_farm": "Cyeza (지구 미기재)",
+      "farm_station": "Sholi CWS (Abaterankunga Ba Sholi)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Anaerobic Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 남부 무항가 sholi cws farm cyeza (지구 미기재) sholi cws (abaterankunga ba sholi) 미확인 red bourbon anaerobic natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|cyeza-(지구-미기재)|sholi-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/sholi-cws",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "3ce35b99cb3a0f8e",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Sholi CWS",
+      "grade_score": "Best of Rwanda 2026 Special Process 3위 89.79",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Origin 'Cyeza' 표기 — Cyeza CWS(Great Coffee Farmers Ltd)와 셀/지명이 같을 뿐 운영 주체가 다른 별개 스테이션.",
+      "candidate_note": "지명 혼동: Sholi CWS 의 공식 Origin 'Cyeza' ↔ Cyeza CWS(Great Coffee Farmers Ltd, Muhanga District) — 운영 주체가 다른 별개 스테이션.",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 003 $33.40/lb(324.1 lb · Coffee Bean Supplies Company·85+ Artisan Coffee Roaster·CHG 手多多·PLOTCOFFEE)",
+        "crop_year": "2026",
+        "rank": "3",
+        "score": "89.79",
+        "lot_code": "003"
+      }
+    },
+    {
+      "id": "rw-busanze-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "남부 냐루구루",
+      "minor": "Busanze CWS",
+      "minor_kind": "farm",
+      "region_farm": "Busanze Sector · Nteko Cell · Ndatemwa Village",
+      "farm_station": "Busanze CWS (Impexcor Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Anaerobic Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 남부 냐루구루 busanze cws farm busanze sector · nteko cell · ndatemwa village busanze cws (impexcor ltd) 미확인 red bourbon anaerobic natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|busanze-sector-·-nteko-cell-·-|busanze-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/busanze-cws",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "df756cc52f886a56",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Busanze CWS",
+      "grade_score": "Best of Rwanda 2026 Special Process 4위 89.60",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Origin 신구까지 공식 표기(Busanze Sector, Nteko Cell, Ndatemwa Village).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 15/05/2026 $38.20/lb(306.4 lb · ONDE Coffee Roastery)",
+        "crop_year": "2026",
+        "rank": "4",
+        "score": "89.60",
+        "lot_code": "15/05/2026"
+      }
+    },
+    {
+      "id": "rw-ngoma-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "서부 니야마셰케",
+      "minor": "Ngoma CWS",
+      "minor_kind": "farm",
+      "region_farm": "Bushekeri (지구 미기재)",
+      "farm_station": "Ngoma CWS (Baho Coffee Company Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 서부 니야마셰케 ngoma cws farm bushekeri (지구 미기재) ngoma cws (baho coffee company ltd) 미확인 red bourbon natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|bushekeri-(지구-미기재)|ngoma-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/ngoma-cws",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "81e310aaa2dabcb3",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Ngoma CWS",
+      "grade_score": "Best of Rwanda 2026 Special Process 5위 89.43 (Red Bourbon Natural)",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Natural 부문 1위 격. Origin Bushekeri.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 01 $54.80/lb(308.6 lb · Comansa Inc.·Lowkey Coffee)",
+        "crop_year": "2026",
+        "rank": "5",
+        "score": "89.43",
+        "lot_code": "01"
+      }
+    },
+    {
+      "id": "rw-kalisimbi-kiwieds",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "북부 기쿰비",
+      "minor": "Kalisimbi Kiwieds Coffee 2",
+      "minor_kind": "farm",
+      "region_farm": "Nyamiyaga (지구 미기재)",
+      "farm_station": "Kalisimbi Kiwieds Coffee 2 (Dallas Investment Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Anaerobic Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 북부 기쿰비 kalisimbi kiwieds coffee 2 farm nyamiyaga (지구 미기재) kalisimbi kiwieds coffee 2 (dallas investment ltd) 미확인 red bourbon anaerobic natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|nyamiyaga-(지구-미기재)|kalisimbi-kiwieds",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/kalisimbi-kiwieds-coffee-2",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "cd5f658bff55f5c6",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Kalisimbi Kiwieds Coffee 2",
+      "grade_score": "Best of Rwanda 2026 Special Process 6위 89.21",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "랏 이름에 '2'가 붙은 공식 표기 (Kiwieds Coffee 2). Origin Nyamiyaga.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 4 $33.00/lb(251.3 lb · Coffee Bean Supplies Company·85+ Artisan Coffee Roaster)",
+        "crop_year": "2026",
+        "rank": "6",
+        "score": "89.21",
+        "lot_code": "Lot 4"
+      }
+    },
+    {
+      "id": "rw-kigeme-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "남부 냐마가베",
+      "minor": "Kigeme CWS",
+      "minor_kind": "farm",
+      "region_farm": "지구 미기재",
+      "farm_station": "Kigeme CWS (Caferwa Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Fully washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 남부 냐마가베 kigeme cws farm 지구 미기재 kigeme cws (caferwa ltd) 미확인 red bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|지구-미기재|kigeme-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/kigeme-cws",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "436832b2f0ff7e6f",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Kigeme CWS",
+      "grade_score": "Best of Rwanda 2026 Fully Washed 4위 89.12",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Caferwa Ltd 소속. 고도·지구 미기재.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 CAF004/1504/2026/FW $30.40/lb(302.0 lb · Hara Kako)",
+        "crop_year": "2026",
+        "rank": "4",
+        "score": "89.12",
+        "lot_code": "CAF004/1504/2026/FW"
+      }
+    },
+    {
+      "id": "rw-kayumbu-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "남부 카모니",
+      "minor": "Kayumbu CWS",
+      "minor_kind": "farm",
+      "region_farm": "Kayumbu (지구 미기재)",
+      "farm_station": "Kayumbu CWS (Rwacof Exports Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Fully washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 남부 카모니 kayumbu cws farm kayumbu (지구 미기재) kayumbu cws (rwacof exports ltd) 미확인 red bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|kayumbu-(지구-미기재)|kayumbu-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/kayumbu-cws",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "b5a3a7ac99331530",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Kayumbu CWS",
+      "grade_score": "Best of Rwanda 2026 Fully Washed 5위 89.07",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Origin Kayumbu. Rwacof Exports 소속.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 29 $28.90/lb(623.9 lb · Brew92)",
+        "crop_year": "2026",
+        "rank": "5",
+        "score": "89.07",
+        "lot_code": "29"
+      }
+    },
+    {
+      "id": "rw-ishema-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "미확인",
+      "minor": "Ishema CWS",
+      "minor_kind": "farm",
+      "region_farm": "Kigoma Sector (지구 미기재)",
+      "farm_station": "Ishema CWS (Horizon Supreme Coffee Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Anaerobic Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 미확인 ishema cws farm kigoma sector (지구 미기재) ishema cws (horizon supreme coffee ltd) red bourbon anaerobic natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|kigoma-sector-(지구-미기재)|ishema-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/ishema-cws",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "12a151c9cd3af380",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Ishema CWS",
+      "grade_score": "Best of Rwanda 2026 Special Process 7위 88.83",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Origin Kigoma Sector.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 07/05/2026 $28.70/lb(454.2 lb · Shenzhen Wugu Agricultural Products Trading)",
+        "crop_year": "2026",
+        "rank": "7",
+        "score": "88.83",
+        "lot_code": "07/05/2026"
+      }
+    },
+    {
+      "id": "rw-buliza-cws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "북부 룰린도",
+      "minor": "Buliza CWS",
+      "minor_kind": "farm",
+      "region_farm": "지구 미기재",
+      "farm_station": "Buliza CWS (Caferwa Ltd)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Fully washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 북부 룰린도 buliza cws farm 지구 미기재 buliza cws (caferwa ltd) 미확인 red bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|지구-미기재|buliza-cws",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/buliza-cws",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "373ac45a87abdb1f",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Buliza CWS",
+      "grade_score": "Best of Rwanda 2026 Fully Washed 6위 88.90",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Caferwa Ltd 소속. 고도·지구 미기재.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 CAF005/1004/2026/FW $30.20/lb(330.7 lb · China Road and Bridge Corporation)",
+        "crop_year": "2026",
+        "rank": "6",
+        "score": "88.90",
+        "lot_code": "CAF005/1004/2026/FW"
+      }
+    },
+    {
+      "id": "rw-juru-coffee-rulindo",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "북부 룰린도",
+      "minor": "Juru Coffee Rulindo",
+      "minor_kind": "farm",
+      "region_farm": "Cyinzuzi · Rulindo (지구 미기재)",
+      "farm_station": "Juru Coffee Rulindo (NAEB · 국가농수출개발청)",
+      "altitude_m": "미확인",
+      "varieties": "Mibirizi",
+      "processes": "Fully washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 북부 룰린도 juru coffee rulindo farm cyinzuzi · rulindo (지구 미기재) juru coffee rulindo (naeb · 국가농수출개발청) 미확인 mibirizi fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|cyinzuzi-·-rulindo-(지구-미기재)|juru-coffee-rulindo",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/juru-coffee-rulindo-2",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "c90c397acc837cc3",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Juru Coffee Rulindo",
+      "grade_score": "Best of Rwanda 2026 Mibirizi 비경쟁 카테고리 1위 (점수 미공개) · $132.50/lb",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "2026 BOR 경매의 첫 'Rwanda Mibirizi' 초청 카테고리(비경쟁 · 국제심사단 특별 시음). 점수 미공개 → score 공란(미확인). NAEB 출품.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Mibirizi 비경쟁 초청 카테고리 랏 Mib02 $132.50/lb(27.67 lb · COFFEE COUNTY Co., Ltd.)",
+        "crop_year": "2026",
+        "rank": "1",
+        "score": "",
+        "lot_code": "Mib02"
+      }
+    },
+    {
+      "id": "rw-rubona-mibirizi",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "남부 후예",
+      "minor": "Rubona",
+      "minor_kind": "farm",
+      "region_farm": "Rusatira (지구 미기재)",
+      "farm_station": "Rubona (NAEB · 국가농수출개발청)",
+      "altitude_m": "미확인",
+      "varieties": "Mibirizi",
+      "processes": "Natural · Fully washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 남부 후예 rubona farm rusatira (지구 미기재) rubona (naeb · 국가농수출개발청) 미확인 mibirizi natural · fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "rw|rusatira-(지구-미기재)|rubona-mibirizi",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Rwanda 경매 플랫폼)] https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026\n[1차|국가기관 공식(NAEB)] https://www.naeb.gov.rw/1/updates/news-detail/naeb-crowns-top-coffees-at-best-of-rwanda-2026-setting-sights-on-higher-export-revenues\n[2차|국가기관 보도(NAEB 2026-10-22)] https://www.naeb.gov.rw/1/updates/news-detail/best-of-rwanda-coffee-fetches-record-rwf670000-on-a-kilo\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/rubona-1\n[1차|기관 공식(랏 페이지)] https://bestofrwandacoffee.com/en/lots/rubona",
+      "field_sources": "품종·가공·점수·순위·낙찰=Best of Rwanda 2026 공식 경매 결과 / 소유·지역=공식 랏 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "3561165a549aae23",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Rubona (Mibirizi)",
+      "grade_score": "Best of Rwanda 2026 Mibirizi 비경쟁 카테고리 Natural 2위 · Fully washed 3위 (점수 미공개)",
+      "source_grade": "기관 공식(NAEB + Best of Rwanda)",
+      "verify_source": "NAEB(르완다 국가농수출개발청) + Best of Rwanda 2026 경매 플랫폼",
+      "verify_url": "https://bestofrwandacoffee.com/en/lots/auction/best-of-rwanda-auction-2026",
+      "verify_note": "Mibirizi 초청 카테고리(비경쟁) — 점수는 공개되지 않아 score 공란. Rubona의 Natural(Mib04)·Fully washed(Mib01) 두 랏 모두 등재, NAEB 출품.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Mibirizi Natural(Mib04) $110.20/lb(24.8 lb · Ecofarm Coffee) · Fully washed(Mib01) $100.20/lb(16.2 lb · LAB COFFEE & ROASTERS)",
+        "crop_year": "2026",
+        "rank": "2",
+        "score": "",
+        "lot_code": "Mib04 · Mib01"
+      }
+    },
+    {
+      "id": "ye-aljidan",
+      "major": "🇾🇪 예멘",
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "medium": "하이마",
+      "minor": "Aljidan",
+      "minor_kind": "farm",
+      "region_farm": "Hayma Kharijiya",
+      "farm_station": "Aljidan (랏 Aljidan XV · Aljidan)",
+      "altitude_m": "미확인",
+      "varieties": "Yemenia",
+      "processes": "Alchemy XV (공식 표기) · 별도 랏 Aljidan Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇾🇪 예멘 예멘 🇾🇪 하이마 aljidan farm hayma kharijiya aljidan (랏 aljidan xv · aljidan) 미확인 yemenia alchemy xv (공식 표기) · 별도 랏 aljidan natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ye|hayma-kharijiya|aljidan",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Best of Yemen 2026 결과표)] https://allianceforcoffeeexcellence.org/best-of-yemen-2026/\n[2차|경매 집계(Roast to Cup)] https://roasttocup.coffee/markets/auctions/best-of-yemen-2026/",
+      "field_sources": "품종·가공·점수·순위·낙찰=ACE Best of Yemen 2026 공식 결과표 / 지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "c86bcacd27cff317",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Aljidan (랏 Aljidan XV · Aljidan)",
+      "grade_score": "Best of Yemen 2026 1위 90.22 (Yemenia Alchemy XV) · 최고가 $435.00/lb",
+      "source_grade": "기관 공식(ACE + Qima)",
+      "verify_source": "ACE(Alliance for Coffee Excellence) + Qima Coffee",
+      "verify_url": "https://allianceforcoffeeexcellence.org/best-of-yemen-2026/",
+      "verify_note": "대회 1위 · 최고 낙찰가. 풍미(공식): Coffee Blossom, Cherry, Mango, Blueberry Jam, Honey, Rhubarb, Sage. 같은 생산자 'Aljidan'이 29위(87.60, Natural)에도 올라 별개 랏으로 병기.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Aljidan XV $435.00/lb(86.09 lb · Rays-Olala-Out of line) · Aljidan(29위 Natural) $33.50/lb(191 lb)",
+        "crop_year": "2026",
+        "rank": "1",
+        "score": "90.22",
+        "lot_code": "1 · 29"
+      }
+    },
+    {
+      "id": "ye-bait-yaseen",
+      "major": "🇾🇪 예멘",
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "medium": "하이마",
+      "minor": "Bait Yaseen",
+      "minor_kind": "farm",
+      "region_farm": "Hayma Dakhiliya",
+      "farm_station": "Bait Yaseen (랏 Bait Yaseen XI · Bait Yaseen Honey)",
+      "altitude_m": "미확인",
+      "varieties": "Yemenia",
+      "processes": "Alchemy XI · Carbonic Honey",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇾🇪 예멘 예멘 🇾🇪 하이마 bait yaseen farm hayma dakhiliya bait yaseen (랏 bait yaseen xi · bait yaseen honey) 미확인 yemenia alchemy xi · carbonic honey 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ye|hayma-dakhiliya|bait-yaseen",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Best of Yemen 2026 결과표)] https://allianceforcoffeeexcellence.org/best-of-yemen-2026/\n[2차|경매 집계(Roast to Cup)] https://roasttocup.coffee/markets/auctions/best-of-yemen-2026/",
+      "field_sources": "품종·가공·점수·순위·낙찰=ACE Best of Yemen 2026 공식 결과표 / 지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "fb6290e14af2c100",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bait Yaseen (랏 Bait Yaseen XI · Bait Yaseen Honey)",
+      "grade_score": "Best of Yemen 2026 2위 90.09 (Alchemy XI) · 4위 89.21 (Carbonic Honey)",
+      "source_grade": "기관 공식(ACE + Qima)",
+      "verify_source": "ACE(Alliance for Coffee Excellence) + Qima Coffee",
+      "verify_url": "https://allianceforcoffeeexcellence.org/best-of-yemen-2026/",
+      "verify_note": "두 랏 모두 4위 안. 공식 가공 표기: XI=Alchemy XI, Honey=Yemenia Carbonic Honey.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Bait Yaseen XI 90.09 $92.50/lb(191 lb) · Bait Yaseen Honey 89.21 $150.50/lb(50 lb) — Awtad aldar(C&B coffee roasters) / ANDES",
+        "crop_year": "2026",
+        "rank": "2",
+        "score": "90.09",
+        "lot_code": "2 · 4"
+      }
+    },
+    {
+      "id": "ye-maram-al-yazji",
+      "major": "🇾🇪 예멘",
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "medium": "하이마",
+      "minor": "Maram Al-Yazji",
+      "minor_kind": "farm",
+      "region_farm": "Hayma Dakhiliya",
+      "farm_station": "Maram Al-Yazji",
+      "altitude_m": "미확인",
+      "varieties": "Yemenia",
+      "processes": "Deep Fermentation",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇾🇪 예멘 예멘 🇾🇪 하이마 maram al-yazji farm hayma dakhiliya 미확인 yemenia deep fermentation 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ye|hayma-dakhiliya|maram-al-yazji",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Best of Yemen 2026 결과표)] https://allianceforcoffeeexcellence.org/best-of-yemen-2026/\n[2차|경매 집계(Roast to Cup)] https://roasttocup.coffee/markets/auctions/best-of-yemen-2026/",
+      "field_sources": "품종·가공·점수·순위·낙찰=ACE Best of Yemen 2026 공식 결과표 / 지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "f4bc66aad3147704",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Maram Al-Yazji",
+      "grade_score": "Best of Yemen 2026 3위 90.01 (Yemenia Deep Fermentation)",
+      "source_grade": "기관 공식(ACE + Qima)",
+      "verify_source": "ACE(Alliance for Coffee Excellence) + Qima Coffee",
+      "verify_url": "https://allianceforcoffeeexcellence.org/best-of-yemen-2026/",
+      "verify_note": "3위. 90점 이상 3랏 중 하나.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 3 $115.50/lb(107 lb · Taith Coffee)",
+        "crop_year": "2026",
+        "rank": "3",
+        "score": "90.01",
+        "lot_code": "3"
+      }
+    },
+    {
+      "id": "ye-yusuf-rumaim",
+      "major": "🇾🇪 예멘",
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "medium": "하이마",
+      "minor": "Yusuf Rumaim",
+      "minor_kind": "farm",
+      "region_farm": "Hayma Kharijiya",
+      "farm_station": "Yusuf Rumaim",
+      "altitude_m": "미확인",
+      "varieties": "Yemenia",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇾🇪 예멘 예멘 🇾🇪 하이마 yusuf rumaim farm hayma kharijiya 미확인 yemenia natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ye|hayma-kharijiya|yusuf-rumaim",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Best of Yemen 2026 결과표)] https://allianceforcoffeeexcellence.org/best-of-yemen-2026/\n[2차|경매 집계(Roast to Cup)] https://roasttocup.coffee/markets/auctions/best-of-yemen-2026/",
+      "field_sources": "품종·가공·점수·순위·낙찰=ACE Best of Yemen 2026 공식 결과표 / 지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "b422debb6adb2d11",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Yusuf Rumaim",
+      "grade_score": "Best of Yemen 2026 5위 89.00 (Yemenia Natural)",
+      "source_grade": "기관 공식(ACE + Qima)",
+      "verify_source": "ACE(Alliance for Coffee Excellence) + Qima Coffee",
+      "verify_url": "https://allianceforcoffeeexcellence.org/best-of-yemen-2026/",
+      "verify_note": "국내 로스터리(Ruber.Roastery) 낙찰 랏.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 5 $140.50/lb(48 lb · Ruber.Roastery(대한민국))",
+        "crop_year": "2026",
+        "rank": "5",
+        "score": "89.00",
+        "lot_code": "5"
+      }
+    },
+    {
+      "id": "ye-bait-alal",
+      "major": "🇾🇪 예멘",
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "medium": "하이마",
+      "minor": "Bait Alal",
+      "minor_kind": "farm",
+      "region_farm": "Hayma Kharijiya",
+      "farm_station": "Bait Alal (랏 Bait Alal XCI · Bait Alal XV)",
+      "altitude_m": "미확인",
+      "varieties": "Yemenia",
+      "processes": "Alchemy XCI · Alchemy XV",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇾🇪 예멘 예멘 🇾🇪 하이마 bait alal farm hayma kharijiya bait alal (랏 bait alal xci · bait alal xv) 미확인 yemenia alchemy xci · alchemy xv 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ye|hayma-kharijiya|bait-alal",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Best of Yemen 2026 결과표)] https://allianceforcoffeeexcellence.org/best-of-yemen-2026/\n[2차|경매 집계(Roast to Cup)] https://roasttocup.coffee/markets/auctions/best-of-yemen-2026/",
+      "field_sources": "품종·가공·점수·순위·낙찰=ACE Best of Yemen 2026 공식 결과표 / 지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "f328025adbbe2fe9",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bait Alal (랏 Bait Alal XCI · Bait Alal XV)",
+      "grade_score": "Best of Yemen 2026 6위 89.00 (Alchemy XCI) · 30위 87.58 (Alchemy XV)",
+      "source_grade": "기관 공식(ACE + Qima)",
+      "verify_source": "ACE(Alliance for Coffee Excellence) + Qima Coffee",
+      "verify_url": "https://allianceforcoffeeexcellence.org/best-of-yemen-2026/",
+      "verify_note": "같은 생산자 두 랏(6위·30위). 공식 가공 표기 Alchemy XCI / XV.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Bait Alal XCI 89.00 $90.50/lb(202 lb · Decameron coffee 十日谈) · Bait Alal XV 87.58 $70.50/lb(191 lb · 30 Wat Company)",
+        "crop_year": "2026",
+        "rank": "6",
+        "score": "89.00",
+        "lot_code": "6 · 30"
+      }
+    },
+    {
+      "id": "ye-bani-ofair",
+      "major": "🇾🇪 예멘",
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "medium": "마그립 안스",
+      "minor": "Bani Ofair XV",
+      "minor_kind": "farm",
+      "region_farm": "Maghrib Ans",
+      "farm_station": "Bani Ofair XV",
+      "altitude_m": "미확인",
+      "varieties": "Kent",
+      "processes": "Alchemy XV",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇾🇪 예멘 예멘 🇾🇪 마그립 안스 bani ofair xv farm maghrib ans 미확인 kent alchemy xv 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ye|maghrib-ans|bani-ofair",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Best of Yemen 2026 결과표)] https://allianceforcoffeeexcellence.org/best-of-yemen-2026/\n[2차|경매 집계(Roast to Cup)] https://roasttocup.coffee/markets/auctions/best-of-yemen-2026/",
+      "field_sources": "품종·가공·점수·순위·낙찰=ACE Best of Yemen 2026 공식 결과표 / 지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "d031b05488e824d8",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bani Ofair XV",
+      "grade_score": "Best of Yemen 2026 7위 88.83 (Kent Alchemy XV)",
+      "source_grade": "기관 공식(ACE + Qima)",
+      "verify_source": "ACE(Alliance for Coffee Excellence) + Qima Coffee",
+      "verify_url": "https://allianceforcoffeeexcellence.org/best-of-yemen-2026/",
+      "verify_note": "Maghrib Ans 지역 Kent 품종. 같은 지역 Bani Zaidan·Bait Al Ofairi 등과 별개 생산자.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 7 $61.50/lb(191 lb · talecups)",
+        "crop_year": "2026",
+        "rank": "7",
+        "score": "88.83",
+        "lot_code": "7"
+      }
+    },
+    {
+      "id": "ye-bait-al-ofairi",
+      "major": "🇾🇪 예멘",
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "medium": "마그립 안스",
+      "minor": "Bait Al Ofairi",
+      "minor_kind": "farm",
+      "region_farm": "Maghrib Ans",
+      "farm_station": "Bait Al Ofairi",
+      "altitude_m": "미확인",
+      "varieties": "Kent",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇾🇪 예멘 예멘 🇾🇪 마그립 안스 bait al ofairi farm maghrib ans 미확인 kent natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ye|maghrib-ans|bait-al-ofairi",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Best of Yemen 2026 결과표)] https://allianceforcoffeeexcellence.org/best-of-yemen-2026/\n[2차|경매 집계(Roast to Cup)] https://roasttocup.coffee/markets/auctions/best-of-yemen-2026/",
+      "field_sources": "품종·가공·점수·순위·낙찰=ACE Best of Yemen 2026 공식 결과표 / 지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "11a16d1930e4e5d0",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bait Al Ofairi",
+      "grade_score": "Best of Yemen 2026 8위 88.65 (Kent Natural)",
+      "source_grade": "기관 공식(ACE + Qima)",
+      "verify_source": "ACE(Alliance for Coffee Excellence) + Qima Coffee",
+      "verify_url": "https://allianceforcoffeeexcellence.org/best-of-yemen-2026/",
+      "verify_note": "Maghrib Ans 지역.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 8 $84.50/lb(73 lb · Slope Roastery)",
+        "crop_year": "2026",
+        "rank": "8",
+        "score": "88.65",
+        "lot_code": "8"
+      }
+    },
+    {
+      "id": "ye-yahya-al-lahaba",
+      "major": "🇾🇪 예멘",
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "medium": "하이마",
+      "minor": "Yahya Al-Lahaba",
+      "minor_kind": "farm",
+      "region_farm": "Hayma Kharijiya",
+      "farm_station": "Yahya Al-Lahaba",
+      "altitude_m": "미확인",
+      "varieties": "Yemenia",
+      "processes": "Deep Fermentation",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇾🇪 예멘 예멘 🇾🇪 하이마 yahya al-lahaba farm hayma kharijiya 미확인 yemenia deep fermentation 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ye|hayma-kharijiya|yahya-al-lahaba",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Best of Yemen 2026 결과표)] https://allianceforcoffeeexcellence.org/best-of-yemen-2026/\n[2차|경매 집계(Roast to Cup)] https://roasttocup.coffee/markets/auctions/best-of-yemen-2026/",
+      "field_sources": "품종·가공·점수·순위·낙찰=ACE Best of Yemen 2026 공식 결과표 / 지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "f0c6f81b02e0f575",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Yahya Al-Lahaba",
+      "grade_score": "Best of Yemen 2026 9위 88.40 (Yemenia Deep Fermentation)",
+      "source_grade": "기관 공식(ACE + Qima)",
+      "verify_source": "ACE(Alliance for Coffee Excellence) + Qima Coffee",
+      "verify_url": "https://allianceforcoffeeexcellence.org/best-of-yemen-2026/",
+      "verify_note": "Hayma Kharijiya 지역.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 9 $95.50/lb(62 lb · Albhaa Roastery)",
+        "crop_year": "2026",
+        "rank": "9",
+        "score": "88.40",
+        "lot_code": "9"
+      }
+    },
+    {
+      "id": "ye-mohammed-zidan",
+      "major": "🇾🇪 예멘",
+      "country": "예멘",
+      "flag": "🇾🇪",
+      "medium": "마그립 안스",
+      "minor": "Mohammed Zidan",
+      "minor_kind": "farm",
+      "region_farm": "Maghrib Ans",
+      "farm_station": "Mohammed Zidan",
+      "altitude_m": "미확인",
+      "varieties": "SL28",
+      "processes": "Deep Fermentation",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇾🇪 예멘 예멘 🇾🇪 마그립 안스 mohammed zidan farm maghrib ans 미확인 sl28 deep fermentation 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ye|maghrib-ans|mohammed-zidan",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Best of Yemen 2026 결과표)] https://allianceforcoffeeexcellence.org/best-of-yemen-2026/\n[2차|경매 집계(Roast to Cup)] https://roasttocup.coffee/markets/auctions/best-of-yemen-2026/",
+      "field_sources": "품종·가공·점수·순위·낙찰=ACE Best of Yemen 2026 공식 결과표 / 지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "7685d55949d96990",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Mohammed Zidan",
+      "grade_score": "Best of Yemen 2026 10위 88.26 (SL28 Deep Fermentation)",
+      "source_grade": "기관 공식(ACE + Qima)",
+      "verify_source": "ACE(Alliance for Coffee Excellence) + Qima Coffee",
+      "verify_url": "https://allianceforcoffeeexcellence.org/best-of-yemen-2026/",
+      "verify_note": "예멘 랏 중 드문 SL28 품종 표기(공식 결과표).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "랏 10 $110.50/lb(61 lb · Prussian Blue Coffee)",
+        "crop_year": "2026",
+        "rank": "10",
+        "score": "88.26",
+        "lot_code": "10"
+      }
+    },
+    {
+      "id": "et-basha-bekele",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Basha",
+      "minor_kind": "farm",
+      "region_farm": "Sidama (동시다마 Bensa 워레다 · DCN) · Basha",
+      "farm_station": "Basha (Basha Bekele Butusha)",
+      "altitude_m": "미확인",
+      "varieties": "74158",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 basha farm sidama (동시다마 bensa 워레다 · dcn) · basha basha (basha bekele butusha) 미확인 74158 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama (동시다마 bensa 워레다 · dcn)|basha-bekele",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/\n[2차|전문지 보도(Daily Coffee News 2024-09-05 — Basha Bensa woreda)] https://dailycoffeenews.com/2024/09/05/california-roaster-makes-record-bid-of-445-lb-at-ethiopia-cup-of-excellence/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "ef1b32a712e264df",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Basha",
+      "grade_score": "CoE Ethiopia 2024 1위 90.50 (Natural · 74158)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "1A $445/lb는 CoE 역대 최고가(약 $980.64/kg). DCN(2024-09-05)은 생산지 'East Sidama, Bensa woreda'로 보도 — ACE 표는 Sidama만 표기. 공식 가공 Natural · 품종 74158.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "1A $445.00/lb(198.42 lb · Angelino's Coffee) · 1B $350.10/lb(231.49 lb · Orsir International·SAZA COFFEE)",
+        "crop_year": "2024",
+        "rank": "1",
+        "score": "90.50",
+        "lot_code": "1A · 1B"
+      }
+    },
+    {
+      "id": "et-mate-matiwos",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Mate",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Mate",
+      "farm_station": "Mate (Mate Matiwos Lamisa)",
+      "altitude_m": "미확인",
+      "varieties": "74158",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 mate farm sidama · mate mate (mate matiwos lamisa) 미확인 74158 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|mate-matiwos",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "429e73a7896b9ecc",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Mate",
+      "grade_score": "CoE Ethiopia 2024 2위 90.13 (Natural · 74158)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "2위(90.13). 74158 Natural · Sidama.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "2A $90.10/lb(661.39 lb · Sulalat Coffee Trading) · 2B $89.10/lb(694.46 lb · ORO ROASTERS)",
+        "crop_year": "2024",
+        "rank": "2",
+        "score": "90.13",
+        "lot_code": "2A · 2B"
+      }
+    },
+    {
+      "id": "et-bukto-dure",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Bukto",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Bukto",
+      "farm_station": "Bukto (Bukto Dure Bore)",
+      "altitude_m": "미확인",
+      "varieties": "74158",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 bukto farm sidama · bukto bukto (bukto dure bore) 미확인 74158 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|bukto-dure",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "9f4a9d1d563f904c",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bukto",
+      "grade_score": "CoE Ethiopia 2024 3위 89.70 (Natural · 74158)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "3위(89.70). 74158 Natural · Sidama.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "3위 $33.40/lb(1,554.26 lb · Black Knight SA.)",
+        "crop_year": "2024",
+        "rank": "3",
+        "score": "89.70",
+        "lot_code": "3"
+      }
+    },
+    {
+      "id": "et-bekele-yutute",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Bekele Yutute Gosoma",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Bekele",
+      "farm_station": "Bekele Yutute Gosoma (농장명 Bekele · 4위)",
+      "altitude_m": "미확인",
+      "varieties": "74158",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 bekele yutute gosoma farm sidama · bekele bekele yutute gosoma (농장명 bekele · 4위) 미확인 74158 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|bekele-yutute",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "a2a12855a3f08891",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bekele",
+      "grade_score": "CoE Ethiopia 2024 4위 89.61 (Natural · 74158)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "4위(89.61). 같은 이름 'Bekele'의 5위(Bekele Butusha Udumu)와 생산자명이 달라 별개 행 — 병합 금지.",
+      "candidate_note": "동명이인: 4위 Bekele Yutute Gosoma ↔ 5위 Bekele Butusha Udumu ↔ 1위 Basha Bekele Butusha — 별개 생산자, 병합 금지(소분류는 성명으로 구분).",
+      "next_step": "",
+      "lot": {
+        "auction": "4위 $29.00/lb(1,190.49 lb · AL QAHWA AL ARABIAH)",
+        "crop_year": "2024",
+        "rank": "4",
+        "score": "89.61",
+        "lot_code": "4"
+      }
+    },
+    {
+      "id": "et-bekele-butusha-udumu",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Bekele Butusha Udumu",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Bekele",
+      "farm_station": "Bekele Butusha Udumu (농장명 Bekele · 5위)",
+      "altitude_m": "미확인",
+      "varieties": "74158",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 bekele butusha udumu farm sidama · bekele bekele butusha udumu (농장명 bekele · 5위) 미확인 74158 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|bekele-butusha-udumu",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "b2a21367a6e7893a",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bekele",
+      "grade_score": "CoE Ethiopia 2024 5위 89.41 (Natural · 74158)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "5위(89.41). 4위 'Bekele Yutute Gosoma'와 동명이인·별개 생산자.",
+      "candidate_note": "동명이인: 5위 Bekele Butusha Udumu ↔ 4위 Bekele Yutute Gosoma — 별개 생산자, 병합 금지(소분류는 성명으로 구분).",
+      "next_step": "",
+      "lot": {
+        "auction": "5위 $40.20/lb(462.97 lb · MUSEO·COFFEE HWA·AYANTU·liike coffee)",
+        "crop_year": "2024",
+        "rank": "5",
+        "score": "89.41",
+        "lot_code": "5"
+      }
+    },
+    {
+      "id": "et-mitiku-kawiso",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Mitiku",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Mitiku",
+      "farm_station": "Mitiku (Mitiku Kawiso Nuna)",
+      "altitude_m": "미확인",
+      "varieties": "74112",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 mitiku farm sidama · mitiku mitiku (mitiku kawiso nuna) 미확인 74112 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|mitiku-kawiso",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "bb2a092a00db6b7e",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Mitiku",
+      "grade_score": "CoE Ethiopia 2024 6위 89.33 (Natural · 74112)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "6위(89.33). 품종 74112 Natural.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "6위 $40.10/lb(1,388.91 lb · Sulalat Coffee Trading)",
+        "crop_year": "2024",
+        "rank": "6",
+        "score": "89.33",
+        "lot_code": "6"
+      }
+    },
+    {
+      "id": "et-sintayehu-mesele",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Sintayehu",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Sintayehu",
+      "farm_station": "Sintayehu (Sintayehu Mesele Yiregu)",
+      "altitude_m": "미확인",
+      "varieties": "74158",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 sintayehu farm sidama · sintayehu sintayehu (sintayehu mesele yiregu) 미확인 74158 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|sintayehu-mesele",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "aa7a5956c77c56cd",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Sintayehu",
+      "grade_score": "CoE Ethiopia 2024 7위 89.02 (Natural · 74158)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "7위(89.02). 74158 Natural.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "7위 $18.30/lb(2,149.50 lb · DECAMERON COFFEE·Ingenuity Coffee·Songdo Coffee)",
+        "crop_year": "2024",
+        "rank": "7",
+        "score": "89.02",
+        "lot_code": "7"
+      }
+    },
+    {
+      "id": "et-samuel-zarihun",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Samuel",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Samuel",
+      "farm_station": "Samuel (Samuel Zarihun Belachew)",
+      "altitude_m": "미확인",
+      "varieties": "74110",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 samuel farm sidama · samuel samuel (samuel zarihun belachew) 미확인 74110 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|samuel-zarihun",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "801c0463b2ed8e1a",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Samuel",
+      "grade_score": "CoE Ethiopia 2024 8위 89.00 (Natural · 74110)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "8위(89.00). 품종 74110 Natural.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "8위 $24.60/lb(694.46 lb · Slope Roastery)",
+        "crop_year": "2024",
+        "rank": "8",
+        "score": "89.00",
+        "lot_code": "8"
+      }
+    },
+    {
+      "id": "et-etenesh-gudura",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Etenesh",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Etenesh",
+      "farm_station": "Etenesh (Etenesh Gudura Guye)",
+      "altitude_m": "미확인",
+      "varieties": "74112",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 etenesh farm sidama · etenesh etenesh (etenesh gudura guye) 미확인 74112 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|etenesh-gudura",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "a89a5a91cd072c1f",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Etenesh",
+      "grade_score": "CoE Ethiopia 2024 9위 88.96 (Natural · 74112)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "9위(88.96). 74112 Natural.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "9위 $29.10/lb(1,488.12 lb · Sulalat Coffee Trading)",
+        "crop_year": "2024",
+        "rank": "9",
+        "score": "88.96",
+        "lot_code": "9"
+      }
+    },
+    {
+      "id": "et-mustefa-kediro",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "오로미야",
+      "minor": "Mustefa",
+      "minor_kind": "farm",
+      "region_farm": "Oromiya · Mustefa",
+      "farm_station": "Mustefa (Mustefa Kediro Gabechu)",
+      "altitude_m": "미확인",
+      "varieties": "74112",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 오로미야 mustefa farm oromiya · mustefa mustefa (mustefa kediro gabechu) 미확인 74112 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|oromiya|mustefa-kediro",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(ACE/CoE Ethiopia 2024 결과표)] https://allianceforcoffeeexcellence.org/ethiopia-2024/\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/cup-of-excellence/etiopia-2024/",
+      "field_sources": "점수·순위·품종·가공·낙찰=ACE Ethiopia 2024 결과표 / 생산자·지역=공식 표기 / 고도=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "f668d68681299e2f",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Mustefa",
+      "grade_score": "CoE Ethiopia 2024 10위 88.72 (Natural · 74112)",
+      "source_grade": "기관 공식(ACE/CoE)",
+      "verify_source": "ACE/CoE Ethiopia 2024 + CATASTRO",
+      "verify_url": "https://allianceforcoffeeexcellence.org/ethiopia-2024/",
+      "verify_note": "10위(88.72). CoE Ethiopia 2024 상위 10위 중 유일한 Oromiya 지역 랏(나머지는 Sidama).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "10위 $10.10/lb(2,777.82 lb · honu 加藤珈琲店)",
+        "crop_year": "2024",
+        "rank": "10",
+        "score": "88.72",
+        "lot_code": "10"
+      }
+    },
+    {
+      "id": "ug-darley-coffee",
+      "major": "🇺🇬 우간다",
+      "country": "우간다",
+      "flag": "🇺🇬",
+      "medium": "음발레",
+      "minor": "Darley Coffee",
+      "minor_kind": "farm",
+      "region_farm": "Eastern Uganda · Mbale · Mt. Elgon 기슭",
+      "farm_station": "Darley Coffee (Mbale · Elgon산 기슭)",
+      "altitude_m": "1800–2100 m (Good Cup)",
+      "varieties": "SL14 · SL28 (Good Cup) — CATASTRO은 SL28만 표기",
+      "processes": "Anaerobic Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇺🇬 우간다 우간다 🇺🇬 음발레 darley coffee farm eastern uganda · mbale · mt. elgon 기슭 darley coffee (mbale · elgon산 기슭) 1800–2100 m (good cup) sl14 · sl28 (good cup) — catastro은 sl28만 표기 anaerobic natural 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ug||darley-coffee",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Uganda Arabica 2026 경매)] https://tasteofharvest.mcultivo.com/auction/uganda-arabica-2026\n[2차|보도·집계(Good Cup 2026-11-13)] https://goodcup.coffee/news/uganda-taste-of-harvest-2026-results\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/uganda-taste-of-harvest-2026-arabica/",
+      "field_sources": "랏·품종·가공·낙찰=AFCA Taste of Harvest 2026 / 농장·고도=Good Cup(2차) / 점수=Taste of Harvest 미공개 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "042cbd87a71d25c2",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Darley Coffee",
+      "grade_score": "미확인 (Taste of Harvest 2026은 점수·순위 미공개)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest 2026 + Good Cup + CATASTRO",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/uganda-arabica-2026",
+      "verify_note": "우간다 아라비카 8랏 중 유일하게 낙찰된 랏. 고도 1800–2100 m·Elgon산 기슭은 Good Cup 2차 보도 기준. 우간다 ToH는 점수 미공개.",
+      "candidate_note": "품종 표기: CATASTRO=SL28 ↔ Good Cup=SL-14·SL-28 → 병기. 고도 1800–2100 m 는 Good Cup(2차) 단독.",
+      "next_step": "",
+      "lot": {
+        "auction": "아나에로빅 내추럴 $6.83/lb (33.07 lb · $225.75 · Green Coffee Roasters) — 8랏 중 유일 낙찰",
+        "crop_year": "2026",
+        "rank": "",
+        "score": "",
+        "lot_code": "Anaerobic Natural"
+      }
+    },
+    {
+      "id": "ug-mountain-harvest",
+      "major": "🇺🇬 우간다",
+      "country": "우간다",
+      "flag": "🇺🇬",
+      "medium": "시론코 · 르웬조리",
+      "minor": "Mountain Harvest SMC Ltd",
+      "minor_kind": "farm",
+      "region_farm": "Sironko Station · Rwenzori Station",
+      "farm_station": "Mountain Harvest SMC Ltd",
+      "altitude_m": "미확인",
+      "varieties": "SL14 · SL28 · NYSALAND (랏별 상이)",
+      "processes": "Washed (Sironko Mh.W.43) · Natural (Rwenzori Mh.N.174)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇺🇬 우간다 우간다 🇺🇬 시론코 · 르웬조리 mountain harvest smc ltd farm sironko station · rwenzori station 미확인 sl14 · sl28 · nysaland (랏별 상이) washed (sironko mh.w.43) · natural (rwenzori mh.n.174) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ug||mountain-harvest",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Uganda Arabica 2026 경매)] https://tasteofharvest.mcultivo.com/auction/uganda-arabica-2026\n[2차|보도·집계(Good Cup 2026-11-13)] https://goodcup.coffee/news/uganda-taste-of-harvest-2026-results\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/uganda-taste-of-harvest-2026-arabica/",
+      "field_sources": "랏·품종·가공·낙찰=AFCA Taste of Harvest 2026 / 농장·고도=Good Cup(2차) / 점수=Taste of Harvest 미공개 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "2171239ea19864f9",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Mountain Harvest (Sironko Station · Rwenzori Station)",
+      "grade_score": "미확인 (Taste of Harvest 2026은 점수·순위 미공개)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest 2026 + Good Cup + CATASTRO",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/uganda-arabica-2026",
+      "verify_note": "2024-25 지역 ToH에서도 Honey 89.33·Natural 87.83 수상(AFCA Magazine Vol.15). 품종 표기 상충: CATASTRO Washed=SL28 ↔ Good Cup=SL-14·NYSALAND·SL-28.",
+      "candidate_note": "품종 표기 상충: CATASTRO Washed 랏=SL28 ↔ Good Cup=SL-14·NYSALAND·SL-28 → varieties 에 병기(랏별 확정 불가).",
+      "next_step": "",
+      "lot": {
+        "auction": "미낙찰(입찰 0) — Washed SL28 Lot Mh.W.43(59.0 kg) · Natural SL14 Lot Mh.N.174(59.0 kg)",
+        "crop_year": "2026",
+        "rank": "",
+        "score": "",
+        "lot_code": "Mh.W.43 · Mh.N.174"
+      }
+    },
+    {
+      "id": "ug-ugacof",
+      "major": "🇺🇬 우간다",
+      "country": "우간다",
+      "flag": "🇺🇬",
+      "medium": "분양가부",
+      "minor": "UGACOF Ltd",
+      "minor_kind": "farm",
+      "region_farm": "Bunyangabu (지구 미기재)",
+      "farm_station": "UGACOF Ltd (Bunyangabu)",
+      "altitude_m": "1300–1600 m (Good Cup · UGACOF washed lot)",
+      "varieties": "SL28 · SL34",
+      "processes": "Washed (락틱 발효 랏 포함)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇺🇬 우간다 우간다 🇺🇬 분양가부 ugacof ltd farm bunyangabu (지구 미기재) ugacof ltd (bunyangabu) 1300–1600 m (good cup · ugacof washed lot) sl28 · sl34 washed (락틱 발효 랏 포함) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ug||ugacof",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Uganda Arabica 2026 경매)] https://tasteofharvest.mcultivo.com/auction/uganda-arabica-2026\n[2차|보도·집계(Good Cup 2026-11-13)] https://goodcup.coffee/news/uganda-taste-of-harvest-2026-results\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/uganda-taste-of-harvest-2026-arabica/",
+      "field_sources": "랏·품종·가공·낙찰=AFCA Taste of Harvest 2026 / 농장·고도=Good Cup(2차) / 점수=Taste of Harvest 미공개 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "2a07e728cda52def",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "UGACOF Ltd (Bunyangabu wet mill)",
+      "grade_score": "미확인 (Taste of Harvest 2026은 점수·순위 미공개)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest 2026 + Good Cup + CATASTRO",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/uganda-arabica-2026",
+      "verify_note": "이름 표기 상충: 경매 목록 'UGECOF Ltd' ↔ Good Cup 'UGACOF LTD' ↔ 'UGACOF LTD'. 고도 1300–1600 m은 Good Cup의 UGACOF 랏 서술. 미낙찰.",
+      "candidate_note": "명칭 상충: AFCA 경매 목록 'UGECOF Ltd Bunyangabu Pklb/(Lb)' ↔ Good Cup 보도 'UGACOF Ltd' → id·표시명 UGACOF(보도 표기) 채택, 경매 랏 표기는 lot_code 에 보존.",
+      "next_step": "",
+      "lot": {
+        "auction": "미낙찰 — Washed SL28·SL34(34.0 kg×2랏, 'Bunyangabu Pklb / (Lb)')",
+        "crop_year": "2026",
+        "rank": "",
+        "score": "",
+        "lot_code": "UGECOF Ltd Bunyangabu Pklb · (Lb)"
+      }
+    },
+    {
+      "id": "ug-kenneth-barigye",
+      "major": "🇺🇬 우간다",
+      "country": "우간다",
+      "flag": "🇺🇬",
+      "medium": "시론코",
+      "minor": "Kenneth Barigye",
+      "minor_kind": "farm",
+      "region_farm": "Sironko Station (지구 미기재)",
+      "farm_station": "Kenneth Barigye",
+      "altitude_m": "미확인",
+      "varieties": "NYSALAND · SL28 · SL14 · SL29 (랏 표기)",
+      "processes": "Washed · Natural (Mh.N.35 · Mh.N.20 등)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇺🇬 우간다 우간다 🇺🇬 시론코 kenneth barigye farm sironko station (지구 미기재) 미확인 nysaland · sl28 · sl14 · sl29 (랏 표기) washed · natural (mh.n.35 · mh.n.20 등) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ug||kenneth-barigye",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Uganda Arabica 2026 경매)] https://tasteofharvest.mcultivo.com/auction/uganda-arabica-2026\n[2차|보도·집계(Good Cup 2026-11-13)] https://goodcup.coffee/news/uganda-taste-of-harvest-2026-results\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/uganda-taste-of-harvest-2026-arabica/",
+      "field_sources": "랏·품종·가공·낙찰=AFCA Taste of Harvest 2026 / 농장·고도=Good Cup(2차) / 점수=Taste of Harvest 미공개 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "9ef30ecbb5679be7",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Kenneth Barigye (Sironko Station)",
+      "grade_score": "미확인 (Taste of Harvest 2026은 점수·순위 미공개)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest 2026 + Good Cup + CATASTRO",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/uganda-arabica-2026",
+      "verify_note": "개인명(Kenneth Barigye)으로 출품된 Sironko Station 랏. 미낙찰.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "미낙찰 — Natural Mh.N.35(59.0 kg)·Mh.N.20(59.0 kg) · Washed 등 3랏",
+        "crop_year": "2026",
+        "rank": "",
+        "score": "",
+        "lot_code": "Mh.N.35 · Mh.N.20"
+      }
+    },
+    {
+      "id": "tz-amkeni",
+      "major": "🇹🇿 탄자니아",
+      "country": "탄자니아",
+      "flag": "🇹🇿",
+      "medium": "미확인",
+      "minor": "Amkeni Gourmet Coffee Group",
+      "minor_kind": "farm",
+      "region_farm": "탄자니아 (지역 미기재)",
+      "farm_station": "Amkeni Gourmet Coffee Group",
+      "altitude_m": "미확인",
+      "varieties": "Bourbon · Kent",
+      "processes": "Fully washed · sun-dried",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇿 탄자니아 탄자니아 🇹🇿 미확인 amkeni gourmet coffee group farm 탄자니아 (지역 미기재) bourbon · kent fully washed · sun-dried 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tz||amkeni",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Tanzania 2026 경매)] https://tasteofharvest.mcultivo.com/auction/tanzania-2026\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/tanzania-taste-of-harvest-2026/",
+      "field_sources": "랏·품종·가공·낙찰=AFCA Taste of Harvest Tanzania 2026 / 농장 세부=2차 → 미확인 표시",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "6f58e98ef487d49f",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Amkeni Gourmet Coffee Group",
+      "grade_score": "미확인 (Taste of Harvest 2026 점수 미공개 · 낙찰가 기준)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest 2026 + CATASTRO",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/tanzania-2026",
+      "verify_note": "ToH Tanzania 2026 최고 낙찰가 랏($18/kg). 생산지 세부·고도 공개되지 않음(미확인).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "최고가 랏 $18.00/kg (56.5 kg · $1,017 · Taith Coffee) — $8.16/lb",
+        "crop_year": "2026",
+        "rank": "",
+        "score": "",
+        "lot_code": "Amkeni Gourmet Coffee Group (Washed)"
+      }
+    },
+    {
+      "id": "tz-lyamungo-estate",
+      "major": "🇹🇿 탄자니아",
+      "country": "탄자니아",
+      "flag": "🇹🇿",
+      "medium": "킬리만자로",
+      "minor": "Lyamungo Estate",
+      "minor_kind": "farm",
+      "region_farm": "킬리만자로 (모시 남쪽 — APK 계열은 2차 자료)",
+      "farm_station": "Lyamungo Estate",
+      "altitude_m": "미확인",
+      "varieties": "Geisha",
+      "processes": "Fully washed · sun-dried",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇿 탄자니아 탄자니아 🇹🇿 킬리만자로 lyamungo estate farm 킬리만자로 (모시 남쪽 — apk 계열은 2차 자료) 미확인 geisha fully washed · sun-dried 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tz||lyamungo-estate",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Tanzania 2026 경매)] https://tasteofharvest.mcultivo.com/auction/tanzania-2026\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/tanzania-taste-of-harvest-2026/",
+      "field_sources": "랏·품종·가공·낙찰=AFCA Taste of Harvest Tanzania 2026 / 농장 세부=2차 → 미확인 표시",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "b87d744c0d63b1c2",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Lyamungo Estate (Lot)",
+      "grade_score": "미확인 (Taste of Harvest 2026 점수 미공개 · 낙찰가 기준)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest 2026 + CATASTRO",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/tanzania-2026",
+      "verify_note": "품종 Geisha(공식 경매 표기). 이름이 비슷한 TaCRI 'Lyamungu' 연구소(모시 · 커피 연구기관)와는 별개일 가능성이 크나 공식 확인 필요. APK(Africa Plantation Kilimanjaro) 소속·고도 1,400–1,800 m는 2차 자료(Royal NY 2019/InterAmerican) → 미확인.",
+      "candidate_note": "명칭 혼동 주의: 경매 랏 'Lyamungo Estate'(Geisha) ↔ TaCRI 'Lyamungu' 연구소(모시 · 국립 커피연구소)는 별개 기관. APK 소속·고도는 2차 자료뿐 → 미확인.",
+      "next_step": "",
+      "lot": {
+        "auction": "$15.50/kg (56.50 kg · $875.75 · FILLOUT·DOTS (Korea)) — $7.03/lb",
+        "crop_year": "2026",
+        "rank": "",
+        "score": "",
+        "lot_code": "Lyamungo Estate Lot"
+      }
+    },
+    {
+      "id": "tz-finagro",
+      "major": "🇹🇿 탄자니아",
+      "country": "탄자니아",
+      "flag": "🇹🇿",
+      "medium": "미확인",
+      "minor": "Finagro",
+      "minor_kind": "farm",
+      "region_farm": "탄자니아 (지역 미기재)",
+      "farm_station": "Finagro",
+      "altitude_m": "미확인",
+      "varieties": "Kent",
+      "processes": "Natural (1166) · Experimental Mielado (1155)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇿 탄자니아 탄자니아 🇹🇿 미확인 finagro farm 탄자니아 (지역 미기재) kent natural (1166) · experimental mielado (1155) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tz||finagro",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Tanzania 2026 경매)] https://tasteofharvest.mcultivo.com/auction/tanzania-2026\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/tanzania-taste-of-harvest-2026/",
+      "field_sources": "랏·품종·가공·낙찰=AFCA Taste of Harvest Tanzania 2026 / 농장 세부=2차 → 미확인 표시",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "2fd126877d4e239a",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Finagro (Finagro/1166 · 1155)",
+      "grade_score": "미확인 (Taste of Harvest 2026 점수 미공개 · 낙찰가 기준)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest 2026 + CATASTRO",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/tanzania-2026",
+      "verify_note": "Finagro Plantation(Ngorongoro Coffee Group 계열)은 2차 보도(Daily Coffee News 2022)에서 확인된 이름이나 이번 랏과의 동일 법인 여부는 공식 미확인 → 미확인 메모.",
+      "candidate_note": "법인 동일 여부 미확인: 경매 랏 'Finagro/1166·1155' ↔ 2차 보도 'Finagro Plantations'(Ngorongoro Coffee Group 계열) — 공식 확인 없음.",
+      "next_step": "",
+      "lot": {
+        "auction": "Natural $15.50/kg(56.5 kg · $875.75 · FILLOUT·DOTS) · Experimental $15.00/kg(56.5 kg · $847.50 · Pro Aroma Enterprise)",
+        "crop_year": "2026",
+        "rank": "",
+        "score": "",
+        "lot_code": "Finagro/1166 · Finagro/1155"
+      }
+    },
+    {
+      "id": "ke-maguta-estate",
+      "major": "🇰🇪 케냐",
+      "country": "케냐",
+      "flag": "🇰🇪",
+      "medium": "니에리",
+      "minor": "Maguta Estate · Maguta Estate Mill",
+      "minor_kind": "farm",
+      "region_farm": "Nyeri County (Muruguru · Mt. Kenya 기슭) & Embu County · Maguta Estate",
+      "farm_station": "Maguta Estate · Maguta Estate Mill (소유 David Ngibuini)",
+      "altitude_m": "1650–1800 m (Project Origin 2026-03) · 1650–1900 m (Artisan Green Bean · 작황 2025)",
+      "varieties": "SL28 · SL34",
+      "processes": "Washed · Natural · Carbonic Maceration(CM) 등 (Project Origin 2018~ 협업)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇰🇪 케냐 케냐 🇰🇪 니에리 maguta estate · maguta estate mill farm nyeri county (muruguru · mt. kenya 기슭) & embu county · maguta estate maguta estate · maguta estate mill (소유 david ngibuini) 1650–1800 m (project origin 2026-03) · 1650–1900 m (artisan green bean · 작황 2025) sl28 · sl34 washed · natural · carbonic maceration(cm) 등 (project origin 2018~ 협업) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ke|nyeri-embu|maguta-estate",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "농장+수출업체",
+      "source_urls": "[2차|수출·파트너 자료(Project Origin 2026-03 PDF)] https://projectorigin.coffee/wp-content/uploads/2026/03/KEN_MagutaEstate_AUS_2026.pdf\n[2차|그린빈 유통(Artisan Green Bean · 작황 2025)] https://www.artisangreenbean.com/art-greenbean-kenya-maguta-cm-washed-diamond-lot-l7-037-075-081\n[2차|경매 집계(CATASTRO · Africa ToH 2024 Natural 1위 89.68)] https://catastro.coffee/en/taste-of-harvest/",
+      "field_sources": "소유·지역·고도·품종·가공=Project Origin PDF + Artisan Green Bean / 2024 수상=CATASTRO ToH 집계 / 2026 ToH 랏 매칭=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "60a343b04a1dbc45",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Maguta Estate (David Ngibuini)",
+      "grade_score": "2024 Africa Taste of Harvest Natural Arabica 1위 89.68 (David Ngibuini, Maguta Estate Coffee and Tea Company Ltd.) · 2024 Kenya National ToH Natural Arabica 1위",
+      "source_grade": "수출업체(Project Origin) 자료 + 유통·집계 교차",
+      "verify_source": "Project Origin + Artisan Green Bean + CATASTRO",
+      "verify_url": "https://projectorigin.coffee/wp-content/uploads/2026/03/KEN_MagutaEstate_AUS_2026.pdf",
+      "verify_note": "농장 자체 공식 홈페이지는 미발견. Project Origin PDF(2026-03): David Ngibuini, Muruguru 18,000그루 소농 클러스터, 10개 발효조·파라볼릭 건조대 3개(각 1톤), SL28/SL34, CM Natural·CM Washed·Nitrogen Natural 등. Artisan Green Bean(작황 2025): 5에이커·약 1,789 m·CMW Diamond Lot 7. 2026 Kenya ToH 최고가 랏 07MGT20018 aMBeR($273.65/kg)·01MGT20016 iNDiGo($45.50/kg)의 'MGT' 접두가 Maguta를 가리키는지는 공식 확인되지 않음 → 랏 매칭 보류.",
+      "candidate_note": "2026 Kenya ToH 최고가 랏 07MGT20018 aMBeR·01MGT20016 iNDiGo 의 'MGT' 접두가 Maguta Estate 인지 공식 확인 없음 → 농장 행만 등재, 2026 랏 매칭 보류. 고도: 1650–1800 m(Project Origin) ↔ 1650–1900 m(Artisan Green Bean) 병기.",
+      "next_step": "",
+      "lot": {
+        "auction": "",
+        "crop_year": "2024",
+        "rank": "1",
+        "score": "89.68",
+        "lot_code": ""
+      }
+    },
+    {
+      "id": "bi-horezo",
+      "major": "🇧🇮 부룬디",
+      "country": "부룬디",
+      "flag": "🇧🇮",
+      "medium": "미확인",
+      "minor": "Horezo",
+      "minor_kind": "farm",
+      "region_farm": "부룬디 (지역 미기재) · Cococa / Kawazamurabawe",
+      "farm_station": "Horezo (Cococa / Kawazamurabawe)",
+      "altitude_m": "미확인",
+      "varieties": "Arabica",
+      "processes": "Fully Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇮 부룬디 부룬디 🇧🇮 미확인 horezo farm 부룬디 (지역 미기재) · cococa / kawazamurabawe horezo (cococa / kawazamurabawe) arabica fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "bi||horezo",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Burundi 2025 경매)] https://tasteofharvest.mcultivo.com/auction/burundi-2025\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/burundi-taste-of-harvest-2025/\n[2차|ITC EU-EAC MARKUP 보도] https://www.eacmarkup.org/newsroom/latest-news/burundi%E2%80%99s-coffees-reach-global-buyers-through-taste-of-harvest-auction",
+      "field_sources": "랏명·출품사·품종·가공·낙찰=AFCA 경매 목록 + CATASTRO / 지역·고도=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "9c8a42fe0a97ea3c",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Horezo",
+      "grade_score": "미확인 (Taste of Harvest 점수 미공개 · 낙찰가 기준)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest + CATASTRO + EU-EAC MARKUP",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/burundi-2025",
+      "verify_note": "출품사 Cococa / Kawazamurabawe(경매 표기 그대로). Burundi ToH 14랏 중 하나.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Horezo 02 $15.50/kg (= $7.03/lb) · 60 kg · $930 · cosmetocafe",
+        "crop_year": "2025",
+        "rank": "",
+        "score": "",
+        "lot_code": "Horezo 02"
+      }
+    },
+    {
+      "id": "bi-rugori",
+      "major": "🇧🇮 부룬디",
+      "country": "부룬디",
+      "flag": "🇧🇮",
+      "medium": "미확인",
+      "minor": "Rugori",
+      "minor_kind": "farm",
+      "region_farm": "부룬디 (지역 미기재) · Greenco",
+      "farm_station": "Rugori (Greenco)",
+      "altitude_m": "미확인",
+      "varieties": "Bourbon",
+      "processes": "Fully Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇮 부룬디 부룬디 🇧🇮 미확인 rugori farm 부룬디 (지역 미기재) · greenco rugori (greenco) bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "bi||rugori",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Burundi 2025 경매)] https://tasteofharvest.mcultivo.com/auction/burundi-2025\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/burundi-taste-of-harvest-2025/\n[2차|ITC EU-EAC MARKUP 보도] https://www.eacmarkup.org/newsroom/latest-news/burundi%E2%80%99s-coffees-reach-global-buyers-through-taste-of-harvest-auction",
+      "field_sources": "랏명·출품사·품종·가공·낙찰=AFCA 경매 목록 + CATASTRO / 지역·고도=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "5dda70fd4f4591e1",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Rugori",
+      "grade_score": "미확인 (Taste of Harvest 점수 미공개 · 낙찰가 기준)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest + CATASTRO + EU-EAC MARKUP",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/burundi-2025",
+      "verify_note": "출품사 Greenco(경매 표기).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Rugori Lot 01-Loh $15.25/kg (= $6.92/lb) · 60 kg · $915 · CAFREE GLOBAL TRADING",
+        "crop_year": "2025",
+        "rank": "",
+        "score": "",
+        "lot_code": "Rugori Lot 01-Loh"
+      }
+    },
+    {
+      "id": "bi-kiryama",
+      "major": "🇧🇮 부룬디",
+      "country": "부룬디",
+      "flag": "🇧🇮",
+      "medium": "미확인",
+      "minor": "Kiryama",
+      "minor_kind": "farm",
+      "region_farm": "부룬디 (지역 미기재) · ODECA",
+      "farm_station": "Kiryama (ODECA)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Fully Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇮 부룬디 부룬디 🇧🇮 미확인 kiryama farm 부룬디 (지역 미기재) · odeca kiryama (odeca) red bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "bi||kiryama",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Burundi 2025 경매)] https://tasteofharvest.mcultivo.com/auction/burundi-2025\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/burundi-taste-of-harvest-2025/\n[2차|ITC EU-EAC MARKUP 보도] https://www.eacmarkup.org/newsroom/latest-news/burundi%E2%80%99s-coffees-reach-global-buyers-through-taste-of-harvest-auction",
+      "field_sources": "랏명·출품사·품종·가공·낙찰=AFCA 경매 목록 + CATASTRO / 지역·고도=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "3012a39e788db9fe",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Kiryama",
+      "grade_score": "미확인 (Taste of Harvest 점수 미공개 · 낙찰가 기준)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest + CATASTRO + EU-EAC MARKUP",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/burundi-2025",
+      "verify_note": "출품사 ODECA(부룬디 커피개발청 — 공식 명칭 ODECA).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Kiryama Lot 01 $15.25/kg · Lot 02 $15.00/kg (각 60 kg · CAFREE GLOBAL TRADING)",
+        "crop_year": "2025",
+        "rank": "",
+        "score": "",
+        "lot_code": "Kiryama Lot 01 · Lot 02"
+      }
+    },
+    {
+      "id": "bi-munyinya",
+      "major": "🇧🇮 부룬디",
+      "country": "부룬디",
+      "flag": "🇧🇮",
+      "medium": "미확인",
+      "minor": "Munyinya",
+      "minor_kind": "farm",
+      "region_farm": "부룬디 (지역 미기재) · Munyinya Coffee",
+      "farm_station": "Munyinya (Munyinya Coffee)",
+      "altitude_m": "미확인",
+      "varieties": "Red Bourbon",
+      "processes": "Fully Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇮 부룬디 부룬디 🇧🇮 미확인 munyinya farm 부룬디 (지역 미기재) · munyinya coffee munyinya (munyinya coffee) red bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "bi||munyinya",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Burundi 2025 경매)] https://tasteofharvest.mcultivo.com/auction/burundi-2025\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/burundi-taste-of-harvest-2025/\n[2차|ITC EU-EAC MARKUP 보도] https://www.eacmarkup.org/newsroom/latest-news/burundi%E2%80%99s-coffees-reach-global-buyers-through-taste-of-harvest-auction",
+      "field_sources": "랏명·출품사·품종·가공·낙찰=AFCA 경매 목록 + CATASTRO / 지역·고도=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "b5e12f6825864d1d",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Munyinya",
+      "grade_score": "미확인 (Taste of Harvest 점수 미공개 · 낙찰가 기준)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest + CATASTRO + EU-EAC MARKUP",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/burundi-2025",
+      "verify_note": "출품사 Munyinya Coffee(경매 표기).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Munyinya Lot 03 $15.00/kg · 60 kg · $900 · CHG(手多多咖啡)",
+        "crop_year": "2025",
+        "rank": "",
+        "score": "",
+        "lot_code": "Munyinya Lot 03"
+      }
+    },
+    {
+      "id": "bi-kalico",
+      "major": "🇧🇮 부룬디",
+      "country": "부룬디",
+      "flag": "🇧🇮",
+      "medium": "미확인",
+      "minor": "Kalico",
+      "minor_kind": "farm",
+      "region_farm": "부룬디 (지역 미기재) · Kalico",
+      "farm_station": "Kalico (Kalico)",
+      "altitude_m": "미확인",
+      "varieties": "Bourbon",
+      "processes": "Fully Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇮 부룬디 부룬디 🇧🇮 미확인 kalico farm 부룬디 (지역 미기재) · kalico kalico (kalico) bourbon fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "bi||kalico",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Burundi 2025 경매)] https://tasteofharvest.mcultivo.com/auction/burundi-2025\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/burundi-taste-of-harvest-2025/\n[2차|ITC EU-EAC MARKUP 보도] https://www.eacmarkup.org/newsroom/latest-news/burundi%E2%80%99s-coffees-reach-global-buyers-through-taste-of-harvest-auction",
+      "field_sources": "랏명·출품사·품종·가공·낙찰=AFCA 경매 목록 + CATASTRO / 지역·고도=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "61bf7619b512b8ee",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Kalico",
+      "grade_score": "미확인 (Taste of Harvest 점수 미공개 · 낙찰가 기준)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest + CATASTRO + EU-EAC MARKUP",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/burundi-2025",
+      "verify_note": "출품사 Kalico(경매 표기). CoE Burundi 2019 4위 'BUTIHINDA — KALICO'(카얀자)와 이름이 겹치나 동일 스테이션인지 확인되지 않음 → 병합 금지.",
+      "candidate_note": "명칭 유사: ToH 2025-26 출품사 'Kalico'(Bourbon Washed) ↔ CoE Burundi 2019 4위 'BUTIHINDA — KALICO'(카얀자) — 동일 스테이션 여부 미확인 → 병합 금지.",
+      "next_step": "",
+      "lot": {
+        "auction": "Kalico Lot 5 · Lot 6 각 $15.00/kg (각 60 kg · CAFREE GLOBAL TRADING)",
+        "crop_year": "2025",
+        "rank": "",
+        "score": "",
+        "lot_code": "Kalico Lot 5 · Lot 6"
+      }
+    },
+    {
+      "id": "bi-bugenyuzi",
+      "major": "🇧🇮 부룬디",
+      "country": "부룬디",
+      "flag": "🇧🇮",
+      "medium": "미확인",
+      "minor": "Bugenyuzi",
+      "minor_kind": "farm",
+      "region_farm": "부룬디 (지역 미기재) · Cococa / Dusangirumugambi",
+      "farm_station": "Bugenyuzi (Cococa / Dusangirumugambi)",
+      "altitude_m": "미확인",
+      "varieties": "Arabica",
+      "processes": "Fully Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇮 부룬디 부룬디 🇧🇮 미확인 bugenyuzi farm 부룬디 (지역 미기재) · cococa / dusangirumugambi bugenyuzi (cococa / dusangirumugambi) arabica fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "bi||bugenyuzi",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(AFCA Taste of Harvest Burundi 2025 경매)] https://tasteofharvest.mcultivo.com/auction/burundi-2025\n[2차|경매 집계(CATASTRO)] https://catastro.coffee/en/taste-of-harvest/burundi-taste-of-harvest-2025/\n[2차|ITC EU-EAC MARKUP 보도] https://www.eacmarkup.org/newsroom/latest-news/burundi%E2%80%99s-coffees-reach-global-buyers-through-taste-of-harvest-auction",
+      "field_sources": "랏명·출품사·품종·가공·낙찰=AFCA 경매 목록 + CATASTRO / 지역·고도=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "729068a8af5a9346",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bugenyuzi",
+      "grade_score": "미확인 (Taste of Harvest 점수 미공개 · 낙찰가 기준)",
+      "source_grade": "기관 공식(AFCA Taste of Harvest)",
+      "verify_source": "AFCA Taste of Harvest + CATASTRO + EU-EAC MARKUP",
+      "verify_url": "https://tasteofharvest.mcultivo.com/auction/burundi-2025",
+      "verify_note": "출품사 Cococa / Dusangirumugambi(경매 표기 그대로).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "Bugenyuzi 01 $15.00/kg · 60 kg · $900 · cosmetocafe",
+        "crop_year": "2025",
+        "rank": "",
+        "score": "",
+        "lot_code": "Bugenyuzi 01"
+      }
+    },
+    {
+      "id": "cd-cafe-izuba",
+      "major": "🇨🇩 콩고민주공화국",
+      "country": "콩고민주공화국",
+      "flag": "🇨🇩",
+      "medium": "북키부·남키부·이투리",
+      "minor": "Café Izuba",
+      "minor_kind": "farm",
+      "region_farm": "북키부·남키부·이투리 (지역 세부 미기재 · BOCC 전체 평균고도 1,570 m)",
+      "farm_station": "Café Izuba (Yetu Qahwah 협동조합 · Q-grader Moïse Muhindo·Linda Muguruka)",
+      "altitude_m": "미확인 (BOCC26 전체 평균 1,570 m)",
+      "varieties": "미확인",
+      "processes": "Anaerobic",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇩 콩고민주공화국 콩고민주공화국 🇨🇩 북키부·남키부·이투리 café izuba farm 북키부·남키부·이투리 (지역 세부 미기재 · bocc 전체 평균고도 1,570 m) café izuba (yetu qahwah 협동조합 · q-grader moïse muhindo·linda muguruka) 미확인 (bocc26 전체 평균 1,570 m) 미확인 anaerobic 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cd||cafe-izuba",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Congo Cooperatives 2026 경매 플랫폼)] https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026\n[2차|주최 측 보도(CongoAgri 2026-09-14)] https://congoagri.org/blog/best-of-congo-cooperatives-2026-le-cafe-et-le-cacao-congolais-a-la-conquete-des-marches-internationaux\n[2차|EU 제로디포레스테이션 허브 — Yetu Qahwah·Café Izuba] https://zerodeforestationhub.eu/news/bringing-congolese-coffee-to-global-markets/\n[2차|주최 측 결과 발표(African Coffee Connect LinkedIn 2026-07-20)] https://www.linkedin.com/feed/update/urn:li:activity:7484892376692527104",
+      "field_sources": "랏·점수·낙찰=BOCC26 공식 결과(통합 점수) + CongoAgri/LinkedIn 발표 / 협동조합명=공식 랏명 / 품종·고도·지역 세부=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "c5f5ece3504a36c8",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Café Izuba",
+      "grade_score": "Best of Congo Cooperatives 2026 1위 86.19",
+      "source_grade": "기관 공식(CongoAgri Platform + African Coffee Connect)",
+      "verify_source": "BOCC26 경매 플랫폼 + CongoAgri + EU 제로디포레스테이션 허브 + LinkedIn 발표",
+      "verify_url": "https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026",
+      "verify_note": "콩고 최초 실험적 아나에로빅 커피('Izuba'=태양). 점수 상충: 공식 통합 점수·LinkedIn 발표 86.19 ↔ CongoAgri 본문 86.9 → 86.19 채택(공식 결과표·LinkedIn 일치). 풍미(경매 페이지): 캐러멜·코냑, 허니·코냑 아로마. 남키부(Q-grader Linda Muguruka 인터뷰) — 지역 세부 표기는 '남키부'로만.",
+      "candidate_note": "점수 상충: 공식 통합 점수·주최 측 LinkedIn 발표 86.19 ↔ CongoAgri 기사 본문 86.9 → 86.19 채택(공식 결과표·LinkedIn 일치).",
+      "next_step": "",
+      "lot": {
+        "auction": "BC-328 $55.50/kg · 180 kg · $9,990 · Pact Coffee (콩고 커피 사상 최고가)",
+        "crop_year": "2026",
+        "rank": "1",
+        "score": "86.19",
+        "lot_code": "BC-328"
+      }
+    },
+    {
+      "id": "cd-muungano",
+      "major": "🇨🇩 콩고민주공화국",
+      "country": "콩고민주공화국",
+      "flag": "🇨🇩",
+      "medium": "북키부·남키부·이투리",
+      "minor": "Muungano",
+      "minor_kind": "farm",
+      "region_farm": "북키부·남키부·이투리 (지역 세부 미기재 · BOCC 전체 평균고도 1,570 m)",
+      "farm_station": "Muungano (Muungano 협동조합)",
+      "altitude_m": "미확인 (BOCC26 전체 평균 1,570 m)",
+      "varieties": "미확인",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇩 콩고민주공화국 콩고민주공화국 🇨🇩 북키부·남키부·이투리 muungano farm 북키부·남키부·이투리 (지역 세부 미기재 · bocc 전체 평균고도 1,570 m) muungano (muungano 협동조합) 미확인 (bocc26 전체 평균 1,570 m) 미확인 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cd||muungano",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Congo Cooperatives 2026 경매 플랫폼)] https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026\n[2차|주최 측 보도(CongoAgri 2026-09-14)] https://congoagri.org/blog/best-of-congo-cooperatives-2026-le-cafe-et-le-cacao-congolais-a-la-conquete-des-marches-internationaux\n[2차|EU 제로디포레스테이션 허브 — Yetu Qahwah·Café Izuba] https://zerodeforestationhub.eu/news/bringing-congolese-coffee-to-global-markets/\n[2차|주최 측 결과 발표(African Coffee Connect LinkedIn 2026-07-20)] https://www.linkedin.com/feed/update/urn:li:activity:7484892376692527104",
+      "field_sources": "랏·점수·낙찰=BOCC26 공식 결과(통합 점수) + CongoAgri/LinkedIn 발표 / 협동조합명=공식 랏명 / 품종·고도·지역 세부=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "f265b62f8f975b8d",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Muungano",
+      "grade_score": "Best of Congo Cooperatives 2026 2위 86.05",
+      "source_grade": "기관 공식(CongoAgri Platform + African Coffee Connect)",
+      "verify_source": "BOCC26 경매 플랫폼 + CongoAgri + EU 제로디포레스테이션 허브 + LinkedIn 발표",
+      "verify_url": "https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026",
+      "verify_note": "BOCC26 국제 2위. 협동조합명 'Muungano'는 랏명 기준.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "BC-325 $20.00/kg · 260 kg · $5,200 · Pro Aroma Enterprise",
+        "crop_year": "2026",
+        "rank": "2",
+        "score": "86.05",
+        "lot_code": "BC-325"
+      }
+    },
+    {
+      "id": "cd-diba",
+      "major": "🇨🇩 콩고민주공화국",
+      "country": "콩고민주공화국",
+      "flag": "🇨🇩",
+      "medium": "북키부·남키부·이투리",
+      "minor": "Diba",
+      "minor_kind": "farm",
+      "region_farm": "북키부·남키부·이투리 (지역 세부 미기재 · BOCC 전체 평균고도 1,570 m)",
+      "farm_station": "Diba (Diba 협동조합)",
+      "altitude_m": "미확인 (BOCC26 전체 평균 1,570 m)",
+      "varieties": "미확인",
+      "processes": "Fully Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇩 콩고민주공화국 콩고민주공화국 🇨🇩 북키부·남키부·이투리 diba farm 북키부·남키부·이투리 (지역 세부 미기재 · bocc 전체 평균고도 1,570 m) diba (diba 협동조합) 미확인 (bocc26 전체 평균 1,570 m) 미확인 fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cd||diba",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Congo Cooperatives 2026 경매 플랫폼)] https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026\n[2차|주최 측 보도(CongoAgri 2026-09-14)] https://congoagri.org/blog/best-of-congo-cooperatives-2026-le-cafe-et-le-cacao-congolais-a-la-conquete-des-marches-internationaux\n[2차|EU 제로디포레스테이션 허브 — Yetu Qahwah·Café Izuba] https://zerodeforestationhub.eu/news/bringing-congolese-coffee-to-global-markets/\n[2차|주최 측 결과 발표(African Coffee Connect LinkedIn 2026-07-20)] https://www.linkedin.com/feed/update/urn:li:activity:7484892376692527104",
+      "field_sources": "랏·점수·낙찰=BOCC26 공식 결과(통합 점수) + CongoAgri/LinkedIn 발표 / 협동조합명=공식 랏명 / 품종·고도·지역 세부=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "03a640ed08bc313e",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Diba",
+      "grade_score": "Best of Congo Cooperatives 2026 3위 85.84",
+      "source_grade": "기관 공식(CongoAgri Platform + African Coffee Connect)",
+      "verify_source": "BOCC26 경매 플랫폼 + CongoAgri + EU 제로디포레스테이션 허브 + LinkedIn 발표",
+      "verify_url": "https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026",
+      "verify_note": "BOCC26 국제 3위(85.84).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "BC-309 $13.00/kg · 600 kg · $7,800 · Pact Coffee",
+        "crop_year": "2026",
+        "rank": "3",
+        "score": "85.84",
+        "lot_code": "BC-309"
+      }
+    },
+    {
+      "id": "cd-majirane",
+      "major": "🇨🇩 콩고민주공화국",
+      "country": "콩고민주공화국",
+      "flag": "🇨🇩",
+      "medium": "북키부·남키부·이투리",
+      "minor": "Majirane",
+      "minor_kind": "farm",
+      "region_farm": "북키부·남키부·이투리 (지역 세부 미기재 · BOCC 전체 평균고도 1,570 m)",
+      "farm_station": "Majirane (Coopérative Agricole Majirane)",
+      "altitude_m": "미확인 (BOCC26 전체 평균 1,570 m)",
+      "varieties": "미확인",
+      "processes": "Fully Washed · Natural · Women's Coffee",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇩 콩고민주공화국 콩고민주공화국 🇨🇩 북키부·남키부·이투리 majirane farm 북키부·남키부·이투리 (지역 세부 미기재 · bocc 전체 평균고도 1,570 m) majirane (coopérative agricole majirane) 미확인 (bocc26 전체 평균 1,570 m) 미확인 fully washed · natural · women's coffee 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cd||majirane",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Congo Cooperatives 2026 경매 플랫폼)] https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026\n[2차|주최 측 보도(CongoAgri 2026-09-14)] https://congoagri.org/blog/best-of-congo-cooperatives-2026-le-cafe-et-le-cacao-congolais-a-la-conquete-des-marches-internationaux\n[2차|EU 제로디포레스테이션 허브 — Yetu Qahwah·Café Izuba] https://zerodeforestationhub.eu/news/bringing-congolese-coffee-to-global-markets/\n[2차|주최 측 결과 발표(African Coffee Connect LinkedIn 2026-07-20)] https://www.linkedin.com/feed/update/urn:li:activity:7484892376692527104",
+      "field_sources": "랏·점수·낙찰=BOCC26 공식 결과(통합 점수) + CongoAgri/LinkedIn 발표 / 협동조합명=공식 랏명 / 품종·고도·지역 세부=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "a2f5716a07f81e71",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Majirane",
+      "grade_score": "Best of Congo Cooperatives 2026 4위 85.73",
+      "source_grade": "기관 공식(CongoAgri Platform + African Coffee Connect)",
+      "verify_source": "BOCC26 경매 플랫폼 + CongoAgri + EU 제로디포레스테이션 허브 + LinkedIn 발표",
+      "verify_url": "https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026",
+      "verify_note": "3개 랏(4위·7위·10위) 모두 국제 14랏. 협동조합 공식 사이트 majiranecoffee.org는 4위(85.73) 확인.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "BC-318 Fully Washed $13.00/kg(600 kg · HELEN COFFEE) · BC-326 Natural $17.75/kg(98 kg · Pact Coffee) · BC-335 Women's Coffee $13.25/kg(230 kg · Higher Grounds Trading)",
+        "crop_year": "2026",
+        "rank": "4",
+        "score": "85.73",
+        "lot_code": "BC-318 · BC-326 · BC-335"
+      }
+    },
+    {
+      "id": "cd-coplacaca",
+      "major": "🇨🇩 콩고민주공화국",
+      "country": "콩고민주공화국",
+      "flag": "🇨🇩",
+      "medium": "북키부·남키부·이투리",
+      "minor": "COPLACACA",
+      "minor_kind": "farm",
+      "region_farm": "북키부·남키부·이투리 (지역 세부 미기재 · BOCC 전체 평균고도 1,570 m)",
+      "farm_station": "COPLACACA (COPLACACA 협동조합)",
+      "altitude_m": "미확인 (BOCC26 전체 평균 1,570 m)",
+      "varieties": "미확인",
+      "processes": "Fully Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇩 콩고민주공화국 콩고민주공화국 🇨🇩 북키부·남키부·이투리 coplacaca farm 북키부·남키부·이투리 (지역 세부 미기재 · bocc 전체 평균고도 1,570 m) coplacaca (coplacaca 협동조합) 미확인 (bocc26 전체 평균 1,570 m) 미확인 fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cd||coplacaca",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Congo Cooperatives 2026 경매 플랫폼)] https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026\n[2차|주최 측 보도(CongoAgri 2026-09-14)] https://congoagri.org/blog/best-of-congo-cooperatives-2026-le-cafe-et-le-cacao-congolais-a-la-conquete-des-marches-internationaux\n[2차|EU 제로디포레스테이션 허브 — Yetu Qahwah·Café Izuba] https://zerodeforestationhub.eu/news/bringing-congolese-coffee-to-global-markets/\n[2차|주최 측 결과 발표(African Coffee Connect LinkedIn 2026-07-20)] https://www.linkedin.com/feed/update/urn:li:activity:7484892376692527104",
+      "field_sources": "랏·점수·낙찰=BOCC26 공식 결과(통합 점수) + CongoAgri/LinkedIn 발표 / 협동조합명=공식 랏명 / 품종·고도·지역 세부=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "0d45e57e73c8a457",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "COPLACACA",
+      "grade_score": "Best of Congo Cooperatives 2026 5위 85.56",
+      "source_grade": "기관 공식(CongoAgri Platform + African Coffee Connect)",
+      "verify_source": "BOCC26 경매 플랫폼 + CongoAgri + EU 제로디포레스테이션 허브 + LinkedIn 발표",
+      "verify_url": "https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026",
+      "verify_note": "BOCC26 국제 5위(85.56).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "BC-323 $13.00/kg · 230 kg · $2,990 · Taith Coffee",
+        "crop_year": "2026",
+        "rank": "5",
+        "score": "85.56",
+        "lot_code": "BC-323"
+      }
+    },
+    {
+      "id": "cd-cat-kivu",
+      "major": "🇨🇩 콩고민주공화국",
+      "country": "콩고민주공화국",
+      "flag": "🇨🇩",
+      "medium": "북키부·남키부·이투리",
+      "minor": "Cat Kivu",
+      "minor_kind": "farm",
+      "region_farm": "북키부·남키부·이투리 (지역 세부 미기재 · BOCC 전체 평균고도 1,570 m)",
+      "farm_station": "Cat Kivu (Cat Kivu 협동조합)",
+      "altitude_m": "미확인 (BOCC26 전체 평균 1,570 m)",
+      "varieties": "미확인",
+      "processes": "Fully Washed · Women's Coffee",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇩 콩고민주공화국 콩고민주공화국 🇨🇩 북키부·남키부·이투리 cat kivu farm 북키부·남키부·이투리 (지역 세부 미기재 · bocc 전체 평균고도 1,570 m) cat kivu (cat kivu 협동조합) 미확인 (bocc26 전체 평균 1,570 m) 미확인 fully washed · women's coffee 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cd||cat-kivu",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Congo Cooperatives 2026 경매 플랫폼)] https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026\n[2차|주최 측 보도(CongoAgri 2026-09-14)] https://congoagri.org/blog/best-of-congo-cooperatives-2026-le-cafe-et-le-cacao-congolais-a-la-conquete-des-marches-internationaux\n[2차|EU 제로디포레스테이션 허브 — Yetu Qahwah·Café Izuba] https://zerodeforestationhub.eu/news/bringing-congolese-coffee-to-global-markets/\n[2차|주최 측 결과 발표(African Coffee Connect LinkedIn 2026-07-20)] https://www.linkedin.com/feed/update/urn:li:activity:7484892376692527104",
+      "field_sources": "랏·점수·낙찰=BOCC26 공식 결과(통합 점수) + CongoAgri/LinkedIn 발표 / 협동조합명=공식 랏명 / 품종·고도·지역 세부=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "3ca0ed5f0dab7772",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Cat Kivu",
+      "grade_score": "Best of Congo Cooperatives 2026 6위 85.51",
+      "source_grade": "기관 공식(CongoAgri Platform + African Coffee Connect)",
+      "verify_source": "BOCC26 경매 플랫폼 + CongoAgri + EU 제로디포레스테이션 허브 + LinkedIn 발표",
+      "verify_url": "https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026",
+      "verify_note": "2개 랏(6위·13위) 국제 14랏. 'COFFEE LIBRE'(커피리브레) 낙찰 랏 포함.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "BC-312 Fully Washed $13.25/kg(315 kg · COFFEE LIBRE) · BC-332 Women's Coffee $13.25/kg(114 kg · Ryans Coffee Roasters)",
+        "crop_year": "2026",
+        "rank": "6",
+        "score": "85.51",
+        "lot_code": "BC-312 · BC-332"
+      }
+    },
+    {
+      "id": "cd-olame",
+      "major": "🇨🇩 콩고민주공화국",
+      "country": "콩고민주공화국",
+      "flag": "🇨🇩",
+      "medium": "북키부·남키부·이투리",
+      "minor": "Olame",
+      "minor_kind": "farm",
+      "region_farm": "북키부·남키부·이투리 (지역 세부 미기재 · BOCC 전체 평균고도 1,570 m)",
+      "farm_station": "Olame (Olame 협동조합)",
+      "altitude_m": "미확인 (BOCC26 전체 평균 1,570 m)",
+      "varieties": "미확인",
+      "processes": "Natural · Women's Coffee",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇩 콩고민주공화국 콩고민주공화국 🇨🇩 북키부·남키부·이투리 olame farm 북키부·남키부·이투리 (지역 세부 미기재 · bocc 전체 평균고도 1,570 m) olame (olame 협동조합) 미확인 (bocc26 전체 평균 1,570 m) 미확인 natural · women's coffee 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cd||olame",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Congo Cooperatives 2026 경매 플랫폼)] https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026\n[2차|주최 측 보도(CongoAgri 2026-09-14)] https://congoagri.org/blog/best-of-congo-cooperatives-2026-le-cafe-et-le-cacao-congolais-a-la-conquete-des-marches-internationaux\n[2차|EU 제로디포레스테이션 허브 — Yetu Qahwah·Café Izuba] https://zerodeforestationhub.eu/news/bringing-congolese-coffee-to-global-markets/\n[2차|주최 측 결과 발표(African Coffee Connect LinkedIn 2026-07-20)] https://www.linkedin.com/feed/update/urn:li:activity:7484892376692527104",
+      "field_sources": "랏·점수·낙찰=BOCC26 공식 결과(통합 점수) + CongoAgri/LinkedIn 발표 / 협동조합명=공식 랏명 / 품종·고도·지역 세부=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "83a05648ffa81cde",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Olame",
+      "grade_score": "Best of Congo Cooperatives 2026 8위 85.45",
+      "source_grade": "기관 공식(CongoAgri Platform + African Coffee Connect)",
+      "verify_source": "BOCC26 경매 플랫폼 + CongoAgri + EU 제로디포레스테이션 허브 + LinkedIn 발표",
+      "verify_url": "https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026",
+      "verify_note": "국제 8위·14위. 같은 협동조합이 국내 27위(BC-307, 84.17)에도 올라 있음.",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "BC-324 Natural $16.50/kg(86 kg · cosmetocafe) · BC-329 Women's Coffee $13.00/kg(172 kg · Pact Coffee)",
+        "crop_year": "2026",
+        "rank": "8",
+        "score": "85.45",
+        "lot_code": "BC-324 · BC-329"
+      }
+    },
+    {
+      "id": "cd-cookuru",
+      "major": "🇨🇩 콩고민주공화국",
+      "country": "콩고민주공화국",
+      "flag": "🇨🇩",
+      "medium": "북키부·남키부·이투리",
+      "minor": "Cookuru",
+      "minor_kind": "farm",
+      "region_farm": "북키부·남키부·이투리 (지역 세부 미기재 · BOCC 전체 평균고도 1,570 m)",
+      "farm_station": "Cookuru (Cookuru 협동조합)",
+      "altitude_m": "미확인 (BOCC26 전체 평균 1,570 m)",
+      "varieties": "미확인",
+      "processes": "Fully Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇩 콩고민주공화국 콩고민주공화국 🇨🇩 북키부·남키부·이투리 cookuru farm 북키부·남키부·이투리 (지역 세부 미기재 · bocc 전체 평균고도 1,570 m) cookuru (cookuru 협동조합) 미확인 (bocc26 전체 평균 1,570 m) 미확인 fully washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cd||cookuru",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "협회",
+      "source_urls": "[1차|기관 공식(Best of Congo Cooperatives 2026 경매 플랫폼)] https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026\n[2차|주최 측 보도(CongoAgri 2026-09-14)] https://congoagri.org/blog/best-of-congo-cooperatives-2026-le-cafe-et-le-cacao-congolais-a-la-conquete-des-marches-internationaux\n[2차|EU 제로디포레스테이션 허브 — Yetu Qahwah·Café Izuba] https://zerodeforestationhub.eu/news/bringing-congolese-coffee-to-global-markets/\n[2차|주최 측 결과 발표(African Coffee Connect LinkedIn 2026-07-20)] https://www.linkedin.com/feed/update/urn:li:activity:7484892376692527104",
+      "field_sources": "랏·점수·낙찰=BOCC26 공식 결과(통합 점수) + CongoAgri/LinkedIn 발표 / 협동조합명=공식 랏명 / 품종·고도·지역 세부=미기재 → 미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "5de55321491bf733",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Cookuru",
+      "grade_score": "Best of Congo Cooperatives 2026 9위 85.44",
+      "source_grade": "기관 공식(CongoAgri Platform + African Coffee Connect)",
+      "verify_source": "BOCC26 경매 플랫폼 + CongoAgri + EU 제로디포레스테이션 허브 + LinkedIn 발표",
+      "verify_url": "https://bestofcongo.mcultivo.com/auction/best-of-congo-cooperatives-2026",
+      "verify_note": "BOCC26 국제 9위(85.44).",
+      "candidate_note": "",
+      "next_step": "",
+      "lot": {
+        "auction": "BC-313 $13.00/kg · 600 kg · $7,800 · Pact Coffee",
+        "crop_year": "2026",
+        "rank": "9",
+        "score": "85.44",
+        "lot_code": "BC-313"
+      }
     }
   ]
 }

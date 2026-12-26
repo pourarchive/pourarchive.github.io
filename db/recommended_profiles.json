@@ -1,9 +1,9 @@
 {
   "meta": {
-    "title": "POUR ARCHIVE 추천 엔진 전용 프로파일 — 브루잉 레시피 17 · 에스프레소 샷 프로파일 7",
+    "title": "POUR ARCHIVE 추천 엔진 전용 프로파일 — 브루잉 레시피 19 · 에스프레소 샷 프로파일 7",
     "version": "recommended-profiles-1.0",
     "created": "2026-12-19",
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "generated_by": "db/build_db.py",
     "visibility": "recommendation-engine-only",
     "visibility_note": "스마트 추천 엔진·근거 카탈로그에서만 쓴다. 사용자 레시피북(DB.recipes · db/immersion_recipes.json)에는 기본 노출하지 않는다. 브루잉의 library_id 는 레시피북에 같은 레시피가 있으면 그 id 를 가리키고(중복 수록 금지), 없으면 null 이다. index.html 스마트 추천이 이 파일을 읽어 근거·출처 배지(badge)를 표시한다.",
@@ -13,19 +13,21 @@
       "work/daily-db-2026-12-22/candidates.json (recommended_brews 3종 · espresso_shot_profiles 2종)",
       "work/daily-db-2026-12-23/candidates.json (recommended_brews 2종 — WBrC 2022 챔피언 셰리 수 ZP6 꽃향·K-Ultra 과일)",
       "work/daily-db-2026-12-24/candidates.json (recommended_brews 1종 — WBrC 2026 챔피언 나스 자파르 UFO V3+하리오 스위치)",
-      "work/daily-db-2026-12-25/candidates.json (recommended_brews 4종 — JBrC 2025 우승 飯髙亘 UFO · JBrC 2025 2위 石井康雄 ORIGAMI Pinn · 호주 브루어스 컵 2026 우승 Simon Gautherin Pulsar · WBrC 2025 우승 George Jinyang Peng SOLO)"
+      "work/daily-db-2026-12-25/candidates.json (recommended_brews 4종 — JBrC 2025 우승 飯髙亘 UFO · JBrC 2025 2위 石井康雄 ORIGAMI Pinn · 호주 브루어스 컵 2026 우승 Simon Gautherin Pulsar · WBrC 2025 우승 George Jinyang Peng SOLO)",
+      "work/daily-db-2026-12-26/candidates.json (recommended_brews 2종 — 세즈베/이브릭: STC 공식 Turgay Yıldızlı · European Coffee Trip Competition Ibrik)"
     ],
     "counts": {
-      "total": 24,
-      "recommended_brews": 17,
+      "total": 26,
+      "recommended_brews": 19,
       "espresso_shot_profiles": 7
     },
     "brew_dripper_families": [
       "hario-v60-neo",
-      "flat-bottom"
+      "flat-bottom",
+      "cezve"
     ],
     "fields": {
-      "recommended_brews": "퍼콜레이션 브루잉 레시피 — badge(근거/출처 배지) · library_id(레시피북 동일 레시피 id, 없으면 null) · gear_type · dripper_family(hario-v60-neo | flat-bottom) · dose_g · water_g · ratio · temp_c · grind_text · total_sec · steps[{seq, label, handling, immersion, tempC, startSec, endSec, targetG, note}] · why · notes · verified · source_url(s)",
+      "recommended_brews": "퍼콜레이션 브루잉 레시피 — badge(근거/출처 배지) · library_id(레시피북 동일 레시피 id, 없으면 null) · gear_type · dripper_family(hario-v60-neo | flat-bottom | cezve) · dose_g · water_g · ratio · temp_c · grind_text · total_sec · steps[{seq, label, handling, immersion, tempC, startSec, endSec, targetG, note}] · why · notes · verified · source_url(s)",
       "espresso_shot_profiles": "에스프레소 샷 프로파일 — badge(근거/출처 배지) · machine_ids(gear_espresso.csv id) · dose_g · yield_g · ratio · temp_c · pre_infusion_sec · pre_infusion_bar · peak_pressure_bar · flow_g_per_s · total_sec · pressure_profile · basket · grind_text · roast_fit · steps[{seq, label, startSec, endSec, pressureBar, note}] · why · notes · verified · source_url(s)",
       "app_mapping_hint": "기존 앱 에스프레소 레시피 필드로 옮길 때: yield_g→water · total_sec→duration · flow_g_per_s→flow · pre_infusion_sec→piSec"
     }
@@ -1395,6 +1397,205 @@
           "endSec": 105,
           "targetG": 210,
           "note": "1:45 종료, 65℃까지 식혀 음용"
+        }
+      ]
+    },
+    {
+      "id": "cezve-stc-turgay-official",
+      "badge": "STC 공식 · 2013 세계 세즈베/이브릭 챔피언 Turgay Yıldızlı",
+      "library_id": null,
+      "name_ko": "스페셜티 터키식 커피 (STC 공식 · 7g/70g · 1:10 · 60℃ · 2~2.5분)",
+      "name_en": "Specialty Turkish Coffee — STC Official Guide by Turgay Yildizli",
+      "author": "Turgay Yıldızlı (2013 World Cezve/Ibrik Champion)",
+      "author_role": "2013 세계 세즈베/이브릭 챔피언 · Specialty Turkish Coffee(STC) 설립자",
+      "tier": "standard",
+      "gear_type": "침출",
+      "dripper_family": "cezve",
+      "compatible_drippers": "Cezve/Ibrik (SOY·STC 등 구리 세즈베) · 샌드히터/직화",
+      "roast_fit": "라이트~미디엄 (신선한 스페셜티 원두)",
+      "dose_g": 7,
+      "water_g": 70,
+      "ratio": "1:10",
+      "temp_c": "60 (시작 물온도, 140°F)",
+      "temp_start_c": 60,
+      "temp_end_c": null,
+      "grind_um": "미확인",
+      "grind_text": "에스프레소보다 훨씬 고운 분쇄, 전통 터키식보다는 약간 굵게",
+      "total_sec": 150,
+      "acidity": 3,
+      "sweetness": 4,
+      "body": 5,
+      "clarity": 2,
+      "difficulty": "보통",
+      "beginner_ok": true,
+      "why": "60℃의 따뜻한 물로 시작해 추출 시간을 통제하고, 끓기 전 거품이 올라올 때 불에서 내려 과추출·쓴맛을 막는다. 추출 중 교반하지 않는다.",
+      "notes": "공식 안내 비율 1:8~1:12(기준 7g/70g). 커피를 세즈베에 넣고 60℃ 물 70g을 부어 나무 주걱으로 잘 섞은 뒤 열원에 올린다(가열 중 교반하지 않음). 총 2~2.5분, 중간에 불을 줄이고, 거품이 림으로 올라오면 끓이기 전에 내린다. 컵을 기울여 천천히 부어 거품을 유지하고 2~3분 가라앉힌 뒤 마신다. 후보 tier 'official'(제조사 공식) → DB tier 'standard'.",
+      "verified": "high",
+      "source": "STC (Specialty Turkish Coffee) 공식 안내",
+      "source_url": "https://www.specialtyturkishcoffee.com/how-to-make/how-to-make-stc-video/",
+      "source_urls": [
+        "https://www.specialtyturkishcoffee.com/how-to-make/how-to-make-stc-video/"
+      ],
+      "steps": [
+        {
+          "seq": 1,
+          "label": "원두·물 투입 (0:00)",
+          "handling": "세즈베에 고운 원두 7g을 넣고 60℃ 물 70g을 붓는다",
+          "immersion": true,
+          "tempC": 60,
+          "startSec": 0,
+          "endSec": 5,
+          "targetG": 70,
+          "note": ""
+        },
+        {
+          "seq": 2,
+          "label": "섞기 (0:00~0:15)",
+          "handling": "나무 주걱으로 잘 섞어 덩어리를 없앤다 (가열 중 교반 금지)",
+          "immersion": true,
+          "tempC": 60,
+          "startSec": 5,
+          "endSec": 15,
+          "targetG": 70,
+          "note": "가열 중에는 교반하지 않음"
+        },
+        {
+          "seq": 3,
+          "label": "가열 (0:15~1:30)",
+          "handling": "열원에 올려 끓기 전까지 가열, 중간에 불을 줄인다",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 15,
+          "endSec": 90,
+          "targetG": 70,
+          "note": "중간에 불을 줄임"
+        },
+        {
+          "seq": 4,
+          "label": "불에서 내림 (약 2:00~2:30)",
+          "handling": "거품이 림으로 올라오면 불에서 내린다",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 90,
+          "endSec": 150,
+          "targetG": 70,
+          "note": "절대 끓이지 않음. 컵을 기울여 거품이 유지되도록 천천히 붓고 2~3분 가라앉힌 뒤 마신다"
+        }
+      ]
+    },
+    {
+      "id": "cezve-competition-ect",
+      "badge": "European Coffee Trip · Competition Ibrik",
+      "library_id": null,
+      "name_ko": "컴페티션 이브릭 (European Coffee Trip · 7g/120g · 95℃ · 4분 · 3회 거품)",
+      "name_en": "Competition Ibrik — European Coffee Trip",
+      "author": "European Coffee Trip",
+      "author_role": "커피 미디어(레시피 아카이브 gota.cafe)",
+      "tier": "special",
+      "gear_type": "침출",
+      "dripper_family": "cezve",
+      "compatible_drippers": "Ibrik / Cezve",
+      "roast_fit": "라이트 (싱글 오리진 라이트 로스트 권장)",
+      "dose_g": 7,
+      "water_g": 120,
+      "ratio": "1:17.1",
+      "temp_c": "95",
+      "temp_start_c": 95,
+      "temp_end_c": 95,
+      "grind_um": "미확인",
+      "grind_text": "매우 고운 분쇄 (ultra-fine)",
+      "total_sec": 240,
+      "acidity": 4,
+      "sweetness": 4,
+      "body": 3,
+      "clarity": 2,
+      "difficulty": "보통",
+      "beginner_ok": true,
+      "why": "약불로 천천히 데워 거품을 세 번에 걸쳐 올리고 매번 불에서 내려 아로마 소실을 막는다. 설탕은 선택(차가운 물과 처음부터 함께 넣음).",
+      "notes": "물 120g을 차가운(!) 상태로 원두와 섞어 한 번 휘젓고, 약불에서 가끔 저으며 데운다(0:05~1:30). 거품이 림에 닿을 때마다(1:30·2:05·2:30) 불에서 내렸다 다시 올리기를 3회 반복한 뒤 2:35부터 천천히 붓고 2:50~4:00 가라앉힌다. 출처: gota.cafe/en/recipes/ibrik/ibrik-competition (2026-09-02 · European Coffee Trip). 후보 tier 'reference'(미디어 레시피 아카이브) → DB tier 'special'(크리에이터 공개 레시피).",
+      "verified": "medium",
+      "source": "European Coffee Trip (gota.cafe 레시피)",
+      "source_url": "https://gota.cafe/en/recipes/ibrik/ibrik-competition",
+      "source_urls": [
+        "https://gota.cafe/en/recipes/ibrik/ibrik-competition"
+      ],
+      "steps": [
+        {
+          "seq": 1,
+          "label": "원두·찬물 투입 (0:00~0:05)",
+          "handling": "원두 7g + 차가운 물 120g을 넣고 섞는다",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 0,
+          "endSec": 5,
+          "targetG": 120,
+          "note": "물을 차가운 상태로 넣음"
+        },
+        {
+          "seq": 2,
+          "label": "약불 가열 (0:05~1:30)",
+          "handling": "약불에 올려 가끔 저으며 데운다",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 5,
+          "endSec": 90,
+          "targetG": 120,
+          "note": ""
+        },
+        {
+          "seq": 3,
+          "label": "1차 거품 — 불에서 내림 (1:30)",
+          "handling": "거품이 림에 올라오면 불에서 내린다",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 90,
+          "endSec": 90,
+          "targetG": 120,
+          "note": ""
+        },
+        {
+          "seq": 4,
+          "label": "2차 거품 (1:35~2:05)",
+          "handling": "다시 약불 → 거품이 오르면 내린다",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 95,
+          "endSec": 125,
+          "targetG": 120,
+          "note": ""
+        },
+        {
+          "seq": 5,
+          "label": "3차 거품 (2:10~2:30)",
+          "handling": "다시 약불 → 거품이 오르면 내린다",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 130,
+          "endSec": 150,
+          "targetG": 120,
+          "note": "거품 3회 반복"
+        },
+        {
+          "seq": 6,
+          "label": "천천히 붓기 (2:35~2:50)",
+          "handling": "천천히 부어 거품을 유지",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 155,
+          "endSec": 170,
+          "targetG": 120,
+          "note": ""
+        },
+        {
+          "seq": 7,
+          "label": "가라앉힌 뒤 마시기 (2:50~4:00)",
+          "handling": "가라앉힌 뒤 마신다",
+          "immersion": true,
+          "tempC": null,
+          "startSec": 170,
+          "endSec": 240,
+          "targetG": 120,
+          "note": ""
         }
       ]
     }

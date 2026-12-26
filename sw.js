@@ -1,4 +1,6 @@
-/* POUR ARCHIVE 서비스워커 v67 (2026-12-26)
+/* POUR ARCHIVE 서비스워커 v68 (2026-12-26)
+ *  v68 — 2026-12-26 DB 반영: 장비 639종(기타도구 +11 — SIBARIST BOOSTER 5종 · SOY 세즈베 4종 · STC I Pro 2종) · 원두 396종(+56 — 르완다 15·에티오피아 10·예멘 9·DRC 8·부룬디 6·우간다 4·탄자니아 3·케냐 1) · 로스터리 블렌딩 68종(+1 Tasty Coffee Christmas Blend 2027) · 추천 프로파일 26건(+2 세즈베/이브릭)
+ *        실기기가 새 DB JSON 을 받아오도록 캐시 버전 갱신(v68-2026-12-26)
  *  v67 — 2026-12-26 스마트 추천 고도화: 스페셜(카스야 악마의 스위치·온도 드롭) 추천 제외 — 밸브형은 표준 50:50 하이브리드(시티 이상) / 완전 침지(라이트)만,
  *        추천 설명 카드·메모를 실제 생성 단계와 같은 문구로 통일(2초 '밸브 닫기' 단계 제거 · 2차 푸어(닫힘)·☑ 침출로 일원화) · 단계 시작 시각 동기화(앞 종료와 이어지는 행은 앞 종료 수정 시 시작이 따라옴)
  *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v67-2026-12-26)
@@ -25,8 +27,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v67-2026-12-26';
-var CACHE_NAME = CACHE_PREFIX + 'v67-2026-12-26';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v68-2026-12-26';
+var CACHE_NAME = CACHE_PREFIX + 'v68-2026-12-26';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
