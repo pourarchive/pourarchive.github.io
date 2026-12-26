@@ -23922,7 +23922,9 @@ function recipeFormRowsFromSteps(steps){
     if (isDraw) target = cum;
     else if (s.targetCumulativeG != null) target = num(s.targetCumulativeG, cum + num(s.add, 0));
     else target = cum + Math.max(0, num(s.add, 0));
-    const explicit = (s.startTimeSec != null || s.endTimeSec != null);
+    /* P0-1 보완 — 시작 시각을 고정(data-explicit)하는 건 이전 단계 종료와 실제로 떨어진
+       빈 구간(또는 겹침)이 있는 행만. 이전 단계 종료와 이어지는 행은 앞 종료를 고치면 시작도 따라오게 둔다. */
+    const explicit = (s.startTimeSec != null || s.endTimeSec != null) && Math.abs(start - t) > 0.05;
     rows.push({
       label: s.label || (isDraw ? '드로다운' : '푸어'),
       handling: handling,
@@ -23944,7 +23946,10 @@ function rowStartSecOf(row, prevEnd){
   const el = row && row.querySelector ? row.querySelector('.s-start') : null;
   if (el && el.dataset && el.dataset.explicit === '1'){
     const ds = parseFloat(el.dataset.startSec);
-    if (isFinite(ds)) return { sec: ds, explicit: true, el: el };
+    /* 이전 단계 종료와 실제로 다른(빈 구간·겹침) 동안만 고정 시각을 유지한다.
+       이전 단계 종료를 고쳐서 둘이 같아졌으면 이제 연속 행으로 보고 고정을 풀어 뒤 행이 따라오게 한다. */
+    if (isFinite(ds) && Math.abs(ds - prevEnd) > 0.05) return { sec: ds, explicit: true, el: el };
+    delete el.dataset.explicit;
   }
   return { sec: prevEnd, explicit: false, el: el };
 }
@@ -26199,11 +26204,18 @@ function recDripperAdviceHtml(roastKey, processKey, selectedName, opts){
   out.push('<div class="rda-line">목표는 <b>' + esc(a.fit.goal.label) + '</b> — ' + esc(a.fit.fit) + '. ' + esc(a.fit.processFit) + '.</div>');
   if (opts.immersionName){
     const imm = recDripperProfile(opts.immersionName);
-    out.push('<div class="rda-line">🔒 <b>' + esc(opts.immersionName) + '</b> <span class="rda-badge">'
-      + (imm.type === 'immersion' ? '침출 · 전량 담그기' : '스위치(밸브) · 담갔다 열기') + '</span> → '
-      + (imm.type === 'immersion'
-        ? (esc(a.sel) + '에 물을 전량 담가 ' + (imm.steepSec || 45) + '초 뒤 내립니다')
-        : (esc(a.sel) + '의 밸브를 닫아 뜸 ' + (imm.steepSec || 45) + '초 담갔다 열어 배수합니다')) + '.</div>');
+    if (imm.type === 'immersion'){
+      out.push('<div class="rda-line">🔒 <b>' + esc(opts.immersionName) + '</b> <span class="rda-badge">침출 · 전량 담그기</span> → '
+        + esc(a.sel) + '에 물을 전량 담가 ' + (imm.steepSec || 45) + '초 뒤 내립니다.</div>');
+    } else {
+      /* 밸브형 — 실제 생성되는 패턴(steep-first 전량 침지 / half-half 전반 투과·후반 침지)과 같은 말로 안내한다.
+         패턴은 buildRecommendation 과 같은 recImmersionStyleFor 로 고르고, 침지 초는 같은 recEffectiveDripper 에서 읽는다. */
+      const eff = recEffectiveDripper(a.sel, opts.immersionName);
+      const style = (opts.immersionStyle && opts.immersionStyle.key) ? opts.immersionStyle : recImmersionStyleFor({ key:roastKey }, { key:processKey });
+      const how = recImmersionHow(style, eff.steepSec, (recRoastSpec(roastKey) || {}).bloomWait);
+      out.push('<div class="rda-line">🔒 <b>' + esc(opts.immersionName) + '</b> <span class="rda-badge">스위치(밸브) · ' + esc(how.badge) + '</span> → '
+        + esc(a.sel) + '의 ' + esc(how.advice) + '.</div>');
+    }
   }
   out.push('<div class="rda-sub">내 다른 드리퍼로 내리면</div>');
   if (a.others.length){
@@ -26241,13 +26253,13 @@ const REC_DRIPPER_PROFILES = [
      ※ '스위치'가 이름에 들어가 하리오 스위치 프로파일로 먼저 잡히지 않도록 이 항목을 switch 앞에 둔다. */
   { key:'vector', test:/백터|벡터|vector|델타|delta/, type:'cone', valve:true, umAdj:-10, flowAdj:0.25,
     heights:['4~5cm','4~5cm','3~4cm'], bypassG:0, steepSec:35, pairedSwitch:'타임모어 델타 스위치',
-    summary:'60° 원추·빠른 배수 → 곱게(－10μm), 유량 +0.25, 물높이 4~5cm, 델타 스위치를 닫아 뜸 35초 잠갔다가 열어 배수' },
+    summary:'60° 원추·빠른 배수 → 곱게(－10μm), 유량 +0.25, 물높이 4~5cm, 델타 스위치로 침지·하이브리드' },
   { key:'switch', test:/스위치|switch/, type:'switch', umAdj:5, flowAdj:-0.3, heights:['3~4cm','3~4cm','3~4cm'], bypassG:0, steepSec:45,
-    summary:'하리오 스위치 → 스위치를 닫고 뜸 동안 담가 둔 뒤 열어 배수, 조금 굵게(+5μm), 낮은 유량' },
+    summary:'하리오 스위치 → 조금 굵게(+5μm), 낮은 유량, 스위치로 침지·하이브리드' },
   { key:'clever', test:/클레버|clever/, type:'immersion', umAdj:15, flowAdj:0, heights:['—','—','—'], bypassG:0, steepSec:90, pressSec:30,
     summary:'종이 필터 침출 → 전량 주입 후 90초 담갔다 30초에 걸쳐 내림' },
   { key:'gina', test:/gina|지나|고트/, type:'switch', umAdj:5, flowAdj:-0.2, heights:['3~4cm','3~4cm','3~4cm'], bypassG:0, steepSec:45,
-    summary:'밸브 침출 → 뜸 동안 닫아 담갔다 열어 배수, 낮은 유량' },
+    summary:'밸브 침출 → 낮은 유량, 밸브로 침지·하이브리드' },
   { key:'kalita', test:/칼리타|kalita|웨이브|wave/, type:'flat', umAdj:25, flowAdj:-0.4, heights:['3~4cm','3~4cm','2~3cm'], bypassG:0,
     summary:'평평한 바닥·느린 배수 → 굵게(+25μm), 물높이 낮게(2~3cm), 유량 낮게' },
   { key:'v60', test:/v60|브이60/, type:'cone', umAdj:-10, flowAdj:0.2, heights:['4~5cm','4~5cm','3~4cm'], bypassG:0,
@@ -26314,7 +26326,7 @@ function recEffectiveDripper(dripperName, immersionName){
     ? base.summary
     : base.summary + ' · ' + immName + (out.type === 'immersion'
       ? '로 전량 담갔다 내림 (침출 ' + out.steepSec + '초)'
-      : '로 밸브를 닫아 ' + out.steepSec + '초 담갔다 열어 배수');
+      : '로 침지·하이브리드');
   out.immersionSameFamily = sameFamily;
   return out;
 }
@@ -26934,37 +26946,49 @@ function recProfileBasisHtml(match, kind, immersionStyle){
   return out.join('');
 }
 
-/* 검증 침출 DB(db/immersion_recipes.json)의 밸브 구조를 그대로 따르는 추천 패턴.
-   · half-half  : 투과→침지→투과 50:50 — 단맛·균형(커피 크로니클러 50/50 · 하리오 공식 하이브리드)
-   · steep-first: 침지→투과 — 깔끔한 데일리 바디(호프만 스위치 데일리 · 하리오 공식 침출)
-   · temp-drop  : 투과→침지(온도 드롭) — 강배전·단 향이 강한 가공(카스야 악마의 스위치)
-   단계 온도(tempC)도 DB처럼 단계마다 넣어, 온도 드롭이 실제 푸어 가이드에 보이게 한다. */
+/* 검증 침출 DB(db/immersion_recipes.json)의 '제조사 표준' 구조를 따르는 추천 패턴 — 스페셜·대회용 트릭 레시피는 추천하지 않는다.
+   · half-half  : 투과→침지→투과 50:50 — 단맛·균형(하리오 스위치 공식 하이브리드 · 제조사 표준)
+   · steep-first: 침지→투과 — 깔끔한 데일리 바디(하리오 스위치 공식 표준 침출 · 제조사 표준)
+   온도 드롭 같은 스페셜 트릭(카스야 악마의 스위치)은 레시피북에서 골라 쓰는 것이고 스마트 추천의 기본값으로 꽂지 않는다. */
 const REC_IMM_STYLES = {
   'half-half': {
     key:'half-half', label:'투과→침지→투과 (50:50 하이브리드)', badge:'하이브리드',
     why:'앞 절반을 열린 밸브로 내려 산미·향의 윤곽을 세우고, 뒤 절반을 닫아 침지해 단맛과 바디를 채웁니다',
-    refId:'switch-coffee-chronicler-5050', refName:'커피 크로니클러 50/50 하이브리드'
+    refId:'switch-hario-official-hybrid', refName:'하리오 스위치 공식 하이브리드 (투과→침지)'
   },
   'steep-first': {
     key:'steep-first', label:'침지→투과 (완전 침지 데일리)', badge:'침출',
     why:'물을 전량 밸브 닫힌 채로 부어 모든 가루를 같은 농도 구배에 두고, 마지막에 열어 종이로 걸러 채널링·푸어 편차를 없앱니다',
     refId:'switch-hario-official-immersion', refName:'하리오 스위치 공식 표준 (완전 침지)'
-  },
-  'temp-drop': {
-    key:'temp-drop', label:'투과→침지 + 온도 드롭 하이브리드', badge:'하이브리드',
-    why:'앞부분은 높은 온도로 향·산미를 뽑고, 후반 침지는 물 온도를 낮춰 쓴맛·탄 향을 눌러 단맛을 남깁니다',
-    refId:'switch-kasuya-devil', refName:'카스야 악마의 스위치'
   }
 };
+/* 밸브형 침출 장비의 추천은 기본 원리 두 가지(표준 완전 침지 · 50:50 하이브리드) 중 하나만 고른다.
+   · 라이트(약배전) → steep-first: 푸어 편차 없이 깔끔한 바디
+   · 그 외(시티·미디엄·풀시티·다크, 가공 무관) → half-half: 앞은 열어 산미·향 윤곽, 뒤는 닫아 단맛·바디 (온도는 유지)
+   스페셜(카스야 악마의 스위치 같은 온도 드롭 하이브리드)은 여기서 고르지 않는다. */
 function recImmersionStyleFor(roast, proc){
   const rk = String((roast && roast.key) || '');
-  const pk = String((proc && proc.key) || '');
-  const darkish = /다크|풀시티/.test(rk);
-  const fruity = /나추럴|내추럴|무산소|허니|혼니/.test(pk);
-  if (darkish) return REC_IMM_STYLES['temp-drop'];
-  if (fruity && !/라이트/.test(rk)) return REC_IMM_STYLES['temp-drop'];
   if (/라이트/.test(rk)) return REC_IMM_STYLES['steep-first'];
   return REC_IMM_STYLES['half-half'];
+}
+/* 밸브형 침출 장비의 추천 패턴을 '실제 생성되는 단계와 같은 말'로 만든다 — 추천 설명 카드·메모가 공용.
+   steepSec·bloomWait 는 buildRecommendation 이 단계를 만들 때 쓰는 값과 같아야 한다(호출부에서 같은 식으로 계산). */
+function recImmersionHow(style, steepSec, bloomWait){
+  const st = Math.max(20, Math.round(num(steepSec, 45) || 45));
+  const bw = Math.max(0, Math.round(num(bloomWait, 35)));
+  if (style && style.key === 'half-half'){
+    return {
+      badge:'하이브리드',
+      advice:'뜸 ' + bw + '초와 1차 푸어까지는 밸브를 연 채 투과로 내리고, 2차 푸어부터 밸브를 닫아 ' + st + '초 침지한 뒤 밸브를 열어 배수합니다',
+      memo:'뜸·1차 푸어는 밸브 열림 투과 → 2차 푸어부터 밸브 닫고 ' + st + '초 침지 → 열어 배수'
+    };
+  }
+  const full = Math.max(75, Math.round(st * 2));
+  return {
+    badge:'침출',
+    advice:'밸브를 닫은 채 물을 전량 부어 ' + full + '초 침지한 뒤 밸브를 열어 배수합니다',
+    memo:'밸브 닫고 전량 부어 ' + full + '초 침지 → 열어 배수'
+  };
 }
 
 /* =====================================================================
@@ -27459,7 +27483,7 @@ function buildRecommendation(input){
   const grindRef = recGrindRef(input.grinder, startUm, grindMethod);
   let steps, drawdownSec, totalTime;
   let immersionStyle = null;      /* 검증 DB 패턴을 따랐을 때만 채운다 */
-  let tempDrop = null;            /* 온도 드롭 하이브리드: {from, to} */
+  let immersionHow = null;        /* 밸브형 패턴의 실제 단계 설명(추천 카드·메모 공용) */
   if (dripper.type === 'immersion'){
     const pourSec = Math.max(8, Math.round(water / flow));
     const steep = dripper.steepSec || 60;
@@ -27484,13 +27508,11 @@ function buildRecommendation(input){
     const steep = Math.max(20, Math.round(dripper.steepSec || 45));
     const style = recImmersionStyleFor(roast, proc);
     immersionStyle = style;
-    const lowTemp = (style.key === 'temp-drop') ? Math.round(clamp(temp - 20, 70, 88)) : null;
-    if (lowTemp != null) tempDrop = { from: temp, to: lowTemp };
+    immersionHow = recImmersionHow(style, steep, roast.bloomWait);
     const bloomFlow = Math.max(3.0, Math.round((flow - 0.5) * 10) / 10);
     let bloom = Math.round(dose * roast.bloomRatio / 5) * 5;
     bloom = Math.max(10, Math.min(bloom, Math.round(water * 0.4 / 5) * 5));
     const halfMark = Math.round((bloom + (water - bloom) * 0.5) / 5) * 5;   /* 50:50 경계 */
-    const earlyMark = Math.round((bloom + (water - bloom) * 0.35) / 5) * 5; /* 온도 드롭은 앞 45%만 고온 */
     let t = 0;
     const push = function(o){
       const start = t;
@@ -27510,18 +27532,16 @@ function buildRecommendation(input){
         immersion:true, tempC:temp, target:water, dur:pourOf(water) + fullSteep });
       push({ label:'밸브 열기·드로다운', handling:'드로다운', add:0, waitSec:dd, target:water, tempC:temp, dur:dd });
     } else {
-      /* half-half · temp-drop — 앞부분은 열린 밸브(투과), 뒷부분은 닫아 침지 후 다시 연다 */
-      const mark = (style.key === 'temp-drop') ? earlyMark : halfMark;
-      const lateTemp = (lowTemp != null ? lowTemp : temp);
+      /* half-half — 뜸·1차 푸어는 열린 밸브(투과), 2차 푸어부터 밸브를 닫아 침지한 뒤 다시 연다 (50:50 · 온도 유지).
+         별도의 2초 '밸브 닫기' 대기 단계 없이, ☑ 침출이 켜진 '2차 푸어 (닫힘)' 자체가 밸브를 닫고 붓는 단계다. */
       push({ label:'뜸들이기', handling:'뜸들이기', height:heights[0], add:bloom, pour:Math.max(5, Math.round(bloom / bloomFlow)),
         waitSec:roast.bloomWait, flow:bloomFlow, tempC:temp, target:bloom, dur:Math.max(5, Math.round(bloom / bloomFlow)) + roast.bloomWait });
-      push({ label:'1차 푸어 (투과)', handling:'써클 푸어 (원두까지)', height:heights[1], add:mark - bloom, pour:pourOf(mark - bloom),
-        waitSec:5, flow:flow, tempC:temp, target:mark, dur:pourOf(mark - bloom) + 5 });
-      push({ label:'밸브 닫기', handling:'대기', add:0, waitSec:2, immersion:true, tempC:temp, target:mark, dur:2 });
-      push({ label:'2차 푸어 (침지)', handling:'센터 푸어', height:'—', add:water - mark, pour:pourOf(water - mark),
-        flow:flow, immersion:true, tempC:lateTemp, target:water, dur:pourOf(water - mark) });
-      push({ label:'침지', handling:'대기', add:0, waitSec:steep, immersion:true, tempC:lateTemp, target:water, dur:steep });
-      push({ label:'밸브 열기·드로다운', handling:'드로다운', add:0, waitSec:dd, tempC:lateTemp, target:water, dur:dd });
+      push({ label:'1차 푸어 (투과)', handling:'써클 푸어 (원두까지)', height:heights[1], add:halfMark - bloom, pour:pourOf(halfMark - bloom),
+        waitSec:5, flow:flow, tempC:temp, target:halfMark, dur:pourOf(halfMark - bloom) + 5 });
+      push({ label:'2차 푸어 (닫힘)', handling:'센터 푸어', height:'—', add:water - halfMark, pour:pourOf(water - halfMark),
+        flow:flow, immersion:true, tempC:temp, target:water, dur:pourOf(water - halfMark) });
+      push({ label:'침지', handling:'대기', add:0, waitSec:steep, immersion:true, tempC:temp, target:water, dur:steep });
+      push({ label:'밸브 열기·드로다운', handling:'드로다운', add:0, waitSec:dd, tempC:temp, target:water, dur:dd });
     }
     totalTime = t;
     drawdownSec = dd;
@@ -27567,7 +27587,7 @@ function buildRecommendation(input){
     flow:flow,
     ratio:ratio, totalLiquid:totalLiquid, water:water, ice:ice,
     bypassG: dripper.bypassG || 0, drawdownSec:drawdownSec, totalTime:totalTime, steps:steps,
-    immersionStyle: immersionStyle || null, tempDrop: tempDrop || null,
+    immersionStyle: immersionStyle || null, immersionHow: immersionHow || null,
     dripperName: input.dripper || '', immersionName: immersionName, immersionSameFamily: !!dripper.immersionSameFamily, grinderName: input.grinder || '',
     profileMatch: (typeof recMatchBrewProfile === 'function') ? recMatchBrewProfile({
       dripper:dripper, dose:dose, ratio:ratio, temp:temp, roast:roast, process:proc
@@ -27778,12 +27798,10 @@ function recMemo(rec){
   if (rec.roastUnknown) parts.push(rec.roast.sourceLabel || '배전도 미확인 — 중배전(695μm) 기준');
   if (rec.dripperPick) parts.push('추천 드리퍼 ' + rec.dripperPick.text + ' (' + rec.dripperPick.band + ') → ' + rec.dripperPick.reason);
   parts.push('드리퍼 ' + rec.dripperName + ' → ' + rec.dripper.summary);
-  if (rec.immersionStyle) parts.push('침지·하이브리드 ' + rec.immersionStyle.label + ' (' + rec.immersionStyle.refName + ')');
-  if (rec.tempDrop) parts.push('온도 드롭 ' + rec.tempDrop.from + '℃ → ' + rec.tempDrop.to + '℃');
-  if (rec.immersionName) parts.push(rec.immersionSameFamily
-    ? '침출 장비 ' + rec.immersionName + ' (밸브 닫아 ' + (rec.dripper.steepSec || 45) + '초 뜸)'
-    : '침출 장비 ' + rec.immersionName + ' → '
-      + (rec.dripper.type === 'immersion' ? '전량 담갔다 내림' : '밸브 닫아 ' + (rec.dripper.steepSec || 45) + '초 담갔다 열어 배수'));
+  if (rec.immersionStyle) parts.push('침지·하이브리드 ' + rec.immersionStyle.label + ' (' + rec.immersionStyle.refName + ')'
+    + (rec.immersionHow ? ' → ' + rec.immersionHow.memo : ''));
+  if (rec.immersionName) parts.push('침출 장비 ' + rec.immersionName
+    + (rec.dripper.type === 'immersion' ? ' → 전량 담갔다 내림' : ''));
   if (rec.grinder.known) parts.push('그라인더 ' + rec.grinderName + ' ' + rec.grinder.recipeText + (rec.grinder.outOfBand ? ' (표 밴드 밖)' : '') + (rec.grinder.bandNote ? ' — ' + rec.grinder.bandNote : ''));
   if (rec.profileMatch) parts.push('근거 프로파일 ' + (rec.profileMatch.name_ko || '') + ' (' + recProfileBadgeOf(rec.profileMatch) + ')');
   if (rec.waterAdvice && rec.waterAdvice.pick) parts.push('물 ' + rec.waterAdvice.pick.name + ' (GH ' + rec.waterAdvice.pick.ghText + ' · KH ' + rec.waterAdvice.pick.khText + ')');
@@ -28024,7 +28042,7 @@ function fillRecipeSheetFromRecommendation(dbReady, profReady){
      제목 바로 아래에 추천 프로파일 DB(recommended_profiles.json) 매칭 근거·출처 배지(또는 침지 DB 근거)를 붙인다 */
   if (explain){
     explain.innerHTML = recDripperAdviceHtml(rec.roast.key, rec.process.key, rec.dripperName,
-      { title:'스마트 추천 · 왜 이 드리퍼인가', bestNote:true, immersionName: rec.immersionName,
+      { title:'스마트 추천 · 왜 이 드리퍼인가', bestNote:true, immersionName: rec.immersionName, immersionStyle: rec.immersionStyle,
         basisHtml: recProfileBasisHtml(rec.profileMatch, 'brew', rec.immersionStyle) })
       + recGrindExplainHtml(rec);
     explain.classList.toggle('hidden', !explain.innerHTML);
