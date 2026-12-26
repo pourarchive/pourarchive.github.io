@@ -13,23 +13,23 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 396,
-      "farm_rows": 360,
+      "total": 408,
+      "farm_rows": 372,
       "region_rows": 36,
       "by_major": {
+        "브라질": 35,
         "에티오피아": 34,
-        "브라질": 33,
-        "콜롬비아": 27,
+        "콜롬비아": 28,
         "르완다": 26,
-        "파나마": 22,
-        "페루": 22,
-        "코스타리카": 20,
+        "파나마": 24,
+        "페루": 23,
+        "코스타리카": 22,
         "인도네시아": 19,
+        "과테말라": 16,
         "대만": 16,
         "부룬디": 15,
         "에콰도르": 14,
         "예멘": 14,
-        "과테말라": 13,
         "엘살바도르": 13,
         "케냐": 13,
         "온두라스": 12,
@@ -42,7 +42,7 @@
         "인도": 7,
         "태국": 5,
         "우간다": 4,
-        "미국": 2,
+        "미국": 3,
         "베트남": 2,
         "동티모르": 1,
         "자메이카": 1,
@@ -51,9 +51,9 @@
         "호주": 1
       },
       "by_verification": {
-        "L3_AUTHORITATIVE": 71,
-        "L2_CROSS_CHECKED": 144,
-        "L1_UNVERIFIED": 181
+        "L3_AUTHORITATIVE": 72,
+        "L2_CROSS_CHECKED": 146,
+        "L1_UNVERIFIED": 190
       }
     },
     "verification": {
@@ -95,6 +95,9 @@
       "added_rows_2026_12_25": 8,
       "added_rows_2026_12_25_note": "2026-12-25 클레어 공유 엑셀 승인분(신규 8종 L1_UNVERIFIED — 브라질 3 · 콜롬비아 1 · 페루 2 · 에콰도르 2) + 기존 4종 고도·이력 보강(br-sitio-vargem-alegre · br-sitio-nossa-senhora-das-candeias · br-fazenda-olhos-dagua · br-fazenda-campo-alegre)",
       "source_workbook_2026_12_25": "attachments/2026-12-25/2026-12-25 클레어 공유 엑셀-bf997dc4f3904196a2f8ee8c179090da.xlsx",
+      "added_rows_2026_12_26_excel": 12,
+      "added_rows_2026_12_26_excel_note": "2026-12-26 클레어 공유 엑셀 (2) 신규후보_협회옥션 12-26 추가분 12종 — L3 1(br-fazenda-camocim) · L2 2(cr-don-mayo-la-loma · br-fazenda-mantissa) · L1 9. 충돌 0. 엑셀 후보 필드 그대로 반영",
+      "source_workbook_2026_12_26_excel": "attachments/2026-12-26/클레어 공유 엑셀 (2)-7e5daedadaa8418ba7f258c798e7791f.xlsx",
       "policy": "L1 단일/미기록 → L2 독립 출처 2곳 일치 → L3 농장(사실)+기관(등급) 대조 완료. L1 은 승격 금지, 충돌 시 CONFLICT_FLAG.",
       "levels": {
         "L3_AUTHORITATIVE": "농장(사실)+기관(등급) 대조 완료",
@@ -141,6 +144,232 @@
     }
   },
   "taxonomy": [
+    {
+      "major": "🇧🇷 브라질",
+      "count": 35,
+      "country": "브라질",
+      "flag": "🇧🇷",
+      "mediums": [
+        {
+          "medium": "세하도",
+          "count": 9,
+          "minors": [
+            {
+              "minor": "세하도 지역 대표",
+              "id": "br-cerrado"
+            },
+            {
+              "minor": "Daterra",
+              "id": "br-daterra"
+            },
+            {
+              "minor": "Fazenda São Silvestre",
+              "id": "br-sao-silvestre"
+            },
+            {
+              "minor": "Fazenda Capim Branco",
+              "id": "br-capim-branco"
+            },
+            {
+              "minor": "Fazenda Sucuri",
+              "id": "br-fazenda-sucuri"
+            },
+            {
+              "minor": "Fazenda Chapadão",
+              "id": "br-fazenda-chapadao"
+            },
+            {
+              "minor": "M&F Coffee",
+              "id": "br-mf-coffee-bioma"
+            },
+            {
+              "minor": "Fazenda Lagoa dos Estulanos – DBarbosa Coffee",
+              "id": "br-fazenda-lagoa-dos-estulanos"
+            },
+            {
+              "minor": "Fazenda Olhos d’Água",
+              "id": "br-fazenda-olhos-dagua"
+            }
+          ]
+        },
+        {
+          "medium": "만티케이라 지 미나스",
+          "count": 8,
+          "minors": [
+            {
+              "minor": "Carmo Estate",
+              "id": "br-carmo-estate"
+            },
+            {
+              "minor": "Fazenda Rio Verde",
+              "id": "br-fazenda-rio-verde"
+            },
+            {
+              "minor": "Sítio São Sebastião",
+              "id": "br-sitio-sao-sebastiao"
+            },
+            {
+              "minor": "Sítio Santa Luzia",
+              "id": "br-sitio-santa-luzia"
+            },
+            {
+              "minor": "Sítio Vargem Alegre",
+              "id": "br-sitio-vargem-alegre"
+            },
+            {
+              "minor": "Sítio Tarumã",
+              "id": "br-sitio-taruma"
+            },
+            {
+              "minor": "Sítio Nossa Senhora das Candeias",
+              "id": "br-sitio-nossa-senhora-das-candeias"
+            },
+            {
+              "minor": "Sítio Bela Vista",
+              "id": "br-sitio-bela-vista"
+            }
+          ]
+        },
+        {
+          "medium": "술 데 미나스",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "Fazenda Passeio",
+              "id": "br-passeio"
+            },
+            {
+              "minor": "Fazenda Rancho Grande",
+              "id": "br-fazenda-rancho-grande"
+            },
+            {
+              "minor": "Fazenda Aracaçu",
+              "id": "br-fazenda-aracacu"
+            },
+            {
+              "minor": "Fazenda Mantissa",
+              "id": "br-fazenda-mantissa"
+            }
+          ]
+        },
+        {
+          "medium": "모지아나",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "모지아나 지역 대표",
+              "id": "br-mogiana"
+            },
+            {
+              "minor": "Fazenda Ambiental Fortaleza",
+              "id": "br-faf"
+            }
+          ]
+        },
+        {
+          "medium": "발리 다 그라마",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Fazenda Baobá",
+              "id": "br-fazenda-baoba"
+            },
+            {
+              "minor": "Fazenda Recreio",
+              "id": "br-fazenda-recreio"
+            }
+          ]
+        },
+        {
+          "medium": "카르무 데 미나스",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Fazenda Santa Inês",
+              "id": "br-santa-ines"
+            },
+            {
+              "minor": "Fazenda Sertão",
+              "id": "br-fazenda-sertao"
+            }
+          ]
+        },
+        {
+          "medium": "카페 다 카나스트라",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Sítio São Pedro",
+              "id": "br-sitio-sao-pedro"
+            },
+            {
+              "minor": "Fazenda Campo Alegre",
+              "id": "br-fazenda-campo-alegre"
+            }
+          ]
+        },
+        {
+          "medium": "몬타냐스 두 이스피리투 산투",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Fazenda Camocim",
+              "id": "br-fazenda-camocim"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Fazenda Rainha",
+              "id": "br-fazenda-rainha"
+            }
+          ]
+        },
+        {
+          "medium": "샤파다 지아만치나",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Fazenda Tijuco",
+              "id": "br-fazenda-tijuco"
+            }
+          ]
+        },
+        {
+          "medium": "카파라오",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Fazenda Ninho da Águia",
+              "id": "br-ninho-da-aguia"
+            }
+          ]
+        },
+        {
+          "medium": "캄푸 다스 베르텡치스",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Fazenda Samambaia",
+              "id": "br-fazenda-samambaia"
+            }
+          ]
+        },
+        {
+          "medium": "코로만델",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Fazenda Sobro e Bonito de Cima",
+              "id": "br-fazenda-sobro-de-cima"
+            }
+          ]
+        }
+      ]
+    },
     {
       "major": "🇪🇹 에티오피아",
       "count": 34,
@@ -328,220 +557,8 @@
       ]
     },
     {
-      "major": "🇧🇷 브라질",
-      "count": 33,
-      "country": "브라질",
-      "flag": "🇧🇷",
-      "mediums": [
-        {
-          "medium": "세하도",
-          "count": 9,
-          "minors": [
-            {
-              "minor": "세하도 지역 대표",
-              "id": "br-cerrado"
-            },
-            {
-              "minor": "Daterra",
-              "id": "br-daterra"
-            },
-            {
-              "minor": "Fazenda São Silvestre",
-              "id": "br-sao-silvestre"
-            },
-            {
-              "minor": "Fazenda Capim Branco",
-              "id": "br-capim-branco"
-            },
-            {
-              "minor": "Fazenda Sucuri",
-              "id": "br-fazenda-sucuri"
-            },
-            {
-              "minor": "Fazenda Chapadão",
-              "id": "br-fazenda-chapadao"
-            },
-            {
-              "minor": "M&F Coffee",
-              "id": "br-mf-coffee-bioma"
-            },
-            {
-              "minor": "Fazenda Lagoa dos Estulanos – DBarbosa Coffee",
-              "id": "br-fazenda-lagoa-dos-estulanos"
-            },
-            {
-              "minor": "Fazenda Olhos d’Água",
-              "id": "br-fazenda-olhos-dagua"
-            }
-          ]
-        },
-        {
-          "medium": "만티케이라 지 미나스",
-          "count": 8,
-          "minors": [
-            {
-              "minor": "Carmo Estate",
-              "id": "br-carmo-estate"
-            },
-            {
-              "minor": "Fazenda Rio Verde",
-              "id": "br-fazenda-rio-verde"
-            },
-            {
-              "minor": "Sítio São Sebastião",
-              "id": "br-sitio-sao-sebastiao"
-            },
-            {
-              "minor": "Sítio Santa Luzia",
-              "id": "br-sitio-santa-luzia"
-            },
-            {
-              "minor": "Sítio Vargem Alegre",
-              "id": "br-sitio-vargem-alegre"
-            },
-            {
-              "minor": "Sítio Tarumã",
-              "id": "br-sitio-taruma"
-            },
-            {
-              "minor": "Sítio Nossa Senhora das Candeias",
-              "id": "br-sitio-nossa-senhora-das-candeias"
-            },
-            {
-              "minor": "Sítio Bela Vista",
-              "id": "br-sitio-bela-vista"
-            }
-          ]
-        },
-        {
-          "medium": "술 데 미나스",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "Fazenda Passeio",
-              "id": "br-passeio"
-            },
-            {
-              "minor": "Fazenda Rancho Grande",
-              "id": "br-fazenda-rancho-grande"
-            },
-            {
-              "minor": "Fazenda Aracaçu",
-              "id": "br-fazenda-aracacu"
-            }
-          ]
-        },
-        {
-          "medium": "모지아나",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "모지아나 지역 대표",
-              "id": "br-mogiana"
-            },
-            {
-              "minor": "Fazenda Ambiental Fortaleza",
-              "id": "br-faf"
-            }
-          ]
-        },
-        {
-          "medium": "발리 다 그라마",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Fazenda Baobá",
-              "id": "br-fazenda-baoba"
-            },
-            {
-              "minor": "Fazenda Recreio",
-              "id": "br-fazenda-recreio"
-            }
-          ]
-        },
-        {
-          "medium": "카르무 데 미나스",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Fazenda Santa Inês",
-              "id": "br-santa-ines"
-            },
-            {
-              "minor": "Fazenda Sertão",
-              "id": "br-fazenda-sertao"
-            }
-          ]
-        },
-        {
-          "medium": "카페 다 카나스트라",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Sítio São Pedro",
-              "id": "br-sitio-sao-pedro"
-            },
-            {
-              "minor": "Fazenda Campo Alegre",
-              "id": "br-fazenda-campo-alegre"
-            }
-          ]
-        },
-        {
-          "medium": "미확인",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Fazenda Rainha",
-              "id": "br-fazenda-rainha"
-            }
-          ]
-        },
-        {
-          "medium": "샤파다 지아만치나",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Fazenda Tijuco",
-              "id": "br-fazenda-tijuco"
-            }
-          ]
-        },
-        {
-          "medium": "카파라오",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Fazenda Ninho da Águia",
-              "id": "br-ninho-da-aguia"
-            }
-          ]
-        },
-        {
-          "medium": "캄푸 다스 베르텡치스",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Fazenda Samambaia",
-              "id": "br-fazenda-samambaia"
-            }
-          ]
-        },
-        {
-          "medium": "코로만델",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Fazenda Sobro e Bonito de Cima",
-              "id": "br-fazenda-sobro-de-cima"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "major": "🇨🇴 콜롬비아",
-      "count": 27,
+      "count": 28,
       "country": "콜롬비아",
       "flag": "🇨🇴",
       "mediums": [
@@ -666,6 +683,20 @@
           ]
         },
         {
+          "medium": "킨디오",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "킨디오 지역 대표",
+              "id": "co-quindio"
+            },
+            {
+              "minor": "Finca La Violeta",
+              "id": "co-finca-la-violeta"
+            }
+          ]
+        },
+        {
           "medium": "톨리마",
           "count": 2,
           "minors": [
@@ -700,16 +731,6 @@
             {
               "minor": "La Palma y El Tucán",
               "id": "co-la-palma-y-el-tucan"
-            }
-          ]
-        },
-        {
-          "medium": "킨디오",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "킨디오 지역 대표",
-              "id": "co-quindio"
             }
           ]
         }
@@ -913,13 +934,13 @@
     },
     {
       "major": "🇵🇦 파나마",
-      "count": 22,
+      "count": 24,
       "country": "파나마",
       "flag": "🇵🇦",
       "mediums": [
         {
           "medium": "보케테",
-          "count": 10,
+          "count": 11,
           "minors": [
             {
               "minor": "보케테 지역 대표",
@@ -960,6 +981,10 @@
             {
               "minor": "Damarli Estate",
               "id": "pa-damarli-estate"
+            },
+            {
+              "minor": "Finca Nuevo Colorado",
+              "id": "pa-finca-nuevo-colorado"
             }
           ]
         },
@@ -1028,12 +1053,22 @@
               "id": "pa-nuguo"
             }
           ]
+        },
+        {
+          "medium": "티에라스 알타스",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Mount Totumas Coffee",
+              "id": "pa-mount-totumas"
+            }
+          ]
         }
       ]
     },
     {
       "major": "🇵🇪 페루",
-      "count": 22,
+      "count": 23,
       "country": "페루",
       "flag": "🇵🇪",
       "mediums": [
@@ -1126,6 +1161,16 @@
           ]
         },
         {
+          "medium": "비야 리카",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Finca Rosenheim",
+              "id": "pe-finca-rosenheim"
+            }
+          ]
+        },
+        {
           "medium": "하엔",
           "count": 1,
           "minors": [
@@ -1159,13 +1204,13 @@
     },
     {
       "major": "🇨🇷 코스타리카",
-      "count": 20,
+      "count": 22,
       "country": "코스타리카",
       "flag": "🇨🇷",
       "mediums": [
         {
           "medium": "따라주",
-          "count": 10,
+          "count": 11,
           "minors": [
             {
               "minor": "따라주 지역 대표",
@@ -1206,12 +1251,16 @@
             {
               "minor": "따라주 산 라파엘 R.Z SHB",
               "id": "cr-tarrazu-san-rafael"
+            },
+            {
+              "minor": "Finca La Loma",
+              "id": "cr-don-mayo-la-loma"
             }
           ]
         },
         {
           "medium": "센트럴 밸리",
-          "count": 4,
+          "count": 5,
           "minors": [
             {
               "minor": "센트럴 밸리 지역 대표",
@@ -1228,6 +1277,10 @@
             {
               "minor": "Hacienda Sonora",
               "id": "cr-hacienda-sonora"
+            },
+            {
+              "minor": "Finca Rosa Blanca",
+              "id": "cr-finca-rosa-blanca"
             }
           ]
         },
@@ -1408,6 +1461,108 @@
             {
               "minor": "Bajawa 소농 7개 농가그룹",
               "id": "id-flores-bajawa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇬🇹 과테말라",
+      "count": 16,
+      "country": "과테말라",
+      "flag": "🇬🇹",
+      "mediums": [
+        {
+          "medium": "우에우에테낭고",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "우에우에테낭고 지역 대표",
+              "id": "gt-huehuetenango"
+            },
+            {
+              "minor": "Finca El Injerto",
+              "id": "gt-el-injerto"
+            },
+            {
+              "minor": "Finca La Bolsa",
+              "id": "gt-la-bolsa"
+            },
+            {
+              "minor": "Las Macadamias",
+              "id": "gt-las-macadamias"
+            },
+            {
+              "minor": "Granito de Oro",
+              "id": "gt-granito-de-oro"
+            },
+            {
+              "minor": "Finca Rosma",
+              "id": "gt-finca-rosma"
+            },
+            {
+              "minor": "Cascada Encantada",
+              "id": "gt-cascada-encantada"
+            }
+          ]
+        },
+        {
+          "medium": "안티구아",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "안티구아 지역 대표",
+              "id": "gt-antigua"
+            },
+            {
+              "minor": "Finca Santa Clara",
+              "id": "gt-santa-clara"
+            },
+            {
+              "minor": "Finca La Soledad",
+              "id": "gt-la-soledad"
+            },
+            {
+              "minor": "Finca La Folie",
+              "id": "gt-la-folie"
+            },
+            {
+              "minor": "Finca Medina",
+              "id": "gt-finca-medina"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "La Gran Manzana",
+              "id": "gt-la-gran-manzana"
+            },
+            {
+              "minor": "El Nazareno",
+              "id": "gt-el-nazareno"
+            }
+          ]
+        },
+        {
+          "medium": "아카테낭고",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Finca Santa Felisa",
+              "id": "gt-santa-felisa"
+            }
+          ]
+        },
+        {
+          "medium": "할라파",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "El Morito",
+              "id": "gt-el-morito"
             }
           ]
         }
@@ -1784,96 +1939,6 @@
             {
               "minor": "Bani Matar 테라스 소농",
               "id": "ye-mocha-matari"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇬🇹 과테말라",
-      "count": 13,
-      "country": "과테말라",
-      "flag": "🇬🇹",
-      "mediums": [
-        {
-          "medium": "우에우에테낭고",
-          "count": 5,
-          "minors": [
-            {
-              "minor": "우에우에테낭고 지역 대표",
-              "id": "gt-huehuetenango"
-            },
-            {
-              "minor": "Finca El Injerto",
-              "id": "gt-el-injerto"
-            },
-            {
-              "minor": "Finca La Bolsa",
-              "id": "gt-la-bolsa"
-            },
-            {
-              "minor": "Las Macadamias",
-              "id": "gt-las-macadamias"
-            },
-            {
-              "minor": "Granito de Oro",
-              "id": "gt-granito-de-oro"
-            }
-          ]
-        },
-        {
-          "medium": "안티구아",
-          "count": 4,
-          "minors": [
-            {
-              "minor": "안티구아 지역 대표",
-              "id": "gt-antigua"
-            },
-            {
-              "minor": "Finca Santa Clara",
-              "id": "gt-santa-clara"
-            },
-            {
-              "minor": "Finca La Soledad",
-              "id": "gt-la-soledad"
-            },
-            {
-              "minor": "Finca La Folie",
-              "id": "gt-la-folie"
-            }
-          ]
-        },
-        {
-          "medium": "미확인",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "La Gran Manzana",
-              "id": "gt-la-gran-manzana"
-            },
-            {
-              "minor": "El Nazareno",
-              "id": "gt-el-nazareno"
-            }
-          ]
-        },
-        {
-          "medium": "아카테낭고",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Finca Santa Felisa",
-              "id": "gt-santa-felisa"
-            }
-          ]
-        },
-        {
-          "medium": "할라파",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "El Morito",
-              "id": "gt-el-morito"
             }
           ]
         }
@@ -2701,13 +2766,13 @@
     },
     {
       "major": "🇺🇸 미국",
-      "count": 2,
+      "count": 3,
       "country": "미국",
       "flag": "🇺🇸",
       "mediums": [
         {
           "medium": "하와이 코나",
-          "count": 2,
+          "count": 3,
           "minors": [
             {
               "minor": "하와이 코나 지역 대표",
@@ -2716,6 +2781,10 @@
             {
               "minor": "Greenwell Farms",
               "id": "us-greenwell-farms"
+            },
+            {
+              "minor": "Monarch Estate",
+              "id": "us-monarch-coffee"
             }
           ]
         }
@@ -20030,6 +20099,534 @@
         "score": "85.44",
         "lot_code": "BC-313"
       }
+    },
+    {
+      "id": "gt-finca-medina",
+      "major": "🇬🇹 과테말라",
+      "country": "과테말라",
+      "flag": "🇬🇹",
+      "medium": "안티구아",
+      "minor": "Finca Medina",
+      "minor_kind": "farm",
+      "region_farm": "Antigua (아구아 화산 기슭) · Finca Medina",
+      "farm_station": "Finca Medina",
+      "altitude_m": "미확인",
+      "varieties": "Bourbon, Caturra (\"Pacas\" 원문 병기), Sarchimor, Marsellesa",
+      "processes": "Washed, Natural, Honey (농장 공식)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇬🇹 과테말라 과테말라 🇬🇹 안티구아 finca medina farm antigua (아구아 화산 기슭) · finca medina 미확인 bourbon, caturra (\"pacas\" 원문 병기), sarchimor, marsellesa washed, natural, honey (농장 공식) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "gt|antigua|finca-medina",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식] https://www.fincamedina.com/\n[1차|농장 공식] https://www.fincamedina.com/coffee-varieties/\n[1차|농장 공식] https://www.fincamedina.com/preparatory/\n[1차|농장 공식] https://www.fincamedina.com/certifications/",
+      "field_sources": "지역·품종·가공=농장 공식 / 고도·등급=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "ed3cddefd5ba2254",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "미확인 (APCA·Rainforest Alliance·C.A.F.E. Practices 인증은 농장 기재, 컵 점수 없음)",
+      "source_grade": "농장 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.fincamedina.com/ ; https://www.fincamedina.com/coffee-varieties/ ; https://www.fincamedina.com/preparatory/ ; https://www.fincamedina.com/certifications/",
+      "verify_note": "단일 농장, 1842년 설립 100에이커. 고도 본문 미기재",
+      "candidate_note": "단일 농장, 1842년 설립 100에이커. 고도 본문 미기재",
+      "next_step": "L1 유지: 기관 출처 대조 시 재검증"
+    },
+    {
+      "id": "gt-finca-rosma",
+      "major": "🇬🇹 과테말라",
+      "country": "과테말라",
+      "flag": "🇬🇹",
+      "medium": "우에우에테낭고",
+      "minor": "Finca Rosma",
+      "minor_kind": "farm",
+      "region_farm": "Caserío Buena Vista, Huehuetenango · Finca Rosma",
+      "farm_station": "Finca Rosma",
+      "altitude_m": "미확인",
+      "varieties": "Bourbon, Typica (1963년 매입 당시 고목 기준, 현행 전체 목록 미확인)",
+      "processes": "Washed (생태 습식 밀)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇬🇹 과테말라 과테말라 🇬🇹 우에우에테낭고 finca rosma farm caserío buena vista, huehuetenango · finca rosma 미확인 bourbon, typica (1963년 매입 당시 고목 기준, 현행 전체 목록 미확인) washed (생태 습식 밀) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "gt|huehuetenango-buena-vista|finca-rosma",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식] https://www.fincarosma.com/copia-de-los-aguacatones-3\n[1차|농장 공식] https://www.fincarosma.com/quienes-somos",
+      "field_sources": "지역·품종·가공=농장 공식 / 고도·등급=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "7f77894e1fade082",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Rosma Coffee Land",
+      "grade_score": "미확인 (CoE 2010 2위 등 자사 서술, 기관 미대조)",
+      "source_grade": "농장 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.fincarosma.com/copia-de-los-aguacatones-3 ; https://www.fincarosma.com/quienes-somos",
+      "verify_note": "단일 농장이나 도메인은 수출 프로젝트 Rosma Coffee Land(타 중소 농장 커피도 수출). 고도 미기재",
+      "candidate_note": "단일 농장이나 도메인은 수출 프로젝트 Rosma Coffee Land(타 중소 농장 커피도 수출). 고도 미기재",
+      "next_step": "L1 유지: ACE 과테말라 공식 기록 대조 시 재검증(일요일 범위)"
+    },
+    {
+      "id": "gt-cascada-encantada",
+      "major": "🇬🇹 과테말라",
+      "country": "과테말라",
+      "flag": "🇬🇹",
+      "medium": "우에우에테낭고",
+      "minor": "Cascada Encantada",
+      "minor_kind": "farm",
+      "region_farm": "Aldea Agua Dulce, San Pedro Necta, Huehuetenango · Cascada Encantada",
+      "farm_station": "Cascada Encantada",
+      "altitude_m": "1800~2000",
+      "varieties": "Geysha (원문 철자, Gesha), Pacamara, Bourbon",
+      "processes": "미확인 (수확기 1~4월만 기재)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇬🇹 과테말라 과테말라 🇬🇹 우에우에테낭고 cascada encantada farm aldea agua dulce, san pedro necta, huehuetenango · cascada encantada 1800~2000 geysha (원문 철자, gesha), pacamara, bourbon 미확인 (수확기 1~4월만 기재) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "gt|san-pedro-necta-huehuetenango|cascada-encantada",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식] https://www.fincarosma.com/copia-de-los-aguacatones",
+      "field_sources": "지역·고도·품종=농장 공식 페이지 / 가공·등급·소유=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "664af421c37ffc58",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "미확인",
+      "source_grade": "농장 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.fincarosma.com/copia-de-los-aguacatones",
+      "verify_note": "단일 농장 3ha. Rosma Coffee Land 도메인에 있으나 소유 관계 페이지 미명시 — 소속 추정 금지, 소유 관계 미확인. Finca Rosma와 가족 관계 가능성도 공식 미명시",
+      "candidate_note": "단일 농장 3ha. Rosma Coffee Land 도메인에 있으나 소유 관계 페이지 미명시 — 소속 추정 금지, 소유 관계 미확인. Finca Rosma와 가족 관계 가능성도 공식 미명시",
+      "next_step": "L1 유지: 소유 관계·가공 확인 시 재검증"
+    },
+    {
+      "id": "pa-mount-totumas",
+      "major": "🇵🇦 파나마",
+      "country": "파나마",
+      "flag": "🇵🇦",
+      "medium": "티에라스 알타스",
+      "minor": "Mount Totumas Coffee",
+      "minor_kind": "farm",
+      "region_farm": "Tierras Altas, Chiriquí (Mount Totumas Cloud Forest) · Mount Totumas Coffee",
+      "farm_station": "Mount Totumas Coffee",
+      "altitude_m": "1900",
+      "varieties": "Geisha (Gesha), Typica, Caturra, Catuai, Pacamara",
+      "processes": "Natural (수상 항목 Geisha Natural 기준, 기타 미기재)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇦 파나마 파나마 🇵🇦 티에라스 알타스 mount totumas coffee farm tierras altas, chiriquí (mount totumas cloud forest) · mount totumas coffee 1900 geisha (gesha), typica, caturra, catuai, pacamara natural (수상 항목 geisha natural 기준, 기타 미기재) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "pa|tierras-altas-chiriqui|mount-totumas-coffee",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식 + 협회 회원 목록(보조)] https://www.totumascoffee.com/about\n[1차|농장 공식 + 협회 회원 목록(보조)] https://scap-panama.com/members/",
+      "field_sources": "지역·고도·품종=농장 공식 / 가공=Natural만 수상 항목 기준 / 등급=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "a59fc7d41fd29e54",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "미확인 (Best of Panama 2023 Geisha Natural 1위·2024 6위 자사 기재, SCAP 결과표 미대조)",
+      "source_grade": "농장 공식 + 협회 회원 목록(보조)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.totumascoffee.com/about ; https://scap-panama.com/members/",
+      "verify_note": "단일 농장, 140ha 보전림 내 커피 6ha. SCAP 회원 소개는 농장 문구 복제라 독립 대조 아님",
+      "candidate_note": "단일 농장, 140ha 보전림 내 커피 6ha. SCAP 회원 소개는 농장 문구 복제라 독립 대조 아님",
+      "next_step": "L1 유지: SCAP BoP 공식 결과표 대조 시 재검증"
+    },
+    {
+      "id": "pa-finca-nuevo-colorado",
+      "major": "🇵🇦 파나마",
+      "country": "파나마",
+      "flag": "🇵🇦",
+      "medium": "보케테",
+      "minor": "Finca Nuevo Colorado",
+      "minor_kind": "farm",
+      "region_farm": "Boquete, Chiriquí (바루 화산 국립공원 인근) · Finca Nuevo Colorado",
+      "farm_station": "Finca Nuevo Colorado",
+      "altitude_m": "1800+ (상한 미확인)",
+      "varieties": "Geisha, Bourbon (Heirloom Bourbon)",
+      "processes": "Natural (natural-processed bourbon 기재, 기타 미기재)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇦 파나마 파나마 🇵🇦 보케테 finca nuevo colorado farm boquete, chiriquí (바루 화산 국립공원 인근) · finca nuevo colorado 1800+ (상한 미확인) geisha, bourbon (heirloom bourbon) natural (natural-processed bourbon 기재, 기타 미기재) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "pa|boquete-chiriqui|finca-nuevo-colorado",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식 + 협회 회원 목록(보조)] https://fincanuevocolorado.com/\n[1차|농장 공식 + 협회 회원 목록(보조)] https://scap-panama.com/members/",
+      "field_sources": "지역·고도·품종=농장 공식 / 등급=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "57afcf818da0413f",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "미확인 (Best of Panama 입상 언급만, 연도·순위·점수 미확인)",
+      "source_grade": "농장 공식 + 협회 회원 목록(보조)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://fincanuevocolorado.com/ ; https://scap-panama.com/members/",
+      "verify_note": "소규모 유기농 단일 농장, 2010년 생산 개시. SCAP 목록은 자기소개 인용이라 독립 대조 아님",
+      "candidate_note": "소규모 유기농 단일 농장, 2010년 생산 개시. SCAP 목록은 자기소개 인용이라 독립 대조 아님",
+      "next_step": "L1 유지: SCAP BoP 공식 결과표 대조 시 재검증"
+    },
+    {
+      "id": "cr-don-mayo-la-loma",
+      "major": "🇨🇷 코스타리카",
+      "country": "코스타리카",
+      "flag": "🇨🇷",
+      "medium": "따라주",
+      "minor": "Finca La Loma",
+      "minor_kind": "farm",
+      "region_farm": "Llano Bonito de León Cortés, Tarrazú 권역 · Finca La Loma (Café Don Mayo)",
+      "farm_station": "Finca La Loma (Café Don Mayo)",
+      "altitude_m": "1900",
+      "varieties": "Catuaí, Caturra, Geisha, Villa Sarchí (농장 공식)",
+      "processes": "Honey (2020 CoE 수상 랏 기준). Beneficio Don Mayo 공통 공정(Fully Washed·Yellow/Red/Black Honey·Natural)은 마이크로밀 전체 공정이라 La Loma 고유 가공과 분리",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇷 코스타리카 코스타리카 🇨🇷 따라주 finca la loma farm llano bonito de león cortés, tarrazú 권역 · finca la loma (café don mayo) finca la loma (café don mayo) 1900 catuaí, caturra, geisha, villa sarchí (농장 공식) honey (2020 coe 수상 랏 기준). beneficio don mayo 공통 공정(fully washed·yellow/red/black honey·natural)은 마이크로밀 전체 공정이라 la loma 고유 가공과 분리 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cr|llano-bonito-leon-cortes|finca-la-loma-don-mayo",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "기관",
+      "source_urls": "[1차|농장 공식 + 기관 공식(ACE)] https://www.cafedonmayocr.com/fincas.php\n[1차|농장 공식 + 기관 공식(ACE)] https://www.cafedonmayocr.com/procesoBeneficio.php\n[1차|농장 공식 + 기관 공식(ACE)] https://www.cafedonmayocr.com/premios.php\n[1차|농장 공식 + 기관 공식(ACE)] https://allianceforcoffeeexcellence.org/costa-rica-2020/\n[1차|농장 공식 + 기관 공식(ACE)] https://farmdirectory.cupofexcellence.org/listing/2020-costa-rica-90-27-2/",
+      "field_sources": "고도·품종=농장 공식 / 등급·점수=ACE 2020 표 / 가공=Honey 수상 랏 기준",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "39ea27502db790b9",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Don Mayo La Loma",
+      "grade_score": "CoE Costa Rica 2020 1위(1a/1b 동일 커피 분할) 90.27 (ACE 기관 표; 품종·가공 열 없음)",
+      "source_grade": "농장 공식 + 기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.cafedonmayocr.com/fincas.php ; https://www.cafedonmayocr.com/procesoBeneficio.php ; https://www.cafedonmayocr.com/premios.php ; https://allianceforcoffeeexcellence.org/costa-rica-2020/ ; https://farmdirectory.cupofexcellence.org/listing/2020-costa-rica-90-27-2/",
+      "verify_note": "단위는 Finca La Loma 단일(Café Don Mayo는 약 14개 finca 운영, 비고 명시). 농장 premios와 ACE 표에서 농장명·연도·1위 일치, 점수는 ACE에만, 고도·품종은 농장 단독. ACE 상세 페이지 봇 차단으로 L3 보류, L2. 쪼잉 실접속: 농장 fincas.php에서 La Loma 1900msnm·품종 확인, ACE 코스타리카 표 본문 미노출",
+      "candidate_note": "단위는 Finca La Loma 단일(Café Don Mayo는 약 14개 finca 운영, 비고 명시). 농장 premios와 ACE 표에서 농장명·연도·1위 일치, 점수는 ACE에만, 고도·품종은 농장 단독. ACE 상세 페이지 봇 차단으로 L3 보류, L2. 쪼잉 실접속: 농장 fincas.php에서 La Loma 1900msnm·품종 확인, ACE 코스타리카 표 본문 미노출",
+      "next_step": "L2 유지: ACE 상세 열람 시 L3 재검토"
+    },
+    {
+      "id": "cr-finca-rosa-blanca",
+      "major": "🇨🇷 코스타리카",
+      "country": "코스타리카",
+      "flag": "🇨🇷",
+      "medium": "센트럴 밸리",
+      "minor": "Finca Rosa Blanca",
+      "minor_kind": "farm",
+      "region_farm": "Santa Bárbara de Heredia, Cordillera Central · Finca Rosa Blanca (Café Rosa Blanca)",
+      "farm_station": "Finca Rosa Blanca (Café Rosa Blanca)",
+      "altitude_m": "1250",
+      "varieties": "Caturra, Obatá, Geisha, Catuaí 주력 (부수종은 페이지마다 Marsellesa/Borbón·Catimor 상이, 경미 차이 병기)",
+      "processes": "Washed, Honey, Natural (스페인어 공식 페이지 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇷 코스타리카 코스타리카 🇨🇷 센트럴 밸리 finca rosa blanca farm santa bárbara de heredia, cordillera central · finca rosa blanca (café rosa blanca) finca rosa blanca (café rosa blanca) 1250 caturra, obatá, geisha, catuaí 주력 (부수종은 페이지마다 marsellesa/borbón·catimor 상이, 경미 차이 병기) washed, honey, natural (스페인어 공식 페이지 기준) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cr|santa-barbara-heredia|finca-rosa-blanca",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식] https://www.caferosablanca.com/conocer/\n[1차|농장 공식] https://www.caferosablanca.com/en/\n[1차|농장 공식] https://www.caferosablanca.com/sabor/\n[1차|농장 공식] https://fincarosablanca.com/en/costa-rican-coffee/",
+      "field_sources": "지역·고도·품종·가공=농장 공식 / 등급=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "f43bab7b680fd024",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "미확인 (ICAFE Estate·Rainforest Alliance 등 자사 기재, 기관 결과 미대조)",
+      "source_grade": "농장 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.caferosablanca.com/conocer/ ; https://www.caferosablanca.com/en/ ; https://www.caferosablanca.com/sabor/ ; https://fincarosablanca.com/en/costa-rican-coffee/",
+      "verify_note": "단일 농장 유기농 그늘재배. 면적 11ha(스페인어)/12ha(영어) 경미 차이, 핵심 스펙 충돌 아님이라 conflict_flag 없이 병기. 자매 도메인 2곳은 동일 주체라 단일 출처",
+      "candidate_note": "단일 농장 유기농 그늘재배. 면적 11ha(스페인어)/12ha(영어) 경미 차이, 핵심 스펙 충돌 아님이라 conflict_flag 없이 병기. 자매 도메인 2곳은 동일 주체라 단일 출처",
+      "next_step": "L1 유지: 기관 출처 대조 시 재검증"
+    },
+    {
+      "id": "co-finca-la-violeta",
+      "major": "🇨🇴 콜롬비아",
+      "country": "콜롬비아",
+      "flag": "🇨🇴",
+      "medium": "킨디오",
+      "minor": "Finca La Violeta",
+      "minor_kind": "farm",
+      "region_farm": "Vereda Palermo, Quindío · Finca La Violeta",
+      "farm_station": "Finca La Violeta",
+      "altitude_m": "1250",
+      "varieties": "Castillo, Cenicafé 1, Gesha",
+      "processes": "Washed (Q Processing Level 2 감독)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇴 콜롬비아 콜롬비아 🇨🇴 킨디오 finca la violeta farm vereda palermo, quindío · finca la violeta 1250 castillo, cenicafé 1, gesha washed (q processing level 2 감독) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "co|vereda-palermo-quindio|finca-la-violeta",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식] https://fincalavioleta.com/\n[1차|농장 공식] https://fincalavioleta.com/our-farm/\n[1차|농장 공식] https://fincalavioleta.com/coffee/\n[1차|농장 공식] https://fincalavioleta.com/our-process/",
+      "field_sources": "지역·고도·품종·가공=농장 공식 / 등급=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "730e1a43864dc269",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "미확인",
+      "source_grade": "농장 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://fincalavioleta.com/ ; https://fincalavioleta.com/our-farm/ ; https://fincalavioleta.com/coffee/ ; https://fincalavioleta.com/our-process/",
+      "verify_note": "단위는 La Violeta 단일, 단 인접 La Ceiba·La Argelia와 하나의 생산·생태 단위로 협력 운영함을 공식 명시(3농장 협력 단위의 일부). 쪼잉 DB 점검: La Ceiba·La Argelia 기존 행 없음",
+      "candidate_note": "단위는 La Violeta 단일, 단 인접 La Ceiba·La Argelia와 하나의 생산·생태 단위로 협력 운영함을 공식 명시(3농장 협력 단위의 일부). 쪼잉 DB 점검: La Ceiba·La Argelia 기존 행 없음",
+      "next_step": "L1 유지: 기관 출처 대조 시 재검증"
+    },
+    {
+      "id": "pe-finca-rosenheim",
+      "major": "🇵🇪 페루",
+      "country": "페루",
+      "flag": "🇵🇪",
+      "medium": "비야 리카",
+      "minor": "Finca Rosenheim",
+      "minor_kind": "farm",
+      "region_farm": "Villa Rica (시내에서 2km, 주 명칭 본문 미기재) · Finca Rosenheim",
+      "farm_station": "Finca Rosenheim",
+      "altitude_m": "약 1615 (원문 5,300 ft)",
+      "varieties": "Typica, Caturra (마이크로랏 페이지 기준, 전체 품종 미확인)",
+      "processes": "Washed, Controlled Fermentation (Experimental)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇪 페루 페루 🇵🇪 비야 리카 finca rosenheim farm villa rica (시내에서 2km, 주 명칭 본문 미기재) · finca rosenheim 약 1615 (원문 5,300 ft) typica, caturra (마이크로랏 페이지 기준, 전체 품종 미확인) washed, controlled fermentation (experimental) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "pe|villa-rica|finca-rosenheim",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식] https://en.fincarosenheim.com/\n[1차|농장 공식] https://en.fincarosenheim.com/finca\n[1차|농장 공식] https://en.fincarosenheim.com/microlotes",
+      "field_sources": "지역·고도·품종·가공=농장 공식 / 등급=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "5b97e107d735691f",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "미확인",
+      "source_grade": "농장 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://en.fincarosenheim.com/ ; https://en.fincarosenheim.com/finca ; https://en.fincarosenheim.com/microlotes",
+      "verify_note": "40ha 가족 단일 농장, 자체 가공 시설. 숙박·관광 중심 페이지라 품종은 마이크로랏 기준만",
+      "candidate_note": "40ha 가족 단일 농장, 자체 가공 시설. 숙박·관광 중심 페이지라 품종은 마이크로랏 기준만",
+      "next_step": "L1 유지: 기관 출처 대조 시 재검증"
+    },
+    {
+      "id": "br-fazenda-camocim",
+      "major": "🇧🇷 브라질",
+      "country": "브라질",
+      "flag": "🇧🇷",
+      "medium": "몬타냐스 두 이스피리투 산투",
+      "minor": "Fazenda Camocim",
+      "minor_kind": "farm",
+      "region_farm": "Pedra Azul, Montanhas do Espírito Santo · Fazenda Camocim (Camocim Organic)",
+      "farm_station": "Fazenda Camocim (Camocim Organic)",
+      "altitude_m": "1200",
+      "varieties": "Catucaí Açu, Icatu Amarelo, Moka (총 8품종 중 본문 명시 3종, 나머지 미확인)",
+      "processes": "Cereja Descascado (Pulped Natural), Natural, Fermentado, Jacu Bird",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 몬타냐스 두 이스피리투 산투 fazenda camocim farm pedra azul, montanhas do espírito santo · fazenda camocim (camocim organic) fazenda camocim (camocim organic) 1200 catucaí açu, icatu amarelo, moka (총 8품종 중 본문 명시 3종, 나머지 미확인) cereja descascado (pulped natural), natural, fermentado, jacu bird 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "br|pedra-azul-montanhas-espirito-santo|fazenda-camocim",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "기관",
+      "source_urls": "[1차|농장 공식 + 기관 공식(ACE)] https://www.camocimorganic.com/en/\n[1차|농장 공식 + 기관 공식(ACE)] https://www.camocimorganic.com/sobre-a-fazenda/\n[1차|농장 공식 + 기관 공식(ACE)] https://cupofexcellence.org/brazil-2019/\n[1차|농장 공식 + 기관 공식(ACE)] https://allianceforcoffeeexcellence.org/brazil-2019/",
+      "field_sources": "고도·품종·가공=농장 공식 / 등급·점수=ACE 2019 표",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "ce1502e929d3b4e2",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Camocim Organic",
+      "grade_score": "CoE Brazil 2019 21위 87.68 (ACE 기관 표, Catucaí Açu-Iapar 59, Pulped Natural)",
+      "source_grade": "농장 공식 + 기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.camocimorganic.com/en/ ; https://www.camocimorganic.com/sobre-a-fazenda/ ; https://cupofexcellence.org/brazil-2019/ ; https://allianceforcoffeeexcellence.org/brazil-2019/",
+      "verify_note": "단일 농장 유기농·바이오다이내믹. 농장+ACE에서 지역·품종·가공·생산자(Henrique Sloper Araújo) 대조 일치로 L3. 쪼잉 실접속: ACE 브라질 2019 표에서 21위 87.68 확인",
+      "candidate_note": "단일 농장 유기농·바이오다이내믹. 농장+ACE에서 지역·품종·가공·생산자(Henrique Sloper Araújo) 대조 일치로 L3. 쪼잉 실접속: ACE 브라질 2019 표에서 21위 87.68 확인",
+      "next_step": "L3 유지: next_check_at 재확인"
+    },
+    {
+      "id": "br-fazenda-mantissa",
+      "major": "🇧🇷 브라질",
+      "country": "브라질",
+      "flag": "🇧🇷",
+      "medium": "술 데 미나스",
+      "minor": "Fazenda Mantissa",
+      "minor_kind": "farm",
+      "region_farm": "Sul de Minas, Minas Gerais (세부 시군 미기재) · Fazenda Mantissa",
+      "farm_station": "Fazenda Mantissa",
+      "altitude_m": "1100~1280",
+      "varieties": "Bourbon Amarelo, Catuaí Vermelho, Catuaí Amarelo, Catucaí Amarelo, Mundo Novo, Obatã, Arara, Icatu (농장 공식)",
+      "processes": "미확인 (Natural은 2019 CoE 랏 기준, 농장 페이지 가공 명시 없음)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 술 데 미나스 fazenda mantissa farm sul de minas, minas gerais (세부 시군 미기재) · fazenda mantissa 1100~1280 bourbon amarelo, catuaí vermelho, catuaí amarelo, catucaí amarelo, mundo novo, obatã, arara, icatu (농장 공식) 미확인 (natural은 2019 coe 랏 기준, 농장 페이지 가공 명시 없음) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "br|sul-de-minas|fazenda-mantissa",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "기관",
+      "source_urls": "[1차|농장 공식 + 기관 공식(ACE)] https://www.agrofontealta.com.br/fazenda-mantissa-estate-coffee\n[1차|농장 공식 + 기관 공식(ACE)] https://www.agrofontealta.com.br/institucional\n[1차|농장 공식 + 기관 공식(ACE)] https://www.agrofontealta.com.br/premiacoes\n[1차|농장 공식 + 기관 공식(ACE)] https://cupofexcellence.org/brazil-2019/\n[1차|농장 공식 + 기관 공식(ACE)] https://allianceforcoffeeexcellence.org/brazil-2019/",
+      "field_sources": "고도·품종=농장 공식 / 등급·점수=ACE 2019 랏 / 가공=미확인(랏 값 분리)",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "81a2b9718af70253",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "CoE Brazil 2019 15위 88.14 (ACE 기관 표, Yellow Bourbon, Natural, 농장주 Mauro Billi)",
+      "source_grade": "농장 공식 + 기관 공식(ACE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.agrofontealta.com.br/fazenda-mantissa-estate-coffee ; https://www.agrofontealta.com.br/institucional ; https://www.agrofontealta.com.br/premiacoes ; https://cupofexcellence.org/brazil-2019/ ; https://allianceforcoffeeexcellence.org/brazil-2019/",
+      "verify_note": "Grupo Agro Fonte Alta 3개 농장 중 1곳, 별도 행 분리. 이름·지역·품종·2019 결선 일치하나 농장주 Mauro Billi가 농장 공식 페이지에 없어 연결 증거가 이름 일치뿐이라 L3 보류, L2. 쪼잉 실접속: ACE 표 15위 88.14 확인",
+      "candidate_note": "Grupo Agro Fonte Alta 3개 농장 중 1곳, 별도 행 분리. 이름·지역·품종·2019 결선 일치하나 농장주 Mauro Billi가 농장 공식 페이지에 없어 연결 증거가 이름 일치뿐이라 L3 보류, L2. 쪼잉 실접속: ACE 표 15위 88.14 확인",
+      "next_step": "L2 유지: 농장주 연결 확인 시 L3 재검토"
+    },
+    {
+      "id": "us-monarch-coffee",
+      "major": "🇺🇸 미국",
+      "country": "미국",
+      "flag": "🇺🇸",
+      "medium": "하와이 코나",
+      "minor": "Monarch Estate",
+      "minor_kind": "farm",
+      "region_farm": "Holualoa, Kona District, Hawaii (후알랄라이 화산 사면) · Monarch Estate (Monarch Coffee)",
+      "farm_station": "Monarch Estate (Monarch Coffee)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha (Geisha), Pacamara (기타 코나 품종 본문 미기재)",
+      "processes": "Washed, Pulp Natural (대회 출품 랏 기준)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇺🇸 미국 미국 🇺🇸 하와이 코나 monarch estate farm holualoa, kona district, hawaii (후알랄라이 화산 사면) · monarch estate (monarch coffee) monarch estate (monarch coffee) 미확인 gesha (geisha), pacamara (기타 코나 품종 본문 미기재) washed, pulp natural (대회 출품 랏 기준) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "us|holualoa-kona-hawaii|monarch-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장",
+      "source_urls": "[1차|농장 공식] https://www.monarchcoffee.com/our-story-best-kona-coffee-hawaii\n[1차|농장 공식] https://www.monarchcoffee.com/gesha-geisha-coffee-growers-coffee-roasters-hawaii",
+      "field_sources": "지역·품종=농장 공식 / 가공=출품 랏 기준 / 고도·등급=미확인",
+      "last_checked_at": "2026-12-26",
+      "next_check_at": "2027-01-25",
+      "content_hash": "b6465e6a684e6ed4",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Monarch Coffee Farm",
+      "grade_score": "미확인 (하와이 커핑대회 Grand Champion 자사 서술, 주최 기관 미대조)",
+      "source_grade": "농장 공식",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
+      "verify_url": "https://www.monarchcoffee.com/our-story-best-kona-coffee-hawaii ; https://www.monarchcoffee.com/gesha-geisha-coffee-growers-coffee-roasters-hawaii",
+      "verify_note": "단위는 Holualoa Monarch Estate 농장만. 로스팅 사업은 오리건 Salem으로 이전·Monarch Coffee Collective로 개명, 농장은 농업 전문가·인력이 관리(법인 변동 비고). Maui Piliani Kope 시험 재배와 혼합 금지. 기존 us-greenwell-farms와 별개. 고도 미기재",
+      "candidate_note": "단위는 Holualoa Monarch Estate 농장만. 로스팅 사업은 오리건 Salem으로 이전·Monarch Coffee Collective로 개명, 농장은 농업 전문가·인력이 관리(법인 변동 비고). Maui Piliani Kope 시험 재배와 혼합 금지. 기존 us-greenwell-farms와 별개. 고도 미기재",
+      "next_step": "L1 유지: 기관 출처·고도 확인 시 재검증"
     }
   ]
 }
