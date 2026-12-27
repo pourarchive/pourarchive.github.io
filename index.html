@@ -524,7 +524,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
 /* 레시피 없음(프리스타일) — 컷으로만 끝난다 안내 */
 .ring-status.free .rs-main{color:#FCD34D;font-size:clamp(12px,3.3vw,14px);line-height:1.3}
 .ring-status.free .rs-sub{color:#FDE68A}
-/* 푸어량 부족(목표 대비 5g 이상) — 메인(드로다운/다음 푸어까지)은 그대로 두고 아래 줄에 녹색 깜박임 */
+/* 푸어량 부족(목표 대비 3g 이상) — 메인(드로다운/다음 푸어까지)은 그대로 두고 아래 줄에 녹색 깜박임 */
 .ring-status .rs-shortage{margin-top:4px;font-size:11.5px;font-weight:800;line-height:1.2;color:#4ADE80;letter-spacing:.01em;animation:shortPulse 1s ease-in-out infinite}
 @keyframes shortPulse{
   0%,100%{opacity:1;color:#4ADE80;text-shadow:0 0 10px rgba(74,222,128,.7)}
@@ -2204,7 +2204,7 @@ body.landscape-rotate .modal.open .sheet{max-height:calc(100dvw - 20px);width:10
    html[data-theme] 로 전환한다. 기본 racing-green 은 :root 값 그대로이고,
    아래 두 테마가 CSS 변수(--point·--green·--teal·--cyan·배경·카드·테두리·글자·링)를 바꾼다.
    브랜드 포인트·활성 탭·버튼·카드 배경/테두리·무게/타이머 메인 폰트·그래프 메인선(JS drawChart 도 같은 테마를 읽음)만
-   바뀌고, 저울 연결 초록불(#22C55E)·5g 부족 경고(#4ADE80)·컷/유량 빨간선(#EF4444/#F87171)·에러 배지·경고 앰버는
+   바뀌고, 저울 연결 초록불(#22C55E)·3g 부족 경고(#4ADE80)·컷/유량 빨간선(#EF4444/#F87171)·에러 배지·경고 앰버는
    모든 스킨에서 그대로 고정이다. 가로 계기판(#expertDash)은 전용 블랙 계기판이라 스킨과 무관하게 레이싱 그린 고정. */
 html[data-theme="mono-black"]{
   --page-bg:#000000;--bar-bg:#000000;
@@ -2312,7 +2312,7 @@ html[data-theme="mono-white"] #expertDash .ed-btn.on{box-shadow:inset 0 0 0 2px 
    · html[data-theme] 로 전환한다. racing-green 은 :root 그대로, 나머지는 아래 변수 블록이 색을 바꾼다.
    · 폰트는 스킨마다 Google Fonts 웹폰트를 매칭하고, 로드 실패(오프라인) 시 시스템 폰트로 자연스럽게 폴백한다.
    · 상단 시그니처 로고 POUR 색은 모든 스킨에서 레이싱 그린 계열 고정(어두운 배경 #22C55E · 밝은 배경 #009E4F).
-   · 저울 연결 초록불(#22C55E)·5g 부족 경고(#4ADE80)·컷/유량 빨간선(#EF4444)·파란 써클 스월·핑크 목표물량은 스킨과 무관하게 고정.
+   · 저울 연결 초록불(#22C55E)·3g 부족 경고(#4ADE80)·컷/유량 빨간선(#EF4444)·파란 써클 스월·핑크 목표물량은 스킨과 무관하게 고정.
    · HTML 구조·기능·로직은 그대로 두고 색·질감·폰트·모서리·그림자만 바꾼다. */
 :root{
   --font-sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","맑은 고딕",system-ui,sans-serif;
@@ -2687,7 +2687,7 @@ html[data-theme="ivory-letterpress"] body:has(#view-espresso.active) #expertDash
    · 세그먼트 트랙·입력칸은 짙은 네이비 음각(inset 0 2px 6px rgba(0,0,0,.55)) + 얇은 골드 테두리.
    · 활성 탭·주요 버튼은 브러시드 샴페인 골드(linear-gradient(135deg,#EAD19E 0%,#C69E5D 50%,#E1C388 100%)) + 짙은 네이비 글자(#111827).
    · 시그니처 로고 POUR 는 #22C55E 이탤릭 세리프 고정, ARCHIVE 는 #F8FAFC.
-   · 저울 연결 초록불(#22C55E)·5g 부족 경고(#4ADE80)·컷/유량 빨간선(#EF4444)·핑크 목표물량(#FF4D94)은 고정.
+   · 저울 연결 초록불(#22C55E)·3g 부족 경고(#4ADE80)·컷/유량 빨간선(#EF4444)·핑크 목표물량(#FF4D94)은 고정.
    ============================================================ */
 html[data-theme="midnight-velvet"]{
   --page-bg:#0B1224;--bar-bg:#0A1123;
@@ -8408,7 +8408,7 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
           </div>
           <button type="button" class="skin-arrow" id="themeNext" data-skin-step="1" aria-label="다음 스킨">▶</button>
         </div>
-        <div class="hint" style="margin-top:6px">◀ ▶ 화살표로 스킨을 넘기며 바로 바꿔 볼 수 있습니다. 저울 연결등·5g 부족 경고·컷/유량 빨간선 같은 상태 색은 스킨과 관계없이 그대로 유지됩니다.</div>
+        <div class="hint" style="margin-top:6px">◀ ▶ 화살표로 스킨을 넘기며 바로 바꿔 볼 수 있습니다. 저울 연결등·3g 부족 경고·컷/유량 빨간선 같은 상태 색은 스킨과 관계없이 그대로 유지됩니다.</div>
       </div>
 
       <div class="setting-row">
@@ -11587,8 +11587,8 @@ const POUR_RESUME_PAUSE_SEC = 1.0;
 const POUR_RESUME_OVER_G = 10.0;
 
 /* 푸어량 부족 경고 기준 — 레시피 목표 누적 무게보다 이만큼(이상) 부족하면 경고.
-   드로다운 · 대기(rest) · 다음 푸어(pour) 모두 같은 잣대(5.0g)를 쓴다 — 1~4.9g 부족은 정상으로 둔다. */
-const POUR_SHORT_G = 5.0;
+   드로다운 · 대기(rest) · 다음 푸어(pour) 모두 같은 잣대(3.0g)를 쓴다 — 1~2.9g 부족은 정상으로 둔다. */
+const POUR_SHORT_G = 3.0;
 
 /* 추출 전 자동 영점 (idle 시 반복) */
 const AUTO_TARE_STABLE_MS = 1500;
@@ -12342,7 +12342,7 @@ function applyLayout(){
 /* ---------------- 화면 스킨 11종 (2026-12-20) ----------------
    DB.prefs.theme = APP_THEMES 의 id → html[data-theme]. 기본 3종(레이싱 그린·모노 블랙·모노 화이트) + Ivory Letterpress + Midnight Velvet + Neon Tokyo + Christmas Edition + Amber Terminal + 화이트 종이 + Aurora Glass + 2027 붉은 양 한지.
    설정의 화면 스킨은 좌우 화살표(◀ ▶)로 11종을 하나씩 순환하고, 넘길 때 방향에 맞춰 이름·스와치가 슬라이드·페이드된다.
-   색 전환은 CSS 변수와 drawChart(chartPalette)가 맡는다. 상태·알람 색(저울 초록불·5g 부족 경고·컷/유량 빨간선·파란 써클 스월·핑크 목표)은
+   색 전환은 CSS 변수와 drawChart(chartPalette)가 맡는다. 상태·알람 색(저울 초록불·3g 부족 경고·컷/유량 빨간선·파란 써클 스월·핑크 목표)은
    모든 스킨에서 고정이다. 상단 POUR 로고는 스킨별 --logo-pour 토큰으로 각 팔레트에 맞는 색을 쓴다(2026-12-20 마스터 결정). */
 const APP_THEMES = [
   { id:'racing-green', name:'레이싱 그린', tag:'기본', desc:'기본 블랙 + 레이저 그린', sw:['#000000','#22C55E','#FFFFFF'], color:'#000000', scheme:'dark' },
@@ -14519,9 +14519,9 @@ function updatePourState(w){
     pourState.lastCountdownSec = -1;
   }
 
-  /* 푸어량 부족 판정 — 드로다운·대기(rest)·다음 푸어(pour) 공통 5.0g 기준 (1~4.9g 부족은 정상으로 둔다)
-     - 드로다운/대기: 현재 단계 목표(targetCumulativeG) - 무게 >= 5.0
-     - 다음 푸어(idx>0): 직전 단계 목표 - 무게 >= 5.0 → 이번에 부을 양(+needPour) = 이번 단계 푸어량 + 부족분 */
+  /* 푸어량 부족 판정 — 드로다운·대기(rest)·다음 푸어(pour) 공통 3.0g 기준 (1~2.9g 부족은 정상으로 둔다)
+     - 드로다운/대기: 현재 단계 목표(targetCumulativeG) - 무게 >= 3.0
+     - 다음 푸어(idx>0): 직전 단계 목표 - 무게 >= 3.0 → 이번에 부을 양(+needPour) = 이번 단계 푸어량 + 부족분 */
   let shortage = null;
   if (kind === 'drawdown' || kind === 'rest'){
     const tgtG = num(ph.targetCumulativeG, 0);
