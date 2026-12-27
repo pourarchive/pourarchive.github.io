@@ -1,4 +1,8 @@
-/* POUR ARCHIVE 서비스워커 v75 (2026-12-27)
+/* POUR ARCHIVE 서비스워커 v76 (2026-12-27)
+ *  v76 — 2026-12-27 원두 DB 409종 — 2026-12-27 클레어 공유 엑셀 (3) 승인분 반영: 신규 `br-fazenda-agua-limpa-campos-altos`(L2 · 브라질 세하도 · 고도 1200m · Arara · CoE Brazil 2025 Wet 1위 91.37) 1종,
+ *        기존 7건 L2→L1 환원(에티오피아 3 · 브라질 4) · 에티오피아 3종 고도·품종·ACE Farm Directory 출처 보완(et-basha-bekele 2360m · et-mate-matiwos 2225m · et-mitiku-kawiso 1950m)
+ *        장비 641 · 로스터리 블렌딩 68 · 생수 27 · 추천 프로파일 변동 없음
+ *        실기기가 새 DB JSON 을 받아오도록 캐시 버전 갱신(v76-2026-12-27)
  *  v75 — 2026-12-27 평가 노트·자유 추출 원두 미지정 유지 — 원두가 빈 기록을 열 때 기본 원두로 자동 채우지 않고 `#noteBean` 맨 위 '원두 선택 안 함' 유지,
  *        원두를 고르지 않아도 맛 태그·점수·메모 저장(표시 '원두 미지정') · 에스프레소 `#espBeanSelect` 선택 동작은 그대로
  *        삭제한 기본 침출 장비 4종이 되살아나지 않도록 `immersionGearV1` 마이그레이션 플래그 즉시 저장(saveDB) + 예전 백업 JSON 복원 시
@@ -49,8 +53,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v75-2026-12-27';
-var CACHE_NAME = CACHE_PREFIX + 'v75-2026-12-27';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v76-2026-12-27';
+var CACHE_NAME = CACHE_PREFIX + 'v76-2026-12-27';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
