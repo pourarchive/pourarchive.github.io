@@ -1,4 +1,6 @@
-/* POUR ARCHIVE 서비스워커 v77 (2026-12-27)
+/* POUR ARCHIVE 서비스워커 v78 (2026-12-28)
+ *  v78 — 2026-12-28 월요일 새벽 4시 대청소(2회차) — 미사용 JS 함수 3개·상수 1개·미사용 지역변수 3개 + 죽은 CSS 규칙 21줄·혼합 셀렉터 죽은 조항 4개 정리
+ *        화면·문구·동작·데이터 변경 없음(DB 카탈로그·localStorage·마이그레이션 그대로) · 실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v78-2026-12-28)
  *  v77 — 2026-12-27 P 로고 보정 — `assets/brand/pour-mask.png` 교체(확정 보정본 pour-mask-clean-fix.png · 482×126 · sha256 872b937a…),
  *        인앱 스플래시·헤더 로고가 새 P 자 마스크를 쓰도록 캐시 버전 갱신(v77-2026-12-27) · 안드로이드 스플래시도 같은 마스크로 재생성 · 기능·DB 변동 없음
  *  v76 — 2026-12-27 원두 DB 409종 — 2026-12-27 클레어 공유 엑셀 (3) 승인분 반영: 신규 `br-fazenda-agua-limpa-campos-altos`(L2 · 브라질 세하도 · 고도 1200m · Arara · CoE Brazil 2025 Wet 1위 91.37) 1종,
@@ -55,8 +57,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v77-2026-12-27';
-var CACHE_NAME = CACHE_PREFIX + 'v77-2026-12-27';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v78-2026-12-28';
+var CACHE_NAME = CACHE_PREFIX + 'v78-2026-12-28';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
