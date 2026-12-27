@@ -1,4 +1,10 @@
-/* POUR ARCHIVE 서비스워커 v74 (2026-12-26)
+/* POUR ARCHIVE 서비스워커 v75 (2026-12-27)
+ *  v75 — 2026-12-27 평가 노트·자유 추출 원두 미지정 유지 — 원두가 빈 기록을 열 때 기본 원두로 자동 채우지 않고 `#noteBean` 맨 위 '원두 선택 안 함' 유지,
+ *        원두를 고르지 않아도 맛 태그·점수·메모 저장(표시 '원두 미지정') · 에스프레소 `#espBeanSelect` 선택 동작은 그대로
+ *        삭제한 기본 침출 장비 4종이 되살아나지 않도록 `immersionGearV1` 마이그레이션 플래그 즉시 저장(saveDB) + 예전 백업 JSON 복원 시
+ *        일회성 마이그레이션 플래그(seedClearedV1·immersionGearV1·immersionSplitV1·immersionSplitFixV2·blendComponentsV1·logCopiesV1) 되돌림 차단
+ *        안드로이드 앱 `android:allowBackup="false"` — 앱 업데이트·재설치 시 삭제한 장비·원두가 Android Auto Backup 으로 되살아나지 않음
+ *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v75-2026-12-27)
  *  v74 — 2026-12-26 세로 푸어(브루잉) 화면 레이아웃 개편 — 드리퍼 원 min(88vw, 332px) 1:1 확대(상단 중앙), 드리퍼 아래 3열 지표 밴드(왼쪽 유량·푸어높이 / 가운데 추출량 / 오른쪽 시간·단계), 라벨 '물높이' → '푸어높이', 가운데 추출량 아래 목표량(/ 145g)은 전 스킨 공통 두 줄 가운데 정렬, 전 스킨 11종 호환(색·발광은 스킨 기존 규칙 유지, neon-tokyo·amber-terminal 넓은 폰트 크기 보정) · 가로 계기판·에스프레소 화면 무영향
  *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v74-2026-12-26)
  *  v73 — 2026-12-26 원두 미선택 레시피 표시(`—`) — 기본 원두가 남아 있어도 자동 표시하지 않고, 시트에서 원두를 비우면 noBean:true · 추천 메모 '원두 미선택 — 배전도 기준 추천'
@@ -43,8 +49,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v74-2026-12-26';
-var CACHE_NAME = CACHE_PREFIX + 'v74-2026-12-26';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v75-2026-12-27';
+var CACHE_NAME = CACHE_PREFIX + 'v75-2026-12-27';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

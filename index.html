@@ -9706,6 +9706,8 @@ function loadDB(){
         .forEach(function(g){ DB.gear.push(clone(g)); });
     }
     DB.prefs.immersionGearV1 = true;
+    /* v75 — 이 플래그를 저장하지 않으면 다음 실행에서 다시 이 블록에 들어가, 지워 둔 기본 침출 장비 4종이 되살아난다 */
+    saveDB();
   }
   /* 드리퍼 칸에 섞여 있던 침출 장비를 한 번만 침출 장비 칸으로 옮긴다 */
   if (!DB.prefs.immersionSplitV1){
@@ -13245,8 +13247,13 @@ function ratioStr(dose, yieldG){
 }
 function recipeBeanInfo(r){
   if (!r){
-    const b = beanById(selectedBeanId);
-    return { beanId: b ? b.id : null, beanName: b ? b.name : '' };
+    /* v75 — 레시피 없는 자유 추출은 원두를 자동으로 채우지 않는다(원두 미지정).
+       에스프레소 모드에서 상단 #espBeanSelect 로 직접 고른 원두만 이어서 쓴다. */
+    if (brewMode === 'espresso'){
+      const b = beanById(selectedBeanId);
+      return { beanId: b ? b.id : null, beanName: b ? b.name : '' };
+    }
+    return { beanId: null, beanName: '' };
   }
   if (r.noBean) return { beanId: null, beanName: '' };
   if (r.beanId){
@@ -13443,13 +13450,17 @@ function renderAllRecipeSelects(){
   }
   renderEdRecipeSelect();
 }
-function beanOptionsForMode(mode, selectedId){
+function beanOptionsForMode(mode, selectedId, emptyLabel){
   const esp = DB.beans.filter(function(b){ return beanKind(b) === 'espresso'; });
   const pour = DB.beans.filter(function(b){ return beanKind(b) !== 'espresso'; });
   const groups = (mode === 'espresso')
     ? [['에스프레소 블렌드', esp], ['필터 원두', pour]]
     : [['필터 원두', pour], ['에스프레소 블렌드', esp]];
-  return groups.filter(function(g){ return g[1].length; }).map(function(g){
+  /* v75 — emptyLabel 을 넘긴 곳(#noteBean)에만 맨 위에 빈 값 옵션('원두 선택 안 함')을 붙인다.
+     #espBeanSelect 등 기존 호출처는 인자를 넘기지 않아 그대로다. */
+  const empty = (emptyLabel != null)
+    ? '<option value=""' + (!selectedId ? ' selected' : '') + '>' + escapeHtml(emptyLabel) + '</option>' : '';
+  return empty + groups.filter(function(g){ return g[1].length; }).map(function(g){
     return '<optgroup label="' + g[0] + '">' + g[1].map(function(b){
       return '<option value="' + b.id + '"' + (b.id === selectedId ? ' selected' : '') + '>' + escapeHtml(b.name) + '</option>';
     }).join('') + '</optgroup>';
@@ -16419,8 +16430,10 @@ function renderDebug(){
 function defaultScores(){ return { sweet: 5, acid: 5, mouth: 5, after: 5, body: 5 }; }
 function newDraft(){
   const r = currentRecipe();
-  const b = beanById(selectedBeanId);
   const isEsp = brewMode === 'espresso';
+  /* v75 — 레시피 없음: 푸어는 원두를 자동으로 채우지 않는다(원두 미지정).
+     에스프레소는 #espBeanSelect 로 고른 원두(selectedBeanId)를 쓴다. */
+  const b = isEsp ? beanById(selectedBeanId) : null;
   const bi = recipeBeanInfo(r);
   return {
     id: null,
@@ -16475,7 +16488,7 @@ function noteMetaCells(d){
     const est = espLogEstimate(d);
     const ev = espShotEval(d);
     cells = [
-      ['원두', d.beanName || '—'], ['레시피', d.recipeName || '—'], ['머신', d.machine || '—'],
+      ['원두', String(d.beanName || '').trim() || '원두 미지정'], ['레시피', d.recipeName || '—'], ['머신', d.machine || '—'],
       ['바스켓', d.basket || '—'], ['분쇄', d.grind || '—'],
       ['물온도', d.temp != null && d.temp !== '' ? d.temp + '℃' : '—'],
       ['도징', d.dose != null && d.dose !== '' ? d.dose + 'g' : '—'],
@@ -16495,7 +16508,7 @@ function noteMetaCells(d){
     const pourTxt = (d.water != null && d.water !== '' ? d.water + 'g' : '—') +
       (actualPour != null && waterNum > 0 && Math.abs(actualPour - waterNum) >= 0.5 ? ' / 실제 ' + anaR(actualPour, 1) + 'g' : '') + iceTxt;
     cells = [
-      ['원두', d.beanName || '—'], ['레시피', d.recipeName || '—'], ['드리퍼', d.dripper || '—'],
+      ['원두', String(d.beanName || '').trim() || '원두 미지정'], ['레시피', d.recipeName || '—'], ['드리퍼', d.dripper || '—'],
       ['그라인더', d.grinder || '—'], ['분쇄', d.grind || '—'],
       ['물온도', d.temp != null && d.temp !== '' ? d.temp + '℃' : '—'],
       ['도징', d.dose != null && d.dose !== '' ? d.dose + 'g' : '—'],
@@ -17488,12 +17501,12 @@ function renderNote(){
   if (nb){
     const exists = draft.beanId && beanById(draft.beanId);
     if (!exists && draft.beanName){
-      nb.innerHTML = '<optgroup label="레시피 원두"><option value="__custom__" selected>' + escapeHtml(draft.beanName) + '</option></optgroup>' + beanOptionsForMode(brewMode, null);
+      nb.innerHTML = '<optgroup label="레시피 원두"><option value="__custom__" selected>' + escapeHtml(draft.beanName) + '</option></optgroup>' + beanOptionsForMode(brewMode, null, '원두 선택 안 함');
       nb.value = '__custom__';
     } else {
-      nb.innerHTML = beanOptionsForMode(brewMode, exists ? draft.beanId : selectedBeanId);
-      if (exists) nb.value = draft.beanId;
-      else if (!draft.beanName && selectedBeanId) nb.value = selectedBeanId;
+      /* v75 — 원두가 비어 있는 기록은 '원두 선택 안 함'으로 둔다 — selectedBeanId 로 자동으로 채우지 않는다 */
+      nb.innerHTML = beanOptionsForMode(brewMode, exists ? draft.beanId : null, '원두 선택 안 함');
+      nb.value = exists ? draft.beanId : '';
     }
   }
   const set = function(sel, val){ const el = $(sel); if (el) el.value = (val == null ? '' : val); };
@@ -18155,6 +18168,7 @@ function syncNoteFromForm(){
   if (nb && nb.value === '__custom__'){
     /* 레시피 원두 이름 유지 */
   } else {
+    /* v75 — 빈 값('원두 선택 안 함')이면 beanId null · beanName '' (원두 미지정) */
     const b = beanById(nb ? nb.value : '');
     draft.beanId = b ? b.id : null;
     draft.beanName = b ? b.name : '';
@@ -18183,7 +18197,8 @@ function syncNoteFromForm(){
 }
 function saveNote(){
   syncNoteFromForm();
-  if (!draft.beanName){ toast('원두를 골라 주세요'); return; }
+  /* v75 — 원두를 고르지 않은 노트도 저장한다 (beanId null · beanName '' = '원두 미지정') */
+  if (draft.beanName == null) draft.beanName = '';
   if (!draft.plan || !draft.plan.length){
     const src = (draft.recipeId && recipeById(draft.recipeId)) || currentRecipe();
     draft.plan = src ? planSteps(src).map(function(s){ return clone(s); }) : [];
@@ -25734,6 +25749,11 @@ function importJSONText(text){
     const keepMode = !!DB.prefs.logsInIdb;
     const keepPg = DB.prefs.personalGrind;
     const inc = normalizePrefs(data.prefs);
+    /* v75 — 한 번 지나간 일회성 마이그레이션 플래그는 예전 백업의 false 로 되돌리지 않는다.
+       (되돌리면 다음 실행 loadDB 에서 지운 기본 침출 장비 4종이 다시 붙는다) */
+    ['seedClearedV1', 'immersionGearV1', 'immersionSplitV1', 'immersionSplitFixV2', 'blendComponentsV1', 'logCopiesV1'].forEach(function(k){
+      if (DB.prefs[k] === true) inc[k] = true;
+    });
     DB.prefs = Object.assign(defaultPrefs(), DB.prefs, inc);
     DB.prefs.logsInIdb = keepMode;
     if (keepPg) DB.prefs.personalGrind = keepPg;
