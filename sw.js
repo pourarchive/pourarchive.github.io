@@ -1,4 +1,6 @@
-/* POUR ARCHIVE 서비스워커 v78 (2026-12-28)
+/* POUR ARCHIVE 서비스워커 v79 (2026-12-28)
+ *  v79 — 2026-12-28 추천 프로파일 `solo-george-peng-wbrc-2025` ↔ 레시피북 `lib-george-2025` 연결(library_id) — 같은 레시피(15g/210g·96→80℃·1:45) 중복 추가 없이 링크
+ *        db/recommended_profiles.json 만 변경(index.html·기능·화면 변동 없음) · 실기기가 새 DB JSON 을 받아오도록 캐시 버전 갱신(v79-2026-12-28)
  *  v78 — 2026-12-28 월요일 새벽 4시 대청소(2회차) — 미사용 JS 함수 3개·상수 1개·미사용 지역변수 3개 + 죽은 CSS 규칙 21줄·혼합 셀렉터 죽은 조항 4개 정리
  *        화면·문구·동작·데이터 변경 없음(DB 카탈로그·localStorage·마이그레이션 그대로) · 실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v78-2026-12-28)
  *  v77 — 2026-12-27 P 로고 보정 — `assets/brand/pour-mask.png` 교체(확정 보정본 pour-mask-clean-fix.png · 482×126 · sha256 872b937a…),
@@ -57,8 +59,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v78-2026-12-28';
-var CACHE_NAME = CACHE_PREFIX + 'v78-2026-12-28';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v79-2026-12-28';
+var CACHE_NAME = CACHE_PREFIX + 'v79-2026-12-28';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
