@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="POUR ARCHIVE 개인정보처리방침 (한국어 · English · 日本語 · 繁體中文) — 회원가입 없이 기기 안에서만 기록하고, 블루투스 권한은 커피 저울의 무게·유속 수신에만 사용합니다.">
+<title>POUR ARCHIVE · 개인정보처리방침 (Privacy Policy)</title>
+<style>
+/* POUR ARCHIVE 개인정보처리방침 — 외부 리소스 없이 단일 HTML · 다크/라이트 자동 반응형 · 4개 국어 탭 */
+:root{
+  --bg:#000000;
+  --surface:#0C0C0E;
+  --surface2:#141416;
+  --line:#26262B;
+  --line-soft:#1A1A1D;
+  --text:#F4F4F5;
+  --txt-2:#D4D4D8;
+  --muted:#A1A1AA;
+  --dim:#7A7A85;
+  --green:#22C55E;
+  --green-ink:#0A1F12;
+  --green-soft:rgba(34,197,94,.13);
+  --green-line:rgba(34,197,94,.42);
+  --amber:#F59E0B;
+  --amber-soft:rgba(245,158,11,.12);
+  --amber-line:rgba(245,158,11,.45);
+  --teal:#2DD4BF;
+  --page-bg:var(--bg);
+  --shadow:0 18px 50px rgba(0,0,0,.45);
+  --font-sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Noto Sans CJK JP","Noto Sans CJK TC","Malgun Gothic","맑은 고딕","Hiragino Sans","Microsoft JhengHei",system-ui,sans-serif;
+  --font-mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Roboto Mono",monospace;
+  --radius:18px;
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#F6F6F3;
+    --surface:#FFFFFF;
+    --surface2:#F1F1EC;
+    --line:#D9D9D2;
+    --line-soft:#E7E7E0;
+    --text:#151514;
+    --txt-2:#2B2B29;
+    --muted:#5B5B57;
+    --dim:#7B7B75;
+    --green:#12924A;
+    --green-ink:#FFFFFF;
+    --green-soft:rgba(18,146,74,.10);
+    --green-line:rgba(18,146,74,.40);
+    --amber:#B45309;
+    --amber-soft:rgba(180,83,9,.09);
+    --amber-line:rgba(180,83,9,.38);
+    --teal:#0F766E;
+    --shadow:0 14px 40px rgba(20,20,19,.10);
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font-sans);
+  font-size:16px;
+  line-height:1.72;
+  -webkit-text-size-adjust:100%;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+body::before{
+  content:"";
+  position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(900px 480px at 12% -8%, rgba(34,197,94,.16), transparent 62%),
+    radial-gradient(720px 420px at 100% 0%, rgba(45,212,191,.09), transparent 60%);
+}
+@media (prefers-color-scheme: light){
+  body::before{
+    background:
+      radial-gradient(900px 480px at 12% -8%, rgba(18,146,74,.10), transparent 62%),
+      radial-gradient(720px 420px at 100% 0%, rgba(15,118,110,.07), transparent 60%);
+  }
+}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+
+.wrap{max-width:880px;margin:0 auto;padding:0 20px 72px}
+
+/* ---------- 상단 바 ---------- */
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:22px 0 14px;
+}
+.brand{display:inline-flex;align-items:center;gap:10px;min-width:0}
+.brand-symbol{width:30px;height:32px;flex:none;color:var(--green);display:block}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-pour{font-size:19px;font-weight:900;font-style:italic;letter-spacing:.02em;color:var(--green)}
+.brand-archive{font-size:11px;font-weight:800;letter-spacing:.32em;color:var(--text);margin-top:3px}
+.top-tag{
+  font-size:11.5px;font-weight:800;letter-spacing:.04em;
+  border:1px solid var(--green-line);color:var(--green);
+  background:var(--green-soft);border-radius:999px;padding:6px 11px;white-space:nowrap;
+}
+
+/* ---------- 언어 전환 탭 ---------- */
+.lang-switch{
+  position:sticky;top:8px;z-index:30;
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;
+  padding:5px;margin:4px 0 14px;
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  box-shadow:var(--shadow);
+}
+.lang-tab{
+  appearance:none;-webkit-appearance:none;border:0;background:transparent;cursor:pointer;
+  color:var(--muted);font-weight:800;font-size:13px;line-height:1.2;
+  padding:10px 4px;border-radius:999px;white-space:nowrap;
+  transition:background .15s ease,color .15s ease;
+}
+.lang-tab:hover{color:var(--text)}
+.lang-tab[aria-selected="true"]{background:var(--green);color:var(--green-ink);box-shadow:0 4px 14px rgba(34,197,94,.28)}
+.lang-tab:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.lang-panel[hidden]{display:none}
+.lang-panel[lang="ja"],.lang-panel[lang="zh-Hant"]{word-break:normal;line-break:strict}
+.lang-panel[lang="en"]{word-break:normal}
+
+/* ---------- 히어로 ---------- */
+.hero{
+  position:relative;
+  border:1px solid var(--line);
+  border-radius:calc(var(--radius) + 6px);
+  background:linear-gradient(180deg,var(--surface) 0%,var(--surface2) 100%);
+  padding:30px 26px 26px;
+  margin-top:6px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.hero::after{
+  content:"";position:absolute;right:-70px;top:-80px;width:280px;height:280px;border-radius:50%;
+  border:1px solid var(--green-line);opacity:.35;pointer-events:none;
+  box-shadow:0 0 0 34px rgba(34,197,94,.05),0 0 0 76px rgba(34,197,94,.035);
+}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--green);text-transform:uppercase}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.2;letter-spacing:-.02em;margin:10px 0 6px;font-weight:900}
+.hero-en{font-size:14px;color:var(--muted);font-weight:600;letter-spacing:.01em}
+.hero-dates{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.date-chip{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:12.5px;font-weight:700;color:var(--txt-2);
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px;
+}
+.date-chip b{color:var(--text)}
+.date-chip .dot{width:6px;height:6px;border-radius:50%;background:var(--green);flex:none}
+.hero-lead{margin-top:18px;font-size:15.5px;color:var(--txt-2);max-width:70ch}
+
+.summary-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.summary-card{
+  border:1px solid var(--line);border-radius:14px;background:var(--surface);
+  padding:13px 13px 12px;min-width:0;
+}
+.summary-card .ic{
+  width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;
+  background:var(--green-soft);border:1px solid var(--green-line);color:var(--green);font-size:15px;font-weight:900;
+}
+.summary-card b{display:block;margin-top:10px;font-size:13.5px;line-height:1.35;color:var(--text)}
+.summary-card span{display:block;margin-top:3px;font-size:11.5px;line-height:1.45;color:var(--muted)}
+
+/* ---------- 목차 ---------- */
+.toc{
+  display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 0;padding:0;list-style:none;
+}
+.toc a{
+  display:inline-block;font-size:12px;font-weight:700;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:5px 10px;background:var(--surface);
+}
+.toc a:hover{color:var(--green);border-color:var(--green-line);text-decoration:none}
+
+/* ---------- 본문 카드 ---------- */
+section.card{
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);
+  padding:24px 24px 22px;margin-top:14px;
+  scroll-margin-top:76px;
+}
+.sec-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sec-num{
+  font-family:var(--font-mono);font-size:12px;font-weight:800;color:var(--green);
+  border:1px solid var(--green-line);background:var(--green-soft);border-radius:7px;padding:1px 7px;flex:none;
+}
+h2{font-size:20px;line-height:1.35;letter-spacing:-.01em;margin:0;font-weight:800}
+h3{font-size:15.5px;line-height:1.45;margin:20px 0 8px;font-weight:800;color:var(--text)}
+p{margin:10px 0 0;color:var(--txt-2)}
+p.lead{margin-top:12px}
+ul.plain,ol.plain{margin:10px 0 0;padding-left:20px;color:var(--txt-2)}
+ul.plain li,ol.plain li{margin-top:5px}
+ul.check{list-style:none;padding:0;margin:12px 0 0}
+ul.check li{position:relative;padding-left:24px;margin-top:7px;color:var(--txt-2)}
+ul.check li::before{
+  content:"✓";position:absolute;left:0;top:5px;width:17px;height:17px;line-height:17px;text-align:center;
+  font-size:10.5px;font-weight:900;color:var(--green-ink);background:var(--green);border-radius:50%;
+}
+strong{color:var(--text);font-weight:800}
+code,.code{
+  font-family:var(--font-mono);font-size:.88em;color:var(--teal);
+  background:var(--surface2);border:1px solid var(--line-soft);border-radius:6px;padding:1px 5px;
+  word-break:break-all;
+}
+
+/* ---------- 표 ---------- */
+.table-scroll{overflow-x:auto;margin-top:14px;border:1px solid var(--line);border-radius:12px;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.55;min-width:620px}
+th,td{text-align:left;vertical-align:top;padding:11px 13px;border-bottom:1px solid var(--line-soft)}
+th{background:var(--surface2);color:var(--text);font-weight:800;font-size:12.5px;letter-spacing:.02em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td b{display:block;color:var(--text);font-weight:800}
+td .sub{display:block;color:var(--muted);font-size:12px;margin-top:1px}
+.tbl-note{font-size:12px;color:var(--dim);margin-top:8px}
+
+/* ---------- 강조 박스 ---------- */
+.callout{
+  display:flex;gap:12px;align-items:flex-start;
+  border:1px solid var(--green-line);background:var(--green-soft);
+  border-radius:13px;padding:13px 15px;margin-top:14px;
+}
+.callout .badge{
+  flex:none;width:28px;height:28px;border-radius:9px;background:var(--green);color:var(--green-ink);
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;
+}
+.callout p{margin:0;font-size:13.5px;color:var(--txt-2)}
+.callout.amber{border-color:var(--amber-line);background:var(--amber-soft)}
+.callout.amber .badge{background:var(--amber);color:#1B1204}
+
+/* ---------- 권한 배지 ---------- */
+.perm-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.perm{
+  border:1px solid var(--line);border-radius:13px;background:var(--surface2);padding:13px 14px;
+}
+.perm .perm-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.perm .perm-name{font-size:13.5px;font-weight:800;color:var(--text)}
+.perm .perm-tag{font-size:10.5px;font-weight:800;border-radius:999px;padding:2px 8px;border:1px solid var(--green-line);color:var(--green);background:var(--green-soft)}
+.perm .perm-tag.opt{border-color:var(--line);color:var(--muted);background:var(--surface)}
+.perm p{margin-top:6px;font-size:12.5px;color:var(--muted);line-height:1.6}
+
+/* ---------- 문의 ---------- */
+.contact-box{
+  border:1px solid var(--line);border-radius:14px;background:var(--surface2);
+  padding:16px 17px;margin-top:14px;
+}
+.contact-row{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;margin-top:6px;font-size:14px}
+.contact-row .k{width:92px;flex:none;font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.02em}
+.contact-row .v{color:var(--text);font-weight:700;min-width:0}
+.contact-row a.v{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.lang-panel[lang="en"] .contact-row .k{width:150px}
+.lang-panel[lang="ja"] .contact-row .k{width:140px}
+.lang-panel[lang="zh-Hant"] .contact-row .k{width:130px}
+.lang-note{margin-top:14px;font-size:12px;color:var(--dim)}
+
+/* ---------- 푸터 ---------- */
+footer{
+  margin-top:24px;padding-top:18px;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;
+  font-size:12px;color:var(--dim);
+}
+footer .foot-brand{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font-weight:700}
+footer .foot-brand i{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block}
+
+@media (max-width:760px){
+  .summary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:520px){
+  body{font-size:15px;line-height:1.68}
+  .wrap{padding:0 14px 56px}
+  .topbar{padding:16px 0 10px}
+  .hero{padding:22px 17px 18px;border-radius:20px}
+  .summary-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .summary-card{padding:11px 10px}
+  section.card{padding:18px 15px 16px;border-radius:16px}
+  h2{font-size:18px}
+  .perm-grid{grid-template-columns:1fr}
+  .contact-row .k{width:100%}
+  .top-tag{display:none}
+  .lang-switch{top:6px;gap:3px;padding:4px}
+  .lang-tab{font-size:12px;padding:9px 2px}
+  .lang-panel[lang="en"] .contact-row .k,
+  .lang-panel[lang="ja"] .contact-row .k,
+  .lang-panel[lang="zh-Hant"] .contact-row .k{width:100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  body::before{display:none}
+  body{background:#fff;color:#000}
+  .hero,section.card,.contact-box,.perm,.summary-card{border-color:#bbb;background:#fff;box-shadow:none}
+  .top-tag,.lang-switch{display:none}
+  section.card{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="POUR ARCHIVE">
+      <svg class="brand-symbol" viewBox="0 0 100 106" aria-hidden="true" fill="none">
+        <circle cx="50" cy="44" r="36" stroke="currentColor" stroke-width="5"/>
+        <circle cx="50" cy="44" r="24" stroke="currentColor" stroke-width="5"/>
+        <path d="M50 27c-7 8-11 13-11 19a11 11 0 0 0 22 0c0-6-4-11-11-19Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M50 74c-7 8-11 13-11 18a11 11 0 0 0 22 0c0-5-4-10-11-18Z" fill="currentColor"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-pour">POUR</span>
+        <span class="brand-archive">ARCHIVE</span>
+      </span>
+    </a>
+    <span class="top-tag" id="topTag">개인정보처리방침 · Privacy Policy</span>
+  </header>
+
+  <nav class="lang-switch" role="tablist" aria-label="Language · 언어 · 言語 · 語言">
+    <button class="lang-tab" type="button" role="tab" id="tab-ko" data-lang="ko" aria-controls="panel-ko" aria-selected="true">한국어</button>
+    <button class="lang-tab" type="button" role="tab" id="tab-en" data-lang="en" aria-controls="panel-en" aria-selected="false" tabindex="-1">English</button>
+    <button class="lang-tab" type="button" role="tab" id="tab-ja" data-lang="ja" aria-controls="panel-ja" aria-selected="false" tabindex="-1">日本語</button>
+    <button class="lang-tab" type="button" role="tab" id="tab-zh" data-lang="zh-Hant" aria-controls="panel-zh" aria-selected="false" tabindex="-1">繁體中文</button>
+  </nav>
+
+  <main id="top">
+
+<!-- ==================== 한국어 ==================== -->
+<section class="lang-panel" id="panel-ko" data-lang="ko" lang="ko" role="tabpanel" aria-labelledby="tab-ko">
+
+  <div class="hero">
+    <div class="kicker">Privacy Policy</div>
+    <h1>POUR ARCHIVE 개인정보처리방침</h1>
+    <div class="hero-en">POUR ARCHIVE — 블루투스 커피 저울 추출 기록 앱 · Google Play 앱 개인정보처리방침</div>
+    <div class="hero-dates">
+      <span class="date-chip"><span class="dot"></span>시행일 <b>2026년 12월 28일</b></span>
+      <span class="date-chip"><span class="dot"></span>최종 개정일 <b>2026년 12월 28일</b></span>
+      <span class="date-chip"><span class="dot"></span>버전 <b>2.0</b></span>
+    </div>
+    <p class="hero-lead">
+      POUR ARCHIVE(이하 “앱”)는 <strong>회원가입 없이도 모든 기능을 쓸 수 있고, 개발자의 서버 데이터베이스도 없습니다.</strong>
+      푸어오버·에스프레소 추출 기록, 레시피, 원두·장비 정보, 기기 안의 간편 계정은 사용자의 기기 안에만 저장되며, 어떤 방식으로도 개발자나 제3자에게 전송·판매·공유되지 않습니다.
+      블루투스(Web Bluetooth / BLE) 권한은 <strong>커피 저울의 무게와 유속(g/s)을 받아오는 용도로만</strong> 사용합니다.
+    </p>
+
+    <div class="summary-grid" aria-label="핵심 요약">
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">🔒</div>
+        <b>기기 안에만 저장</b>
+        <span>추출 기록·레시피·원두·장비 → IndexedDB · localStorage</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">☁</div>
+        <b>서버 수집·전송 없음</b>
+        <span>계정 서버·DB·분석 도구·광고 SDK 없음</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">📡</div>
+        <b>블루투스 = 저울 전용</b>
+        <span>무게·유속 수신만 · 위치 정보 수집·저장·전송 없음</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">🚫</div>
+        <b>제3자 제공 없음</b>
+        <span>판매·공유·위탁·프로파일링 없음</span>
+      </div>
+    </div>
+
+    <ul class="toc" aria-label="목차">
+      <li><a href="#ko-s1">1. 수집하지 않는 정보</a></li>
+      <li><a href="#ko-s2">2. 기기 안에서만 처리·저장되는 정보</a></li>
+      <li><a href="#ko-s3">3. 기기 안 간편 계정과 계정코드</a></li>
+      <li><a href="#ko-s4">4. 블루투스(BLE) 권한과 위치 권한</a></li>
+      <li><a href="#ko-s5">5. 알림·진동 권한</a></li>
+      <li><a href="#ko-s6">6. 네트워크 통신</a></li>
+      <li><a href="#ko-s7">7. 자동 백업 미사용과 사용자 백업</a></li>
+      <li><a href="#ko-s8">8. 제3자 제공·위탁·판매</a></li>
+      <li><a href="#ko-s9">9. 보관 기간과 삭제 방법</a></li>
+      <li><a href="#ko-s10">10. 아동의 개인정보</a></li>
+      <li><a href="#ko-s11">11. 방침 변경</a></li>
+      <li><a href="#ko-s12">12. 문의처</a></li>
+    </ul>
+  </div>
+
+  <!-- 01 -->
+  <section class="card" id="ko-s1">
+    <div class="sec-head"><span class="sec-num">01</span><h2>수집하지 않는 정보</h2></div>
+    <p class="lead">앱은 다음 정보를 수집·요청·전송하지 않습니다.</p>
+    <ul class="check">
+      <li>이름·이메일·전화번호·생년월일·주소 등 <strong>개인 식별 정보</strong> — 간편 가입은 닉네임과 비밀번호만 받으며, 이마저도 기기 밖으로 나가지 않습니다</li>
+      <li>계정 서버 ID·비밀번호 원문·소셜 로그인 정보</li>
+      <li>광고 식별자(AAID/IDFA), 기기 고유 식별자, 연락처, 사진·파일, 마이크, 카메라, 문자·통화 기록</li>
+      <li><strong>위치 정보</strong>(GPS·네트워크 위치) 및 위치 추적 — 앱은 위치 정보 API(geolocation)를 호출하지 않습니다</li>
+      <li>사용 분석·트래킹·크래시 리포팅 데이터 (Firebase Analytics 등 분석 도구를 넣지 않았습니다)</li>
+      <li>추출 기록·레시피·원두·장비·계정 정보의 <strong>서버 업로드</strong> — 이런 데이터를 받는 서버 자체가 없습니다</li>
+      <li>앱 화면·기능 어디에도 광고나 제휴 마케팅이 없습니다</li>
+    </ul>
+  </section>
+
+  <!-- 02 -->
+  <section class="card" id="ko-s2">
+    <div class="sec-head"><span class="sec-num">02</span><h2>기기 안에서만 처리·저장되는 정보</h2></div>
+    <p class="lead">
+      앱을 사용하면서 입력·측정된 데이터는 아래와 같이 <strong>사용자 기기(앱 내부 저장소 / 브라우저 저장소)에만</strong> 저장됩니다.
+      화면 표시·분석·내보내기 용도로만 쓰이며, 개발자나 외부로 전송되지 않습니다.
+    </p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>저장되는 항목</th><th>저장 위치</th><th>목적</th><th>외부 전송</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>추출 기록</b><span class="sub">푸어오버·에스프레소의 무게(g)·유속(g/s) 시계열, 레시피 단계(뜸들이기·드로다운, 프리인퓨전·압력 프로파일 포함), 테이스팅 노트·향미·점수, 메모, 추출 평가</span></td>
+            <td>기기 내 <code>IndexedDB</code><span class="sub">DB 이름 <code>pour-archive-logs</code> · 저장소 <code>logs</code></span></td>
+            <td>추출 관리·노트·그래프·평가 표시, JSON 내보내기</td>
+            <td><strong>없음</strong></td>
+          </tr>
+          <tr>
+            <td><b>레시피·원두·블렌딩·물·장비·앱 설정</b><span class="sub">사용자가 등록·작성한 내용(배전도·디게싱 D-day, 그라인더 분쇄도(클릭) 포함), 스킨·소리·자동 영점 등 앱 설정</span></td>
+            <td>기기 내 <code>localStorage</code><span class="sub">키 <code>pourstudio.v1</code></span></td>
+            <td>앱 기능 제공 및 다음 실행 시 설정 유지</td>
+            <td><strong>없음</strong></td>
+          </tr>
+          <tr>
+            <td><b>기기 안 간편 계정</b><span class="sub">닉네임, 솔트(salt), 반복 SHA-256 비밀번호 해시, 계정코드(<code>PA-XXXX-XXXX-XXXX</code>), 이전 코드, 약관·방침 동의 및 데이터 활용 동의 여부·시각</span></td>
+            <td>기기 내 <code>localStorage</code><span class="sub">키 <code>pourstudio.v1</code> (DB.account)</span></td>
+            <td>로그인, 계정코드로 복구, 내 정보 표시</td>
+            <td><strong>없음</strong></td>
+          </tr>
+          <tr>
+            <td><b>저울 연결 진단 로그</b><span class="sub">저울 패킷·연결 상태 확인용 짧은 진단 기록(추출 화면 설정의 ‘패킷 보기’)</span></td>
+            <td>기기 내 <code>localStorage</code><span class="sub">키 <code>pourstudio.scaleDiag.v1</code></span></td>
+            <td>블루투스 저울 연결 문제 확인</td>
+            <td><strong>없음</strong></td>
+          </tr>
+          <tr>
+            <td><b>백업 파일(JSON)</b><span class="sub">사용자가 ‘백업 내보내기’를 누를 때만 만들어지는 파일 — 원두·물·장비·레시피·추출 기록·설정</span></td>
+            <td>사용자가 고른 기기 내 다운로드 위치</td>
+            <td>기기 변경·데이터 보존을 위한 사용자 관리 백업</td>
+            <td><strong>없음</strong><span class="sub">사용자가 직접 공유하지 않는 한 기기 밖으로 나가지 않습니다</span></td>
+          </tr>
+          <tr>
+            <td><b>계정 복구 카드(PNG)</b><span class="sub">사용자가 ‘저장하기’를 누를 때만 만들어지는 이미지 — 기기 안에서 생성하는 순수 JS QR 코드 포함, 비밀번호 미포함</span></td>
+            <td>사용자가 고른 기기 내 다운로드 위치</td>
+            <td>비밀번호를 잊었을 때 계정코드로 복구</td>
+            <td><strong>없음</strong><span class="sub">사용자가 직접 공유하지 않는 한 기기 밖으로 나가지 않습니다</span></td>
+          </tr>
+          <tr>
+            <td><b>앱 캐시(오프라인 실행용)</b><span class="sub">웹 앱에서 앱 화면·아이콘·공개 장비/원두/물 DB JSON 등 정적 파일의 사본</span></td>
+            <td>기기 내 <code>Cache Storage</code><span class="sub">서비스 워커 캐시 <code>pour-archive-*</code></span></td>
+            <td>오프라인에서도 앱을 열고 화면을 표시하기 위함</td>
+            <td><strong>없음</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">※ 위 저장 위치는 앱의 실제 코드에서 사용하는 저장소 이름입니다. Android 앱(패키지 <code>io.github.pourarchive.app</code>)은 이 데이터를 앱 전용 내부 저장소(WebView 저장소)에 보관하며 다른 앱이 읽을 수 없습니다. 브라우저·OS 설정의 ‘사이트 데이터 삭제’ 또는 ‘앱 데이터 삭제’로 언제든 함께 지울 수 있습니다.</p>
+    <div class="callout">
+      <div class="badge" aria-hidden="true">i</div>
+      <p>앱은 위 데이터를 <strong>개발자가 운영하는 서버로 보내지 않습니다.</strong> 따라서 개발자는 사용자의 추출 기록·레시피·원두·장비·계정 정보를 열람할 수 없으며, 보관하거나 복구해 줄 수 있는 사본도 없습니다.</p>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section class="card" id="ko-s3">
+    <div class="sec-head"><span class="sec-num">03</span><h2>기기 안 간편 계정과 계정코드</h2></div>
+    <p class="lead">
+      POUR ARCHIVE는 이메일·전화번호·소셜 로그인 없이 <strong>닉네임과 비밀번호만으로 만드는 기기 안 간편 계정</strong>을 선택적으로 제공합니다.
+      계정을 만들지 않아도 모든 기능을 그대로 쓸 수 있습니다.
+    </p>
+    <ul class="check">
+      <li><strong>가입 항목</strong> — 닉네임(2~16자), 비밀번호(6자 이상). 이메일·전화번호는 받지 않습니다.</li>
+      <li><strong>비밀번호</strong> — 평문을 저장하지 않습니다. 계정마다 무작위로 만든 솔트(salt)에 비밀번호를 더해 <strong>SHA-256 해시를 300회 반복</strong>한 값만 기기에 저장합니다(Web Crypto <code>crypto.subtle.digest</code> 우선, 미지원 환경은 같은 결과의 순수 JS 폴백).</li>
+      <li><strong>계정코드</strong> — <code>PA-XXXX-XXXX-XXXX</code> 형식(0·O·1·I를 뺀 영문 대문자·숫자 32자, 12자리, 기기의 암호학적 난수로 생성). 비밀번호를 잊었을 때 계정을 복구하는 용도로만 쓰입니다. 설정 › 내 정보에서 재발행할 수 있고, 재발행하면 이전 코드는 저장된 이력(<code>prevCodes</code>)으로만 남고 즉시 무효가 됩니다.</li>
+      <li><strong>계정 복구 카드</strong> — 계정코드를 QR 코드로 담은 PNG 이미지를 기기 안에서 만들어 저장합니다(순수 JS QR + Canvas, 외부 CDN 없음). 카드에는 비밀번호가 포함되지 않습니다.</li>
+      <li><strong>동의 기록</strong> — 약관·개인정보처리방침 동의와 ‘데이터 활용 동의’ 선택(켜기/끄기) 및 그 시각은 같은 기기 안 기록에만 저장됩니다. 동의 여부는 언제든 바꿀 수 있으며, <strong>현재 앱은 동의 여부와 관계없이 어떤 데이터도 외부로 전송하지 않습니다.</strong></li>
+      <li><strong>기기 한정</strong> — 계정은 이 기기(브라우저)에만 있으므로 다른 기기와 자동으로 동기화되지 않습니다. 앱 데이터나 브라우저 사이트 데이터를 지우면 계정도 함께 삭제되며, 개발자에게 복구용 사본이 없습니다. 백업 JSON에는 원두·물·장비·레시피·추출 기록·설정이 담기고, 계정은 계정 복구 카드(QR)로 보관합니다.</li>
+    </ul>
+  </section>
+
+  <!-- 04 -->
+  <section class="card" id="ko-s4">
+    <div class="sec-head"><span class="sec-num">04</span><h2>블루투스(BLE) 권한과 위치 권한</h2></div>
+    <p class="lead">
+      앱의 블루투스 권한은 <strong>커피 저울과 연결해 무게(g)와 유속(g/s)을 수신하는 데에만</strong> 사용됩니다.
+      지원 저울: 타임모어 블랙 미러 닷(TES017) · 베이직 3 링크(TES016), 부쿠(Bookoo), 디센트(Decent), 펠리시타(Felicita), 아카이아(Acaia), 디플루이드(DiFluid) 등이며, 표준 BLE 저울(0x181D)과 원시 패킷 해석도 지원합니다.
+    </p>
+    <ul class="check">
+      <li><strong>사용자가 직접 ‘저울 연결’을 눌렀을 때만</strong> 주변 기기를 검색합니다(백그라운드 검색·상시 스캔 없음).</li>
+      <li>기기 목록은 <strong>커피 저울만</strong> 골라 보여 주며, 연결한 뒤에는 저울의 무게·유속 알림(GATT Notification)만 받습니다.</li>
+      <li>받은 무게·유속 값은 화면 표시와 기기 안 추출 기록 저장에만 쓰이며, <strong>외부로 전송하지 않습니다.</strong></li>
+      <li>블루투스를 <strong>위치 확인이나 위치 추적에 사용하지 않습니다.</strong> 앱은 위치 정보 API를 호출하지 않습니다.</li>
+      <li>블루투스 권한을 허용하지 않아도 화면·레시피·원두·장비 DB·기록 보기 등은 그대로 사용할 수 있습니다(실시간 저울 연동만 사용 불가).</li>
+      <li>블루투스 하드웨어는 필수로 선언하지 않아(<code>required=false</code>) 저울이 없는 기기에도 설치할 수 있습니다.</li>
+      <li>연결한 저울을 기억할 수 있지만, 이 정보는 기기 안에만 보관됩니다.</li>
+    </ul>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Android 권한 (AndroidManifest.xml)</th><th>적용 범위</th><th>목적</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b><code>BLUETOOTH_SCAN</code></b><span class="sub">usesPermissionFlags="neverForLocation"</span></td>
+            <td>Android 12 이상 (API 31+)</td>
+            <td>위치 정보 없이 BLE 저울 검색</td>
+          </tr>
+          <tr>
+            <td><b><code>BLUETOOTH_CONNECT</code></b></td>
+            <td>Android 12 이상 (API 31+)</td>
+            <td>저울 연결·GATT 통신</td>
+          </tr>
+          <tr>
+            <td><b><code>BLUETOOTH</code> · <code>BLUETOOTH_ADMIN</code></b><span class="sub">maxSdkVersion="30"</span></td>
+            <td>Android 11 이하 (API 30 이하)</td>
+            <td>구형 BLE 연결</td>
+          </tr>
+          <tr>
+            <td><b><code>ACCESS_FINE_LOCATION</code> · <code>ACCESS_COARSE_LOCATION</code></b><span class="sub">maxSdkVersion="30"</span></td>
+            <td>Android 11 이하 (API 30 이하)</td>
+            <td><strong>Android BLE 스캔 정책상 위치 권한이 있어야 주변 저울을 찾을 수 있어 선언한 것으로, 기기 탐색에만 사용합니다. 위치 정보를 수집·저장·전송하지 않습니다.</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout amber">
+      <div class="badge" aria-hidden="true">!</div>
+      <p><strong>Android 11 이하의 위치 권한</strong>은 운영체제(Android) 정책이 BLE 스캔에 위치 권한을 요구하기 때문에 함께 표시됩니다. 앱 코드는 위치를 요청·측정·저장·전송하지 않으며, Android 12 이상에서는 <code>neverForLocation</code> 선언으로 위치 권한 없이 동작합니다. 위치 권한을 허용하지 않아도 저울 연결 외의 모든 기능을 쓸 수 있습니다.</p>
+    </div>
+    <div class="perm-grid">
+      <div class="perm">
+        <div class="perm-top"><span class="perm-name">블루투스 · 주변 기기</span><span class="perm-tag">필수 아님 · 사용 시에만</span></div>
+        <p>커피 저울 검색·연결 및 무게/유속 수신 전용. 위치 권한과 무관하며, 수신한 값은 기기 안에서만 사용합니다.</p>
+      </div>
+      <div class="perm">
+        <div class="perm-top"><span class="perm-name">위치 정보</span><span class="perm-tag opt">Android 11 이하 기기 탐색 전용 · 수집 안 함</span></div>
+        <p>Android 12 이상은 위치 권한을 요청하지 않습니다. Android 11 이하도 주변 저울을 찾을 때만 쓰이며 위치 정보를 수집·저장·전송하지 않습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section class="card" id="ko-s5">
+    <div class="sec-head"><span class="sec-num">05</span><h2>알림·진동 권한 (선택)</h2></div>
+    <p class="lead">
+      원두의 디게싱(가스 빼기) 기간이 끝나는 시점을 알려 주는 <strong>디게싱 알람</strong>은 기기의 로컬 알림(브라우저 Notification)만 사용합니다.
+      푸시 알림 서버나 외부 메시지 서비스(FCM 등)는 쓰지 않으며, 알림 내용은 사용자가 등록한 원두 이름·날짜 등 기기 안의 정보로만 만들어집니다.
+    </p>
+    <p>푸어오버 추출 중 목표 물량보다 <strong>3g 이상 부족할 때</strong> 보여 주는 경고와 목표 도달 알림(띠롱·깜박임)에 진동(<code>VIBRATE</code>) 권한을 사용할 수 있습니다. 진동은 선택 사항이며, 알림·진동 권한을 허용하지 않거나 앱 설정에서 알림을 꺼도 다른 기능은 정상 동작합니다.</p>
+  </section>
+
+  <!-- 06 -->
+  <section class="card" id="ko-s6">
+    <div class="sec-head"><span class="sec-num">06</span><h2>네트워크 통신</h2></div>
+    <p class="lead">앱은 아래의 <strong>공개 파일을 내려받기 위한 요청</strong> 외에는 네트워크를 사용하지 않습니다. 어느 요청에도 사용자의 추출 기록·레시피·원두·장비·계정 정보는 포함되지 않습니다.</p>
+    <ul class="plain">
+      <li><strong>앱 파일·공개 DB 내려받기</strong> — 웹 앱은 앱 화면(HTML·아이콘·스킨 이미지)과 공개 장비/원두/물/추천 프로파일 DB JSON을 앱이 제공되는 주소(<code>pourarchive.github.io</code>, GitHub Pages)에서 내려받습니다. Android 앱은 같은 파일을 앱에 내장해 인터넷 없이 동작합니다. 요청에는 어떤 사용자 데이터도 담기지 않습니다.</li>
+      <li><strong>웹폰트(Google Fonts)</strong> — 일부 스킨의 글꼴을 표시하기 위해 Google Fonts(<code>fonts.googleapis.com</code>·<code>fonts.gstatic.com</code>)에 접속할 수 있습니다. 이때 브라우저가 보내는 일반적인 요청 정보(IP 주소, 사용자 에이전트 등)가 Google에 전달될 수 있으나, <strong>추출 기록·레시피 등 사용자 데이터는 전송되지 않습니다.</strong> 오프라인이거나 연결되지 않으면 기기 기본 글꼴로 표시됩니다.</li>
+      <li><strong>Android 앱의 INTERNET 권한</strong> — 위 정적 파일·웹폰트 요청에만 사용합니다.</li>
+      <li><strong>광고·분석·트래킹 없음</strong> — 광고 네트워크, 분석 도구, 소셜 로그인, 제3자 SDK를 사용하지 않습니다.</li>
+    </ul>
+    <div class="callout amber">
+      <div class="badge" aria-hidden="true">!</div>
+      <p>앱은 별도의 계정 서버가 없으므로, 기기를 바꾸거나 앱 데이터·브라우저 데이터를 지우면 기록이 사라질 수 있습니다. <strong>설정 → 백업 내보내기</strong>로 JSON 백업을 받아 두는 것을 권장합니다. 백업 파일은 사용자의 기기에만 저장됩니다.</p>
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section class="card" id="ko-s7">
+    <div class="sec-head"><span class="sec-num">07</span><h2>기기 자동 백업 미사용과 사용자 백업</h2></div>
+    <ul class="check">
+      <li><strong>자동 백업 미사용</strong> — Android 앱은 <code>android:allowBackup="false"</code>로 선언되어 있어 <strong>Android 자동 백업(기기 백업·Google Drive 백업)을 사용하지 않습니다.</strong> 앱 안의 추출 기록·레시피·원두·장비·계정 데이터가 클라우드로 자동 복사되지 않습니다.</li>
+      <li><strong>사용자 직접 백업</strong> — 백업은 사용자가 직접 하는 <strong>JSON 내보내기</strong>와 <strong>계정 복구 카드 PNG 저장</strong>으로만 이루어집니다. JSON에는 원두·물·장비·레시피·추출 기록·설정이 담기며, 내보낸 파일은 사용자가 고른 기기 안 위치에만 저장됩니다.</li>
+      <li><strong>가져오기</strong> — 백업 가져오기는 기존 데이터에 합쳐지며(같은 id/이름은 건너뜀) 덮어쓰지 않습니다.</li>
+      <li><strong>주의</strong> — 내보낸 백업 파일이나 복구 카드를 메신저·메일 등으로 다른 사람에게 보내면 그 사람이 읽을 수 있으므로, 사용자가 직접 안전한 곳에 보관해 주세요.</li>
+    </ul>
+  </section>
+
+  <!-- 08 -->
+  <section class="card" id="ko-s8">
+    <div class="sec-head"><span class="sec-num">08</span><h2>제3자 제공·위탁·판매</h2></div>
+    <p class="lead">
+      앱은 사용자 데이터를 수집하지 않으므로 <strong>제3자에게 제공·공유·판매·위탁하거나, 다른 목적으로 이용하지 않습니다.</strong>
+      데이터 판매·대여·광고 목적의 이용·프로파일링을 하지 않으며, 법령에 따라 제공해야 할 개발자 보관 데이터도 존재하지 않습니다.
+    </p>
+  </section>
+
+  <!-- 09 -->
+  <section class="card" id="ko-s9">
+    <div class="sec-head"><span class="sec-num">09</span><h2>보관 기간과 삭제 방법</h2></div>
+    <p class="lead">모든 데이터는 사용자의 기기 안에만 있으므로, <strong>사용자가 직접 언제든 삭제할 수 있습니다.</strong> 개발자는 데이터 사본을 갖고 있지 않아 대신 삭제하거나 복구할 수 없습니다.</p>
+    <ul class="plain">
+      <li><strong>앱 안에서 삭제</strong> — 추출 관리에서 기록 삭제, 레시피북·장비·원두 화면에서 항목 삭제. 설정 › 내 정보에서 로그아웃, 계정코드 재발행, 비밀번호 변경을 할 수 있습니다.</li>
+      <li><strong>브라우저 사이트 데이터 삭제 (웹 앱)</strong> — Chrome 설정 → 사이트 설정 → 저장공간/사이트 데이터에서 POUR ARCHIVE 데이터를 삭제하면 추출 기록(IndexedDB)·설정·캐시·계정이 모두 지워집니다.</li>
+      <li><strong>Android 앱 데이터 삭제</strong> — 설정 → 애플리케이션 → POUR ARCHIVE → 저장공간 → 데이터 삭제, 또는 앱 삭제. 앱 안의 모든 데이터(IndexedDB·localStorage·계정)가 함께 삭제됩니다.</li>
+      <li><strong>백업 파일·계정 복구 카드</strong> — 사용자가 내보낸 JSON 파일과 PNG 카드는 사용자의 기기에만 있으므로, 파일을 직접 삭제하면 됩니다.</li>
+    </ul>
+  </section>
+
+  <!-- 10 -->
+  <section class="card" id="ko-s10">
+    <div class="sec-head"><span class="sec-num">10</span><h2>아동의 개인정보</h2></div>
+    <p class="lead">
+      앱은 만 3세 이상 전체 이용가로 제공되는 커피 추출 기록 도구이며, <strong>아동(만 14세 미만 등)의 개인정보를 수집하지 않습니다.</strong>
+      앱은 어떤 이용자에게도 이름·이메일·전화번호 등 개인정보를 요구하지 않으므로, 아동이 사용하더라도 개발자가 아동의 개인정보를 알게 되지 않습니다.
+      앱 안의 간편 계정은 닉네임과 비밀번호만 기기 안에 저장되며 서버로 전송되지 않습니다.
+    </p>
+  </section>
+
+  <!-- 11 -->
+  <section class="card" id="ko-s11">
+    <div class="sec-head"><span class="sec-num">11</span><h2>방침 변경</h2></div>
+    <p class="lead">
+      앱 기능이나 관련 법령·스토어 정책이 바뀌어 이 방침을 개정할 경우, 변경 내용과 시행일을 본 페이지에 게시합니다.
+      중요한 변경이 있으면 앱 업데이트·스토어 등록 정보를 통해 안내합니다. 변경된 방침은 페이지 상단의 <strong>시행일</strong>부터 적용됩니다.
+    </p>
+    <p>이전 버전이 필요한 경우 아래 문의처로 요청할 수 있습니다. 이 방침의 번역본과 한국어판이 다를 경우 한국어판이 우선합니다.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="card" id="ko-s12">
+    <div class="sec-head"><span class="sec-num">12</span><h2>문의처</h2></div>
+    <p class="lead">이 방침이나 앱의 데이터 처리에 대해 궁금한 점이 있으면 아래로 연락해 주세요.</p>
+    <div class="contact-box">
+      <div class="contact-row"><span class="k">앱 이름</span><span class="v">POUR ARCHIVE</span></div>
+      <div class="contact-row"><span class="k">개발·운영</span><span class="v">리테인 (RETAIN)</span></div>
+      <div class="contact-row"><span class="k">사업자등록번호</span><span class="v">457-36-01373</span></div>
+      <div class="contact-row"><span class="k">문의 이메일</span><a class="v" id="contactEmailKo" href="mailto:oeedd1242@gmail.com">oeedd1242@gmail.com</a></div>
+      <div class="contact-row"><span class="k">시행일</span><span class="v">2026년 12월 28일</span></div>
+      <div class="contact-row"><span class="k">앱 패키지</span><span class="v"><code>io.github.pourarchive.app</code> (Android)</span></div>
+      <div class="contact-row"><span class="k">웹 앱</span><a class="v" href="https://pourarchive.github.io/" target="_blank" rel="noopener">https://pourarchive.github.io/</a></div>
+    </div>
+  </section>
+
+</section>
+<!-- ==================== English ==================== -->
+<section class="lang-panel" id="panel-en" data-lang="en" lang="en" role="tabpanel" aria-labelledby="tab-en" hidden>
+
+  <div class="hero">
+    <div class="kicker">Privacy Policy</div>
+    <h1>POUR ARCHIVE Privacy Policy</h1>
+    <div class="hero-en">POUR ARCHIVE — Bluetooth coffee scale brewing log app · Google Play privacy policy</div>
+    <div class="hero-dates">
+      <span class="date-chip"><span class="dot"></span>Effective <b>December 28, 2026</b></span>
+      <span class="date-chip"><span class="dot"></span>Last revised <b>December 28, 2026</b></span>
+      <span class="date-chip"><span class="dot"></span>Version <b>2.0</b></span>
+    </div>
+    <p class="hero-lead">
+      POUR ARCHIVE (the “App”) works fully without sign-up and has no developer server database.
+      Your pour-over and espresso logs, recipes, bean and gear information, and the optional on-device account are stored only on your device and are never transmitted, sold, or shared with the developer or any third party.
+      Bluetooth (Web Bluetooth / BLE) permission is used <strong>only to receive weight and flow rate (g/s) from your coffee scale</strong>.
+    </p>
+
+    <div class="summary-grid" aria-label="Key summary">
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">🔒</div>
+        <b>Stored on your device</b>
+        <span>Logs, recipes, beans, gear → IndexedDB · localStorage</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">☁</div>
+        <b>No server collection or transfer</b>
+        <span>No account server, DB, analytics or ad SDK</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">📡</div>
+        <b>Bluetooth for scales only</b>
+        <span>Weight and flow only · no location collected, stored or sent</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">🚫</div>
+        <b>No third-party sharing</b>
+        <span>No selling, sharing, outsourcing or profiling</span>
+      </div>
+    </div>
+
+    <ul class="toc" aria-label="Contents">
+      <li><a href="#en-s1">1. What we do not collect</a></li>
+      <li><a href="#en-s2">2. Data stored only on your device</a></li>
+      <li><a href="#en-s3">3. On-device account and account code</a></li>
+      <li><a href="#en-s4">4. Bluetooth (BLE) &amp; location permissions</a></li>
+      <li><a href="#en-s5">5. Notification &amp; vibration permissions</a></li>
+      <li><a href="#en-s6">6. Network communication</a></li>
+      <li><a href="#en-s7">7. No auto backup; user backups</a></li>
+      <li><a href="#en-s8">8. Third-party disclosure &amp; sale</a></li>
+      <li><a href="#en-s9">9. Retention and deletion</a></li>
+      <li><a href="#en-s10">10. Children’s privacy</a></li>
+      <li><a href="#en-s11">11. Changes to this policy</a></li>
+      <li><a href="#en-s12">12. Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- 01 -->
+  <section class="card" id="en-s1">
+    <div class="sec-head"><span class="sec-num">01</span><h2>What we do not collect</h2></div>
+    <p class="lead">The App does not collect, request, or transmit the following:</p>
+    <ul class="check">
+      <li><strong>Personal identifiers</strong> such as name, email address, phone number, date of birth, or home address — sign-up takes only a nickname and password, and even that never leaves your device</li>
+      <li>Server account ID, plaintext password, or social login credentials</li>
+      <li>Advertising identifiers (AAID/IDFA), device identifiers, contacts, photos and files, microphone, camera, SMS or call logs</li>
+      <li><strong>Location information</strong> (GPS or network location) and location tracking — the App never calls location APIs (geolocation)</li>
+      <li>Usage analytics, tracking, or crash reporting data (no Firebase Analytics or similar tools are included)</li>
+      <li><strong>Server upload</strong> of logs, recipes, beans, gear, or account data — there is no server that receives such data</li>
+      <li>No ads and no affiliate marketing anywhere in the App</li>
+    </ul>
+  </section>
+
+  <!-- 02 -->
+  <section class="card" id="en-s2">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Data stored only on your device</h2></div>
+    <p class="lead">
+      Data you enter or measure while using the App is stored <strong>only on your device (in-app storage / browser storage)</strong> as listed below.
+      It is used only to display, analyze, and export your data, and is never sent to the developer or outside your device.
+    </p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Data</th><th>Storage location</th><th>Purpose</th><th>External transfer</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>Brewing logs</b><span class="sub">Pour-over and espresso weight (g) and flow rate (g/s) time series; recipe steps (including Bloom and Drawdown, Pre-infusion and Pressure profile); tasting notes, flavors and scores; memos; extraction evaluation</span></td>
+            <td>On-device <code>IndexedDB</code><span class="sub">DB <code>pour-archive-logs</code> · store <code>logs</code></span></td>
+            <td>Extraction log, notes, graphs, evaluation, JSON export</td>
+            <td><strong>None</strong></td>
+          </tr>
+          <tr>
+            <td><b>Recipes, beans, blends, water, gear, app settings</b><span class="sub">Items you register (including Roast level, Degassing D-day, and grinder Grind size in clicks); skin, sound, auto-tare and other settings</span></td>
+            <td>On-device <code>localStorage</code><span class="sub">key <code>pourstudio.v1</code></span></td>
+            <td>App features and keeping settings between runs</td>
+            <td><strong>None</strong></td>
+          </tr>
+          <tr>
+            <td><b>On-device simple account</b><span class="sub">Nickname, salt, iterated SHA-256 password hash, account code (<code>PA-XXXX-XXXX-XXXX</code>), previous codes, Terms/Policy acceptance and data-usage consent with timestamps</span></td>
+            <td>On-device <code>localStorage</code><span class="sub">key <code>pourstudio.v1</code> (DB.account)</span></td>
+            <td>Sign-in, recovery with the account code, My Info display</td>
+            <td><strong>None</strong></td>
+          </tr>
+          <tr>
+            <td><b>Scale connection diagnostic log</b><span class="sub">Short diagnostic record of scale packets and connection state (“View packets” in brew settings)</span></td>
+            <td>On-device <code>localStorage</code><span class="sub">key <code>pourstudio.scaleDiag.v1</code></span></td>
+            <td>Troubleshooting Bluetooth scale connections</td>
+            <td><strong>None</strong></td>
+          </tr>
+          <tr>
+            <td><b>Backup file (JSON)</b><span class="sub">Created only when you tap “Export backup” — beans, water, gear, recipes, logs, settings</span></td>
+            <td>Download location you choose on your device</td>
+            <td>User-managed backup for changing devices or keeping data</td>
+            <td><strong>None</strong><span class="sub">Never leaves your device unless you share it yourself</span></td>
+          </tr>
+          <tr>
+            <td><b>Account recovery card (PNG)</b><span class="sub">Image created only when you tap “Save” — includes a pure-JS QR code generated on-device; no password</span></td>
+            <td>Download location you choose on your device</td>
+            <td>Recover the account with the account code if you forget your password</td>
+            <td><strong>None</strong><span class="sub">Never leaves your device unless you share it yourself</span></td>
+          </tr>
+          <tr>
+            <td><b>App cache (offline use)</b><span class="sub">In the web app, copies of static files such as the app screen, icons, and public gear/bean/water DB JSON</span></td>
+            <td>On-device <code>Cache Storage</code><span class="sub">service worker cache <code>pour-archive-*</code></span></td>
+            <td>Open and display the App offline</td>
+            <td><strong>None</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">※ The storage names above are the actual keys used by the App’s code. The Android app (package <code>io.github.pourarchive.app</code>) keeps this data in its app-private internal storage (WebView storage), which other apps cannot read. You can erase it at any time from browser or OS settings via “Clear site data” or “Clear app data”.</p>
+    <div class="callout">
+      <div class="badge" aria-hidden="true">i</div>
+      <p>The App does <strong>not send the above data to any server operated by the developer.</strong> The developer therefore cannot view your logs, recipes, beans, gear, or account information, and has no copy to retain or restore.</p>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section class="card" id="en-s3">
+    <div class="sec-head"><span class="sec-num">03</span><h2>On-device simple account and account code</h2></div>
+    <p class="lead">
+      POUR ARCHIVE optionally offers an <strong>on-device simple account created with only a nickname and password</strong> — no email, phone number, or social login.
+      Every feature works the same without creating an account.
+    </p>
+    <ul class="check">
+      <li><strong>Sign-up fields</strong> — nickname (2–16 characters) and password (at least 6 characters). No email or phone number is requested.</li>
+      <li><strong>Password</strong> — the plaintext password is never stored. A random salt is created per account; the App stores only a value derived by <strong>repeating SHA-256 hashing 300 times</strong> over the salt and password (Web Crypto <code>crypto.subtle.digest</code> preferred, with a pure-JS fallback that produces the same result where unsupported).</li>
+      <li><strong>Account code</strong> — format <code>PA-XXXX-XXXX-XXXX</code> (12 characters from a 32-character alphabet of uppercase letters and digits excluding 0, O, 1 and I, generated with the device’s cryptographic random generator). It is used only to recover your account when you forget your password. You can reissue it in Settings › My Info; once reissued, the old code is kept only in the local history (<code>prevCodes</code>) and becomes invalid immediately.</li>
+      <li><strong>Account recovery card</strong> — a PNG image containing the account code as a QR code, generated and saved on-device (pure-JS QR + Canvas, no external CDN). The card does not include your password.</li>
+      <li><strong>Consent records</strong> — acceptance of the Terms and Privacy Policy and the optional “data usage consent” toggle, with timestamps, are stored only in the local record on your device. You can change consent at any time, and <strong>the current App does not transmit any data externally regardless of your consent choice.</strong></li>
+      <li><strong>Device-bound</strong> — because the account lives only on this device (browser), it is not synced to other devices automatically. Clearing app data or browser site data also deletes the account, and the developer has no recovery copy. The backup JSON contains beans, water, gear, recipes, logs, and settings; keep your account separately with the account recovery card (QR).</li>
+    </ul>
+  </section>
+
+  <!-- 04 -->
+  <section class="card" id="en-s4">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Bluetooth (BLE) and location permissions</h2></div>
+    <p class="lead">
+      The App’s Bluetooth permission is used <strong>only to connect to coffee scales and receive weight (g) and flow rate (g/s)</strong>.
+      Supported scales: Timemore Black Mirror Dot (TES017) and Basic 3 Link (TES016), Bookoo, Decent, Felicita, Acaia, and DiFluid, plus standard BLE scales (0x181D) and raw packet decoding.
+    </p>
+    <ul class="check">
+      <li>The App scans for nearby devices <strong>only when you tap “Connect scale”</strong> (no background or continuous scanning).</li>
+      <li>The device list shows <strong>only coffee scales</strong>, and after connecting the App receives only the scale’s weight and flow notifications (GATT Notification).</li>
+      <li>Weight and flow values are used only for on-screen display and saving logs on your device; they are <strong>never transmitted externally.</strong></li>
+      <li>Bluetooth is <strong>never used for location determination or tracking.</strong> The App never calls location APIs.</li>
+      <li>Even without Bluetooth permission, you can still use the screen, recipes, bean and gear DB, and viewing logs (only live scale connection is unavailable).</li>
+      <li>Bluetooth hardware is not declared as required (<code>required=false</code>), so the App can be installed on devices without a scale.</li>
+      <li>The App may remember a connected scale, but that information is kept only on your device.</li>
+    </ul>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Android permission (AndroidManifest.xml)</th><th>Scope</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b><code>BLUETOOTH_SCAN</code></b><span class="sub">usesPermissionFlags="neverForLocation"</span></td>
+            <td>Android 12+ (API 31+)</td>
+            <td>Discover BLE scales without location</td>
+          </tr>
+          <tr>
+            <td><b><code>BLUETOOTH_CONNECT</code></b></td>
+            <td>Android 12+ (API 31+)</td>
+            <td>Connect to the scale and GATT communication</td>
+          </tr>
+          <tr>
+            <td><b><code>BLUETOOTH</code> · <code>BLUETOOTH_ADMIN</code></b><span class="sub">maxSdkVersion="30"</span></td>
+            <td>Android 11 and below (API 30 and below)</td>
+            <td>Legacy BLE connection</td>
+          </tr>
+          <tr>
+            <td><b><code>ACCESS_FINE_LOCATION</code> · <code>ACCESS_COARSE_LOCATION</code></b><span class="sub">maxSdkVersion="30"</span></td>
+            <td>Android 11 and below (API 30 and below)</td>
+            <td><strong>Declared because Android’s BLE scan policy requires location permission to find nearby scales; used only for device discovery. No location is collected, stored, or transmitted.</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout amber">
+      <div class="badge" aria-hidden="true">!</div>
+      <p><strong>Location permission on Android 11 and below</strong> appears together because the operating system (Android) policy requires location permission for BLE scanning. The App’s code never requests, measures, stores, or transmits location, and on Android 12 and above it works without location permission thanks to the <code>neverForLocation</code> declaration. You can refuse location permission and still use every feature except scale connection.</p>
+    </div>
+    <div class="perm-grid">
+      <div class="perm">
+        <div class="perm-top"><span class="perm-name">Bluetooth · Nearby devices</span><span class="perm-tag">Not required · only when in use</span></div>
+        <p>Only for discovering and connecting coffee scales and receiving weight/flow. Unrelated to location; received values are used only on your device.</p>
+      </div>
+      <div class="perm">
+        <div class="perm-top"><span class="perm-name">Location</span><span class="perm-tag opt">Android 11- discovery only · not collected</span></div>
+        <p>Android 12+ never requests location. On Android 11 and below it is used only to find nearby scales, and no location is collected, stored, or transmitted.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section class="card" id="en-s5">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Notification and vibration permissions (optional)</h2></div>
+    <p class="lead">
+      The <strong>degassing alarm</strong>, which reminds you when a bean’s Degassing period ends, uses only local device notifications (browser Notification).
+      No push notification server or external messaging service (such as FCM) is used; notification content is built only from on-device information such as the bean name and date you registered.
+    </p>
+    <p>The vibration (<code>VIBRATE</code>) permission may be used for the warning shown when your pour is <strong>3 g or more short</strong> of the target weight during pour-over brewing, and for the target-reached alert (chime and blink). Vibration is optional; other features work normally if you refuse notification or vibration permission or turn notifications off in app settings.</p>
+  </section>
+
+  <!-- 06 -->
+  <section class="card" id="en-s6">
+    <div class="sec-head"><span class="sec-num">06</span><h2>Network communication</h2></div>
+    <p class="lead">The App uses the network only for <strong>requests to download the public files below</strong>. No request contains your logs, recipes, beans, gear, or account information.</p>
+    <ul class="plain">
+      <li><strong>App files and public DB downloads</strong> — the web app downloads the app screen (HTML, icons, skin images) and the public gear/bean/water/recommended-profile DB JSON from its hosting address (<code>pourarchive.github.io</code>, GitHub Pages). The Android app bundles the same files so it works without internet. No request carries any user data.</li>
+      <li><strong>Web fonts (Google Fonts)</strong> — to display fonts for some skins, the App may connect to Google Fonts (<code>fonts.googleapis.com</code>, <code>fonts.gstatic.com</code>). General request information sent by the browser (IP address, user agent, etc.) may reach Google, but <strong>no user data such as logs or recipes is transmitted.</strong> Offline or when unavailable, the device’s default font is used.</li>
+      <li><strong>Android app INTERNET permission</strong> — used only for these static file and web font requests.</li>
+      <li><strong>No ads, analytics, or tracking</strong> — no ad networks, analytics tools, social login, or third-party SDKs are used.</li>
+    </ul>
+    <div class="callout amber">
+      <div class="badge" aria-hidden="true">!</div>
+      <p>Because the App has no separate account server, logs may be lost if you change devices or clear app/browser data. We recommend exporting a JSON backup from <strong>Settings → Export backup</strong>. The backup file is stored only on your device.</p>
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section class="card" id="en-s7">
+    <div class="sec-head"><span class="sec-num">07</span><h2>No automatic device backup; user backups</h2></div>
+    <ul class="check">
+      <li><strong>No automatic backup</strong> — the Android app declares <code>android:allowBackup="false"</code>, so <strong>Android automatic backup (device backup / Google Drive backup) is not used.</strong> Logs, recipes, beans, gear, and account data in the App are not automatically copied to the cloud.</li>
+      <li><strong>User backups</strong> — backups happen only through your own <strong>JSON export</strong> and <strong>saving the account recovery card as PNG</strong>. The JSON contains beans, water, gear, recipes, logs, and settings, and the exported file is stored only in the location you choose on your device.</li>
+      <li><strong>Import</strong> — importing a backup merges it into existing data (skipping items with the same id or name) and does not overwrite.</li>
+      <li><strong>Caution</strong> — if you send an exported backup file or recovery card to someone via messenger, email, etc., that person can read it. Keep them in a safe place yourself.</li>
+    </ul>
+  </section>
+
+  <!-- 08 -->
+  <section class="card" id="en-s8">
+    <div class="sec-head"><span class="sec-num">08</span><h2>Third-party disclosure, outsourcing and sale</h2></div>
+    <p class="lead">
+      Because the App does not collect user data, it <strong>does not disclose, share, sell, outsource, or otherwise use data for other purposes</strong>, and there is no data held by the developer that could be provided under law.
+      No data is sold, rented, used for advertising, or profiled.
+    </p>
+  </section>
+
+  <!-- 09 -->
+  <section class="card" id="en-s9">
+    <div class="sec-head"><span class="sec-num">09</span><h2>Retention and deletion</h2></div>
+    <p class="lead">All data stays only on your device, so <strong>you can delete it yourself at any time.</strong> The developer has no copy of the data and cannot delete or restore it on your behalf.</p>
+    <ul class="plain">
+      <li><strong>Delete in the App</strong> — delete logs in Extraction Management, and delete items in Recipe Book, Gear, or Beans. In Settings › My Info you can log out, reissue the account code, or change your password.</li>
+      <li><strong>Clear browser site data (web app)</strong> — in Chrome Settings → Site settings → Storage / Site data, clear POUR ARCHIVE data to erase logs (IndexedDB), settings, cache, and account together.</li>
+      <li><strong>Clear Android app data</strong> — Settings → Apps → POUR ARCHIVE → Storage → Clear data, or uninstall the App. All data in the App (IndexedDB, localStorage, account) is deleted together.</li>
+      <li><strong>Backup files and account recovery card</strong> — JSON files and PNG cards you exported exist only on your device; simply delete the files.</li>
+    </ul>
+  </section>
+
+  <!-- 10 -->
+  <section class="card" id="en-s10">
+    <div class="sec-head"><span class="sec-num">10</span><h2>Children’s privacy</h2></div>
+    <p class="lead">
+      The App is a coffee-brewing log tool available to everyone aged 3 and over, and <strong>does not collect the personal information of children (including those under 14).</strong>
+      The App asks no user for personal information such as name, email, or phone number, so the developer never learns a child’s personal information even if a child uses it.
+      The simple account in the App stores only a nickname and password on the device and is never sent to a server.
+    </p>
+  </section>
+
+  <!-- 11 -->
+  <section class="card" id="en-s11">
+    <div class="sec-head"><span class="sec-num">11</span><h2>Changes to this policy</h2></div>
+    <p class="lead">
+      If app features or relevant laws and store policies change and this policy is revised, we will post the changes and effective date on this page.
+      Important changes will be announced through app updates and the store listing. The revised policy applies from the <strong>effective date</strong> shown at the top of the page.
+    </p>
+    <p>You may request previous versions from the contact below. If there is any discrepancy between the Korean version and a translation, the Korean version prevails.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="card" id="en-s12">
+    <div class="sec-head"><span class="sec-num">12</span><h2>Contact</h2></div>
+    <p class="lead">If you have any questions about this policy or the App’s data handling, please contact us below.</p>
+    <div class="contact-box">
+      <div class="contact-row"><span class="k">App name</span><span class="v">POUR ARCHIVE</span></div>
+      <div class="contact-row"><span class="k">Developer / operator</span><span class="v">RETAIN (리테인)</span></div>
+      <div class="contact-row"><span class="k">Business registration no.</span><span class="v">457-36-01373</span></div>
+      <div class="contact-row"><span class="k">Contact email</span><a class="v" id="contactEmailEn" href="mailto:oeedd1242@gmail.com">oeedd1242@gmail.com</a></div>
+      <div class="contact-row"><span class="k">Effective date</span><span class="v">December 28, 2026</span></div>
+      <div class="contact-row"><span class="k">App package</span><span class="v"><code>io.github.pourarchive.app</code> (Android)</span></div>
+      <div class="contact-row"><span class="k">Web app</span><a class="v" href="https://pourarchive.github.io/" target="_blank" rel="noopener">https://pourarchive.github.io/</a></div>
+    </div>
+  </section>
+
+</section>
+<!-- ==================== 日本語 ==================== -->
+<section class="lang-panel" id="panel-ja" data-lang="ja" lang="ja" role="tabpanel" aria-labelledby="tab-ja" hidden>
+
+  <div class="hero">
+    <div class="kicker">Privacy Policy</div>
+    <h1>POUR ARCHIVE プライバシーポリシー</h1>
+    <div class="hero-en">POUR ARCHIVE — Bluetooth コーヒースケール抽出記録アプリ · Google Play アプリ プライバシーポリシー</div>
+    <div class="hero-dates">
+      <span class="date-chip"><span class="dot"></span>施行日 <b>2026年12月28日</b></span>
+      <span class="date-chip"><span class="dot"></span>最終改定日 <b>2026年12月28日</b></span>
+      <span class="date-chip"><span class="dot"></span>バージョン <b>2.0</b></span>
+    </div>
+    <p class="hero-lead">
+      POUR ARCHIVE（以下「本アプリ」）は、<strong>会員登録なしでもすべての機能を利用でき、開発者のサーバーデータベースもありません。</strong>
+      ハンドドリップ（プアオーバー）・エスプレッソの抽出記録、レシピ、コーヒー豆・器具の情報、端末内の簡易アカウントはすべて利用者の端末内にのみ保存され、いかなる方法でも開発者や第三者へ送信・販売・共有されません。
+      Bluetooth（Web Bluetooth / BLE）権限は、<strong>コーヒースケールの重さと注湯スピード (g/s) を受信するためだけに</strong>使用します。
+    </p>
+
+    <div class="summary-grid" aria-label="要点">
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">🔒</div>
+        <b>端末内にのみ保存</b>
+        <span>抽出記録・レシピ・豆・器具 → IndexedDB · localStorage</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">☁</div>
+        <b>サーバー収集・送信なし</b>
+        <span>アカウントサーバー・DB・解析ツール・広告SDK なし</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">📡</div>
+        <b>Bluetooth はスケール専用</b>
+        <span>重さ・注湯スピードの受信のみ · 位置情報の収集・保存・送信なし</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">🚫</div>
+        <b>第三者提供なし</b>
+        <span>販売・共有・委託・プロファイリングなし</span>
+      </div>
+    </div>
+
+    <ul class="toc" aria-label="目次">
+      <li><a href="#ja-s1">1. 収集しない情報</a></li>
+      <li><a href="#ja-s2">2. 端末内でのみ処理・保存する情報</a></li>
+      <li><a href="#ja-s3">3. 端末内の簡易アカウントとアカウントコード</a></li>
+      <li><a href="#ja-s4">4. Bluetooth（BLE）権限と位置情報権限</a></li>
+      <li><a href="#ja-s5">5. 通知・振動の権限</a></li>
+      <li><a href="#ja-s6">6. ネットワーク通信</a></li>
+      <li><a href="#ja-s7">7. 自動バックアップ不使用と利用者によるバックアップ</a></li>
+      <li><a href="#ja-s8">8. 第三者提供・委託・販売</a></li>
+      <li><a href="#ja-s9">9. 保存期間と削除方法</a></li>
+      <li><a href="#ja-s10">10. 子どもの個人情報</a></li>
+      <li><a href="#ja-s11">11. ポリシーの変更</a></li>
+      <li><a href="#ja-s12">12. お問い合わせ</a></li>
+    </ul>
+  </div>
+
+  <!-- 01 -->
+  <section class="card" id="ja-s1">
+    <div class="sec-head"><span class="sec-num">01</span><h2>収集しない情報</h2></div>
+    <p class="lead">本アプリは、次の情報を収集・要求・送信しません。</p>
+    <ul class="check">
+      <li>氏名・メールアドレス・電話番号・生年月日・住所などの<strong>個人識別情報</strong> — 簡易登録はニックネームとパスワードのみで、それも端末の外へ出ません</li>
+      <li>アカウントサーバーのID・パスワードの平文・ソーシャルログイン情報</li>
+      <li>広告識別子（AAID/IDFA）、端末固有識別子、連絡先、写真・ファイル、マイク、カメラ、SMS・通話履歴</li>
+      <li><strong>位置情報</strong>（GPS・ネットワーク位置）および位置追跡 — 本アプリは位置情報API（geolocation）を呼び出しません</li>
+      <li>利用解析・トラッキング・クラッシュレポートのデータ（Firebase Analytics などの解析ツールは組み込んでいません）</li>
+      <li>抽出記録・レシピ・豆・器具・アカウント情報の<strong>サーバーへのアップロード</strong> — これらを受け取るサーバー自体がありません</li>
+      <li>アプリ内のどこにも広告やアフィリエイトはありません</li>
+    </ul>
+  </section>
+
+  <!-- 02 -->
+  <section class="card" id="ja-s2">
+    <div class="sec-head"><span class="sec-num">02</span><h2>端末内でのみ処理・保存する情報</h2></div>
+    <p class="lead">
+      本アプリの使用中に入力・計測されたデータは、以下のとおり<strong>利用者の端末内（アプリ内部ストレージ／ブラウザーストレージ）にのみ</strong>保存されます。
+      画面表示・分析・エクスポートのためだけに使われ、開発者や外部へ送信されることはありません。
+    </p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>保存する項目</th><th>保存場所</th><th>目的</th><th>外部送信</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>抽出記録</b><span class="sub">ハンドドリップ（プアオーバー）・エスプレッソの重さ (g)・注湯スピード (g/s) の時系列、レシピのステップ（蒸らし・ドローダウン、プレインフュージョン・プレッシャープロファイルを含む）、テイスティングノート・フレーバー・スコア、メモ、抽出評価</span></td>
+            <td>端末内 <code>IndexedDB</code><span class="sub">DB名 <code>pour-archive-logs</code> · ストア <code>logs</code></span></td>
+            <td>抽出記録・ノート・グラフ・評価の表示、JSON エクスポート</td>
+            <td><strong>なし</strong></td>
+          </tr>
+          <tr>
+            <td><b>レシピ・コーヒー豆・ブレンド・水・器具・アプリ設定</b><span class="sub">利用者が登録・作成した内容（焙煎度・エイジング（デガッシング）D-day、グラインダーの挽き目（クリック数）を含む）、スキン・音・自動風袋引きなど</span></td>
+            <td>端末内 <code>localStorage</code><span class="sub">キー <code>pourstudio.v1</code></span></td>
+            <td>アプリ機能の提供と次回起動時の設定維持</td>
+            <td><strong>なし</strong></td>
+          </tr>
+          <tr>
+            <td><b>端末内の簡易アカウント</b><span class="sub">ニックネーム、ソルト（salt）、反復 SHA-256 パスワードハッシュ、アカウントコード（<code>PA-XXXX-XXXX-XXXX</code>）、過去のコード、利用規約・ポリシー同意およびデータ利用同意の有無・日時</span></td>
+            <td>端末内 <code>localStorage</code><span class="sub">キー <code>pourstudio.v1</code>（DB.account）</span></td>
+            <td>ログイン、アカウントコードによる復旧、マイ情報の表示</td>
+            <td><strong>なし</strong></td>
+          </tr>
+          <tr>
+            <td><b>スケール接続の診断ログ</b><span class="sub">スケールのパケット・接続状態を確認する短い診断記録（抽出画面設定の「パケット表示」）</span></td>
+            <td>端末内 <code>localStorage</code><span class="sub">キー <code>pourstudio.scaleDiag.v1</code></span></td>
+            <td>Bluetooth スケール接続のトラブル確認</td>
+            <td><strong>なし</strong></td>
+          </tr>
+          <tr>
+            <td><b>バックアップファイル（JSON）</b><span class="sub">「バックアップを書き出す」を押したときだけ作られるファイル — 豆・水・器具・レシピ・抽出記録・設定</span></td>
+            <td>利用者が選んだ端末内の保存先</td>
+            <td>機種変更・データ保全のための利用者管理のバックアップ</td>
+            <td><strong>なし</strong><span class="sub">利用者が自分で共有しない限り端末外に出ません</span></td>
+          </tr>
+          <tr>
+            <td><b>アカウント復旧カード（PNG）</b><span class="sub">「保存」を押したときだけ作られる画像 — 端末内で生成する純粋な JS の QR コードを含み、パスワードは含みません</span></td>
+            <td>利用者が選んだ端末内の保存先</td>
+            <td>パスワードを忘れたときアカウントコードで復旧</td>
+            <td><strong>なし</strong><span class="sub">利用者が自分で共有しない限り端末外に出ません</span></td>
+          </tr>
+          <tr>
+            <td><b>アプリキャッシュ（オフライン実行用）</b><span class="sub">ウェブアプリにおいて、アプリ画面・アイコン・公開器具/豆/水 DB JSON などの静的ファイルの複製</span></td>
+            <td>端末内 <code>Cache Storage</code><span class="sub">サービスワーカーキャッシュ <code>pour-archive-*</code></span></td>
+            <td>オフラインでもアプリを開いて画面表示するため</td>
+            <td><strong>なし</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">※ 上記の保存場所の名称は、本アプリの実際のコードで使っているストレージ名です。Android アプリ（パッケージ <code>io.github.pourarchive.app</code>）はこれらのデータをアプリ専用の内部ストレージ（WebView ストレージ）に保管し、他のアプリからは読み取れません。ブラウザーや OS の設定の「サイトデータを削除」「アプリデータを削除」でいつでもまとめて消去できます。</p>
+    <div class="callout">
+      <div class="badge" aria-hidden="true">i</div>
+      <p>本アプリは上記のデータを<strong>開発者が運営するサーバーへ送信しません。</strong>したがって開発者は利用者の抽出記録・レシピ・豆・器具・アカウント情報を閲覧できず、保管したり復元したりできるコピーもありません。</p>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section class="card" id="ja-s3">
+    <div class="sec-head"><span class="sec-num">03</span><h2>端末内の簡易アカウントとアカウントコード</h2></div>
+    <p class="lead">
+      POUR ARCHIVE は、メールアドレス・電話番号・ソーシャルログインなしで、<strong>ニックネームとパスワードだけで作る端末内の簡易アカウント</strong>を任意で提供します。
+      アカウントを作らなくてもすべての機能をそのまま使えます。
+    </p>
+    <ul class="check">
+      <li><strong>登録項目</strong> — ニックネーム（2〜16文字）、パスワード（6文字以上）。メールアドレス・電話番号は受け取りません。</li>
+      <li><strong>パスワード</strong> — 平文は保存しません。アカウントごとに無作為に作ったソルト（salt）にパスワードを加え、<strong>SHA-256 ハッシュを 300 回反復</strong>した値だけを端末に保存します（Web Crypto <code>crypto.subtle.digest</code> を優先し、非対応環境では同じ結果になる純粋な JS のフォールバックを使用）。</li>
+      <li><strong>アカウントコード</strong> — <code>PA-XXXX-XXXX-XXXX</code> 形式（0・O・1・I を除く英大文字・数字 32 文字からなる 12 文字、端末の暗号論的乱数で生成）。パスワードを忘れたときにアカウントを復旧するためだけに使います。設定 › マイ情報で再発行でき、再発行すると以前のコードは端末内の履歴（<code>prevCodes</code>）に残るだけで直ちに無効になります。</li>
+      <li><strong>アカウント復旧カード</strong> — アカウントコードを QR コードにした PNG 画像を端末内で生成して保存します（純粋な JS の QR + Canvas、外部 CDN なし）。カードにパスワードは含まれません。</li>
+      <li><strong>同意の記録</strong> — 利用規約・プライバシーポリシーへの同意と「データ利用同意」の選択（オン／オフ）およびその日時は、同じ端末内の記録にのみ保存されます。同意はいつでも変更でき、<strong>現在のアプリは同意の有無にかかわらずいかなるデータも外部へ送信しません。</strong></li>
+      <li><strong>端末限定的</strong> — アカウントはこの端末（ブラウザー）にのみ存在するため、他の端末と自動的に同期されません。アプリデータやブラウザーのサイトデータを消去するとアカウントも一緒に削除され、開発者に復旧用のコピーはありません。バックアップ JSON には豆・水・器具・レシピ・抽出記録・設定が入り、アカウントはアカウント復旧カード（QR）で保管します。</li>
+    </ul>
+  </section>
+
+  <!-- 04 -->
+  <section class="card" id="ja-s4">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Bluetooth（BLE）権限と位置情報権限</h2></div>
+    <p class="lead">
+      本アプリの Bluetooth 権限は、<strong>コーヒースケールと接続して重さ (g) と注湯スピード (g/s) を受信するためだけに</strong>使われます。
+      対応スケール：Timemore Black Mirror Dot（TES017）・Basic 3 Link（TES016）、Bookoo、Decent、Felicita、Acaia、DiFluid など。標準 BLE スケール（0x181D）と生パケットの解読にも対応します。
+    </p>
+    <ul class="check">
+      <li><strong>利用者が「スケール接続」を押したときだけ</strong>周囲の機器を検索します（バックグラウンド検索・常時スキャンはありません）。</li>
+      <li>機器一覧は<strong>コーヒースケールだけ</strong>を表示し、接続後はスケールの重さ・注湯スピードの通知（GATT Notification）だけを受け取ります。</li>
+      <li>受け取った重さ・注湯スピードの値は画面表示と端末内の抽出記録の保存にのみ使われ、<strong>外部へ送信しません。</strong></li>
+      <li>Bluetooth を<strong>位置の確認や位置追跡に使いません。</strong>本アプリは位置情報 API を呼び出しません。</li>
+      <li>Bluetooth 権限を許可しなくても、画面・レシピ・豆・器具 DB・記録の閲覧などはそのまま使えます（リアルタイムのスケール連携のみ利用不可）。</li>
+      <li>Bluetooth ハードウェアは必須と宣言していない（<code>required=false</code>）ため、スケールのない端末にもインストールできます。</li>
+      <li>接続したスケールを記憶できますが、その情報は端末内にのみ保管されます。</li>
+    </ul>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Android 権限（AndroidManifest.xml）</th><th>対象範囲</th><th>目的</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b><code>BLUETOOTH_SCAN</code></b><span class="sub">usesPermissionFlags="neverForLocation"</span></td>
+            <td>Android 12 以降（API 31+）</td>
+            <td>位置情報なしで BLE スケールを検索</td>
+          </tr>
+          <tr>
+            <td><b><code>BLUETOOTH_CONNECT</code></b></td>
+            <td>Android 12 以降（API 31+）</td>
+            <td>スケールへの接続・GATT 通信</td>
+          </tr>
+          <tr>
+            <td><b><code>BLUETOOTH</code> · <code>BLUETOOTH_ADMIN</code></b><span class="sub">maxSdkVersion="30"</span></td>
+            <td>Android 11 以下（API 30 以下）</td>
+            <td>旧式 BLE 接続</td>
+          </tr>
+          <tr>
+            <td><b><code>ACCESS_FINE_LOCATION</code> · <code>ACCESS_COARSE_LOCATION</code></b><span class="sub">maxSdkVersion="30"</span></td>
+            <td>Android 11 以下（API 30 以下）</td>
+            <td><strong>Android の BLE スキャンポリシー上、近くのスケールを探すために位置情報権限が必要なため宣言したもので、機器の検索にのみ使用します。位置情報の収集・保存・送信は行いません。</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout amber">
+      <div class="badge" aria-hidden="true">!</div>
+      <p><strong>Android 11 以下の位置情報権限</strong>は、OS（Android）のポリシーが BLE スキャンに位置情報権限を求めるため、あわせて表示されます。本アプリのコードは位置を要求・計測・保存・送信せず、Android 12 以降では <code>neverForLocation</code> の宣言により位置情報権限なしで動作します。位置情報権限を許可しなくても、スケール接続以外のすべての機能を使えます。</p>
+    </div>
+    <div class="perm-grid">
+      <div class="perm">
+        <div class="perm-top"><span class="perm-name">Bluetooth・付近のデバイス</span><span class="perm-tag">必須ではない · 使用時のみ</span></div>
+        <p>コーヒースケールの検索・接続および重さ/注湯スピードの受信専用。位置情報権限とは無関係で、受信した値は端末内でのみ使います。</p>
+      </div>
+      <div class="perm">
+        <div class="perm-top"><span class="perm-name">位置情報</span><span class="perm-tag opt">Android 11 以下の機器検索専用 · 収集なし</span></div>
+        <p>Android 12 以降は位置情報権限を要求しません。Android 11 以下でも近くのスケールを探すときだけ使われ、位置情報の収集・保存・送信は行いません。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section class="card" id="ja-s5">
+    <div class="sec-head"><span class="sec-num">05</span><h2>通知・振動の権限（任意）</h2></div>
+    <p class="lead">
+      コーヒー豆のエイジング（デガッシング）期間が終わる時期を知らせる<strong>エイジングアラーム</strong>は、端末のローカル通知（ブラウザーの Notification）だけを使います。
+      プッシュ通知サーバーや外部メッセージサービス（FCM など）は使わず、通知内容は利用者が登録した豆の名前・日付など端末内の情報だけで作られます。
+    </p>
+    <p>ハンドドリップ中に目標湯量より<strong>3g 以上足りないとき</strong>に表示する警告と、目標到達の合図（チャイム・点滅）に振動（<code>VIBRATE</code>）権限を使うことがあります。振動は任意で、通知・振動権限を許可しない、またはアプリ設定で通知をオフにしても、他の機能は正常に動作します。</p>
+  </section>
+
+  <!-- 06 -->
+  <section class="card" id="ja-s6">
+    <div class="sec-head"><span class="sec-num">06</span><h2>ネットワーク通信</h2></div>
+    <p class="lead">本アプリは、下記の<strong>公開ファイルをダウンロードするためのリクエスト</strong>以外にネットワークを使いません。どのリクエストにも利用者の抽出記録・レシピ・豆・器具・アカウント情報は含まれません。</p>
+    <ul class="plain">
+      <li><strong>アプリファイル・公開 DB のダウンロード</strong> — ウェブアプリはアプリ画面（HTML・アイコン・スキン画像）と公開の器具/豆/水/推奨プロファイル DB JSON を配信先（<code>pourarchive.github.io</code>、GitHub Pages）からダウンロードします。Android アプリは同じファイルをアプリに内蔵しているのでインターネットなしで動作します。リクエストに利用者データは一切含まれません。</li>
+      <li><strong>ウェブフォント（Google Fonts）</strong> — 一部スキンのフォントを表示するため、Google Fonts（<code>fonts.googleapis.com</code>・<code>fonts.gstatic.com</code>）に接続することがあります。その際ブラウザーが送る一般的なリクエスト情報（IP アドレス、ユーザーエージェントなど）が Google に届くことがありますが、<strong>抽出記録・レシピなどの利用者データは送信されません。</strong>オフラインまたは接続できない場合は端末の標準フォントで表示されます。</li>
+      <li><strong>Android アプリの INTERNET 権限</strong> — 上記の静的ファイル・ウェブフォントのリクエストにのみ使います。</li>
+      <li><strong>広告・解析・トラッキングなし</strong> — 広告ネットワーク、解析ツール、ソーシャルログイン、第三者 SDK は使いません。</li>
+    </ul>
+    <div class="callout amber">
+      <div class="badge" aria-hidden="true">!</div>
+      <p>本アプリには別のアカウントサーバーがないため、機種変更やアプリ・ブラウザーデータの消去で記録が消えることがあります。<strong>設定 → バックアップを書き出す</strong> で JSON バックアップを取っておくことをおすすめします。バックアップファイルは利用者の端末内にのみ保存されます。</p>
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section class="card" id="ja-s7">
+    <div class="sec-head"><span class="sec-num">07</span><h2>端末の自動バックアップ不使用と利用者によるバックアップ</h2></div>
+    <ul class="check">
+      <li><strong>自動バックアップ不使用</strong> — Android アプリは <code>android:allowBackup="false"</code> と宣言しているため、<strong>Android の自動バックアップ（端末バックアップ・Google Drive バックアップ）を使いません。</strong>アプリ内の抽出記録・レシピ・豆・器具・アカウントデータがクラウドへ自動的にコピーされることはありません。</li>
+      <li><strong>利用者によるバックアップ</strong> — バックアップは、利用者が自分で行う <strong>JSON の書き出し</strong> と <strong>アカウント復旧カードの PNG 保存</strong> によってのみ行われます。JSON には豆・水・器具・レシピ・抽出記録・設定が入り、書き出したファイルは利用者が選んだ端末内の場所にのみ保存されます。</li>
+      <li><strong>読み込み</strong> — バックアップの読み込みは既存データに統合され（同じ id・名前の項目はスキップ）、上書きしません。</li>
+      <li><strong>注意</strong> — 書き出したバックアップファイルや復旧カードをメッセンジャー・メールなどで他の人に送ると、その人が読めるため、利用者が自分で安全な場所に保管してください。</li>
+    </ul>
+  </section>
+
+  <!-- 08 -->
+  <section class="card" id="ja-s8">
+    <div class="sec-head"><span class="sec-num">08</span><h2>第三者提供・委託・販売</h2></div>
+    <p class="lead">
+      本アプリは利用者データを収集しないため、<strong>第三者への提供・共有・販売・委託、その他の目的での利用を行いません。</strong>
+      データの販売・貸与・広告目的の利用・プロファイリングは行わず、法令に基づいて提供すべき開発者保管データも存在しません。
+    </p>
+  </section>
+
+  <!-- 09 -->
+  <section class="card" id="ja-s9">
+    <div class="sec-head"><span class="sec-num">09</span><h2>保存期間と削除方法</h2></div>
+    <p class="lead">すべてのデータは利用者の端末内にのみあるため、<strong>利用者がいつでも自分で削除できます。</strong>開発者はデータのコピーを持っておらず、代わりに削除・復元することはできません。</p>
+    <ul class="plain">
+      <li><strong>アプリ内で削除</strong> — 抽出管理で記録を削除、レシピブック・器具・豆の画面で項目を削除。設定 › マイ情報でログアウト、アカウントコードの再発行、パスワード変更ができます。</li>
+      <li><strong>ブラウザーのサイトデータを削除（ウェブアプリ）</strong> — Chrome 設定 → サイトの設定 → 保存容量／サイトデータ で POUR ARCHIVE のデータを削除すると、抽出記録（IndexedDB）・設定・キャッシュ・アカウントがすべて消去されます。</li>
+      <li><strong>Android アプリのデータを削除</strong> — 設定 → アプリ → POUR ARCHIVE → ストレージ → データを消去、またはアプリをアンインストール。アプリ内のすべてのデータ（IndexedDB・localStorage・アカウント）が一緒に削除されます。</li>
+      <li><strong>バックアップファイル・アカウント復旧カード</strong> — 利用者が書き出した JSON ファイルと PNG カードは利用者の端末内にのみあるため、ファイルを直接削除してください。</li>
+    </ul>
+  </section>
+
+  <!-- 10 -->
+  <section class="card" id="ja-s10">
+    <div class="sec-head"><span class="sec-num">10</span><h2>子どもの個人情報</h2></div>
+    <p class="lead">
+      本アプリは 3 歳以上を対象に提供されるコーヒー抽出記録ツールであり、<strong>子どもの個人情報（14 歳未満など）を収集しません。</strong>
+      本アプリはどの利用者にも氏名・メールアドレス・電話番号などの個人情報を求めないため、子どもが使っても開発者が子どもの個人情報を知ることはありません。
+      アプリ内の簡易アカウントはニックネームとパスワードだけを端末内に保存し、サーバーへ送信しません。
+    </p>
+  </section>
+
+  <!-- 11 -->
+  <section class="card" id="ja-s11">
+    <div class="sec-head"><span class="sec-num">11</span><h2>ポリシーの変更</h2></div>
+    <p class="lead">
+      アプリの機能や関連法令・ストアポリシーが変わって本ポリシーを改定する場合、変更内容と施行日をこのページに掲載します。
+      重要な変更があるときはアプリのアップデートやストアの掲載情報でお知らせします。改定後のポリシーはページ上部の<strong>施行日</strong>から適用されます。
+    </p>
+    <p>以前のバージョンが必要な場合は下記の連絡先までご請求ください。本ポリシーの翻訳版と韓国語版が異なる場合は、韓国語版が優先します。</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="card" id="ja-s12">
+    <div class="sec-head"><span class="sec-num">12</span><h2>お問い合わせ</h2></div>
+    <p class="lead">本ポリシーや本アプリのデータの取り扱いについてご不明な点があれば、下記までご連絡ください。</p>
+    <div class="contact-box">
+      <div class="contact-row"><span class="k">アプリ名</span><span class="v">POUR ARCHIVE</span></div>
+      <div class="contact-row"><span class="k">開発・運営</span><span class="v">RETAIN（리테인）</span></div>
+      <div class="contact-row"><span class="k">事業者登録番号</span><span class="v">457-36-01373</span></div>
+      <div class="contact-row"><span class="k">お問い合わせメール</span><a class="v" id="contactEmailJa" href="mailto:oeedd1242@gmail.com">oeedd1242@gmail.com</a></div>
+      <div class="contact-row"><span class="k">施行日</span><span class="v">2026年12月28日</span></div>
+      <div class="contact-row"><span class="k">アプリパッケージ</span><span class="v"><code>io.github.pourarchive.app</code>（Android）</span></div>
+      <div class="contact-row"><span class="k">ウェブアプリ</span><a class="v" href="https://pourarchive.github.io/" target="_blank" rel="noopener">https://pourarchive.github.io/</a></div>
+    </div>
+  </section>
+
+</section>
+<!-- ==================== 繁體中文 ==================== -->
+<section class="lang-panel" id="panel-zh" data-lang="zh-Hant" lang="zh-Hant" role="tabpanel" aria-labelledby="tab-zh" hidden>
+
+  <div class="hero">
+    <div class="kicker">Privacy Policy</div>
+    <h1>POUR ARCHIVE 隱私權政策</h1>
+    <div class="hero-en">POUR ARCHIVE — 藍牙咖啡電子秤萃取紀錄應用程式 · Google Play 應用程式隱私權政策</div>
+    <div class="hero-dates">
+      <span class="date-chip"><span class="dot"></span>生效日 <b>2026年12月28日</b></span>
+      <span class="date-chip"><span class="dot"></span>最後修訂日 <b>2026年12月28日</b></span>
+      <span class="date-chip"><span class="dot"></span>版本 <b>2.0</b></span>
+    </div>
+    <p class="hero-lead">
+      POUR ARCHIVE（以下稱「本應用程式」）<strong>無需註冊即可使用全部功能，開發者也沒有伺服器資料庫。</strong>
+      手沖咖啡與義式濃縮的萃取紀錄、配方、咖啡豆與器具資訊，以及裝置內的簡易帳號，都只儲存在使用者的裝置內，絕不以任何方式傳送、販售或分享給開發者或第三方。
+      藍牙（Web Bluetooth / BLE）權限<strong>僅用於接收咖啡電子秤的重量與注水流速 (g/s)</strong>。
+    </p>
+
+    <div class="summary-grid" aria-label="重點摘要">
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">🔒</div>
+        <b>僅儲存在裝置內</b>
+        <span>萃取紀錄、配方、咖啡豆、器具 → IndexedDB · localStorage</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">☁</div>
+        <b>不收集、不傳送到伺服器</b>
+        <span>無帳號伺服器、資料庫、分析工具、廣告 SDK</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">📡</div>
+        <b>藍牙僅用於電子秤</b>
+        <span>只接收重量與注水流速 · 不收集、儲存、傳送位置資訊</span>
+      </div>
+      <div class="summary-card">
+        <div class="ic" aria-hidden="true">🚫</div>
+        <b>不提供給第三方</b>
+        <span>不販售、不分享、不委託、不做側寫分析</span>
+      </div>
+    </div>
+
+    <ul class="toc" aria-label="目錄">
+      <li><a href="#zh-s1">1. 不收集的資訊</a></li>
+      <li><a href="#zh-s2">2. 僅在裝置內處理與儲存的資訊</a></li>
+      <li><a href="#zh-s3">3. 裝置內簡易帳號與帳號代碼</a></li>
+      <li><a href="#zh-s4">4. 藍牙（BLE）權限與位置權限</a></li>
+      <li><a href="#zh-s5">5. 通知與震動權限</a></li>
+      <li><a href="#zh-s6">6. 網路通訊</a></li>
+      <li><a href="#zh-s7">7. 不使用自動備份與使用者備份</a></li>
+      <li><a href="#zh-s8">8. 第三方提供、委託與販售</a></li>
+      <li><a href="#zh-s9">9. 保存期間與刪除方式</a></li>
+      <li><a href="#zh-s10">10. 兒童個人資料</a></li>
+      <li><a href="#zh-s11">11. 政策變更</a></li>
+      <li><a href="#zh-s12">12. 聯絡方式</a></li>
+    </ul>
+  </div>
+
+  <!-- 01 -->
+  <section class="card" id="zh-s1">
+    <div class="sec-head"><span class="sec-num">01</span><h2>不收集的資訊</h2></div>
+    <p class="lead">本應用程式不收集、不要求、也不傳送以下資訊：</p>
+    <ul class="check">
+      <li>姓名、電子郵件、電話號碼、出生日期、地址等<strong>個人識別資訊</strong> — 簡易註冊只需暱稱與密碼，且不會傳出裝置</li>
+      <li>帳號伺服器 ID、明文密碼、社群登入資訊</li>
+      <li>廣告識別碼（AAID/IDFA）、裝置唯一識別碼、通訊錄、相片與檔案、麥克風、相機、簡訊與通話紀錄</li>
+      <li><strong>位置資訊</strong>（GPS、網路定位）及位置追蹤 — 本應用程式不會呼叫位置資訊 API（geolocation）</li>
+      <li>使用分析、追蹤、當機回報資料（未內建 Firebase Analytics 等分析工具）</li>
+      <li>將萃取紀錄、配方、咖啡豆、器具、帳號資訊<strong>上傳伺服器</strong> — 根本沒有接收這些資料的伺服器</li>
+      <li>應用程式內任何地方都沒有廣告或聯盟行銷</li>
+    </ul>
+  </section>
+
+  <!-- 02 -->
+  <section class="card" id="zh-s2">
+    <div class="sec-head"><span class="sec-num">02</span><h2>僅在裝置內處理與儲存的資訊</h2></div>
+    <p class="lead">
+      使用者在操作時輸入、量測的資料，如下表所示<strong>只儲存在使用者的裝置內（應用程式內部儲存空間／瀏覽器儲存空間）</strong>。
+      這些資料僅用於畫面顯示、分析與匯出，不會傳送給開發者或裝置以外的地方。
+    </p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>儲存的項目</th><th>儲存位置</th><th>目的</th><th>對外傳送</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>萃取紀錄</b><span class="sub">手沖咖啡、義式濃縮的重量 (g) 與注水流速 (g/s) 時間序列、配方步驟（含悶蒸、滴濾時間 Drawdown，預浸泡、壓力曲線）、品飲筆記、風味與分數、備註、萃取評估</span></td>
+            <td>裝置內 <code>IndexedDB</code><span class="sub">資料庫 <code>pour-archive-logs</code> · 儲存區 <code>logs</code></span></td>
+            <td>萃取管理、筆記、圖表、評估顯示，JSON 匯出</td>
+            <td><strong>無</strong></td>
+          </tr>
+          <tr>
+            <td><b>配方、咖啡豆、配方豆、水、器具、應用程式設定</b><span class="sub">使用者登錄與撰寫的內容（含烘焙度、養豆期 D-day、磨豆機研磨刻度 Click）、面板主題、聲音、自動歸零等</span></td>
+            <td>裝置內 <code>localStorage</code><span class="sub">鍵值 <code>pourstudio.v1</code></span></td>
+            <td>提供應用程式功能，並於下次啟動時保留設定</td>
+            <td><strong>無</strong></td>
+          </tr>
+          <tr>
+            <td><b>裝置內簡易帳號</b><span class="sub">暱稱、salt、重複 SHA-256 密碼雜湊、帳號代碼（<code>PA-XXXX-XXXX-XXXX</code>）、舊代碼、服務條款與隱私權政策同意及資料使用同意的狀態與時間</span></td>
+            <td>裝置內 <code>localStorage</code><span class="sub">鍵值 <code>pourstudio.v1</code>（DB.account）</span></td>
+            <td>登入、用帳號代碼復原、顯示我的資訊</td>
+            <td><strong>無</strong></td>
+          </tr>
+          <tr>
+            <td><b>電子秤連線診斷紀錄</b><span class="sub">用於確認電子秤封包與連線狀態的簡短診斷紀錄（萃取畫面設定中的「查看封包」）</span></td>
+            <td>裝置內 <code>localStorage</code><span class="sub">鍵值 <code>pourstudio.scaleDiag.v1</code></span></td>
+            <td>排查藍牙電子秤連線問題</td>
+            <td><strong>無</strong></td>
+          </tr>
+          <tr>
+            <td><b>備份檔案（JSON）</b><span class="sub">只有在按下「匯出備份」時才會產生的檔案 — 咖啡豆、水、器具、配方、萃取紀錄、設定</span></td>
+            <td>使用者自行選擇的裝置內下載位置</td>
+            <td>更換裝置、保存資料用的使用者管理備份</td>
+            <td><strong>無</strong><span class="sub">除非使用者自行分享，否則不會離開裝置</span></td>
+          </tr>
+          <tr>
+            <td><b>帳號復原卡（PNG）</b><span class="sub">只有在按下「儲存」時才會產生的圖片 — 包含在裝置內以純 JS 產生的 QR 碼，不含密碼</span></td>
+            <td>使用者自行選擇的裝置內下載位置</td>
+            <td>忘記密碼時用帳號代碼復原</td>
+            <td><strong>無</strong><span class="sub">除非使用者自行分享，否則不會離開裝置</span></td>
+          </tr>
+          <tr>
+            <td><b>應用程式快取（離線執行用）</b><span class="sub">網頁版中應用程式畫面、圖示、公開器具／咖啡豆／水 DB JSON 等靜態檔案的複本</span></td>
+            <td>裝置內 <code>Cache Storage</code><span class="sub">Service Worker 快取 <code>pour-archive-*</code></span></td>
+            <td>沒有網路也能開啟並顯示應用程式畫面</td>
+            <td><strong>無</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">※ 上述儲存位置名稱是應用程式實際程式碼使用的儲存名稱。Android 應用程式（套件 <code>io.github.pourarchive.app</code>）將這些資料存放在應用程式專用的內部儲存空間（WebView 儲存空間），其他應用程式無法讀取。隨時可在瀏覽器或系統設定的「清除網站資料」或「清除應用程式資料」中一併刪除。</p>
+    <div class="callout">
+      <div class="badge" aria-hidden="true">i</div>
+      <p>本應用程式<strong>不會將上述資料傳送到開發者營運的伺服器。</strong>因此開發者無法查看使用者的萃取紀錄、配方、咖啡豆、器具、帳號資訊，也沒有可保留或還原的備份。</p>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section class="card" id="zh-s3">
+    <div class="sec-head"><span class="sec-num">03</span><h2>裝置內簡易帳號與帳號代碼</h2></div>
+    <p class="lead">
+      POUR ARCHIVE 提供選用的<strong>裝置內簡易帳號</strong>，不需電子郵件、電話號碼或社群登入，<strong>只以暱稱與密碼建立</strong>。
+      不建立帳號也能照常使用所有功能。
+    </p>
+    <ul class="check">
+      <li><strong>註冊欄位</strong> — 暱稱（2～16 字）、密碼（6 字以上）。不收取電子郵件與電話號碼。</li>
+      <li><strong>密碼</strong> — 絕不儲存明文。每個帳號以隨機產生的鹽（salt）加上密碼，只將<strong>重複 SHA-256 雜湊 300 次</strong>的值儲存在裝置內（優先使用 Web Crypto <code>crypto.subtle.digest</code>，不支援的環境使用結果相同的純 JS 備援）。</li>
+      <li><strong>帳號代碼</strong> — 格式為 <code>PA-XXXX-XXXX-XXXX</code>（由排除 0、O、1、I 的 32 個英文字母大寫與數字組成的 12 碼，以裝置的密碼學亂數產生）。僅用於忘記密碼時復原帳號。可在設定 › 我的資訊中重新發行；重新發行後舊代碼只保留在裝置內的歷史紀錄（<code>prevCodes</code>），並立即失效。</li>
+      <li><strong>帳號復原卡</strong> — 將帳號代碼做成 QR 碼的 PNG 圖片，在裝置內產生並儲存（純 JS QR + Canvas，不使用外部 CDN）。卡片不含密碼。</li>
+      <li><strong>同意紀錄</strong> — 服務條款與隱私權政策的同意，以及「資料使用同意」的開關與時間，都只儲存在同一份裝置內紀錄。同意狀態可隨時更改，且<strong>目前的應用程式不論同意與否都不會將任何資料傳送到外部。</strong></li>
+      <li><strong>僅限本裝置</strong> — 帳號只存在於這台裝置（瀏覽器），不會自動同步到其他裝置。清除應用程式資料或瀏覽器網站資料時帳號也會一併刪除，開發者沒有可供還原的副本。備份 JSON 包含咖啡豆、水、器具、配方、萃取紀錄、設定；帳號請另外用帳號復原卡（QR）保存。</li>
+    </ul>
+  </section>
+
+  <!-- 04 -->
+  <section class="card" id="zh-s4">
+    <div class="sec-head"><span class="sec-num">04</span><h2>藍牙（BLE）權限與位置權限</h2></div>
+    <p class="lead">
+      本應用程式的藍牙權限<strong>僅用於連接咖啡電子秤並接收重量 (g) 與注水流速 (g/s)</strong>。
+      支援的電子秤：Timemore Black Mirror Dot（TES017）、Basic 3 Link（TES016）、Bookoo、Decent、Felicita、Acaia、DiFluid 等，也支援標準 BLE 電子秤（0x181D）與原始封包解析。
+    </p>
+    <ul class="check">
+      <li><strong>只有在使用者按下「連接電子秤」時</strong>才會搜尋附近裝置（不做背景搜尋或持續掃描）。</li>
+      <li>裝置清單<strong>只會顯示咖啡電子秤</strong>；連線後只接收電子秤的重量與注水流速通知（GATT Notification）。</li>
+      <li>收到的重量與注水流速只用於畫面顯示與在裝置內儲存萃取紀錄，<strong>絕不傳送到外部。</strong></li>
+      <li>藍牙<strong>不用於位置確認或位置追蹤。</strong>本應用程式不會呼叫位置資訊 API。</li>
+      <li>即使不允許藍牙權限，畫面、配方、咖啡豆與器具 DB、查看紀錄等仍可照常使用（只有即時電子秤連線無法使用）。</li>
+      <li>藍牙硬體未宣告為必需（<code>required=false</code>），因此沒有電子秤的裝置也能安裝。</li>
+      <li>應用程式可以記住連接過的電子秤，但該資訊只保存在裝置內。</li>
+    </ul>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Android 權限（AndroidManifest.xml）</th><th>適用範圍</th><th>目的</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b><code>BLUETOOTH_SCAN</code></b><span class="sub">usesPermissionFlags="neverForLocation"</span></td>
+            <td>Android 12 以上（API 31+）</td>
+            <td>不使用位置資訊搜尋 BLE 電子秤</td>
+          </tr>
+          <tr>
+            <td><b><code>BLUETOOTH_CONNECT</code></b></td>
+            <td>Android 12 以上（API 31+）</td>
+            <td>連接電子秤與 GATT 通訊</td>
+          </tr>
+          <tr>
+            <td><b><code>BLUETOOTH</code> · <code>BLUETOOTH_ADMIN</code></b><span class="sub">maxSdkVersion="30"</span></td>
+            <td>Android 11 以下（API 30 以下）</td>
+            <td>舊版 BLE 連線</td>
+          </tr>
+          <tr>
+            <td><b><code>ACCESS_FINE_LOCATION</code> · <code>ACCESS_COARSE_LOCATION</code></b><span class="sub">maxSdkVersion="30"</span></td>
+            <td>Android 11 以下（API 30 以下）</td>
+            <td><strong>因 Android 的 BLE 掃描政策要求位置權限才能尋找附近電子秤而宣告，僅用於裝置搜尋。不收集、不儲存、不傳送位置資訊。</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout amber">
+      <div class="badge" aria-hidden="true">!</div>
+      <p><strong>Android 11 以下的位置權限</strong>是因為 Android 系統政策要求 BLE 掃描必須有位置權限而一併顯示。本應用程式的程式碼不會要求、量測、儲存或傳送位置；Android 12 以上因 <code>neverForLocation</code> 宣告，不需位置權限即可運作。即使不允許位置權限，除了連接電子秤以外的所有功能仍可使用。</p>
+    </div>
+    <div class="perm-grid">
+      <div class="perm">
+        <div class="perm-top"><span class="perm-name">藍牙 · 鄰近裝置</span><span class="perm-tag">非必需 · 僅使用時</span></div>
+        <p>僅用於搜尋、連接咖啡電子秤及接收重量／注水流速。與位置權限無關，收到的數值只在裝置內使用。</p>
+      </div>
+      <div class="perm">
+        <div class="perm-top"><span class="perm-name">位置資訊</span><span class="perm-tag opt">Android 11 以下裝置搜尋專用 · 不收集</span></div>
+        <p>Android 12 以上不會要求位置權限。Android 11 以下也只用於尋找附近電子秤，不收集、不儲存、不傳送位置資訊。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section class="card" id="zh-s5">
+    <div class="sec-head"><span class="sec-num">05</span><h2>通知與震動權限（選用）</h2></div>
+    <p class="lead">
+      用來提醒咖啡豆養豆期（排氣、degassing）結束的<strong>養豆期鬧鐘</strong>，只使用裝置的本地通知（瀏覽器 Notification）。
+      不使用推播通知伺服器或外部訊息服務（如 FCM），通知內容只由使用者登錄的咖啡豆名稱、日期等裝置內資訊產生。
+    </p>
+    <p>手沖咖啡時若注水量比目標<strong>少 3g 以上</strong>所顯示的警告，以及達到目標的提示（鈴聲與閃爍），可能會使用震動（<code>VIBRATE</code>）權限。震動是選用的；不允許通知或震動權限，或在應用程式設定中關閉通知，其他功能仍正常運作。</p>
+  </section>
+
+  <!-- 06 -->
+  <section class="card" id="zh-s6">
+    <div class="sec-head"><span class="sec-num">06</span><h2>網路通訊</h2></div>
+    <p class="lead">本應用程式除了<strong>下載下列公開檔案</strong>之外不使用網路。任何請求都不包含使用者的萃取紀錄、配方、咖啡豆、器具、帳號資訊。</p>
+    <ul class="plain">
+      <li><strong>下載應用程式檔案與公開 DB</strong> — 網頁版從提供網址（<code>pourarchive.github.io</code>、GitHub Pages）下載應用程式畫面（HTML、圖示、面板主題圖片）與公開的器具／咖啡豆／水／推薦設定檔 DB JSON。Android 應用程式把相同檔案內建在應用程式中，因此沒有網路也能運作。請求中不包含任何使用者資料。</li>
+      <li><strong>網頁字型（Google Fonts）</strong> — 為了顯示部分面板主題的字型，可能連線到 Google Fonts（<code>fonts.googleapis.com</code>、<code>fonts.gstatic.com</code>）。此時瀏覽器送出的一般請求資訊（IP 位址、User-Agent 等）可能傳到 Google，但<strong>萃取紀錄、配方等使用者資料不會被傳送。</strong>離線或無法連線時會以裝置預設字型顯示。</li>
+      <li><strong>Android 應用程式的 INTERNET 權限</strong> — 只用於上述靜態檔案與網頁字型請求。</li>
+      <li><strong>無廣告、無分析、無追蹤</strong> — 不使用廣告網路、分析工具、社群登入或第三方 SDK。</li>
+    </ul>
+    <div class="callout amber">
+      <div class="badge" aria-hidden="true">!</div>
+      <p>本應用程式沒有另外的帳號伺服器，更換裝置或清除應用程式／瀏覽器資料時紀錄可能消失。建議在<strong>設定 → 匯出備份</strong>取得 JSON 備份。備份檔案只儲存在使用者的裝置內。</p>
+    </div>
+  </section>
+
+  <!-- 07 -->
+  <section class="card" id="zh-s7">
+    <div class="sec-head"><span class="sec-num">07</span><h2>不使用裝置自動備份與使用者備份</h2></div>
+    <ul class="check">
+      <li><strong>不使用自動備份</strong> — Android 應用程式宣告 <code>android:allowBackup="false"</code>，因此<strong>不使用 Android 自動備份（裝置備份／Google Drive 備份）</strong>。應用程式內的萃取紀錄、配方、咖啡豆、器具、帳號資料不會自動複製到雲端。</li>
+      <li><strong>使用者備份</strong> — 備份只能由使用者自行執行的 <strong>JSON 匯出</strong> 與<strong>帳號復原卡 PNG 儲存</strong>完成。JSON 包含咖啡豆、水、器具、配方、萃取紀錄、設定，匯出的檔案只儲存在使用者選擇的裝置內位置。</li>
+      <li><strong>匯入</strong> — 匯入備份時會合併到既有資料（相同 id 或名稱的項目會略過），不會覆蓋。</li>
+      <li><strong>注意</strong> — 若把匯出的備份檔案或復原卡透過通訊軟體、郵件等傳給別人，對方就能讀取，請使用者自行保存在安全的地方。</li>
+    </ul>
+  </section>
+
+  <!-- 08 -->
+  <section class="card" id="zh-s8">
+    <div class="sec-head"><span class="sec-num">08</span><h2>第三方提供、委託與販售</h2></div>
+    <p class="lead">
+      本應用程式不收集使用者資料，因此<strong>不會提供、分享、販售、委託第三方，也不會用於其他目的。</strong>
+      不販售、不出租、不用於廣告、不做側寫分析，也沒有依法必須提供的開發者保管資料。
+    </p>
+  </section>
+
+  <!-- 09 -->
+  <section class="card" id="zh-s9">
+    <div class="sec-head"><span class="sec-num">09</span><h2>保存期間與刪除方式</h2></div>
+    <p class="lead">所有資料都只在使用者的裝置內，因此<strong>使用者可隨時自行刪除。</strong>開發者沒有資料副本，無法代為刪除或還原。</p>
+    <ul class="plain">
+      <li><strong>在應用程式內刪除</strong> — 在萃取管理中刪除紀錄、在配方簿／器具／咖啡豆畫面刪除項目、在設定 › 我的資訊中登出、重新發行帳號代碼、變更密碼。</li>
+      <li><strong>清除瀏覽器網站資料（網頁版）</strong> — 在 Chrome 設定 → 網站設定 → 儲存空間／網站資料 清除 POUR ARCHIVE 的資料，即可一併清除萃取紀錄（IndexedDB）、設定、快取與帳號。</li>
+      <li><strong>清除 Android 應用程式資料</strong> — 設定 → 應用程式 → POUR ARCHIVE → 儲存空間 → 清除資料，或解除安裝應用程式。應用程式內的所有資料（IndexedDB、localStorage、帳號）會一併刪除。</li>
+      <li><strong>備份檔案與帳號復原卡</strong> — 使用者匯出的 JSON 檔案與 PNG 卡片只存在於使用者的裝置內，直接刪除檔案即可。</li>
+    </ul>
+  </section>
+
+  <!-- 10 -->
+  <section class="card" id="zh-s10">
+    <div class="sec-head"><span class="sec-num">10</span><h2>兒童個人資料</h2></div>
+    <p class="lead">
+      本應用程式是適合 3 歲以上所有人使用的咖啡萃取紀錄工具，<strong>不收集兒童（未滿 14 歲等）的個人資料。</strong>
+      本應用程式不向任何使用者要求姓名、電子郵件、電話號碼等個人資料，因此即使兒童使用，開發者也不會得知兒童的個人資料。
+      應用程式內的簡易帳號只將暱稱與密碼儲存在裝置內，不會傳送到伺服器。
+    </p>
+  </section>
+
+  <!-- 11 -->
+  <section class="card" id="zh-s11">
+    <div class="sec-head"><span class="sec-num">11</span><h2>政策變更</h2></div>
+    <p class="lead">
+      應用程式功能或相關法令、商店政策改變而修訂本政策時，會將變更內容與生效日公布在本頁面。
+      如有重要變更，會透過應用程式更新與商店刊登資訊通知。修訂後的政策自頁面上方的<strong>生效日</strong>起適用。
+    </p>
+    <p>如需舊版本，可向下方的聯絡方式申請。本政策的翻譯版與韓文版如有不同，以韓文版為準。</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="card" id="zh-s12">
+    <div class="sec-head"><span class="sec-num">12</span><h2>聯絡方式</h2></div>
+    <p class="lead">如對本政策或本應用程式的資料處理有任何疑問，請透過以下方式聯絡我們。</p>
+    <div class="contact-box">
+      <div class="contact-row"><span class="k">應用程式名稱</span><span class="v">POUR ARCHIVE</span></div>
+      <div class="contact-row"><span class="k">開發與營運</span><span class="v">RETAIN（리테인）</span></div>
+      <div class="contact-row"><span class="k">營業登記號碼</span><span class="v">457-36-01373</span></div>
+      <div class="contact-row"><span class="k">聯絡電子郵件</span><a class="v" id="contactEmailZh" href="mailto:oeedd1242@gmail.com">oeedd1242@gmail.com</a></div>
+      <div class="contact-row"><span class="k">生效日</span><span class="v">2026年12月28日</span></div>
+      <div class="contact-row"><span class="k">應用程式套件</span><span class="v"><code>io.github.pourarchive.app</code>（Android）</span></div>
+      <div class="contact-row"><span class="k">網頁版</span><a class="v" href="https://pourarchive.github.io/" target="_blank" rel="noopener">https://pourarchive.github.io/</a></div>
+    </div>
+  </section>
+
+</section>
+
+  </main>
+
+  <footer>
+    <span class="foot-brand"><i aria-hidden="true"></i>POUR ARCHIVE · Coffee Extraction Research</span>
+    <span>Privacy Policy v2.0 · Effective 2026-12-28 · <a href="#top">Back to top ↑</a></span>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var META = {
+    ko: {
+      title: 'POUR ARCHIVE · 개인정보처리방침 (Privacy Policy)',
+      desc: 'POUR ARCHIVE 개인정보처리방침 (한국어 · English · 日本語 · 繁體中文) — 회원가입 없이 기기 안에서만 기록하고, 블루투스 권한은 커피 저울의 무게·유속 수신에만 사용합니다.'
+    },
+    en: {
+      title: 'POUR ARCHIVE · Privacy Policy',
+      desc: 'POUR ARCHIVE Privacy Policy (한국어 · English · 日本語 · 繁體中文) — everything stays on your device; no server collection or transfer, and Bluetooth is used only to receive weight and flow rate from coffee scales.'
+    },
+    ja: {
+      title: 'POUR ARCHIVE · プライバシーポリシー',
+      desc: 'POUR ARCHIVE プライバシーポリシー（한국어 · English · 日本語 · 繁體中文）— 記録はすべて端末内。サーバー収集・送信はなく、Bluetooth はコーヒースケールの重さと注湯スピードの受信にのみ使います。'
+    },
+    'zh-Hant': {
+      title: 'POUR ARCHIVE · 隱私權政策',
+      desc: 'POUR ARCHIVE 隱私權政策（한국어 · English · 日本語 · 繁體中文）— 所有紀錄只留在裝置內，不收集也不傳送到伺服器；藍牙僅用於接收咖啡電子秤的重量與注水流速。'
+    }
+  };
+  var TAGS = {
+    ko: '개인정보처리방침 · Privacy Policy',
+    en: 'Privacy Policy · 개인정보처리방침',
+    ja: 'プライバシーポリシー · Privacy Policy',
+    'zh-Hant': '隱私權政策 · Privacy Policy'
+  };
+  var ORDER = ['ko', 'en', 'ja', 'zh-Hant'];
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.lang-tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.lang-panel'));
+  var topTag = document.getElementById('topTag');
+  var metaDesc = document.querySelector('meta[name="description"]');
+
+  function norm(lang) {
+    var s = String(lang || '').toLowerCase();
+    if (s.indexOf('zh') === 0) return 'zh-Hant';
+    if (s.indexOf('ja') === 0) return 'ja';
+    if (s.indexOf('en') === 0) return 'en';
+    return 'ko';
+  }
+
+  function setLang(lang, opts) {
+    var code = norm(lang);
+    tabIndex = ORDER.indexOf(code);
+    tabs.forEach(function (t) {
+      var on = t.getAttribute('data-lang') === code;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach(function (p) {
+      if (p.getAttribute('data-lang') === code) p.removeAttribute('hidden');
+      else p.setAttribute('hidden', '');
+    });
+    document.documentElement.lang = code;
+    if (META[code]) {
+      document.title = META[code].title;
+      if (metaDesc) metaDesc.setAttribute('content', META[code].desc);
+    }
+    if (topTag && TAGS[code]) topTag.textContent = TAGS[code];
+    if (opts && opts.hash) {
+      try { history.replaceState(null, '', '#' + code); }
+      catch (e) { try { location.hash = code; } catch (e2) {} }
+    }
+    if (opts && opts.scroll) {
+      try { window.scrollTo(0, 0); } catch (e) {}
+    }
+    return code;
+  }
+
+  var tabIndex = 0;
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      setLang(t.getAttribute('data-lang'), { hash: true, scroll: true });
+    });
+    t.addEventListener('keydown', function (e) {
+      var k = e.key;
+      if (k !== 'ArrowRight' && k !== 'ArrowLeft' && k !== 'Home' && k !== 'End') return;
+      e.preventDefault();
+      var i = ORDER.indexOf(norm(t.getAttribute('data-lang')));
+      if (k === 'ArrowRight') i = (i + 1) % ORDER.length;
+      else if (k === 'ArrowLeft') i = (i - 1 + ORDER.length) % ORDER.length;
+      else if (k === 'Home') i = 0;
+      else i = ORDER.length - 1;
+      var next = tabs[i];
+      setLang(next.getAttribute('data-lang'), { hash: true, scroll: false });
+      try { next.focus(); } catch (e) {}
+    });
+  });
+
+  var initial = '';
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q) initial = q;
+    else if (/^#(ko|en|ja|zh-Hant)([-_]|$)/i.test(location.hash || '')) initial = location.hash.slice(1).split(/[-_]/)[0];
+    else {
+      var nav = (navigator.language || navigator.userLanguage || 'ko');
+      if (/^(en|ja|zh)/i.test(nav)) initial = nav;
+    }
+  } catch (e) {}
+  setLang(initial || 'ko', { hash: false, scroll: false });
+})();
+</script>
+</body>
+</html>
