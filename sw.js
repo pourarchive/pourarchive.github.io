@@ -1,4 +1,7 @@
-/* POUR ARCHIVE 서비스워커 v81 (2026-12-28)
+/* POUR ARCHIVE 서비스워커 v82 (2026-12-28)
+ *  v82 — 2026-12-28 앱 내 4개 국어(한국어 · English · 日本語 · 繁體中文) i18n — 기기 언어 자동 감지(auto) + 설정 › 언어 선택기(자동/한국어/English/日本語/繁體中文),
+ *        선택 즉시 전체 UI 재렌더링 · localStorage(pourstudio.v1 prefs.lang) 저장 · <html lang> 동기화, 1,258키 번역 사전 인라인 내장(index.html 단일 파일 · 추가 파일/네트워크 없음 · 오프라인·Capacitor 동작)
+ *        UI 문구·토스트·모달·확인창·약관·추천 문구·동적 라벨 번역(en · ja · zh-Hant, DB 고유명사·콘텐츠 원문 유지) · 실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v82-2026-12-28)
  *  v81 — 2026-12-28 원두 DB 412종 — 2026-12-28 원두DB 공유 엑셀 승인분 반영: 신규 L3 3종 `gt-el-socorro`(과테말라 팔렌시아 · 1850m · Geisha · Washed · CoE Guatemala 2025 Exotic Washed 3위 90.65 / 2026 Washed 3위 90.57) · `sv-el-conacaste`(엘살바도르 알로테펙-메타판 · 1400-1800m · Geisha · Natural · CoE El Salvador 2026 Natural 2위 91.48 Presidential) · `cr-rio-blanco`(코스타리카 따라주 · 1950m · Java/Geisha · Washed/Honey · CoE Costa Rica 2026 Washed 1위 91.36)
  *        + 기존 3종 보강(ni-los-alpes · gt-el-morito · ni-el-porvenir) + pe-finca-la-ponderosa 2025 CoE Peru 2위 90.42(2A/2B) 이력·alias 'Finca La Ponderoza' 병기 · 중복 2건(pe-finca-la-ponderoza · pe-finca-la-esperanza-huancas) 신규 행 금지 · L1 14건 보류
  *        함께 배포: 2026-12-28 정기 조사(유럽 집중 11회차) 반영분 — 장비 641→661 · 로스터리 블렌딩 68→76 · 생수 27→30 · 추천 프로파일 26→36 · 원두 409→412 · index.html 변동 없음(v80 그대로) · 실기기가 새 DB JSON 을 받아오도록 캐시 버전 갱신(v81-2026-12-28)
@@ -64,8 +67,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v81-2026-12-28';
-var CACHE_NAME = CACHE_PREFIX + 'v81-2026-12-28';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v82-2026-12-28';
+var CACHE_NAME = CACHE_PREFIX + 'v82-2026-12-28';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
