@@ -13,8 +13,8 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 409,
-      "farm_rows": 373,
+      "total": 412,
+      "farm_rows": 376,
       "region_rows": 36,
       "by_major": {
         "브라질": 36,
@@ -22,15 +22,15 @@
         "콜롬비아": 28,
         "르완다": 26,
         "파나마": 24,
+        "코스타리카": 23,
         "페루": 23,
-        "코스타리카": 22,
         "인도네시아": 19,
-        "과테말라": 16,
+        "과테말라": 17,
         "대만": 16,
         "부룬디": 15,
         "에콰도르": 14,
+        "엘살바도르": 14,
         "예멘": 14,
-        "엘살바도르": 13,
         "케냐": 13,
         "온두라스": 12,
         "중국": 12,
@@ -51,7 +51,7 @@
         "호주": 1
       },
       "by_verification": {
-        "L3_AUTHORITATIVE": 72,
+        "L3_AUTHORITATIVE": 75,
         "L2_CROSS_CHECKED": 140,
         "L1_UNVERIFIED": 197
       }
@@ -114,6 +114,21 @@
         "et-basha-bekele",
         "et-mate-matiwos",
         "et-mitiku-kawiso"
+      ],
+      "source_workbook_2026_12_28_excel": "attachments/2026-12-28/원두DB 클레어 공유 엑셀-a858f3c9b619421f89a1334f3d23a531.xlsx",
+      "added_rows_2026_12_28_excel": 3,
+      "added_rows_2026_12_28_excel_note": "2026-12-28 원두DB 공유 엑셀 승인분 — 신규 L3 3종(gt-el-socorro 과테말라 팔렌시아 · sv-el-conacaste 엘살바도르 알로테펙-메타판 · cr-rio-blanco 코스타리카 따라주) + 기존 3종 보강(ni-los-alpes · gt-el-morito · ni-el-porvenir) + pe-finca-la-ponderosa 2025 CoE Peru 2위 90.42(2A/2B) 이력·alias 'Finca La Ponderoza' 병기. 중복 2건(pe-finca-la-ponderoza · pe-finca-la-esperanza-huancas)은 신규 행 금지 · L1 14건 보류",
+      "updated_2026_12_28_excel": [
+        "ni-los-alpes",
+        "gt-el-morito",
+        "ni-el-porvenir"
+      ],
+      "duplicate_candidates_skipped_2026_12_28": [
+        "pe-finca-la-ponderoza",
+        "pe-finca-la-esperanza-huancas"
+      ],
+      "ponderosa_history_2026_12_28": [
+        "pe-finca-la-ponderosa"
       ],
       "policy": "L1 단일/미기록 → L2 독립 출처 2곳 일치 → L3 농장(사실)+기관(등급) 대조 완료. L1 은 승격 금지, 충돌 시 CONFLICT_FLAG.",
       "levels": {
@@ -1088,6 +1103,136 @@
       ]
     },
     {
+      "major": "🇨🇷 코스타리카",
+      "count": 23,
+      "country": "코스타리카",
+      "flag": "🇨🇷",
+      "mediums": [
+        {
+          "medium": "따라주",
+          "count": 12,
+          "minors": [
+            {
+              "minor": "따라주 지역 대표",
+              "id": "cr-tarrazu"
+            },
+            {
+              "minor": "Hacienda La Minita",
+              "id": "cr-la-minita"
+            },
+            {
+              "minor": "Don Eli Micro Mill",
+              "id": "cr-don-eli"
+            },
+            {
+              "minor": "La Lia Micro Mill",
+              "id": "cr-la-lia"
+            },
+            {
+              "minor": "Alto El Vapor",
+              "id": "cr-el-vapor"
+            },
+            {
+              "minor": "Don Cayito",
+              "id": "cr-don-cayito"
+            },
+            {
+              "minor": "Santa Teresa",
+              "id": "cr-santa-teresa-tarrazu"
+            },
+            {
+              "minor": "Finca Voo",
+              "id": "cr-finca-voo"
+            },
+            {
+              "minor": "Quebrada Grande",
+              "id": "cr-quebrada-grande"
+            },
+            {
+              "minor": "따라주 산 라파엘 R.Z SHB",
+              "id": "cr-tarrazu-san-rafael"
+            },
+            {
+              "minor": "Finca La Loma",
+              "id": "cr-don-mayo-la-loma"
+            },
+            {
+              "minor": "Finca Río Blanco",
+              "id": "cr-rio-blanco"
+            }
+          ]
+        },
+        {
+          "medium": "센트럴 밸리",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "센트럴 밸리 지역 대표",
+              "id": "cr-central-valley"
+            },
+            {
+              "minor": "Las Lajas",
+              "id": "cr-las-lajas"
+            },
+            {
+              "minor": "Volcán Azul",
+              "id": "cr-volcan-azul"
+            },
+            {
+              "minor": "Hacienda Sonora",
+              "id": "cr-hacienda-sonora"
+            },
+            {
+              "minor": "Finca Rosa Blanca",
+              "id": "cr-finca-rosa-blanca"
+            }
+          ]
+        },
+        {
+          "medium": "웨스트 밸리",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "Sumava de Lourdes",
+              "id": "cr-sumava"
+            },
+            {
+              "minor": "웨스트밸리 지역 대표",
+              "id": "cr-west-valley"
+            },
+            {
+              "minor": "Finca Génesis / Génesis Micromill",
+              "id": "cr-finca-genesis"
+            },
+            {
+              "minor": "비스타 알 바예 (Vista al Valle SL48)",
+              "id": "cr-vista-al-valle"
+            }
+          ]
+        },
+        {
+          "medium": "투리알바",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Aquiares Estate",
+              "id": "cr-aquiares"
+            }
+          ]
+        },
+        {
+          "medium": "트레스 리오스",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "트레스 리오스 지역 대표",
+              "id": "cr-tres-rios"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇵🇪 페루",
       "count": 23,
       "country": "페루",
@@ -1218,132 +1363,6 @@
             {
               "minor": "Palma Pampa",
               "id": "pe-palma-pampa"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇨🇷 코스타리카",
-      "count": 22,
-      "country": "코스타리카",
-      "flag": "🇨🇷",
-      "mediums": [
-        {
-          "medium": "따라주",
-          "count": 11,
-          "minors": [
-            {
-              "minor": "따라주 지역 대표",
-              "id": "cr-tarrazu"
-            },
-            {
-              "minor": "Hacienda La Minita",
-              "id": "cr-la-minita"
-            },
-            {
-              "minor": "Don Eli Micro Mill",
-              "id": "cr-don-eli"
-            },
-            {
-              "minor": "La Lia Micro Mill",
-              "id": "cr-la-lia"
-            },
-            {
-              "minor": "Alto El Vapor",
-              "id": "cr-el-vapor"
-            },
-            {
-              "minor": "Don Cayito",
-              "id": "cr-don-cayito"
-            },
-            {
-              "minor": "Santa Teresa",
-              "id": "cr-santa-teresa-tarrazu"
-            },
-            {
-              "minor": "Finca Voo",
-              "id": "cr-finca-voo"
-            },
-            {
-              "minor": "Quebrada Grande",
-              "id": "cr-quebrada-grande"
-            },
-            {
-              "minor": "따라주 산 라파엘 R.Z SHB",
-              "id": "cr-tarrazu-san-rafael"
-            },
-            {
-              "minor": "Finca La Loma",
-              "id": "cr-don-mayo-la-loma"
-            }
-          ]
-        },
-        {
-          "medium": "센트럴 밸리",
-          "count": 5,
-          "minors": [
-            {
-              "minor": "센트럴 밸리 지역 대표",
-              "id": "cr-central-valley"
-            },
-            {
-              "minor": "Las Lajas",
-              "id": "cr-las-lajas"
-            },
-            {
-              "minor": "Volcán Azul",
-              "id": "cr-volcan-azul"
-            },
-            {
-              "minor": "Hacienda Sonora",
-              "id": "cr-hacienda-sonora"
-            },
-            {
-              "minor": "Finca Rosa Blanca",
-              "id": "cr-finca-rosa-blanca"
-            }
-          ]
-        },
-        {
-          "medium": "웨스트 밸리",
-          "count": 4,
-          "minors": [
-            {
-              "minor": "Sumava de Lourdes",
-              "id": "cr-sumava"
-            },
-            {
-              "minor": "웨스트밸리 지역 대표",
-              "id": "cr-west-valley"
-            },
-            {
-              "minor": "Finca Génesis / Génesis Micromill",
-              "id": "cr-finca-genesis"
-            },
-            {
-              "minor": "비스타 알 바예 (Vista al Valle SL48)",
-              "id": "cr-vista-al-valle"
-            }
-          ]
-        },
-        {
-          "medium": "투리알바",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Aquiares Estate",
-              "id": "cr-aquiares"
-            }
-          ]
-        },
-        {
-          "medium": "트레스 리오스",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "트레스 리오스 지역 대표",
-              "id": "cr-tres-rios"
             }
           ]
         }
@@ -1489,7 +1508,7 @@
     },
     {
       "major": "🇬🇹 과테말라",
-      "count": 16,
+      "count": 17,
       "country": "과테말라",
       "flag": "🇬🇹",
       "mediums": [
@@ -1574,6 +1593,16 @@
             {
               "minor": "Finca Santa Felisa",
               "id": "gt-santa-felisa"
+            }
+          ]
+        },
+        {
+          "medium": "팔렌시아",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Finca El Socorro",
+              "id": "gt-el-socorro"
             }
           ]
         },
@@ -1878,6 +1907,106 @@
       ]
     },
     {
+      "major": "🇸🇻 엘살바도르",
+      "count": 14,
+      "country": "엘살바도르",
+      "flag": "🇸🇻",
+      "mediums": [
+        {
+          "medium": "아파네카",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "Finca Santa Leticia",
+              "id": "sv-santa-leticia"
+            },
+            {
+              "minor": "Finca Himalaya",
+              "id": "sv-finca-himalaya"
+            },
+            {
+              "minor": "Finca La Pacaya",
+              "id": "sv-la-pacaya"
+            },
+            {
+              "minor": "Las Brumas",
+              "id": "sv-las-brumas"
+            }
+          ]
+        },
+        {
+          "medium": "산타 아나",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "산타 아나 지역 대표",
+              "id": "sv-santa-ana"
+            },
+            {
+              "minor": "Finca Kilimanjaro",
+              "id": "sv-finca-kilimanjaro"
+            },
+            {
+              "minor": "Finca El Manzano / Beneficio El Manzano",
+              "id": "sv-el-manzano"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Los Naranjos",
+              "id": "sv-los-naranjos"
+            },
+            {
+              "minor": "Noruega",
+              "id": "sv-noruega"
+            }
+          ]
+        },
+        {
+          "medium": "알로테펙-메타판",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Finca Las Duanas",
+              "id": "sv-las-duanas"
+            },
+            {
+              "minor": "Finca El Conacaste",
+              "id": "sv-el-conacaste"
+            }
+          ]
+        },
+        {
+          "medium": "찰라테낭고",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Finca Santa Rosa",
+              "id": "sv-santa-rosa"
+            },
+            {
+              "minor": "La Bendicion",
+              "id": "sv-la-bendicion"
+            }
+          ]
+        },
+        {
+          "medium": "산 살바도르 화산",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Finca Las Mercedes",
+              "id": "sv-las-mercedes"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇾🇪 예멘",
       "count": 14,
       "country": "예멘",
@@ -1960,102 +2089,6 @@
             {
               "minor": "Bani Matar 테라스 소농",
               "id": "ye-mocha-matari"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇸🇻 엘살바도르",
-      "count": 13,
-      "country": "엘살바도르",
-      "flag": "🇸🇻",
-      "mediums": [
-        {
-          "medium": "아파네카",
-          "count": 4,
-          "minors": [
-            {
-              "minor": "Finca Santa Leticia",
-              "id": "sv-santa-leticia"
-            },
-            {
-              "minor": "Finca Himalaya",
-              "id": "sv-finca-himalaya"
-            },
-            {
-              "minor": "Finca La Pacaya",
-              "id": "sv-la-pacaya"
-            },
-            {
-              "minor": "Las Brumas",
-              "id": "sv-las-brumas"
-            }
-          ]
-        },
-        {
-          "medium": "산타 아나",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "산타 아나 지역 대표",
-              "id": "sv-santa-ana"
-            },
-            {
-              "minor": "Finca Kilimanjaro",
-              "id": "sv-finca-kilimanjaro"
-            },
-            {
-              "minor": "Finca El Manzano / Beneficio El Manzano",
-              "id": "sv-el-manzano"
-            }
-          ]
-        },
-        {
-          "medium": "미확인",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Los Naranjos",
-              "id": "sv-los-naranjos"
-            },
-            {
-              "minor": "Noruega",
-              "id": "sv-noruega"
-            }
-          ]
-        },
-        {
-          "medium": "찰라테낭고",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Finca Santa Rosa",
-              "id": "sv-santa-rosa"
-            },
-            {
-              "minor": "La Bendicion",
-              "id": "sv-la-bendicion"
-            }
-          ]
-        },
-        {
-          "medium": "산 살바도르 화산",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Finca Las Mercedes",
-              "id": "sv-las-mercedes"
-            }
-          ]
-        },
-        {
-          "medium": "알로테펙-메타판",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Finca Las Duanas",
-              "id": "sv-las-duanas"
             }
           ]
         }
@@ -2307,7 +2340,7 @@
       "mediums": [
         {
           "medium": "누에바 세고비아",
-          "count": 4,
+          "count": 6,
           "minors": [
             {
               "minor": "Finca Un Regalo de Dios",
@@ -2322,8 +2355,16 @@
               "id": "ni-finca-elite"
             },
             {
+              "minor": "Los Alpes",
+              "id": "ni-los-alpes"
+            },
+            {
               "minor": "La Esperanza",
               "id": "ni-la-esperanza-zavala"
+            },
+            {
+              "minor": "El Porvenir",
+              "id": "ni-el-porvenir"
             }
           ]
         },
@@ -2338,20 +2379,6 @@
             {
               "minor": "Solidaridad",
               "id": "ni-solidaridad"
-            }
-          ]
-        },
-        {
-          "medium": "미확인",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Los Alpes",
-              "id": "ni-los-alpes"
-            },
-            {
-              "minor": "El Porvenir",
-              "id": "ni-el-porvenir"
             }
           ]
         },
@@ -10795,10 +10822,10 @@
       "major": "🇳🇮 니카라과",
       "country": "니카라과",
       "flag": "🇳🇮",
-      "medium": "미확인",
+      "medium": "누에바 세고비아",
       "minor": "Los Alpes",
       "minor_kind": "farm",
-      "region_farm": "미확인 · Los Alpes",
+      "region_farm": "누에바 세고비아 · Los Alpes",
       "farm_station": "Los Alpes",
       "altitude_m": "미확인",
       "varieties": "Geisha",
@@ -10813,25 +10840,25 @@
       "degassing_days_recommended": "미확인",
       "roast_date_slot": "roast_date",
       "purpose": "미확인",
-      "search_text": "🇳🇮 니카라과 니카라과 🇳🇮 미확인 los alpes farm 미확인 · los alpes geisha washed 미확인 미확인 미확인 미확인 roast_date",
+      "search_text": "🇳🇮 니카라과 니카라과 🇳🇮 누에바 세고비아 los alpes farm 누에바 세고비아 · los alpes 미확인 geisha washed 미확인 미확인 미확인 미확인 roast_date",
       "entity_type": "farm",
-      "canonical_key": "ni||los-alpes",
+      "canonical_key": "ni|nueva-segovia|los-alpes",
       "verification_status": "L2_CROSS_CHECKED",
       "source_tier": "기관",
-      "source_urls": "[1차|집계·2차 보도(기관 원본 아님)] https://www.topratecoffee.com/coffees/finca-elite-geisha-honey-mozonte-nicaragua/\n[2차|ACE + 국가기관 CONATRADEC] https://allianceforcoffeeexcellence.org/nicaragua-2025/\n[2차|ACE + 국가기관 CONATRADEC] https://conatradec.net/certamen-taza-de-excelencia-nicaragua-2025/",
-      "field_sources": "사실(품종·고도·가공)=농장 우선 / 등급·점수=기관 우선. 1차 출처: 집계·2차 보도(기관 원본 아님) / 2차 검증: ACE + 국가기관 CONATRADEC",
-      "last_checked_at": "2026-12-22",
-      "next_check_at": "2027-01-21",
-      "content_hash": "e78785a28617b297",
+      "source_urls": "[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/nicaragua-2025/\n[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/nicaragua-2026/\n[1차|기관 공식(ACE/CoE)] https://conatradec.net/certamen-taza-de-excelencia-nicaragua-2025/",
+      "field_sources": "지역·품종·가공·점수=ACE+CONATRADEC",
+      "last_checked_at": "2026-12-28",
+      "next_check_at": "2027-01-27",
+      "content_hash": "6d88c3678e9c3660",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Los Alpes",
-      "grade_score": "CoE Nicaragua 2025 90.14",
-      "source_grade": "집계·2차 보도(기관 원본 아님)",
+      "alias": "법인 Inversiones Valladarez Acevedo S.A",
+      "grade_score": "CoE Nicaragua 2025 Washed 4위 90.14 / 2026 Natural & Honey 1위 92.00 (1A/1B, Dipilto)",
+      "source_grade": "기관 공식(ACE/CoE)",
       "verify_source": "ACE + 국가기관 CONATRADEC",
       "verify_url": "https://allianceforcoffeeexcellence.org/nicaragua-2025/ ; https://conatradec.net/certamen-taza-de-excelencia-nicaragua-2025/",
-      "verify_note": "농장·Nueva Segovia·Geisha·Washed·4위90.14 일치",
-      "candidate_note": "ACE 원본 대조 필요",
+      "verify_note": "2026-12-28 보강: 지역·2026 1위 92.00 병기, 출처 정본 교체. L2 유지",
+      "candidate_note": "ni-buenos-aires와 동일 법인 별도 농장. 출처URL의 집계 보도를 ACE 정본으로 교체",
       "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
       "lot": {
         "auction": "CoE Nicaragua",
@@ -12127,7 +12154,7 @@
       "region_farm": "Mataquescuintla, Jalapa · El Morito",
       "farm_station": "El Morito",
       "altitude_m": "미확인",
-      "varieties": "미확인",
+      "varieties": "Geisha",
       "processes": "Washed",
       "roast_level_default": "미확인",
       "roast_notes": {
@@ -12139,25 +12166,25 @@
       "degassing_days_recommended": "미확인",
       "roast_date_slot": "roast_date",
       "purpose": "미확인",
-      "search_text": "🇬🇹 과테말라 과테말라 🇬🇹 할라파 el morito farm mataquescuintla, jalapa · el morito 미확인 washed 미확인 미확인 미확인 미확인 roast_date",
+      "search_text": "🇬🇹 과테말라 과테말라 🇬🇹 할라파 el morito farm mataquescuintla, jalapa · el morito 미확인 geisha washed 미확인 미확인 미확인 미확인 roast_date",
       "entity_type": "farm",
-      "canonical_key": "gt||el-morito",
+      "canonical_key": "gt|mataquescuintla-jalapa|el-morito",
       "verification_status": "L2_CROSS_CHECKED",
-      "source_tier": "협회",
+      "source_tier": "기관",
       "source_urls": "[1차|기관 공식(ACE/CoE)] https://farmdirectory.cupofexcellence.org/listing/2-el-morito-guatemala-2025-wet/\n[2차|ACE + 국가협회 Anacafé] https://www.anacafe.org/subasta-cup-of-excellence-2025/",
-      "field_sources": "사실(품종·고도·가공)=농장 우선 / 등급·점수=기관 우선. 1차 출처: 기관 공식(ACE/CoE) / 2차 검증: ACE + 국가협회 Anacafé",
-      "last_checked_at": "2026-12-22",
-      "next_check_at": "2027-01-21",
-      "content_hash": "68a0d684b973f65d",
+      "field_sources": "지역·품종·가공·점수=ACE+Anacafé",
+      "last_checked_at": "2026-12-28",
+      "next_check_at": "2027-01-27",
+      "content_hash": "5e3941ffdabb79cc",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "El Morito",
-      "grade_score": "CoE Guatemala 2025 Exotic Washed 2위 90.9 Presidential",
+      "alias": "생산자 Jose Roberto Monterroso Pineda",
+      "grade_score": "CoE Guatemala 2025 Exotic Washed 2위 90.90 Presidential / 2026 Washed 2위 90.75",
       "source_grade": "기관 공식(ACE/CoE)",
       "verify_source": "ACE + 국가협회 Anacafé",
       "verify_url": "https://www.anacafe.org/subasta-cup-of-excellence-2025/",
-      "verify_note": "농장·Jalapa·90.90·Exotic Washed 일치",
-      "candidate_note": "",
+      "verify_note": "2026-12-28 보강: 품종 Geisha·생산자·2026 기록 반영. L2 유지",
+      "candidate_note": "생산자 Jose Roberto Monterroso Pineda. gt-morelia-monterroso와 동일 생산자 별도 농장. 2026 Washed 2위 90.75 (Jalapa)",
       "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
       "lot": {
         "auction": "CoE Guatemala",
@@ -12631,13 +12658,13 @@
       "major": "🇳🇮 니카라과",
       "country": "니카라과",
       "flag": "🇳🇮",
-      "medium": "미확인",
+      "medium": "누에바 세고비아",
       "minor": "El Porvenir",
       "minor_kind": "farm",
-      "region_farm": "미확인 · El Porvenir",
+      "region_farm": "누에바 세고비아 · El Porvenir",
       "farm_station": "El Porvenir",
       "altitude_m": "미확인",
-      "varieties": "미확인",
+      "varieties": "Maragogype",
       "processes": "Washed",
       "roast_level_default": "미확인",
       "roast_notes": {
@@ -12649,25 +12676,25 @@
       "degassing_days_recommended": "미확인",
       "roast_date_slot": "roast_date",
       "purpose": "미확인",
-      "search_text": "🇳🇮 니카라과 니카라과 🇳🇮 미확인 el porvenir farm 미확인 · el porvenir washed 미확인 미확인 미확인 미확인 roast_date",
+      "search_text": "🇳🇮 니카라과 니카라과 🇳🇮 누에바 세고비아 el porvenir farm 누에바 세고비아 · el porvenir 미확인 maragogype washed 미확인 미확인 미확인 미확인 roast_date",
       "entity_type": "farm",
-      "canonical_key": "ni||el-porvenir",
+      "canonical_key": "ni|nueva-segovia|el-porvenir-marin-rodriguez",
       "verification_status": "L2_CROSS_CHECKED",
       "source_tier": "기관",
       "source_urls": "[1차|기관 공식(ACE/CoE)] https://farmdirectory.cupofexcellence.org/listings/page/63/\n[2차|ACE + 국가기관 CONATRADEC] https://conatradec.net/certamen-taza-de-excelencia-nicaragua-2025/",
-      "field_sources": "사실(품종·고도·가공)=농장 우선 / 등급·점수=기관 우선. 1차 출처: 기관 공식(ACE/CoE) / 2차 검증: ACE + 국가기관 CONATRADEC",
-      "last_checked_at": "2026-12-22",
-      "next_check_at": "2027-01-21",
-      "content_hash": "d0ff4d770528612e",
+      "field_sources": "지역·품종·가공·점수=ACE+CONATRADEC",
+      "last_checked_at": "2026-12-28",
+      "next_check_at": "2027-01-27",
+      "content_hash": "4374149205b7771e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "El Porvenir",
+      "alias": "생산자 Martha Margarita Marín Rodríguez",
       "grade_score": "CoE Nicaragua 2025 Washed 3위 90.45 Presidential",
       "source_grade": "기관 공식(ACE/CoE)",
       "verify_source": "ACE + 국가기관 CONATRADEC",
       "verify_url": "https://conatradec.net/certamen-taza-de-excelencia-nicaragua-2025/",
-      "verify_note": "생산자 Martha Margarita Marín Rodríguez로 특정, 동명 해소·3위90.45 일치",
-      "candidate_note": "동명 다수, 생산자 확인 전 승격 금지",
+      "verify_note": "2026-12-28 보강: 지역 Nueva Segovia·품종 Maragogype·생산자 본 필드 반영(ACE 2025 표, 클로드 확인). L2 유지",
+      "candidate_note": "생산자 Martha Margarita Marín Rodríguez로 특정된 El Porvenir. 동명 ni-el-porvenir-ortez(Sergio Noe Ortez Ortez)와 분리, 병합 금지",
       "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
       "lot": {
         "auction": "CoE Nicaragua",
@@ -15452,19 +15479,19 @@
       "canonical_key": "pe||finca-la-ponderosa",
       "verification_status": "L2_CROSS_CHECKED",
       "source_tier": "협회",
-      "source_urls": "[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/peru-2026/\n[2차|ACE Farm Directory] https://farmdirectory.cupofexcellence.org/listing/3-finca-la-ponderosa-peru-2026/",
+      "source_urls": "[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/peru-2026/\n[2차|ACE Farm Directory] https://farmdirectory.cupofexcellence.org/listing/3-finca-la-ponderosa-peru-2026/\n[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/peru-2025/",
       "field_sources": "사실(품종·가공·점수·순위·낙찰)=기관 공식 ACE/CoE 우선 / 농장 세부=ACE Farm Directory·농장 자료 우선(없으면 미확인)",
       "last_checked_at": "2026-12-24",
       "next_check_at": "2027-01-23",
       "content_hash": "ebb709eeabb421f8",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca La Ponderosa",
-      "grade_score": "CoE Peru 2026 3위 90.93 Presidential",
+      "alias": "Finca La Ponderosa · Finca La Ponderoza (2025 ACE 표기)",
+      "grade_score": "CoE Peru 2026 3위 90.93 Presidential / CoE Peru 2025 2위 90.42 (2A/2B)",
       "source_grade": "기관 공식(ACE/CoE)",
       "verify_source": "ACE/CoE 결과 + ACE Farm Directory",
       "verify_url": "https://farmdirectory.cupofexcellence.org/listing/3-finca-la-ponderosa-peru-2026/",
-      "verify_note": "CoE Peru 2026 3위 90.93 Presidential · Dreyde Perez Delgado · Geisha · Washed · Cajamarca — ACE 결과 확인. 2025 2위 \"Finca La Ponderoza\"(90.42)와 같은 생산자·철자 차이.",
+      "verify_note": "CoE Peru 2026 3위 90.93 Presidential · Dreyde Perez Delgado · Geisha · Washed · Cajamarca — ACE 결과 확인. 2025 2위 \"Finca La Ponderoza\"(90.42)와 같은 생산자·철자 차이. 2026-12-28 보강: CoE Peru 2025 2위 90.42(2A/2B) 이력 병기(ACE Peru 2025 결과).",
       "candidate_note": "",
       "next_step": "",
       "lot": {
@@ -20692,6 +20719,138 @@
       "verify_note": "L2 승격(2026-12-27 마스터 결정: Bioma 연결 수용). CoE 기록+Bioma 농장 공식 핵심 스펙 일치, BSCA·ACE·ApexBrasil은 같은 CoE 기록이라 독립 1곳으로 계상",
       "candidate_note": "생산자 Marcelo Assis Nogueira. 동명 농장과 분리. BSCA·ACE·ApexBrasil은 같은 CoE 기록이라 독립 3곳 아님(클로드 지적·쪼잉 확인). Bioma 농장 공식에 Campos Altos·1200m·Marcelo Assis·Arara·CoE 2025 1위 91.37 일치하나 Fazenda Água Limpa 명칭 미기재, 페이지에 편집 메모 잔존. 2026-12-27 마스터 결정(최선)으로 Bioma 연결 수용, L2_CROSS_CHECKED 승격",
       "next_step": "L2 유지: 농장 공식 명칭 직접 확인 시 L3 검토"
+    },
+    {
+      "id": "gt-el-socorro",
+      "major": "🇬🇹 과테말라",
+      "country": "과테말라",
+      "flag": "🇬🇹",
+      "medium": "팔렌시아",
+      "minor": "Finca El Socorro",
+      "minor_kind": "farm",
+      "region_farm": "Palencia · Finca El Socorro (생산자 Juan Diego De la Cerda Bianchi, Cercol S.A.)",
+      "farm_station": "Finca El Socorro (생산자 Juan Diego De la Cerda Bianchi, Cercol S.A.)",
+      "altitude_m": "1850",
+      "varieties": "Geisha (농장 공식 Orange/Red Gesha 등 12품종)",
+      "processes": "Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇬🇹 과테말라 과테말라 🇬🇹 팔렌시아 finca el socorro farm palencia · finca el socorro (생산자 juan diego de la cerda bianchi, cercol s.a.) finca el socorro (생산자 juan diego de la cerda bianchi, cercol s.a.) 1850 geisha (농장 공식 orange/red gesha 등 12품종) washed 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "gt|palencia|finca-el-socorro",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "기관",
+      "source_urls": "[1차|농장 공식 + 기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/guatemala-2025/\n[1차|농장 공식 + 기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/guatemala-2026/\n[1차|농장 공식 + 기관 공식(ACE/CoE)] https://dlccoffee.com/\n[1차|농장 공식 + 기관 공식(ACE/CoE)] https://elsocorrocoffee.com/varieties/",
+      "field_sources": "지역·품종·가공=ACE+농장 공식 / 고도=ACE 단독 / 점수=ACE",
+      "last_checked_at": "2026-12-28",
+      "next_check_at": "2027-01-27",
+      "content_hash": "51199883128b07ce",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "CoE Guatemala 2025 Exotic Washed 3위 90.65 / 2026 Washed 3위 90.57",
+      "source_grade": "농장 공식 + 기관 공식(ACE/CoE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/guatemala-2025/ ; https://allianceforcoffeeexcellence.org/guatemala-2026/ ; https://dlccoffee.com/ ; https://elsocorrocoffee.com/varieties/",
+      "verify_note": "개별 농장·자체 습식 밀. ACE+농장 공식에서 지역·농장·품종·가공 일치로 L3(클로드 조건부 인정). 고도 1850m는 ACE Legends 단독, 면적은 농장 커피 150ha+보호림 350ha vs ACE 700ha 병기, conflict_flag 없음",
+      "candidate_note": "개별 농장·자체 습식 밀. ACE+농장 공식에서 지역·농장·품종·가공 일치로 L3(클로드 조건부 인정). 고도 1850m는 ACE Legends 단독, 면적은 농장 커피 150ha+보호림 350ha vs ACE 700ha 병기, conflict_flag 없음",
+      "next_step": "L3 유지: next_check_at 재확인"
+    },
+    {
+      "id": "sv-el-conacaste",
+      "major": "🇸🇻 엘살바도르",
+      "country": "엘살바도르",
+      "flag": "🇸🇻",
+      "medium": "알로테펙-메타판",
+      "minor": "Finca El Conacaste",
+      "minor_kind": "farm",
+      "region_farm": "Alotepec-Metapan (농장 공식 El Trifinio·Montecristo 인접) · Finca El Conacaste (Finca El Conacaste, S.A. De C.V.)",
+      "farm_station": "Finca El Conacaste (Finca El Conacaste, S.A. De C.V.)",
+      "altitude_m": "1400-1800",
+      "varieties": "Geisha (농장 공식 Gesha·Java·Yellow Bourbon)",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇸🇻 엘살바도르 엘살바도르 🇸🇻 알로테펙-메타판 finca el conacaste farm alotepec-metapan (농장 공식 el trifinio·montecristo 인접) · finca el conacaste (finca el conacaste, s.a. de c.v.) finca el conacaste (finca el conacaste, s.a. de c.v.) 1400-1800 geisha (농장 공식 gesha·java·yellow bourbon) natural 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "sv|alotepec-metapan|finca-el-conacaste",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "기관",
+      "source_urls": "[1차|농장 공식 + 기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/el-salvador-2025/\n[1차|농장 공식 + 기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/el-salvador-2026/\n[1차|농장 공식 + 기관 공식(ACE/CoE)] https://www.fincaelconacaste.com/about-us\n[1차|농장 공식 + 기관 공식(ACE/CoE)] https://www.fincaelconacaste.com/lots",
+      "field_sources": "고도·품종=농장 공식 / 점수=ACE / 지역=ACE+농장 공식 간접",
+      "last_checked_at": "2026-12-28",
+      "next_check_at": "2027-01-27",
+      "content_hash": "27a6638a6c3a5efc",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "CoE El Salvador 2025 Natural 3위 89.52 / 2026 Natural 2위 91.48 Presidential",
+      "source_grade": "농장 공식 + 기관 공식(ACE/CoE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/el-salvador-2025/ ; https://allianceforcoffeeexcellence.org/el-salvador-2026/ ; https://www.fincaelconacaste.com/about-us ; https://www.fincaelconacaste.com/lots",
+      "verify_note": "개별 농장 150ha+(/about-us 약 210ha 매입 병기), 1996-97 조림·2014 첫 식재. ACE+농장 공식 법인명·품종·가공·수상·고도 일치로 L3. 지역 일치는 농장 공식에 Alotepec-Metapán 문구 없어 간접 일치",
+      "candidate_note": "개별 농장 150ha+(/about-us 약 210ha 매입 병기), 1996-97 조림·2014 첫 식재. ACE+농장 공식 법인명·품종·가공·수상·고도 일치로 L3. 지역 일치는 농장 공식에 Alotepec-Metapán 문구 없어 간접 일치",
+      "next_step": "L3 유지: next_check_at 재확인"
+    },
+    {
+      "id": "cr-rio-blanco",
+      "major": "🇨🇷 코스타리카",
+      "country": "코스타리카",
+      "flag": "🇨🇷",
+      "medium": "따라주",
+      "minor": "Finca Río Blanco",
+      "minor_kind": "farm",
+      "region_farm": "Los Santos (농장 공식 Copey de Dota) · Finca Río Blanco (생산자 Alejandra Cordero Solano, familia Solís Cordero)",
+      "farm_station": "Finca Río Blanco (생산자 Alejandra Cordero Solano, familia Solís Cordero)",
+      "altitude_m": "1950",
+      "varieties": "Java (Washed 1위 랏) / Geisha (Honey 3위 랏)",
+      "processes": "Washed / Honey",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇷 코스타리카 코스타리카 🇨🇷 따라주 finca río blanco farm los santos (농장 공식 copey de dota) · finca río blanco (생산자 alejandra cordero solano, familia solís cordero) finca río blanco (생산자 alejandra cordero solano, familia solís cordero) 1950 java (washed 1위 랏) / geisha (honey 3위 랏) washed / honey 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "cr|los-santos|finca-rio-blanco",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "기관",
+      "source_urls": "[1차|농장 공식 + 기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/costa-rica-2026/\n[1차|농장 공식 + 기관 공식(ACE/CoE)] https://sagazcoffee.com/finca-rio-blanco/",
+      "field_sources": "고도·품종=농장 공식 / 점수·생산자=ACE",
+      "last_checked_at": "2026-12-28",
+      "next_check_at": "2027-01-27",
+      "content_hash": "ab68b49f5e3598bb",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "CoE Costa Rica 2026 Washed 1위 91.36 (1A/1B) / Honey-Natural 3위 90.61",
+      "source_grade": "농장 공식 + 기관 공식(ACE/CoE)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 교차검증",
+      "verify_url": "https://allianceforcoffeeexcellence.org/costa-rica-2026/ ; https://sagazcoffee.com/finca-rio-blanco/",
+      "verify_note": "개별 농장, 규모 미확인, 2022년 Solís Cordero 가문 인수. cr-finca-voo 자매 농장 별도 행. ACE+농장 공식 농장명·산지·품종·가공·1위 일치, 고도 농장 공식으로 L3. 개인 생산자명은 ACE 단독",
+      "candidate_note": "개별 농장, 규모 미확인, 2022년 Solís Cordero 가문 인수. cr-finca-voo 자매 농장 별도 행. ACE+농장 공식 농장명·산지·품종·가공·1위 일치, 고도 농장 공식으로 L3. 개인 생산자명은 ACE 단독",
+      "next_step": "L3 유지: next_check_at 재확인"
     }
   ]
 }

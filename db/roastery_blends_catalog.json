@@ -13,8 +13,9 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 68,
+      "total": 76,
       "by_major": {
+        "커피리브레 (Coffee Libre)": 6,
         "나무사이로 (Namusairo)": 5,
         "모모스커피 (Momos Coffee)": 4,
         "빈브라더스 (Bean Brothers)": 4,
@@ -31,10 +32,12 @@
         "센터커피 (Center Coffee)": 3,
         "커피몽타주 (Coffee Montage)": 3,
         "테라로사 (TERAROSA)": 3,
+        "La Cabra Coffee Roasters (라 카브라 · 덴마크 오르후스)": 2,
         "로우키 (Lowkey Coffee)": 2,
         "아노말리 커피 (Anomali Coffee · 인도네시아)": 2,
-        "커피리브레 (Coffee Libre)": 2,
         "펠트커피 (FELT Coffee)": 2,
+        "Friedhats Coffee Roasters (프리드햇츠 · 네덜란드 암스테르담)": 1,
+        "Gardelli Specialty Coffees (가르델리 · 이탈리아 포를리)": 1,
         "Kurasu Kyoto (쿠라스 교토)": 1,
         "Market Lane Coffee (마켓 레인 · 멜버른)": 1,
         "Maruyama Coffee (마루야마 커피 · 나가노 가루이자와)": 1,
@@ -45,16 +48,16 @@
         "라이트": 2,
         "미디엄라이트": 6,
         "미디엄": 15,
-        "미디엄다크": 12,
-        "다크": 10,
-        "미확인": 23
+        "미디엄다크": 15,
+        "다크": 11,
+        "미확인": 27
       },
-      "composition_disclosed": 55,
+      "composition_disclosed": 62,
       "by_disclosure_level": {
-        "full_ratio": 36,
-        "undisclosed": 13,
-        "partial_other": 2,
-        "components_only": 17
+        "full_ratio": 39,
+        "undisclosed": 14,
+        "partial_other": 3,
+        "components_only": 20
       }
     },
     "fields": {
@@ -73,6 +76,60 @@
     "policy": "확인되지 않은 배합 비율·배전도는 추측하지 않고 '미확인'으로 표기. 판매처 상품정보고시(원산지)는 로스터리가 신고한 값이라 준공식으로 취급하고 notes에 출처를 밝힘."
   },
   "taxonomy": [
+    {
+      "major": "커피리브레 (Coffee Libre)",
+      "count": 6,
+      "mediums": [
+        {
+          "medium": "미디엄다크",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "2026 크리스마스 블렌드 원두 (2026 Christmas Blend)",
+              "id": "libre-christmas-blend-2026"
+            },
+            {
+              "minor": "버티고 (Vertigo)",
+              "id": "libre-vertigo"
+            },
+            {
+              "minor": "나이트호크 (NightHawks) — 디카페인 블렌드",
+              "id": "libre-nighthawks"
+            }
+          ]
+        },
+        {
+          "medium": "다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "다크리브레 (Dark Libre)",
+              "id": "libre-dark-libre"
+            }
+          ]
+        },
+        {
+          "medium": "미디엄",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "노 서프라이즈 (No Surprises)",
+              "id": "libre-no-surprises"
+            }
+          ]
+        },
+        {
+          "medium": "미디엄라이트",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "배드 블러드 (Bad Blood)",
+              "id": "libre-bad-blood"
+            }
+          ]
+        }
+      ]
+    },
     {
       "major": "나무사이로 (Namusairo)",
       "count": 5,
@@ -618,6 +675,26 @@
       ]
     },
     {
+      "major": "La Cabra Coffee Roasters (라 카브라 · 덴마크 오르후스)",
+      "count": 2,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Terra — Profiles (250g)",
+              "id": "lacabra-terra"
+            },
+            {
+              "minor": "Luna — Profiles (250g)",
+              "id": "lacabra-luna"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "로우키 (Lowkey Coffee)",
       "count": 2,
       "mediums": [
@@ -658,32 +735,6 @@
       ]
     },
     {
-      "major": "커피리브레 (Coffee Libre)",
-      "count": 2,
-      "mediums": [
-        {
-          "medium": "미디엄",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "노 서프라이즈 (No Surprises)",
-              "id": "libre-no-surprises"
-            }
-          ]
-        },
-        {
-          "medium": "미디엄라이트",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "배드 블러드 (Bad Blood)",
-              "id": "libre-bad-blood"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "major": "펠트커피 (FELT Coffee)",
       "count": 2,
       "mediums": [
@@ -704,6 +755,38 @@
             {
               "minor": "시즈널 에스프레소 블렌드 (Seasonal Espresso Blend)",
               "id": "felt-seasonal-espresso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Friedhats Coffee Roasters (프리드햇츠 · 네덜란드 암스테르담)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Friedhats Blend (1kg)",
+              "id": "friedhats-blend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Gardelli Specialty Coffees (가르델리 · 이탈리아 포를리)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Cignobianco® signature espresso blend",
+              "id": "gardelli-cignobianco"
             }
           ]
         }
@@ -3442,6 +3525,345 @@
       "official_url": "https://shop.tastycoffee.ru/coffee/christmas-blend-2027",
       "notes": "Tasty Coffee가 매년 11월 내는 연말 한정 블렌드(12년 전통). 올해 이름을 'X-mas Blend'로 바꿨다고 본문에 표기(URL·상품명은 Christmas Blend 2027). 250g 919 ₽ · 드립백 5개입·Nespresso 캡슐 병행 · 로스터 LORING S70 PEREGRINE · 카페인 0.9–1.7%. 출처: shop.tastycoffee.ru/coffee/christmas-blend-2027 (2026-12-26 확인).",
       "search_text": "tasty coffee (러시아) 미확인 christmas blend 2027 / x-mas blend (2026-11 발매) 옴니(omni) — 에스프레소·필터 겸용 브라질 내추럴 50% + 과테말라 워시드 50% (공식) true 헤이즐넛 · 오렌지 · 코코아 파우더 에스프레소 · 푸어오버 · 프렌치프레스 · 모카포트 · 에어로프레스 등 옴니(공식 추천 목록) 미확인 (공식 스케일만 제시) tasty coffee가 매년 11월 내는 연말 한정 블렌드(12년 전통). 올해 이름을 'x-mas blend'로 바꿨다고 본문에 표기(url·상품명은 christmas blend 2027). 250g 919 ₽ · 드립백 5개입·nespresso 캡슐 병행 · 로스터 loring s70 peregrine · 카페인 0.9–1.7%. 출처: shop.tastycoffee.ru/coffee/christmas-blend-2027 (2026-12-26 확인)."
+    },
+    {
+      "id": "lacabra-terra",
+      "major": "La Cabra Coffee Roasters (라 카브라 · 덴마크 오르후스)",
+      "medium": "미확인",
+      "minor": "Terra — Profiles (250g)",
+      "roastery": "La Cabra Coffee Roasters (라 카브라 · 덴마크 오르후스)",
+      "blend_name": "Terra — Profiles (250g)",
+      "roast_level": "미확인 (Profiles · 옴니로 판매 — 라 카브라는 전 제품 라이트 로스트 지향)",
+      "composition": "브라질 Campestre + 에티오피아 Ana Sora (덴마크 공식 2026-12-28) — 회전 랏 조합 · 미국 공식 사이트는 'Fazenda Pinheiro(브라질) + Ana Sora(에티오피아)' 표기",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "Campestre",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "Ana Sora",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "초콜릿 · 부드럽게 잘 익은 과일 (공식)",
+      "recommended_use": "편안한 필터 브루 · 달콤하고 둥근 에스프레소 · 각종 밀크 드링크 (공식)",
+      "body_acidity_balance": "초콜릿 노트·높은 단맛·부드러운 과일 — '편안한(comforting) 컵' (공식)",
+      "official_url": "https://lacabra.com/products/profiles-subscription",
+      "notes": "La Cabra 'Profiles' 상수(常數) 프로파일 블렌드 중 하나 — 회전하는 랏으로 같은 캐릭터 유지. 250g DKK 139(구독 ₩19.30 유럽 유통 2차) · 덴마크·미국 사이트의 현재 구성 랏이 다름(회전 랏) → conflicts. 출처: lacabra.com/pages/profiles-subscription · lacabra.com/collections/coffee (2026-12-28 확인).",
+      "search_text": "la cabra coffee roasters (라 카브라 · 덴마크 오르후스) 미확인 terra — profiles (250g) 미확인 (profiles · 옴니로 판매 — 라 카브라는 전 제품 라이트 로스트 지향) 브라질 campestre + 에티오피아 ana sora (덴마크 공식 2026-12-28) — 회전 랏 조합 · 미국 공식 사이트는 'fazenda pinheiro(브라질) + ana sora(에티오피아)' 표기 true 초콜릿 · 부드럽게 잘 익은 과일 (공식) 편안한 필터 브루 · 달콤하고 둥근 에스프레소 · 각종 밀크 드링크 (공식) 초콜릿 노트·높은 단맛·부드러운 과일 — '편안한(comforting) 컵' (공식) la cabra 'profiles' 상수(常數) 프로파일 블렌드 중 하나 — 회전하는 랏으로 같은 캐릭터 유지. 250g dkk 139(구독 ₩19.30 유럽 유통 2차) · 덴마크·미국 사이트의 현재 구성 랏이 다름(회전 랏) → conflicts. 출처: lacabra.com/pages/profiles-subscription · lacabra.com/collections/coffee (2026-12-28 확인)."
+    },
+    {
+      "id": "lacabra-luna",
+      "major": "La Cabra Coffee Roasters (라 카브라 · 덴마크 오르후스)",
+      "medium": "미확인",
+      "minor": "Luna — Profiles (250g)",
+      "roastery": "La Cabra Coffee Roasters (라 카브라 · 덴마크 오르후스)",
+      "blend_name": "Luna — Profiles (250g)",
+      "roast_level": "미확인 (옴니)",
+      "composition": "케냐 Kainamui + 콜롬비아 Alto Naranjal (덴마크 공식 2026-12-28) — 미국 공식 사이트는 'Kii(케냐) + Luis Camacho Bourbon(콜롬비아)' 표기",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "케냐",
+          "region": "",
+          "farm": "Kainamui",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "Alto Naranjal",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "신선한 과일 · 산미 · 깊은 단맛 (공식)",
+      "recommended_use": "더 쥬시한 필터 브루 · 밝은 에스프레소 · 작은 밀크 드링크 (공식)",
+      "body_acidity_balance": "Terra보다 더 높은 산미·신선한 과일 · 통합된 구조와 깊은 단맛 (공식)",
+      "official_url": "https://lacabra.com/products/profiles-subscription",
+      "notes": "La Cabra Profiles 2종 중 밝은 쪽. 250g DKK 139. 구 페이지 문구는 '워시드 에티오피아·과테말라·코스타리카 조합'으로 추천 → 현재 구성과 다름(회전 랏) → conflicts. 출처: lacabra.com (2026-12-28 확인).",
+      "search_text": "la cabra coffee roasters (라 카브라 · 덴마크 오르후스) 미확인 luna — profiles (250g) 미확인 (옴니) 케냐 kainamui + 콜롬비아 alto naranjal (덴마크 공식 2026-12-28) — 미국 공식 사이트는 'kii(케냐) + luis camacho bourbon(콜롬비아)' 표기 true 신선한 과일 · 산미 · 깊은 단맛 (공식) 더 쥬시한 필터 브루 · 밝은 에스프레소 · 작은 밀크 드링크 (공식) terra보다 더 높은 산미·신선한 과일 · 통합된 구조와 깊은 단맛 (공식) la cabra profiles 2종 중 밝은 쪽. 250g dkk 139. 구 페이지 문구는 '워시드 에티오피아·과테말라·코스타리카 조합'으로 추천 → 현재 구성과 다름(회전 랏) → conflicts. 출처: lacabra.com (2026-12-28 확인)."
+    },
+    {
+      "id": "friedhats-blend",
+      "major": "Friedhats Coffee Roasters (프리드햇츠 · 네덜란드 암스테르담)",
+      "medium": "미확인",
+      "minor": "Friedhats Blend (1kg)",
+      "roastery": "Friedhats Coffee Roasters (프리드햇츠 · 네덜란드 암스테르담)",
+      "blend_name": "Friedhats Blend (1kg)",
+      "roast_level": "에스프레소 (공식: Espresso 로스트만)",
+      "composition": "브라질 50% + 에티오피아 50% (공식 제품 페이지 2026-12-28) — 이전 페이지 문구는 '66% Brazil, 34% Ethiopia Natural'",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "미확인 (공식 페이지 미표기; 2차 BeanHoard 'Chocolate · Hazelnut · Cherry')",
+      "recommended_use": "에스프레소 전용 — 1kg 호레카(HORECA) 규격 (공식)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://friedhats.com/products/friedhats-blend",
+      "notes": "네덜란드 2022 브루어스컵 챔피언 Lex Wenneker가 운영. 1kg $42 · 구독(NL·BE·LU·DE 한정) · '현재 보유 생두로 항상 제조'. 50:50 ↔ 66:34 표기 이력 상충 → conflicts. 출처: friedhats.com/products/friedhats-blend (2026-12-28 확인).",
+      "search_text": "friedhats coffee roasters (프리드햇츠 · 네덜란드 암스테르담) 미확인 friedhats blend (1kg) 에스프레소 (공식: espresso 로스트만) 브라질 50% + 에티오피아 50% (공식 제품 페이지 2026-12-28) — 이전 페이지 문구는 '66% brazil, 34% ethiopia natural' true 미확인 (공식 페이지 미표기; 2차 beanhoard 'chocolate · hazelnut · cherry') 에스프레소 전용 — 1kg 호레카(horeca) 규격 (공식) 네덜란드 2022 브루어스컵 챔피언 lex wenneker가 운영. 1kg $42 · 구독(nl·be·lu·de 한정) · '현재 보유 생두로 항상 제조'. 50:50 ↔ 66:34 표기 이력 상충 → conflicts. 출처: friedhats.com/products/friedhats-blend (2026-12-28 확인)."
+    },
+    {
+      "id": "gardelli-cignobianco",
+      "major": "Gardelli Specialty Coffees (가르델리 · 이탈리아 포를리)",
+      "medium": "미확인",
+      "minor": "Cignobianco® signature espresso blend",
+      "roastery": "Gardelli Specialty Coffees (가르델리 · 이탈리아 포를리)",
+      "blend_name": "Cignobianco® signature espresso blend",
+      "roast_level": "미확인 (로스팅 월드 챔피언 Rubens Gardelli — 싱글 로스트로 에스프레소·필터 겸용 철학, 이 블렌드는 에스프레소용 권장)",
+      "composition": "브라질 Minas Gerais (Natural · Catuai) + 에티오피아 Sidamo (Washed · Heirlooms) · 1400~2050m · 소규모 여러 농가 (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "Minas Gerais",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "Sidamo",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "1400~2050m",
+          "matchLevel": "other"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "소규모 여러 농가",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "밀크초콜릿 · 아몬드 · 자두 · 캐러멜 (공식)",
+      "recommended_use": "에스프레소 전용 (공식 추천: 17/18g → 컵당 17/18g · 25~30초 · 94~95℃)",
+      "body_acidity_balance": "균형 잡힌 단맛 · 'White Swan' 컨셉 (공식)",
+      "official_url": "https://shop.gardellicoffee.com/coffees/58-66-cignobianco-signature-espresso-blend",
+      "notes": "€14.50 · 가르델리의 유일한 시그니처·에스프레소 블렌드. 과거 버전(2015 케냐 Zahabu+브라질, 2022 GUSTATORY 과테말라+에티오피아)과 현재 브라질+에티오피아가 다름 → conflicts. 출처: shop.gardellicoffee.com (2026-12-28 확인).",
+      "search_text": "gardelli specialty coffees (가르델리 · 이탈리아 포를리) 미확인 cignobianco® signature espresso blend 미확인 (로스팅 월드 챔피언 rubens gardelli — 싱글 로스트로 에스프레소·필터 겸용 철학, 이 블렌드는 에스프레소용 권장) 브라질 minas gerais (natural · catuai) + 에티오피아 sidamo (washed · heirlooms) · 1400~2050m · 소규모 여러 농가 (공식) true 밀크초콜릿 · 아몬드 · 자두 · 캐러멜 (공식) 에스프레소 전용 (공식 추천: 17/18g → 컵당 17/18g · 25~30초 · 94~95℃) 균형 잡힌 단맛 · 'white swan' 컨셉 (공식) €14.50 · 가르델리의 유일한 시그니처·에스프레소 블렌드. 과거 버전(2015 케냐 zahabu+브라질, 2022 gustatory 과테말라+에티오피아)과 현재 브라질+에티오피아가 다름 → conflicts. 출처: shop.gardellicoffee.com (2026-12-28 확인)."
+    },
+    {
+      "id": "libre-christmas-blend-2026",
+      "major": "커피리브레 (Coffee Libre)",
+      "medium": "미디엄다크",
+      "minor": "2026 크리스마스 블렌드 원두 (2026 Christmas Blend)",
+      "roastery": "커피리브레 (Coffee Libre)",
+      "blend_name": "2026 크리스마스 블렌드 원두 (2026 Christmas Blend)",
+      "roast_level": "중강배전",
+      "composition": "미확인 (공식 상품 페이지 텍스트에 원산지·비율 미표기)",
+      "composition_disclosed": false,
+      "components": [],
+      "disclosure_level": "undisclosed",
+      "tasting_notes": "블랙베리 · 건자두 · 와이니 · 다크초콜릿 · 흑설탕 (공식)",
+      "recommended_use": "미확인 (원두 · 블렌드)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.coffeelibre.kr/product/2026-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%B8%94%EB%A0%8C%EB%93%9C-%EC%9B%90%EB%91%90/8508/category/1/display/4/",
+      "notes": "21,000원 · 제조일 2026.12.28 표기(주문일 기준 로스팅) · 2026-12-28 공식몰 coffeelibre.kr 정상 접속(12-24~26 403 보류 해소) · 공식몰 메인 'Blend Coffee' 목록에 등재. 컬리 21,000→19,000원(품절·Coming Soon)·29CM 18,060원. 200g·500g 옵션(29CM 리뷰 기준). 출처: coffeelibre.kr (2026-12-28 확인).",
+      "search_text": "커피리브레 (coffee libre) 미디엄다크 2026 크리스마스 블렌드 원두 (2026 christmas blend) 중강배전 미확인 (공식 상품 페이지 텍스트에 원산지·비율 미표기) false 블랙베리 · 건자두 · 와이니 · 다크초콜릿 · 흑설탕 (공식) 미확인 (원두 · 블렌드) 미확인 21,000원 · 제조일 2026.12.28 표기(주문일 기준 로스팅) · 2026-12-28 공식몰 coffeelibre.kr 정상 접속(12-24~26 403 보류 해소) · 공식몰 메인 'blend coffee' 목록에 등재. 컬리 21,000→19,000원(품절·coming soon)·29cm 18,060원. 200g·500g 옵션(29cm 리뷰 기준). 출처: coffeelibre.kr (2026-12-28 확인)."
+    },
+    {
+      "id": "libre-vertigo",
+      "major": "커피리브레 (Coffee Libre)",
+      "medium": "미디엄다크",
+      "minor": "버티고 (Vertigo)",
+      "roastery": "커피리브레 (Coffee Libre)",
+      "blend_name": "버티고 (Vertigo)",
+      "roast_level": "중강배전",
+      "composition": "인도 60% · 콜롬비아 25% · 온두라스 15% (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 60.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 25.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "온두라스",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 15.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "초콜릿 · 너트 (Chocolate & Nuts) — 묵직한 초콜릿과 고소한 너트 (공식)",
+      "recommended_use": "미확인",
+      "body_acidity_balance": "산미 ●◐○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식)",
+      "official_url": "https://www.coffeelibre.kr/product/%EB%B2%84%ED%8B%B0%EA%B3%A0/793/category/1/display/4/",
+      "notes": "13,000원(200g·500g) · 제조일 2026.12.28 표기 · 공식몰 Blend Coffee에 있으나 DB 미등재 블렌드. 1kg 45,000원. 출처: coffeelibre.kr (2026-12-28 확인).",
+      "search_text": "커피리브레 (coffee libre) 미디엄다크 버티고 (vertigo) 중강배전 인도 60% · 콜롬비아 25% · 온두라스 15% (공식) true 초콜릿 · 너트 (chocolate & nuts) — 묵직한 초콜릿과 고소한 너트 (공식) 미확인 산미 ●◐○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식) 13,000원(200g·500g) · 제조일 2026.12.28 표기 · 공식몰 blend coffee에 있으나 db 미등재 블렌드. 1kg 45,000원. 출처: coffeelibre.kr (2026-12-28 확인)."
+    },
+    {
+      "id": "libre-dark-libre",
+      "major": "커피리브레 (Coffee Libre)",
+      "medium": "다크",
+      "minor": "다크리브레 (Dark Libre)",
+      "roastery": "커피리브레 (Coffee Libre)",
+      "blend_name": "다크리브레 (Dark Libre)",
+      "roast_level": "강배전",
+      "composition": "인도 50% · 콜롬비아 30% · 온두라스 20% (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "인도",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 50.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "온두라스",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "다크 초콜릿 · 묵직한 바디 (공식) — 이탈리아 전통 에스프레소의 스페셜티 재해석",
+      "recommended_use": "미확인 (에스프레소 지향 문구)",
+      "body_acidity_balance": "신맛 ●○○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식)",
+      "official_url": "https://www.coffeelibre.kr/product/%EB%8B%A4%ED%81%AC%EB%A6%AC%EB%B8%8C%EB%A0%88/794/category/1/display/4/",
+      "notes": "15,000원(200g·500g) · 1kg 50,000원 · 공식몰 Blend Coffee에 있으나 DB 미등재. 출처: coffeelibre.kr (2026-12-28 확인).",
+      "search_text": "커피리브레 (coffee libre) 다크 다크리브레 (dark libre) 강배전 인도 50% · 콜롬비아 30% · 온두라스 20% (공식) true 다크 초콜릿 · 묵직한 바디 (공식) — 이탈리아 전통 에스프레소의 스페셜티 재해석 미확인 (에스프레소 지향 문구) 신맛 ●○○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식) 15,000원(200g·500g) · 1kg 50,000원 · 공식몰 blend coffee에 있으나 db 미등재. 출처: coffeelibre.kr (2026-12-28 확인)."
+    },
+    {
+      "id": "libre-nighthawks",
+      "major": "커피리브레 (Coffee Libre)",
+      "medium": "미디엄다크",
+      "minor": "나이트호크 (NightHawks) — 디카페인 블렌드",
+      "roastery": "커피리브레 (Coffee Libre)",
+      "blend_name": "나이트호크 (NightHawks) — 디카페인 블렌드",
+      "roast_level": "중강배전",
+      "composition": "콜롬비아 43% · 과테말라 30% · 코스타리카 27% · 마운틴 워터 디카페인 (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 43.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "코스타리카",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 27.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "마운틴 워터 디카페인",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "partial_other",
+      "tasting_notes": "조청 · 메이플시럽 · 밀크초콜릿 · 크리미 바디 (공식)",
+      "recommended_use": "디카페인 (에드워드 호퍼 '나이트호크'에서 이름)",
+      "body_acidity_balance": "산미 ●◐○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식)",
+      "official_url": "https://www.coffeelibre.kr/product/%EB%82%98%EC%9D%B4%ED%8A%B8%ED%98%B8%ED%81%AC/3176/category/1/display/4/",
+      "notes": "18,000원 · 1kg 50,000원? (메인 '대용량' 목록에 나이트호크 1kg 있음) · 공식: 디카페인은 평소보다 약간 굵게 분쇄 권장 · 패키지 아테네 동전(영국박물관 라이선스). 출처: coffeelibre.kr (2026-12-28 확인).",
+      "search_text": "커피리브레 (coffee libre) 미디엄다크 나이트호크 (nighthawks) — 디카페인 블렌드 중강배전 콜롬비아 43% · 과테말라 30% · 코스타리카 27% · 마운틴 워터 디카페인 (공식) true 조청 · 메이플시럽 · 밀크초콜릿 · 크리미 바디 (공식) 디카페인 (에드워드 호퍼 '나이트호크'에서 이름) 산미 ●◐○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식) 18,000원 · 1kg 50,000원? (메인 '대용량' 목록에 나이트호크 1kg 있음) · 공식: 디카페인은 평소보다 약간 굵게 분쇄 권장 · 패키지 아테네 동전(영국박물관 라이선스). 출처: coffeelibre.kr (2026-12-28 확인)."
     }
   ]
 }

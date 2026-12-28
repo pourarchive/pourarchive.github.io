@@ -17,20 +17,20 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 641,
+      "total": 661,
       "by_major": {
         "드리퍼": 194,
         "침출장비": 41,
-        "그라인더": 142,
-        "수동머신": 55,
+        "그라인더": 157,
+        "수동머신": 57,
         "바스켓": 42,
         "저울": 16,
         "탬퍼": 36,
         "분배기/WDT": 35,
         "도징/퍽스크린": 32,
-        "포터필터": 8,
+        "포터필터": 9,
         "케틀": 13,
-        "기타도구": 27
+        "기타도구": 29
       }
     },
     "grind_bands_um": {
@@ -1621,7 +1621,7 @@
     },
     {
       "major": "그라인더",
-      "count": 142,
+      "count": 157,
       "mediums": [
         {
           "medium": "TIMEMORE",
@@ -1698,6 +1698,56 @@
           ]
         },
         {
+          "medium": "Mahlkönig",
+          "count": 11,
+          "minors": [
+            {
+              "minor": "말코닉 X64 SD (Mahlkönig X64 SD)",
+              "id": "mahlkonig-x64-sd"
+            },
+            {
+              "minor": "말코닉 X54 (Mahlkönig X54 Allround)",
+              "id": "mahlkonig-x54"
+            },
+            {
+              "minor": "말코닉 EK43 (Mahlkönig EK43)",
+              "id": "mahlkonig-ek43"
+            },
+            {
+              "minor": "말코닉 EK43 S (Mahlkönig EK43 S)",
+              "id": "mahlkonig-ek43-s"
+            },
+            {
+              "minor": "말코닉 E65S GbW (Mahlkönig E65S GbW)",
+              "id": "mahlkonig-e65s-gbw"
+            },
+            {
+              "minor": "말코닉 E65S (Mahlkönig E65S)",
+              "id": "mahlkonig-e65s"
+            },
+            {
+              "minor": "말코닉 E80S GbW (Mahlkönig E80S GbW)",
+              "id": "mahlkonig-e80s-gbw"
+            },
+            {
+              "minor": "말코닉 E80S (Mahlkönig E80S)",
+              "id": "mahlkonig-e80s"
+            },
+            {
+              "minor": "말코닉 탄자니아 (Mahlkönig Tanzania)",
+              "id": "mahlkonig-tanzania"
+            },
+            {
+              "minor": "말코닉 EK 옴니아 (Mahlkönig EK Omnia)",
+              "id": "mahlkonig-ek-omnia"
+            },
+            {
+              "minor": "말코닉 E64 WS (Mahlkönig E64 WS Espresso Home Grinder — Grind-by-Weight)",
+              "id": "mahlkonig-e64-ws"
+            }
+          ]
+        },
+        {
           "medium": "1Zpresso",
           "count": 10,
           "minors": [
@@ -1744,48 +1794,82 @@
           ]
         },
         {
-          "medium": "Mahlkönig",
-          "count": 10,
+          "medium": "Kinu",
+          "count": 9,
           "minors": [
             {
-              "minor": "말코닉 X64 SD (Mahlkönig X64 SD)",
-              "id": "mahlkonig-x64-sd"
+              "minor": "키누 M47 클래식 (Kinu M47 Classic)",
+              "id": "kinu-m47-classic"
             },
             {
-              "minor": "말코닉 X54 (Mahlkönig X54 Allround)",
-              "id": "mahlkonig-x54"
+              "minor": "키누 M47 심플리시티 (Kinu M47 Simplicity)",
+              "id": "kinu-m47-simplicity"
             },
             {
-              "minor": "말코닉 EK43 (Mahlkönig EK43)",
-              "id": "mahlkonig-ek43"
+              "minor": "키누 M47 피닉스 (Kinu M47 Phoenix)",
+              "id": "kinu-m47-phoenix"
             },
             {
-              "minor": "말코닉 EK43 S (Mahlkönig EK43 S)",
-              "id": "mahlkonig-ek43-s"
+              "minor": "키누 M68 V2 (Kinu M68 V2 Tabletop)",
+              "id": "kinu-m68-v2"
             },
             {
-              "minor": "말코닉 E65S GbW (Mahlkönig E65S GbW)",
-              "id": "mahlkonig-e65s-gbw"
+              "minor": "키누 M47 트래블러 (Kinu M47 Traveler)",
+              "id": "kinu-m47-traveler"
             },
             {
-              "minor": "말코닉 E65S (Mahlkönig E65S)",
-              "id": "mahlkonig-e65s"
+              "minor": "키누 M47 리벨 (Kinu M47 Rebel)",
+              "id": "kinu-m47-rebel"
             },
             {
-              "minor": "말코닉 E80S GbW (Mahlkönig E80S GbW)",
-              "id": "mahlkonig-e80s-gbw"
+              "minor": "키누 M47 웨이브 (Kinu M47 Wave — Black / Rose Gold / Purple Edition)",
+              "id": "kinu-m47-wave"
             },
             {
-              "minor": "말코닉 E80S (Mahlkönig E80S)",
-              "id": "mahlkonig-e80s"
+              "minor": "키누 M47 티탄 (Kinu M47 Titan — 한정 1,991대)",
+              "id": "kinu-m47-titan"
             },
             {
-              "minor": "말코닉 탄자니아 (Mahlkönig Tanzania)",
-              "id": "mahlkonig-tanzania"
+              "minor": "키누 M47 피닉스 브루 (Kinu M47 Phoenix Brew)",
+              "id": "kinu-m47-phoenix-brew"
+            }
+          ]
+        },
+        {
+          "medium": "Eureka",
+          "count": 8,
+          "minors": [
+            {
+              "minor": "유레카 미뇽 스페치알리타 (Eureka Mignon Specialita)",
+              "id": "eureka-mignon-specialita"
             },
             {
-              "minor": "말코닉 EK 옴니아 (Mahlkönig EK Omnia)",
-              "id": "mahlkonig-ek-omnia"
+              "minor": "유레카 오로 싱글도즈 (Eureka Oro Single Dose)",
+              "id": "eureka-oro-single-dose"
+            },
+            {
+              "minor": "유레카 제우스 (Eureka Oro Zeus)",
+              "id": "eureka-zeus"
+            },
+            {
+              "minor": "유레카 미뇽 제로 (Eureka Mignon Zero)",
+              "id": "eureka-mignon-zero"
+            },
+            {
+              "minor": "유레카 미뇽 제로 55S (Eureka Mignon Zero 55s)",
+              "id": "eureka-mignon-zero-55s"
+            },
+            {
+              "minor": "유레카 미뇽 제로 65 올퍼포즈 (Eureka Mignon Zero 65 All Purpose)",
+              "id": "eureka-mignon-zero-65-all-purpose"
+            },
+            {
+              "minor": "유레카 미뇽 제로 65 스피디 (Eureka Mignon Zero 65 Speedy)",
+              "id": "eureka-mignon-zero-65-speedy"
+            },
+            {
+              "minor": "유레카 미뇽 제로 브루 (Eureka Mignon Zero Brew)",
+              "id": "eureka-mignon-zero-brew"
             }
           ]
         },
@@ -1982,6 +2066,32 @@
           ]
         },
         {
+          "medium": "Ceado",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "체아도 E37S (Ceado E37S)",
+              "id": "ceado-e37s"
+            },
+            {
+              "minor": "체아도 라이프 X 터치 (Ceado Life X Touch)",
+              "id": "ceado-life-x-touch"
+            },
+            {
+              "minor": "체아도 E6C 카멜레온 (Ceado E6C Chameleon)",
+              "id": "ceado-e6c-chameleon"
+            },
+            {
+              "minor": "체아도 E37SD 싱글도즈 (Ceado E37SD Single Dose)",
+              "id": "ceado-e37sd"
+            },
+            {
+              "minor": "체아도 라이프 WAM (Ceado Life WAM — 체중 계량)",
+              "id": "ceado-life-wam"
+            }
+          ]
+        },
+        {
           "medium": "Comandante",
           "count": 5,
           "minors": [
@@ -2008,46 +2118,28 @@
           ]
         },
         {
-          "medium": "Eureka",
-          "count": 4,
+          "medium": "Fiorenzato",
+          "count": 5,
           "minors": [
             {
-              "minor": "유레카 미뇽 스페치알리타 (Eureka Mignon Specialita)",
-              "id": "eureka-mignon-specialita"
+              "minor": "피오렌자토 피에트로 B-Modal (Fiorenzato Pietro)",
+              "id": "fiorenzato-pietro-b-modal"
             },
             {
-              "minor": "유레카 오로 싱글도즈 (Eureka Oro Single Dose)",
-              "id": "eureka-oro-single-dose"
+              "minor": "피오렌자토 피에트로 M-Modal (Fiorenzato Pietro Pro Brewing)",
+              "id": "fiorenzato-pietro-m-modal"
             },
             {
-              "minor": "유레카 제우스 (Eureka Oro Zeus)",
-              "id": "eureka-zeus"
+              "minor": "피오렌자토 올그라운드 센스 (Fiorenzato AllGround Sense)",
+              "id": "fiorenzato-allground-sense"
             },
             {
-              "minor": "유레카 미뇽 제로 (Eureka Mignon Zero)",
-              "id": "eureka-mignon-zero"
-            }
-          ]
-        },
-        {
-          "medium": "Kinu",
-          "count": 4,
-          "minors": [
-            {
-              "minor": "키누 M47 클래식 (Kinu M47 Classic)",
-              "id": "kinu-m47-classic"
+              "minor": "피오렌자토 올그라운드 클래식 (Fiorenzato AllGround Classic, 2020)",
+              "id": "fiorenzato-allground-classic"
             },
             {
-              "minor": "키누 M47 심플리시티 (Kinu M47 Simplicity)",
-              "id": "kinu-m47-simplicity"
-            },
-            {
-              "minor": "키누 M47 피닉스 (Kinu M47 Phoenix)",
-              "id": "kinu-m47-phoenix"
-            },
-            {
-              "minor": "키누 M68 V2 (Kinu M68 V2 Tabletop)",
-              "id": "kinu-m68-v2"
+              "minor": "피오렌자토 올그라운드 프로브루 (Fiorenzato AllGround ProBrew — 싱글도즈 필터 전용)",
+              "id": "fiorenzato-allground-probrew"
             }
           ]
         },
@@ -2128,24 +2220,6 @@
           ]
         },
         {
-          "medium": "Fiorenzato",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "피오렌자토 피에트로 B-Modal (Fiorenzato Pietro)",
-              "id": "fiorenzato-pietro-b-modal"
-            },
-            {
-              "minor": "피오렌자토 피에트로 M-Modal (Fiorenzato Pietro Pro Brewing)",
-              "id": "fiorenzato-pietro-m-modal"
-            },
-            {
-              "minor": "피오렌자토 올그라운드 센스 (Fiorenzato AllGround Sense)",
-              "id": "fiorenzato-allground-sense"
-            }
-          ]
-        },
-        {
           "medium": "MHW-3BOMBER",
           "count": 3,
           "minors": [
@@ -2192,20 +2266,6 @@
             {
               "minor": "안핌 SP II (Anfim SP II)",
               "id": "anfim-sp-ii"
-            }
-          ]
-        },
-        {
-          "medium": "Ceado",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "체아도 E37S (Ceado E37S)",
-              "id": "ceado-e37s"
-            },
-            {
-              "minor": "체아도 라이프 X 터치 (Ceado Life X Touch)",
-              "id": "ceado-life-x-touch"
             }
           ]
         },
@@ -2447,7 +2507,7 @@
     },
     {
       "major": "수동머신",
-      "count": 55,
+      "count": 57,
       "mediums": [
         {
           "medium": "Flair Espresso",
@@ -2692,6 +2752,16 @@
           ]
         },
         {
+          "medium": "Bezzera",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "베제라 스트레가 (Bezzera Strega — AL · S/R/TOP)",
+              "id": "bezzera-strega"
+            }
+          ]
+        },
+        {
           "medium": "Bincoo",
           "count": 1,
           "minors": [
@@ -2748,6 +2818,16 @@
             {
               "minor": "무브나 MACH 수동 에스프레소 머신 (MUVNA MACH)",
               "id": "muvna-mach"
+            }
+          ]
+        },
+        {
+          "medium": "Nurri",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "누리 L-타입 레바 S.A (Nurri L-Type Leva S.A · 서보 어시스트 레버)",
+              "id": "nurri-leva-sa"
             }
           ]
         },
@@ -3773,8 +3853,26 @@
     },
     {
       "major": "포터필터",
-      "count": 8,
+      "count": 9,
       "mediums": [
+        {
+          "medium": "Weber Workshops",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "웨버 유니필터 58mm (Weber Workshops Unifilter 58mm)",
+              "id": "weber-unifilter-58"
+            },
+            {
+              "minor": "웨버 유니필터 49mm (Weber Workshops Unifilter 49mm)",
+              "id": "weber-unifilter-49"
+            },
+            {
+              "minor": "웨버 벅 네이키드 포터필터 (Weber Workshops Buck — 58mm)",
+              "id": "weber-buck"
+            }
+          ]
+        },
         {
           "medium": "IKAPE",
           "count": 2,
@@ -3814,20 +3912,6 @@
             {
               "minor": "페사도 하이브리드 포터필터 E61 5mm (Hybrid Portafilter)",
               "id": "pesado-hybrid-portafilter-e61"
-            }
-          ]
-        },
-        {
-          "medium": "Weber Workshops",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "웨버 유니필터 58mm (Weber Workshops Unifilter 58mm)",
-              "id": "weber-unifilter-58"
-            },
-            {
-              "minor": "웨버 유니필터 49mm (Weber Workshops Unifilter 49mm)",
-              "id": "weber-unifilter-49"
             }
           ]
         }
@@ -3941,11 +4025,11 @@
     },
     {
       "major": "기타도구",
-      "count": 27,
+      "count": 29,
       "mediums": [
         {
           "medium": "SIBARIST",
-          "count": 5,
+          "count": 7,
           "minors": [
             {
               "minor": "시바리스트 부스터 45 (SIBARIST BOOSTER 45 — Precision Flow Tool)",
@@ -3966,6 +4050,14 @@
             {
               "minor": "시바리스트 부스터 에이프릴 (SIBARIST BOOSTER APRIL — April 드리퍼 전용)",
               "id": "sibarist-booster-april"
+            },
+            {
+              "minor": "시바리스트 콘 필터 (SIBARIST CONE — V60 전용 특수 필터 · FAST/B3)",
+              "id": "sibarist-cone"
+            },
+            {
+              "minor": "시바리스트 듀얼 v2 (SIBARIST DUAL v2 — 듀얼 챔버 프리시전 스크린 · CONE/FLAT/O1)",
+              "id": "sibarist-dual-v2"
             }
           ]
         },
@@ -10157,7 +10249,7 @@
       "compatibility": "스위치 베이스(하리오) 호환 — 본체와 홀더(실리콘 베이스)가 분리돼 장착 가능(제조사 공식)",
       "img_side_slot": "assets/db/drippers/hario-v60-neo-ceramic-01_side.png",
       "img_top_slot": "assets/db/drippers/hario-v60-neo-ceramic-01_top.png",
-      "notes": "2026-10-19 일본 발매(유통 표기) · HARIO 넷숍 품절(입하 시기 미정, 2026-12-19 확인) · ¥13,200(세금 포함). NEO 리브 구조(벽면 72리브→하단 9리브)를 무유 자기로 재현, 일본 제조. 상자 포함 283g. iF Design Award 2026·Red Dot Design Award 2026(NEO 공통). ※기존 V60 NEO(수지)와 별도 모델.",
+      "notes": "2026-10-19 일본 발매(유통 표기) · HARIO 넷숍 품절(입하 시기 미정, 2026-12-19 확인) · ¥13,200(세금 포함). NEO 리브 구조(벽면 72리브→하단 9리브)를 무유 자기로 재현, 일본 제조. 상자 포함 283g. iF Design Award 2026·Red Dot Design Award 2026(NEO 공통). ※기존 V60 NEO(수지)와 별도 모델. 2026-12-28 확인: 일본은 2026-10-19 발매 후 유통 판매 중 — 핸즈(HANDS) 온라인 02-W '잔고 소량'(¥16,500), 커피토냐 01-W·02-W 품절, HARIO 넷숍 페이지 유지(¥13,200/01). 하리오코리아는 2026 서울카페쇼(11-11~14) 전시만 확인, 국내 판매 공지·재입고 공지 미확인.",
       "switch_compat": {"status":"호환","note":"V60 NEO 세라믹 01 — 본체와 실리콘 홀더(베이스)가 분리돼 하리오 스위치 베이스에 직접 장착 가능(제조사 공식)."},
       "images": {
         "side": "assets/db/drippers/hario-v60-neo-ceramic-01_side.png",
@@ -10165,7 +10257,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "드리퍼 hario 하리오 v60 neo 세라믹 01 (hario v60 dripper neo ceramic 01) neo 세라믹 (2026-10, 무유 도자기) vdnc-01-gr(그레이) / vdnc-01-w(화이트) 그레이 화이트 (무유) 그레이, 화이트 (무유) 01 (1~2컵) 107×107×88mm 본체 세라믹(무유) + 홀더 실리콘 고무 하리오 v60 01 필터 (neo 01과 같은 규격으로 기재 — 세라믹 공식 페이지에 필터 규격 별도 표기 없음) 빠름 원뿔 60 스위치 베이스(하리오) 호환 — 본체와 홀더(실리콘 베이스)가 분리돼 장착 가능(제조사 공식) 2026-10-19 일본 발매(유통 표기) · hario 넷숍 품절(입하 시기 미정, 2026-12-19 확인) · ¥13,200(세금 포함). neo 리브 구조(벽면 72리브→하단 9리브)를 무유 자기로 재현, 일본 제조. 상자 포함 283g. if design award 2026·red dot design award 2026(neo 공통). ※기존 v60 neo(수지)와 별도 모델. 호환 v60 neo 세라믹 01 — 본체와 실리콘 홀더(베이스)가 분리돼 하리오 스위치 베이스에 직접 장착 가능(제조사 공식)."
+      "search_text": "드리퍼 hario 하리오 v60 neo 세라믹 01 (hario v60 dripper neo ceramic 01) neo 세라믹 (2026-10, 무유 도자기) vdnc-01-gr(그레이) / vdnc-01-w(화이트) 그레이 화이트 (무유) 그레이, 화이트 (무유) 01 (1~2컵) 107×107×88mm 본체 세라믹(무유) + 홀더 실리콘 고무 하리오 v60 01 필터 (neo 01과 같은 규격으로 기재 — 세라믹 공식 페이지에 필터 규격 별도 표기 없음) 빠름 원뿔 60 스위치 베이스(하리오) 호환 — 본체와 홀더(실리콘 베이스)가 분리돼 장착 가능(제조사 공식) 2026-10-19 일본 발매(유통 표기) · hario 넷숍 품절(입하 시기 미정, 2026-12-19 확인) · ¥13,200(세금 포함). neo 리브 구조(벽면 72리브→하단 9리브)를 무유 자기로 재현, 일본 제조. 상자 포함 283g. if design award 2026·red dot design award 2026(neo 공통). ※기존 v60 neo(수지)와 별도 모델. 2026-12-28 확인: 일본은 2026-10-19 발매 후 유통 판매 중 — 핸즈(hands) 온라인 02-w '잔고 소량'(¥16,500), 커피토냐 01-w·02-w 품절, hario 넷숍 페이지 유지(¥13,200/01). 하리오코리아는 2026 서울카페쇼(11-11~14) 전시만 확인, 국내 판매 공지·재입고 공지 미확인. 호환 v60 neo 세라믹 01 — 본체와 실리콘 홀더(베이스)가 분리돼 하리오 스위치 베이스에 직접 장착 가능(제조사 공식)."
     },
     {
       "id": "hario-v60-neo-ceramic-02",
@@ -10191,7 +10283,7 @@
       "compatibility": "스위치 베이스(하리오) 호환 — 본체와 홀더(실리콘 베이스)가 분리돼 장착 가능(제조사 공식)",
       "img_side_slot": "assets/db/drippers/hario-v60-neo-ceramic-02_side.png",
       "img_top_slot": "assets/db/drippers/hario-v60-neo-ceramic-02_top.png",
-      "notes": "2026-10-19 일본 발매(유통 표기) · HARIO 넷숍 품절(입하 시기 미정) · ¥16,500(세금 포함). 상자 포함 352g. 72리브→9리브 구조를 무유 자기로 재현, 일본 제조. ※기존 V60 NEO 02(수지)와 별도 모델.",
+      "notes": "2026-10-19 일본 발매(유통 표기) · HARIO 넷숍 품절(입하 시기 미정) · ¥16,500(세금 포함). 상자 포함 352g. 72리브→9리브 구조를 무유 자기로 재현, 일본 제조. ※기존 V60 NEO 02(수지)와 별도 모델. 2026-12-28 확인: 핸즈(HANDS) 온라인 02-W '잔고 소량'(¥16,500), 커피토냐 02-W 품절, HARIO 넷숍 품절 유지. 하리오코리아 국내 판매·재입고 공지 미확인(서울카페쇼 전시만).",
       "switch_compat": {"status":"호환","note":"V60 NEO 세라믹 02 — 본체와 실리콘 홀더(베이스)가 분리돼 하리오 스위치 베이스에 직접 장착 가능(제조사 공식)."},
       "images": {
         "side": "assets/db/drippers/hario-v60-neo-ceramic-02_side.png",
@@ -10199,7 +10291,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "드리퍼 hario 하리오 v60 neo 세라믹 02 (hario v60 dripper neo ceramic 02) neo 세라믹 (2026-10, 무유 도자기) vdnc-02-gr(그레이) / vdnc-02-w(화이트) 그레이 화이트 (무유) 그레이, 화이트 (무유) 02 (1~4컵) 127×127×104mm 본체 세라믹(무유) + 홀더 실리콘 고무 하리오 v60 02 필터 (neo 02와 같은 규격으로 기재 — 세라믹 공식 페이지에 필터 규격 별도 표기 없음) 빠름 원뿔 60 스위치 베이스(하리오) 호환 — 본체와 홀더(실리콘 베이스)가 분리돼 장착 가능(제조사 공식) 2026-10-19 일본 발매(유통 표기) · hario 넷숍 품절(입하 시기 미정) · ¥16,500(세금 포함). 상자 포함 352g. 72리브→9리브 구조를 무유 자기로 재현, 일본 제조. ※기존 v60 neo 02(수지)와 별도 모델. 호환 v60 neo 세라믹 02 — 본체와 실리콘 홀더(베이스)가 분리돼 하리오 스위치 베이스에 직접 장착 가능(제조사 공식)."
+      "search_text": "드리퍼 hario 하리오 v60 neo 세라믹 02 (hario v60 dripper neo ceramic 02) neo 세라믹 (2026-10, 무유 도자기) vdnc-02-gr(그레이) / vdnc-02-w(화이트) 그레이 화이트 (무유) 그레이, 화이트 (무유) 02 (1~4컵) 127×127×104mm 본체 세라믹(무유) + 홀더 실리콘 고무 하리오 v60 02 필터 (neo 02와 같은 규격으로 기재 — 세라믹 공식 페이지에 필터 규격 별도 표기 없음) 빠름 원뿔 60 스위치 베이스(하리오) 호환 — 본체와 홀더(실리콘 베이스)가 분리돼 장착 가능(제조사 공식) 2026-10-19 일본 발매(유통 표기) · hario 넷숍 품절(입하 시기 미정) · ¥16,500(세금 포함). 상자 포함 352g. 72리브→9리브 구조를 무유 자기로 재현, 일본 제조. ※기존 v60 neo 02(수지)와 별도 모델. 2026-12-28 확인: 핸즈(hands) 온라인 02-w '잔고 소량'(¥16,500), 커피토냐 02-w 품절, hario 넷숍 품절 유지. 하리오코리아 국내 판매·재입고 공지 미확인(서울카페쇼 전시만). 호환 v60 neo 세라믹 02 — 본체와 실리콘 홀더(베이스)가 분리돼 하리오 스위치 베이스에 직접 장착 가능(제조사 공식)."
     },
     {
       "id": "palatti-terra",
@@ -19631,7 +19723,7 @@
       "ble_support": "없음",
       "ble_protocol": "",
       "img_side_slot": "assets/db/grinders/eureka-mignon-zero_side.png",
-      "notes": "1350rpm, 320W(제품 페이지) ↔ 310W(브로슈어) 상충, 345×120×140mm, 5.6kg, 호퍼 45g, 컵 45g, 싱글도즈 키트(블로우업·도징컵) 포함, 64.5dB, 10년 모터 보증(2025-06~). 가격 미확인. 변형: Zero 55S(150g 호퍼·King Size Dial), Zero 65 All Purpose(65mm, 357×133×215mm, 0.8~1.2g/s espresso), Zero 65 Speedy(65mm, 2.3~3.0g/s espresso), Zero Brew(brew 전용). 출처: eureka.co.it Mignon Zero 페이지·브로슈어 PDF.",
+      "notes": "1350rpm, 320W(제품 페이지) ↔ 310W(브로슈어) 상충, 345×120×140mm, 5.6kg, 호퍼 45g, 컵 45g, 싱글도즈 키트(블로우업·도징컵) 포함, 64.5dB, 10년 모터 보증(2025-06~). 가격 미확인. 변형: Zero 55S(150g 호퍼·King Size Dial), Zero 65 All Purpose(65mm, 357×133×215mm, 0.8~1.2g/s espresso), Zero 65 Speedy(65mm, 2.3~3.0g/s espresso), Zero Brew(brew 전용). 출처: eureka.co.it Mignon Zero 페이지·브로슈어 PDF. 2026-12-28 확인: 변형 4종(Zero 55S·65 All Purpose·65 Speedy·Brew) 공식 페이지 스펙 확인 → 별도 행 등재(eureka-mignon-zero-55s · eureka-mignon-zero-65-all-purpose · eureka-mignon-zero-65-speedy · eureka-mignon-zero-brew) (2026-12-28 변형 4종 후보 등록).",
       "correction_confidence": "미확인",
       "sample_count": 0,
       "source_url_count": 2,
@@ -19639,7 +19731,7 @@
       "is_composite_range": "아니오",
       "verification_status": "미검증",
       "verification_note": "공식 페이지·브로슈어 확인. 전력 320W↔310W 상충. 분쇄 범위표 없음 → 7단계 미확인. 다이얼 조절 위치·스텝리스 확인.",
-      "modified_date": "2026-12-21",
+      "modified_date": "2026-12-28",
       "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스 마이크로메트릭 다이얼."},
       "community_correction": null,
       "recommended_range": {},
@@ -19655,7 +19747,7 @@
       },
       "owned": false,
       "app_default": false,
-      "search_text": "그라인더 eureka 유레카 미뇽 제로 (eureka mignon zero) mignon zero (55mm · 싱글도즈) mignon zero 매트 블랙 그레이 화이트 페라리 레드 고메 그린 블루 등(브로슈어) 매트 블랙, 그레이, 화이트, 페라리 레드, 고메 그린, 블루 등(브로슈어) 전동 플랫 55mm 경화강(hardened steel) 미확인 스텝리스 마이크로메트릭(킹사이즈 다이얼·수직 눈금) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음; 생산성 1.8~2.5g/s espresso) 미확인 (생산성 2.5~3.5g/s brew; turkish~french press 권장) 없음 1350rpm, 320w(제품 페이지) ↔ 310w(브로슈어) 상충, 345×120×140mm, 5.6kg, 호퍼 45g, 컵 45g, 싱글도즈 키트(블로우업·도징컵) 포함, 64.5db, 10년 모터 보증(2025-06~). 가격 미확인. 변형: zero 55s(150g 호퍼·king size dial), zero 65 all purpose(65mm, 357×133×215mm, 0.8~1.2g/s espresso), zero 65 speedy(65mm, 2.3~3.0g/s espresso), zero brew(brew 전용). 출처: eureka.co.it mignon zero 페이지·브로슈어 pdf. 0 2 [\"espressomachinespecs(집계)\", \"dipacci(유통사)\"] 아니오 미검증 공식 페이지·브로슈어 확인. 전력 320w↔310w 상충. 분쇄 범위표 없음 → 7단계 미확인. 다이얼 조절 위치·스텝리스 확인. 2026-12-21 false"
+      "search_text": "그라인더 eureka 유레카 미뇽 제로 (eureka mignon zero) mignon zero (55mm · 싱글도즈) mignon zero 매트 블랙 그레이 화이트 페라리 레드 고메 그린 블루 등(브로슈어) 매트 블랙, 그레이, 화이트, 페라리 레드, 고메 그린, 블루 등(브로슈어) 전동 플랫 55mm 경화강(hardened steel) 미확인 스텝리스 마이크로메트릭(킹사이즈 다이얼·수직 눈금) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음; 생산성 1.8~2.5g/s espresso) 미확인 (생산성 2.5~3.5g/s brew; turkish~french press 권장) 없음 1350rpm, 320w(제품 페이지) ↔ 310w(브로슈어) 상충, 345×120×140mm, 5.6kg, 호퍼 45g, 컵 45g, 싱글도즈 키트(블로우업·도징컵) 포함, 64.5db, 10년 모터 보증(2025-06~). 가격 미확인. 변형: zero 55s(150g 호퍼·king size dial), zero 65 all purpose(65mm, 357×133×215mm, 0.8~1.2g/s espresso), zero 65 speedy(65mm, 2.3~3.0g/s espresso), zero brew(brew 전용). 출처: eureka.co.it mignon zero 페이지·브로슈어 pdf. 2026-12-28 확인: 변형 4종(zero 55s·65 all purpose·65 speedy·brew) 공식 페이지 스펙 확인 → 별도 행 등재(eureka-mignon-zero-55s · eureka-mignon-zero-65-all-purpose · eureka-mignon-zero-65-speedy · eureka-mignon-zero-brew) (2026-12-28 변형 4종 후보 등록). 0 2 [\"espressomachinespecs(집계)\", \"dipacci(유통사)\"] 아니오 미검증 공식 페이지·브로슈어 확인. 전력 320w↔310w 상충. 분쇄 범위표 없음 → 7단계 미확인. 다이얼 조절 위치·스텝리스 확인. 2026-12-28 false"
     },
     {
       "id": "baratza-encore-esp-pro",
@@ -20814,6 +20906,927 @@
       "owned": false,
       "app_default": false,
       "search_text": "그라인더 cores 코레스 포터블 커피 그라인더 c351 (cores portable coffee grinder c351) c351 (c350 리뉴얼 · 2025-07 makuake 선행판매) c351 미확인 (스트라이프 본체 — 공식 색상 표기 미확인) 전동 코니컬 스테인리스 버 (지름 미표기) 알루미늄·스테인리스·abs 수지·pctg 수지. 중국 제조. 미확인 (본체 바닥면 다이얼 회전 — 클릭·단계 수 미공개) 미확인 미확인 (제조사: 에스프레소용 극세~프렌치프레스용 굵게 조절 가능, 수치 미공개) 미확인 (제조사: 프렌치프레스 굵게~에스프레소 극세 조절, 수치 미공개) 없음 cores(대표: 大石洋介 · 東京都渋谷区)의 usb-c 충전식 휴대용 전동 그라인더. 2025-07-09~08-17 makuake 선행판매 후 정식 판매, ¥17,600(세금 포함). 약 w5.5×d5.5×h15.5cm·약 420g, 원두 25g(c350 대비 +5g), 리튬이온 7.4v 800mah, 풀충전 약 3시간, 연속 20~30회, 스테인리스 원뿔 버, 신축식 컵·전용 파우치·브러시. 리뉴얼 포인트: 중앙 로고, 배터리 잔량 표시 메모리, 용량 5g 증가. ※ 조절 다이얼이 본체 바닥(하단)에 있어 \"하단 조절식(클릭)\" 후보이나 클릭(스텝) 여부가 공식 자료에서 확인되지 않아 adjust_style 미확인으로 둠. 출처: cores.coffee/product/c351, pr times(2025-07-08), makuake. ※ c350(2023)은 db 미등재. 0 4 [] 아니오 미검증 제조사 공식 페이지에서 가격·크기·무게·용량·배터리·바닥 다이얼 확인. 단계·클릭·μm 미공개 → adjust_style 미확인. 독립 출처 없음. 2026-12-25 false"
+    },
+    {
+      "id": "eureka-mignon-zero-55s",
+      "major": "그라인더",
+      "medium": "Eureka",
+      "minor": "유레카 미뇽 제로 55S (Eureka Mignon Zero 55s)",
+      "name": "유레카 미뇽 제로 55S (Eureka Mignon Zero 55s)",
+      "category": "그라인더",
+      "brand": "Eureka",
+      "generation_variant": "Mignon Zero 55S (Zero 라인 · 55mm · 150g 호퍼)",
+      "model_code": "Mignon Zero 55s",
+      "colors": [],
+      "colors_text": "미확인 (공식 페이지 색상 목록 미표기)",
+      "type": "전동",
+      "burr_type_mm": "플랫 55mm 경화강(Hardened steel)",
+      "material": "미확인",
+      "step_unit": "스텝리스 마이크로메트릭(King Size Dial · 하부 버 재위치 방식)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 수치 도표 없음; 생산성 1.8~2.5 g/s espresso)",
+      "brew_range": "미확인 (생산성 2.5~3.5 g/s brew)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Eureka 공식 제품 페이지·PDF(Mignon_Zero_55_S.pdf) — 수치형 7단계 도표 없음(스텝리스). 생산성 g/s만 공개",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/eureka-mignon-zero-55s_side.png",
+      "notes": "Eureka(이탈리아 · eureka.co.it 공식 페이지 2026-12-28 확인). 분쇄 범위 수치 도표는 제조사 미공개(스텝리스) → 7단계 미확인. 생산성 g/s만 공개. 1350rpm · 310W · 363×120×215mm · 5.6kg · 호퍼 150g · Blow Up(잔량 ±0.2g) · Silent Tech · ACE 정전기 방지 · 10년 모터 보증. 기존 DB의 eureka-mignon-zero(45g 호퍼·345×120×140mm)와 별도 모델.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지·PDF 확인(버 55mm·1350rpm·310W·5.6kg·호퍼 150g·생산성). 분쇄 범위표 없음 → 7단계 미확인. 독립 실사용 출처 미수집.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (생산성 1.8~2.5 g/s espresso)","brew_range":"미확인 (생산성 2.5~3.5 g/s brew)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.eureka.co.it/en/products/eureka+1920/prosumer+grinders/zero+range/120/","domain":"www.eureka.co.it","kind":"제조사 공식","source":"Eureka Mignon Zero 55s"},{"url":"https://www.eureka.co.it/public/files/catalogo/120/Mignon_Zero_55_S.pdf","domain":"www.eureka.co.it","kind":"제조사 브로슈어 PDF","source":"Mignon Zero 55S"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/eureka-mignon-zero-55s_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 eureka 유레카 미뇽 제로 55s (eureka mignon zero 55s) mignon zero 55s (zero 라인 · 55mm · 150g 호퍼) mignon zero 55s 미확인 (공식 페이지 색상 목록 미표기) 전동 플랫 55mm 경화강(hardened steel) 미확인 스텝리스 마이크로메트릭(king size dial · 하부 버 재위치 방식) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음; 생산성 1.8~2.5 g/s espresso) 미확인 (생산성 2.5~3.5 g/s brew) 없음 eureka(이탈리아 · eureka.co.it 공식 페이지 2026-12-28 확인). 분쇄 범위 수치 도표는 제조사 미공개(스텝리스) → 7단계 미확인. 생산성 g/s만 공개. 1350rpm · 310w · 363×120×215mm · 5.6kg · 호퍼 150g · blow up(잔량 ±0.2g) · silent tech · ace 정전기 방지 · 10년 모터 보증. 기존 db의 eureka-mignon-zero(45g 호퍼·345×120×140mm)와 별도 모델. 0 2 미검증 공식 페이지·pdf 확인(버 55mm·1350rpm·310w·5.6kg·호퍼 150g·생산성). 분쇄 범위표 없음 → 7단계 미확인. 독립 실사용 출처 미수집. 2026-12-28 false"
+    },
+    {
+      "id": "eureka-mignon-zero-65-all-purpose",
+      "major": "그라인더",
+      "medium": "Eureka",
+      "minor": "유레카 미뇽 제로 65 올퍼포즈 (Eureka Mignon Zero 65 All Purpose)",
+      "name": "유레카 미뇽 제로 65 올퍼포즈 (Eureka Mignon Zero 65 All Purpose)",
+      "category": "그라인더",
+      "brand": "Eureka",
+      "generation_variant": "Mignon Zero 65 All Purpose (5° 기울기 · 65mm 블라인드 상부 버)",
+      "model_code": "Mignon Zero 65 All Purpose",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 65mm (상부 블라인드 버) 경화강 · 수명 500kg",
+      "material": "미확인",
+      "step_unit": "스텝리스 마이크로메트릭(King Size Dial · 회전 카운터)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 수치 도표 없음; 생산성 0.8~1.2 g/s espresso)",
+      "brew_range": "미확인 (생산성 2.5~3.0 g/s brew)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Eureka 공식 제품 페이지·PDF — 수치형 7단계 도표 없음(스텝리스). 생산성·잔량 수치만 공개",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/eureka-mignon-zero-65-all-purpose_side.png",
+      "notes": "Eureka(이탈리아 · eureka.co.it 공식 페이지 2026-12-28 확인). 분쇄 범위 수치 도표는 제조사 미공개(스텝리스) → 7단계 미확인. 생산성 g/s만 공개. 에스프레소·필터 겸용(all-purpose) 버 · 1350rpm · 310W · 357×133×215mm · 5.6kg · 호퍼 45g · 컵 45g · 총 잔량 약 0.55g(5° 틸트·상부 블라인드 버·싱글도즈 키트) · 도즈 일관성 ±0.2g(에스프레소)/±0.3g(필터) · 진공 57.5dB/원두 91.5dB · 10년 모터 보증.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지·PDF 확인. 분쇄 범위표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (생산성 0.8~1.2 g/s espresso)","brew_range":"미확인 (생산성 2.5~3.0 g/s brew)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.eureka.co.it/en/products/eureka%2B1920/mignon%2Bgrinders/1/118/","domain":"www.eureka.co.it","kind":"제조사 공식","source":"Eureka Mignon Zero 65 All Purpose"},{"url":"https://www.eureka.co.it/public/files/catalogo/118/Mignon_Zero_65_All_Purpose.pdf","domain":"www.eureka.co.it","kind":"제조사 브로슈어 PDF","source":"Mignon Zero 65 All Purpose"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/eureka-mignon-zero-65-all-purpose_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 eureka 유레카 미뇽 제로 65 올퍼포즈 (eureka mignon zero 65 all purpose) mignon zero 65 all purpose (5° 기울기 · 65mm 블라인드 상부 버) mignon zero 65 all purpose 미확인 전동 플랫 65mm (상부 블라인드 버) 경화강 · 수명 500kg 스텝리스 마이크로메트릭(king size dial · 회전 카운터) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음; 생산성 0.8~1.2 g/s espresso) 미확인 (생산성 2.5~3.0 g/s brew) 없음 eureka(이탈리아 · eureka.co.it 공식 페이지 2026-12-28 확인). 분쇄 범위 수치 도표는 제조사 미공개(스텝리스) → 7단계 미확인. 생산성 g/s만 공개. 에스프레소·필터 겸용(all-purpose) 버 · 1350rpm · 310w · 357×133×215mm · 5.6kg · 호퍼 45g · 컵 45g · 총 잔량 약 0.55g(5° 틸트·상부 블라인드 버·싱글도즈 키트) · 도즈 일관성 ±0.2g(에스프레소)/±0.3g(필터) · 진공 57.5db/원두 91.5db · 10년 모터 보증. 0 2 미검증 공식 페이지·pdf 확인. 분쇄 범위표 없음 → 7단계 미확인. 2026-12-28 false"
+    },
+    {
+      "id": "eureka-mignon-zero-65-speedy",
+      "major": "그라인더",
+      "medium": "Eureka",
+      "minor": "유레카 미뇽 제로 65 스피디 (Eureka Mignon Zero 65 Speedy)",
+      "name": "유레카 미뇽 제로 65 스피디 (Eureka Mignon Zero 65 Speedy)",
+      "category": "그라인더",
+      "brand": "Eureka",
+      "generation_variant": "Mignon Zero 65 Speedy (15° 기울기 · 65mm · 고처리량)",
+      "model_code": "Mignon Zero 65 Speedy",
+      "colors": [
+        "화이트",
+        "매트 블랙",
+        "크롬 (공식)"
+      ],
+      "colors_text": "화이트, 매트 블랙, 크롬 (공식)",
+      "type": "전동",
+      "burr_type_mm": "플랫 65mm 경화강 · 수명 500kg",
+      "material": "미확인",
+      "step_unit": "스텝리스 마이크로메트릭(King Size Dial)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 수치 도표 없음; 생산성 2.3~3.0 g/s espresso)",
+      "brew_range": "미확인 (제조사 페이지 Brew 생산성 표기 없음)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Eureka 공식 제품 페이지·PDF — 수치형 7단계 도표 없음(스텝리스). 생산성 2.3~3.0 g/s espresso만 공개",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/eureka-mignon-zero-65-speedy_side.png",
+      "notes": "Eureka(이탈리아 · eureka.co.it 공식 페이지 2026-12-28 확인). 분쇄 범위 수치 도표는 제조사 미공개(스텝리스) → 7단계 미확인. 생산성 g/s만 공개. 1650rpm · 320W · 321×128×260mm · 7.2kg · 호퍼 45g · 도징컵 80g · 15° 기울기 본체 · 파손 방지(anti-popcorning) 호퍼 · 도즈 일관성 ±0.2g(에스프레소)/±0.3g(필터).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지·PDF 확인. 분쇄 범위표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (생산성 2.3~3.0 g/s espresso)","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.eureka.co.it/en/products/eureka%2B1920/mignon%2Bgrinders/1/127/","domain":"www.eureka.co.it","kind":"제조사 공식","source":"Eureka Mignon Zero 65 Speedy"},{"url":"https://www.eureka.co.it/public/files/catalogo/127/MIgnon_Zero_65_Speedy.pdf","domain":"www.eureka.co.it","kind":"제조사 브로슈어 PDF","source":"Mignon Zero 65 Speedy"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/eureka-mignon-zero-65-speedy_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 eureka 유레카 미뇽 제로 65 스피디 (eureka mignon zero 65 speedy) mignon zero 65 speedy (15° 기울기 · 65mm · 고처리량) mignon zero 65 speedy 화이트 매트 블랙 크롬 (공식) 화이트, 매트 블랙, 크롬 (공식) 전동 플랫 65mm 경화강 · 수명 500kg 미확인 스텝리스 마이크로메트릭(king size dial) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음; 생산성 2.3~3.0 g/s espresso) 미확인 (제조사 페이지 brew 생산성 표기 없음) 없음 eureka(이탈리아 · eureka.co.it 공식 페이지 2026-12-28 확인). 분쇄 범위 수치 도표는 제조사 미공개(스텝리스) → 7단계 미확인. 생산성 g/s만 공개. 1650rpm · 320w · 321×128×260mm · 7.2kg · 호퍼 45g · 도징컵 80g · 15° 기울기 본체 · 파손 방지(anti-popcorning) 호퍼 · 도즈 일관성 ±0.2g(에스프레소)/±0.3g(필터). 0 2 미검증 공식 페이지·pdf 확인. 분쇄 범위표 없음 → 7단계 미확인. 2026-12-28 false"
+    },
+    {
+      "id": "eureka-mignon-zero-brew",
+      "major": "그라인더",
+      "medium": "Eureka",
+      "minor": "유레카 미뇽 제로 브루 (Eureka Mignon Zero Brew)",
+      "name": "유레카 미뇽 제로 브루 (Eureka Mignon Zero Brew)",
+      "category": "그라인더",
+      "brand": "Eureka",
+      "generation_variant": "Mignon Zero Brew (55mm 브루 전용 버 · 싱글도즈)",
+      "model_code": "Mignon Zero Brew",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 55mm (Brew 전용 기하) 경화강",
+      "material": "미확인",
+      "step_unit": "스텝리스 마이크로메트릭(King Size Dial)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (브루 전용 — 공식 에스프레소 생산성 표기 없음)",
+      "brew_range": "미확인 (제조사 수치 도표 없음; 생산성 2.5~3.5 g/s brew)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Eureka 공식 제품 페이지 — 수치형 7단계 도표 없음(스텝리스). 브루 전용 버, 라이트·미디엄라이트 로스트 권장",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/eureka-mignon-zero-brew_side.png",
+      "notes": "Eureka(이탈리아 · eureka.co.it 공식 페이지 2026-12-28 확인). 분쇄 범위 수치 도표는 제조사 미공개(스텝리스) → 7단계 미확인. 생산성 g/s만 공개. 브루 전용 55mm 버(푸어오버~배치브루) · 1350rpm · 320W · 345×120×140mm · 5.6kg · 호퍼 45g · 싱글도즈 키트(호퍼·블로우업·도징컵·올퍼포즈 포크) · 수동(Manual) 프로그램.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인. 분쇄 범위표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인 (생산성 2.5~3.5 g/s brew)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.eureka.co.it/en/products/eureka+1920/prosumer+grinders/zero+range/75/","domain":"www.eureka.co.it","kind":"제조사 공식","source":"Eureka Mignon Zero Brew"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/eureka-mignon-zero-brew_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 eureka 유레카 미뇽 제로 브루 (eureka mignon zero brew) mignon zero brew (55mm 브루 전용 버 · 싱글도즈) mignon zero brew 미확인 전동 플랫 55mm (brew 전용 기하) 경화강 스텝리스 마이크로메트릭(king size dial) 외부 다이얼 미확인(스텝리스) 미확인 (브루 전용 — 공식 에스프레소 생산성 표기 없음) 미확인 (제조사 수치 도표 없음; 생산성 2.5~3.5 g/s brew) 없음 eureka(이탈리아 · eureka.co.it 공식 페이지 2026-12-28 확인). 분쇄 범위 수치 도표는 제조사 미공개(스텝리스) → 7단계 미확인. 생산성 g/s만 공개. 브루 전용 55mm 버(푸어오버~배치브루) · 1350rpm · 320w · 345×120×140mm · 5.6kg · 호퍼 45g · 싱글도즈 키트(호퍼·블로우업·도징컵·올퍼포즈 포크) · 수동(manual) 프로그램. 0 1 미검증 공식 페이지 확인. 분쇄 범위표 없음 → 7단계 미확인. 2026-12-28 false"
+    },
+    {
+      "id": "kinu-m47-traveler",
+      "major": "그라인더",
+      "medium": "Kinu",
+      "minor": "키누 M47 트래블러 (Kinu M47 Traveler)",
+      "name": "키누 M47 트래블러 (Kinu M47 Traveler)",
+      "category": "그라인더",
+      "brand": "Kinu",
+      "generation_variant": "M47 Traveler (경량 여행용 · 알루미늄+스테인리스)",
+      "model_code": "M47 Traveler",
+      "colors": [],
+      "colors_text": "미확인 (매트 알루미늄 마감)",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 47mm (프로페셔널 등급)",
+      "material": "전금속 — 알루미늄(바디·엄지 스토퍼·캐치컵) + 스테인리스(내부·축) · ABS 핸들 노브(2차)",
+      "step_unit": "스텝리스(상단 다이얼, 1눈금 0.01mm=10µm, 2µm 미세 조정)",
+      "adjust_style": "상단 조절식",
+      "micron_per_step": "10 (0.01mm/눈금; 스텝리스 2µm 미세 조정)",
+      "espresso_range": "미확인 (제조사: 터키~에스프레소~필터~콜드브루 전 구간 대응)",
+      "brew_range": "미확인 (전 구간 대응)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Kinu 공식 제품 페이지 — 수치형 7단계 도표 없음(스텝리스). 전 구간 대응 표기만 있음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kinu-m47-traveler_side.png",
+      "notes": "Kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, M47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $249 · 알루미늄 나사식 캐치컵 · 휴대용 트래블 케이스 포함 · 공식 페이지에 무게·용량 미표기(딜러: 630g, 용량 20~30g 상충 → conflicts).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "제조사 페이지에서 버 47mm·0.01mm/눈금·2µm·4베어링·$249 확인. 무게·용량은 딜러 값 상충(630g vs 598g / 20~30g) → conflicts.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (전 구간 대응)","brew_range":"미확인 (전 구간 대응)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kinugrinders.com/products/m47-traveler","domain":"kinugrinders.com","kind":"제조사 공식","source":"Kinu M47 Traveler"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kinu-m47-traveler_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kinu 키누 m47 트래블러 (kinu m47 traveler) m47 traveler (경량 여행용 · 알루미늄+스테인리스) m47 traveler 미확인 (매트 알루미늄 마감) 핸드 코니컬 47mm (프로페셔널 등급) 전금속 — 알루미늄(바디·엄지 스토퍼·캐치컵) + 스테인리스(내부·축) · abs 핸들 노브(2차) 스텝리스(상단 다이얼, 1눈금 0.01mm=10µm, 2µm 미세 조정) 상단 조절식 10 (0.01mm/눈금; 스텝리스 2µm 미세 조정) 미확인 (제조사: 터키~에스프레소~필터~콜드브루 전 구간 대응) 미확인 (전 구간 대응) 없음 kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, m47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $249 · 알루미늄 나사식 캐치컵 · 휴대용 트래블 케이스 포함 · 공식 페이지에 무게·용량 미표기(딜러: 630g, 용량 20~30g 상충 → conflicts). 미확인 0 1 미검증 제조사 페이지에서 버 47mm·0.01mm/눈금·2µm·4베어링·$249 확인. 무게·용량은 딜러 값 상충(630g vs 598g / 20~30g) → conflicts. 2026-12-28 false"
+    },
+    {
+      "id": "kinu-m47-rebel",
+      "major": "그라인더",
+      "medium": "Kinu",
+      "minor": "키누 M47 리벨 (Kinu M47 Rebel)",
+      "name": "키누 M47 리벨 (Kinu M47 Rebel)",
+      "category": "그라인더",
+      "brand": "Kinu",
+      "generation_variant": "M47 Rebel (Titan 디자인 계승 · 그루브 패턴 스테인리스 바디)",
+      "model_code": "M47 Rebel",
+      "colors": [
+        "스테인리스(그루브 패턴)"
+      ],
+      "colors_text": "스테인리스(그루브 패턴)",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 47mm (프로페셔널 등급)",
+      "material": "스테인리스 바디·내부 전금속 · 11자석 캐치컵 · EVA 트래블 케이스",
+      "step_unit": "스텝리스(상단 다이얼, 1눈금 0.01mm=10µm, 2µm 미세 조정)",
+      "adjust_style": "상단 조절식",
+      "micron_per_step": "10 (0.01mm/눈금; 스텝리스 2µm 미세 조정)",
+      "espresso_range": "미확인 (전 구간 대응)",
+      "brew_range": "미확인 (전 구간 대응)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Kinu 공식 제품 페이지 — 수치형 7단계 도표 없음(스텝리스)",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kinu-m47-rebel_side.png",
+      "notes": "Kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, M47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $299 · 2023 한정판 M47 Titan 바디 디자인 계승 · 정품 인증서 동봉 · 공식 페이지 무게·용량 미표기(2차: 965g↔1175g / 30g↔40g 상충 → conflicts).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "제조사 페이지 확인($299·47mm·0.01mm/눈금·11자석 컵·EVA 케이스). 무게·용량은 2차 출처 간 상충 → conflicts.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (전 구간 대응)","brew_range":"미확인 (전 구간 대응)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kinugrinders.com/products/m47-rebel","domain":"kinugrinders.com","kind":"제조사 공식","source":"Kinu M47 Rebel"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kinu-m47-rebel_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kinu 키누 m47 리벨 (kinu m47 rebel) m47 rebel (titan 디자인 계승 · 그루브 패턴 스테인리스 바디) m47 rebel 스테인리스(그루브 패턴) 핸드 코니컬 47mm (프로페셔널 등급) 스테인리스 바디·내부 전금속 · 11자석 캐치컵 · eva 트래블 케이스 스텝리스(상단 다이얼, 1눈금 0.01mm=10µm, 2µm 미세 조정) 상단 조절식 10 (0.01mm/눈금; 스텝리스 2µm 미세 조정) 미확인 (전 구간 대응) 없음 kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, m47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $299 · 2023 한정판 m47 titan 바디 디자인 계승 · 정품 인증서 동봉 · 공식 페이지 무게·용량 미표기(2차: 965g↔1175g / 30g↔40g 상충 → conflicts). 미확인 0 1 미검증 제조사 페이지 확인($299·47mm·0.01mm/눈금·11자석 컵·eva 케이스). 무게·용량은 2차 출처 간 상충 → conflicts. 2026-12-28 false"
+    },
+    {
+      "id": "kinu-m47-wave",
+      "major": "그라인더",
+      "medium": "Kinu",
+      "minor": "키누 M47 웨이브 (Kinu M47 Wave — Black / Rose Gold / Purple Edition)",
+      "name": "키누 M47 웨이브 (Kinu M47 Wave — Black / Rose Gold / Purple Edition)",
+      "category": "그라인더",
+      "brand": "Kinu",
+      "generation_variant": "M47 Wave (2024 · 최초 컬러 옵션 · 탈착 퍼널·엄지스토퍼) / Purple Edition 2026 10주년",
+      "model_code": "M47 Wave Black / Rose Gold / Purple",
+      "colors": [
+        "블랙",
+        "로즈골드",
+        "퍼플(2026 10주년 한정 신규)"
+      ],
+      "colors_text": "블랙, 로즈골드, 퍼플(2026 10주년 한정 신규)",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 47mm (프로페셔널 등급)",
+      "material": "전금속 — 알루미늄+스테인리스 · 11자석 알루미늄 캐치컵",
+      "step_unit": "스텝리스(상단 다이얼, 1회전 50분할·1눈금 0.01mm=10µm, 2µm 미세 조정)",
+      "adjust_style": "상단 조절식",
+      "micron_per_step": "10 (0.01mm/눈금; 스텝리스 2µm 미세 조정)",
+      "espresso_range": "미확인 (전 구간 대응)",
+      "brew_range": "미확인 (전 구간 대응)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Kinu 공식 제품 페이지 — 수치형 7단계 도표 없음(스텝리스)",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kinu-m47-wave_side.png",
+      "notes": "Kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, M47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $369(정가 $399) · 컬러 블랙·로즈골드·퍼플(2026 Kinu 10주년) · 탈착식 퍼널·엄지 스토퍼 교체 가능 · EVA 케이스 · 딜러 2차: 무게 1060g(1035g 상충), 용량 약 40g(제조사 사양 인용), 높이 201.5mm·지름 50mm.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "제조사 페이지 2건 확인($369·컬러·탈착 옵션·10µs/눈금). 무게 2차 상충 → conflicts.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (전 구간 대응)","brew_range":"미확인 (전 구간 대응)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kinugrinders.com/products/m47-wave-black-edition","domain":"kinugrinders.com","kind":"제조사 공식","source":"Kinu M47 Wave Black Edition"},{"url":"https://kinugrinders.com/products/m47-wave-purple-edition-new","domain":"kinugrinders.com","kind":"제조사 공식","source":"Kinu M47 Wave Purple Edition (NEW · 10주년)"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kinu-m47-wave_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kinu 키누 m47 웨이브 (kinu m47 wave — black / rose gold / purple edition) m47 wave (2024 · 최초 컬러 옵션 · 탈착 퍼널·엄지스토퍼) / purple edition 2026 10주년 m47 wave black / rose gold / purple 블랙 로즈골드 퍼플(2026 10주년 한정 신규) 블랙, 로즈골드, 퍼플(2026 10주년 한정 신규) 핸드 코니컬 47mm (프로페셔널 등급) 전금속 — 알루미늄+스테인리스 · 11자석 알루미늄 캐치컵 스텝리스(상단 다이얼, 1회전 50분할·1눈금 0.01mm=10µm, 2µm 미세 조정) 상단 조절식 10 (0.01mm/눈금; 스텝리스 2µm 미세 조정) 미확인 (전 구간 대응) 없음 kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, m47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $369(정가 $399) · 컬러 블랙·로즈골드·퍼플(2026 kinu 10주년) · 탈착식 퍼널·엄지 스토퍼 교체 가능 · eva 케이스 · 딜러 2차: 무게 1060g(1035g 상충), 용량 약 40g(제조사 사양 인용), 높이 201.5mm·지름 50mm. 미확인 0 2 미검증 제조사 페이지 2건 확인($369·컬러·탈착 옵션·10µs/눈금). 무게 2차 상충 → conflicts. 2026-12-28 false"
+    },
+    {
+      "id": "kinu-m47-titan",
+      "major": "그라인더",
+      "medium": "Kinu",
+      "minor": "키누 M47 티탄 (Kinu M47 Titan — 한정 1,991대)",
+      "name": "키누 M47 티탄 (Kinu M47 Titan — 한정 1,991대)",
+      "category": "그라인더",
+      "brand": "Kinu",
+      "generation_variant": "M47 Titan (2023 한정판 · 세계 최초 티타늄 그라인더)",
+      "model_code": "M47 Titan",
+      "colors": [
+        "티타늄-스틸"
+      ],
+      "colors_text": "티타늄-스틸",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 47mm Black-Fusion 처리",
+      "material": "티타늄-스틸 바디·볼트 · 전금속 모스 테이퍼 구조 · 11자석 스테인리스 캐치컵",
+      "step_unit": "스텝리스 마이크로메트릭(1회전 최대 50분할)",
+      "adjust_style": "상단 조절식",
+      "micron_per_step": "10 (0.01mm/눈금; 스텝리스)",
+      "espresso_range": "미확인 (전 구간 대응)",
+      "brew_range": "미확인 (전 구간 대응)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Kinu 공식 제품 페이지 — 수치형 7단계 도표 없음(스텝리스)",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kinu-m47-titan_side.png",
+      "notes": "Kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, M47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $499 · 전 세계 1,991대 한정 · 번호 인증서 · EVA 하드 케이스 · 공식 페이지 2026-12-28 품절(Sold out) · 무게·용량 미표기.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "제조사 페이지 확인(1,991대 한정·티타늄 바디·Black-Fusion 버·50분할/회전·$499·품절). 무게·용량 미표기.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (전 구간 대응)","brew_range":"미확인 (전 구간 대응)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kinugrinders.com/products/m47-titan-3","domain":"kinugrinders.com","kind":"제조사 공식","source":"Kinu M47 Titan"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kinu-m47-titan_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kinu 키누 m47 티탄 (kinu m47 titan — 한정 1,991대) m47 titan (2023 한정판 · 세계 최초 티타늄 그라인더) m47 titan 티타늄-스틸 핸드 코니컬 47mm black-fusion 처리 티타늄-스틸 바디·볼트 · 전금속 모스 테이퍼 구조 · 11자석 스테인리스 캐치컵 스텝리스 마이크로메트릭(1회전 최대 50분할) 상단 조절식 10 (0.01mm/눈금; 스텝리스) 미확인 (전 구간 대응) 없음 kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, m47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $499 · 전 세계 1,991대 한정 · 번호 인증서 · eva 하드 케이스 · 공식 페이지 2026-12-28 품절(sold out) · 무게·용량 미표기. 미확인 0 1 미검증 제조사 페이지 확인(1,991대 한정·티타늄 바디·black-fusion 버·50분할/회전·$499·품절). 무게·용량 미표기. 2026-12-28 false"
+    },
+    {
+      "id": "kinu-m47-phoenix-brew",
+      "major": "그라인더",
+      "medium": "Kinu",
+      "minor": "키누 M47 피닉스 브루 (Kinu M47 Phoenix Brew)",
+      "name": "키누 M47 피닉스 브루 (Kinu M47 Phoenix Brew)",
+      "category": "그라인더",
+      "brand": "Kinu",
+      "generation_variant": "M47 Phoenix Brew (M47 Phoenix + 푸어오버 버 기본 장착)",
+      "model_code": "M47 Phoenix Brew",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 47mm Pour-Over Burr (표준 버와 다른 기하 — 미분 감소·굵은 분쇄용)",
+      "material": "스테인리스 바디 + 경량 ABS 파츠 · 실리콘 그립 밴드 · 알루미늄 O링 캐치컵",
+      "step_unit": "스텝리스(상단 다이얼, 최소 5µm 미세 조정)",
+      "adjust_style": "상단 조절식",
+      "micron_per_step": "5 (스텝리스 최소 5µm — 공식 표기)",
+      "espresso_range": "미확인 (푸어오버 버 — 굵은 분쇄 전용 모델)",
+      "brew_range": "미확인 (필터·프렌치프레스 등 굵은 분쇄용으로 안내)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Kinu 공식 제품 페이지 — 수치형 7단계 도표 없음. 푸어오버 버 사양만 표기",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kinu-m47-phoenix-brew_side.png",
+      "notes": "Kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, M47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $229 · 무게 780g · 용량 40g (공식) · EVA 트래블 케이스 포함.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "제조사 페이지 확인($229·780g·40g·푸어오버 버·5µm 스텝리스). 분쇄 범위표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (푸어오버 버 — 굵은 분쇄 전용)","brew_range":"미확인 (필터·프렌치프레스 등 굵은 분쇄용)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kinugrinders.com/products/m47-phoenix-brew","domain":"kinugrinders.com","kind":"제조사 공식","source":"Kinu M47 Phoenix Brew"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kinu-m47-phoenix-brew_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kinu 키누 m47 피닉스 브루 (kinu m47 phoenix brew) m47 phoenix brew (m47 phoenix + 푸어오버 버 기본 장착) m47 phoenix brew 미확인 핸드 코니컬 47mm pour-over burr (표준 버와 다른 기하 — 미분 감소·굵은 분쇄용) 스테인리스 바디 + 경량 abs 파츠 · 실리콘 그립 밴드 · 알루미늄 o링 캐치컵 스텝리스(상단 다이얼, 최소 5µm 미세 조정) 상단 조절식 5 (스텝리스 최소 5µm — 공식 표기) 미확인 (푸어오버 버 — 굵은 분쇄 전용 모델) 미확인 (필터·프렌치프레스 등 굵은 분쇄용으로 안내) 없음 kinu(독일) 공식 제품 페이지 2026-12-28 확인. 스텝리스 조절 다이얼(1눈금 0.01mm=10µm, 최대 2µm 미세 조정, m47 계열 1회전 최대 50분할) · 모스 테이퍼 자기중심 버 정렬 · 베어링 4개 · 47mm 코니컬 버 · 5년 보증. 분쇄 범위 수치 도표는 제조사 미공개 → 7단계 미확인. 가격 $229 · 무게 780g · 용량 40g (공식) · eva 트래블 케이스 포함. 0 1 미검증 제조사 페이지 확인($229·780g·40g·푸어오버 버·5µm 스텝리스). 분쇄 범위표 없음 → 7단계 미확인. 2026-12-28 false"
+    },
+    {
+      "id": "fiorenzato-allground-classic",
+      "major": "그라인더",
+      "medium": "Fiorenzato",
+      "minor": "피오렌자토 올그라운드 클래식 (Fiorenzato AllGround Classic, 2020)",
+      "name": "피오렌자토 올그라운드 클래식 (Fiorenzato AllGround Classic, 2020)",
+      "category": "그라인더",
+      "brand": "Fiorenzato",
+      "generation_variant": "AllGround Classic (2020 원형 · AllGround Sense의 비계량 버전)",
+      "model_code": "AllGround Classic",
+      "colors": [
+        "Deep Black Matt",
+        "Arctic White Matt",
+        "Pastel Blue Matt",
+        "Bright Silver & Deep Black",
+        "Arctic White & Walnut Wood",
+        "Rose Gold & Deep Black",
+        "Bright Silver & Dark Oak",
+        "Copper & Deep Black 등(브로슈어)"
+      ],
+      "colors_text": "Deep Black Matt, Arctic White Matt, Pastel Blue Matt, Bright Silver & Deep Black, Arctic White & Walnut Wood, Rose Gold & Deep Black, Bright Silver & Dark Oak, Copper & Deep Black 등(브로슈어)",
+      "type": "전동",
+      "burr_type_mm": "플랫 64mm Dark-T® 코팅 (M340 스테인리스 · 수명 3,000kg)",
+      "material": "미확인",
+      "step_unit": "마이크로메트릭 링 너트 — 공식 페이지 'Continuous'(스텝리스)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스 · Continuous)",
+      "espresso_range": "미확인 (제조사 수치 도표 없음; 분쇄 모드 Espresso/Moka/Filter)",
+      "brew_range": "미확인 (분쇄 모드 Espresso/Moka/Filter — 링 너트로 모드 선택)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Fiorenzato Home 공식 페이지·브로슈어 — 수치형 7단계 도표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/fiorenzato-allground-classic_side.png",
+      "notes": "Fiorenzato(이탈리아) 공식 2026-12-28 확인. 250W · 1400/1600 rpm(50/60Hz) · 도즈 초 단위 설정 · 조절식 포크 · 호퍼 500g · 9kg · 169×440×240mm · 권장 최대 1kg/일 · 링 너트 회전 시 디스플레이에 모드 표시. AllGround Sense(체중 계량)와 별도 모델.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지·브로슈어에서 64mm Dark-T·250W·9kg·호퍼 500g·Continuous 링 너트 확인. 7단계 범위표 없음 → 미확인.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 링 너트 Continuous."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.fiorenzatohome.com/allground-classic.php?language=eng","domain":"www.fiorenzatohome.com","kind":"제조사 공식","source":"Fiorenzato AllGround Classic"},{"url":"https://www.fiorenzatohome.com/pdf/FI_AllGround-BrochureDigital-EN.pdf","domain":"www.fiorenzatohome.com","kind":"제조사 브로슈어 PDF","source":"AllGround Brochure EN"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/fiorenzato-allground-classic_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 fiorenzato 피오렌자토 올그라운드 클래식 (fiorenzato allground classic, 2020) allground classic (2020 원형 · allground sense의 비계량 버전) allground classic deep black matt arctic white matt pastel blue matt bright silver & deep black arctic white & walnut wood rose gold & deep black bright silver & dark oak copper & deep black 등(브로슈어) deep black matt, arctic white matt, pastel blue matt, bright silver & deep black, arctic white & walnut wood, rose gold & deep black, bright silver & dark oak, copper & deep black 등(브로슈어) 전동 플랫 64mm dark-t® 코팅 (m340 스테인리스 · 수명 3,000kg) 미확인 마이크로메트릭 링 너트 — 공식 페이지 'continuous'(스텝리스) 외부 다이얼 미확인(스텝리스 · continuous) 미확인 (제조사 수치 도표 없음; 분쇄 모드 espresso/moka/filter) 미확인 (분쇄 모드 espresso/moka/filter — 링 너트로 모드 선택) 없음 fiorenzato(이탈리아) 공식 2026-12-28 확인. 250w · 1400/1600 rpm(50/60hz) · 도즈 초 단위 설정 · 조절식 포크 · 호퍼 500g · 9kg · 169×440×240mm · 권장 최대 1kg/일 · 링 너트 회전 시 디스플레이에 모드 표시. allground sense(체중 계량)와 별도 모델. 0 2 미검증 공식 페이지·브로슈어에서 64mm dark-t·250w·9kg·호퍼 500g·continuous 링 너트 확인. 7단계 범위표 없음 → 미확인. 2026-12-28 false"
+    },
+    {
+      "id": "fiorenzato-allground-probrew",
+      "major": "그라인더",
+      "medium": "Fiorenzato",
+      "minor": "피오렌자토 올그라운드 프로브루 (Fiorenzato AllGround ProBrew — 싱글도즈 필터 전용)",
+      "name": "피오렌자토 올그라운드 프로브루 (Fiorenzato AllGround ProBrew — 싱글도즈 필터 전용)",
+      "category": "그라인더",
+      "brand": "Fiorenzato",
+      "generation_variant": "AllGround ProBrew (AllGround 싱글도즈 · 필터 브루 전용 버)",
+      "model_code": "AllGround ProBrew",
+      "colors": [
+        "Deep Black",
+        "Forest Green",
+        "White",
+        "Chrome w/ Black 등(Fiorenzato USA)"
+      ],
+      "colors_text": "Deep Black, Forest Green, White, Chrome w/ Black 등(Fiorenzato USA)",
+      "type": "전동",
+      "burr_type_mm": "플랫 64mm Dark-T 필터 브루 전용 버 · 수명 3,000kg",
+      "material": "미확인",
+      "step_unit": "마이크로메트릭 링 너트 — 10µm/스텝 (Fiorenzato USA)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "10 (링 너트 10µm/스텝 · Fiorenzato USA)",
+      "espresso_range": "미확인 (필터 브루 전용 모델)",
+      "brew_range": "미확인 (제조사 수치 도표 없음; 필터 브루 전용)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Fiorenzato USA 제품 페이지 — 수치형 7단계 도표 없음. 공식 이탈리아 페이지(allground-probrew.php)는 상세 텍스트 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/fiorenzato-allground-probrew_side.png",
+      "notes": "Fiorenzato USA(공식 북미 법인) 페이지 2026-12-28 확인. 싱글도즈 · 잔량 0.1~0.2g · 250W · 110-120V 60Hz(220V 사양 미확인) · 1600rpm(60Hz) · 169×240×387mm · 9kg · 스테인리스 컵 최대 50g · IPS 터치스크린(ON/OFF·타이머) · 가격 US$1,125(Deep Black 등) / Chrome w/Black $1,225.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "북미 법인 페이지에서 64mm 필터 버·10µm/스텝·잔량 0.1~0.2g·$1,125 확인. 이탈리아 본사 상세 페이지·220V 사양 미확인 → conflicts.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (필터 전용)","brew_range":"미확인 (필터 전용)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://fiorenzato-usa.com/products/allground-probrew-single-dose-home-coffee-grinder-deep-black","domain":"fiorenzato-usa.com","kind":"제조사 북미 법인 제품 페이지","source":"AllGround ProBrew (Deep Black)"},{"url":"https://www.fiorenzatohome.com/allground-probrew.php","domain":"www.fiorenzatohome.com","kind":"제조사 공식(이탈리아) — 페이지 존재, 사양 텍스트 없음","source":"AllGround"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/fiorenzato-allground-probrew_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 fiorenzato 피오렌자토 올그라운드 프로브루 (fiorenzato allground probrew — 싱글도즈 필터 전용) allground probrew (allground 싱글도즈 · 필터 브루 전용 버) allground probrew deep black forest green white chrome w/ black 등(fiorenzato usa) deep black, forest green, white, chrome w/ black 등(fiorenzato usa) 전동 플랫 64mm dark-t 필터 브루 전용 버 · 수명 3,000kg 미확인 마이크로메트릭 링 너트 — 10µm/스텝 (fiorenzato usa) 외부 다이얼 10 (링 너트 10µm/스텝 · fiorenzato usa) 미확인 (필터 브루 전용 모델) 미확인 (제조사 수치 도표 없음; 필터 브루 전용) 없음 fiorenzato usa(공식 북미 법인) 페이지 2026-12-28 확인. 싱글도즈 · 잔량 0.1~0.2g · 250w · 110-120v 60hz(220v 사양 미확인) · 1600rpm(60hz) · 169×240×387mm · 9kg · 스테인리스 컵 최대 50g · ips 터치스크린(on/off·타이머) · 가격 us$1,125(deep black 등) / chrome w/black $1,225. 0 2 미검증 북미 법인 페이지에서 64mm 필터 버·10µm/스텝·잔량 0.1~0.2g·$1,125 확인. 이탈리아 본사 상세 페이지·220v 사양 미확인 → conflicts. 2026-12-28 false"
+    },
+    {
+      "id": "ceado-e6c-chameleon",
+      "major": "그라인더",
+      "medium": "Ceado",
+      "minor": "체아도 E6C 카멜레온 (Ceado E6C Chameleon)",
+      "name": "체아도 E6C 카멜레온 (Ceado E6C Chameleon)",
+      "category": "그라인더",
+      "brand": "Ceado",
+      "generation_variant": "E6C Chameleon (싱글도즈 · 64mm Opalglide OGX64 · 예산형)",
+      "model_code": "E6C Chameleon",
+      "colors": [
+        "카멜레온 멀티컬러 코팅(공식 문구)"
+      ],
+      "colors_text": "카멜레온 멀티컬러 코팅(공식 문구)",
+      "type": "전동",
+      "burr_type_mm": "플랫 64mm Opalglide® OGX64 (E6C 전용 · 미국판은 스틸 버만)",
+      "material": "미확인",
+      "step_unit": "스텝리스(Infinitesimal Stepless — 부드러운 회전 칼라)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 수치 도표 없음; 에스프레소·필터 겸용)",
+      "brew_range": "미확인 (에스프레소·필터 겸용)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Ceado 공식 페이지 — 수치형 7단계 도표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/ceado-e6c-chameleon_side.png",
+      "notes": "Ceado(이탈리아) 공식 2026-12-28 확인. 220-240V 50-60Hz 550W(110-120V 4A) · 1480/1700 rpm · 9.7kg(총 10.8kg) · 185×385×390h mm · 퍼널 약 100g · 싱글도즈 모드 · 30° 경사 버 + 플랩으로 재분쇄·잔량 감소 · 분리형 슈트 · RDT 대응 정전기 방지 coating · 나사 3개로 분쇄실 접근.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지에서 64mm Opalglide·550W·9.7kg·스텝리스·퍼널 100g 확인. 미국판은 스틸 버만 → conflicts. 7단계 표 없음.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.ceado.com/en/products/multipurpose-coffee-grinders-e6c-chameleon/","domain":"www.ceado.com","kind":"제조사 공식","source":"Ceado E6C Chameleon"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/ceado-e6c-chameleon_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 ceado 체아도 e6c 카멜레온 (ceado e6c chameleon) e6c chameleon (싱글도즈 · 64mm opalglide ogx64 · 예산형) e6c chameleon 카멜레온 멀티컬러 코팅(공식 문구) 전동 플랫 64mm opalglide® ogx64 (e6c 전용 · 미국판은 스틸 버만) 미확인 스텝리스(infinitesimal stepless — 부드러운 회전 칼라) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음; 에스프레소·필터 겸용) 미확인 (에스프레소·필터 겸용) 없음 ceado(이탈리아) 공식 2026-12-28 확인. 220-240v 50-60hz 550w(110-120v 4a) · 1480/1700 rpm · 9.7kg(총 10.8kg) · 185×385×390h mm · 퍼널 약 100g · 싱글도즈 모드 · 30° 경사 버 + 플랩으로 재분쇄·잔량 감소 · 분리형 슈트 · rdt 대응 정전기 방지 coating · 나사 3개로 분쇄실 접근. 0 1 미검증 공식 페이지에서 64mm opalglide·550w·9.7kg·스텝리스·퍼널 100g 확인. 미국판은 스틸 버만 → conflicts. 7단계 표 없음. 2026-12-28 false"
+    },
+    {
+      "id": "ceado-e37sd",
+      "major": "그라인더",
+      "medium": "Ceado",
+      "minor": "체아도 E37SD 싱글도즈 (Ceado E37SD Single Dose)",
+      "name": "체아도 E37SD 싱글도즈 (Ceado E37SD Single Dose)",
+      "category": "그라인더",
+      "brand": "Ceado",
+      "generation_variant": "E37SD (E37 플랫폼 싱글도즈 · 83mm Opalglide SD)",
+      "model_code": "E37SD",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 83mm Opalglide™ SD",
+      "material": "미확인",
+      "step_unit": "스텝리스(Infinitesimal stepless) + Quick Set Gear Tech(에스프레소↔필터 전환) · 조절 칼라",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 수치 도표 없음; 싱글도즈 에스프레소·필터 겸용)",
+      "brew_range": "미확인 (Quick Set Gear 로 필터 전환)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Ceado 공식 리플릿 PDF(2023-10) — 수치형 7단계 도표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/ceado-e37sd_side.png",
+      "notes": "Ceado 공식 리플릿(2023-10, ceado.com) 2026-12-28 확인. 220-240V 50-60Hz 400W · 960/1150 rpm(50/60Hz) · 13.2kg(총 14.7kg) · 212×309×370h mm · 제로 리텐션 벨로우즈 · 탈착 슈트·커버 · Steady Lock Grinder · Silent System · 펄스 버튼 프리 도징 · 동봉 툴(RDT 스프레이·WDT 컵·퍼널) · 유럽 딜러 €1,949(homecoffeemachines.ie · 2차).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "제조사 리플릿에서 83mm Opalglide·400W·960/1150rpm·13.2kg·212×309×370mm·스텝리스 확인. 7단계 표 없음. 가격은 딜러 2차.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.ceado.com/download/pdf/e75e45e_leafletceadocoffeee37sd.pdf","domain":"www.ceado.com","kind":"제조사 리플릿 PDF","source":"Ceado E37SD Single-Dose Grinder leaflet 2023-10"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/ceado-e37sd_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 ceado 체아도 e37sd 싱글도즈 (ceado e37sd single dose) e37sd (e37 플랫폼 싱글도즈 · 83mm opalglide sd) e37sd 미확인 전동 플랫 83mm opalglide™ sd 스텝리스(infinitesimal stepless) + quick set gear tech(에스프레소↔필터 전환) · 조절 칼라 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음; 싱글도즈 에스프레소·필터 겸용) 미확인 (quick set gear 로 필터 전환) 없음 ceado 공식 리플릿(2023-10, ceado.com) 2026-12-28 확인. 220-240v 50-60hz 400w · 960/1150 rpm(50/60hz) · 13.2kg(총 14.7kg) · 212×309×370h mm · 제로 리텐션 벨로우즈 · 탈착 슈트·커버 · steady lock grinder · silent system · 펄스 버튼 프리 도징 · 동봉 툴(rdt 스프레이·wdt 컵·퍼널) · 유럽 딜러 €1,949(homecoffeemachines.ie · 2차). 0 1 미검증 제조사 리플릿에서 83mm opalglide·400w·960/1150rpm·13.2kg·212×309×370mm·스텝리스 확인. 7단계 표 없음. 가격은 딜러 2차. 2026-12-28 false"
+    },
+    {
+      "id": "ceado-life-wam",
+      "major": "그라인더",
+      "medium": "Ceado",
+      "minor": "체아도 라이프 WAM (Ceado Life WAM — 체중 계량)",
+      "name": "체아도 라이프 WAM (Ceado Life WAM — 체중 계량)",
+      "category": "그라인더",
+      "brand": "Ceado",
+      "generation_variant": "Life WAM (Life X Touch의 로드셀 계량 버전 · 2025-10 공개)",
+      "model_code": "Life WAM",
+      "colors": [
+        "화이트",
+        "매트 블랙",
+        "아쿠아마린",
+        "메탈 그레이"
+      ],
+      "colors_text": "화이트, 매트 블랙, 아쿠아마린, 메탈 그레이",
+      "type": "전동",
+      "burr_type_mm": "플랫 50mm 블라인드(XB50 · 나사 없는 구조 · 60mm급 분쇄면)",
+      "material": "미확인",
+      "step_unit": "스텝리스(0~9 다이얼 — Life X 시리즈와 동일 계열로 추정, 공식 단계 표기 미확인)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 수치 도표 없음; 에스프레소·필터 겸용)",
+      "brew_range": "미확인 (공식: Espresso and Filter)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Ceado 공식 페이지 — 수치형 7단계 도표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/ceado-life-wam_side.png",
+      "notes": "Ceado 공식 2026-12-28 확인. WAM(Weight-based Dose Management) 내장 로드셀로 g 단위 도징 또는 초 단위 도징(2개 프로그램+수동) · 220-240V 50-60Hz 300W · 1380/1650 rpm · 1.6 g/s(50Hz)/1.9 g/s(60Hz) · 5.4kg(총 6.0kg) · 150×200×390h mm · 퍼널 약 30g · 2.4인치 컬러 터치 · 호퍼 250g(본문) ↔ 약 300g(테크 데이터) 상충 → conflicts.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지에서 XB50 50mm 블라인드 버·300W·1.6/1.9 g/s·5.4kg·터치·WAM 확인. 호퍼 250↔300g·스텝리스 단계 표기 상충 → conflicts.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.ceado.com/en/products/coffee-grinder-for-home-life-wam/","domain":"www.ceado.com","kind":"제조사 공식","source":"Ceado Life WAM"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/ceado-life-wam_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 ceado 체아도 라이프 wam (ceado life wam — 체중 계량) life wam (life x touch의 로드셀 계량 버전 · 2025-10 공개) life wam 화이트 매트 블랙 아쿠아마린 메탈 그레이 화이트, 매트 블랙, 아쿠아마린, 메탈 그레이 전동 플랫 50mm 블라인드(xb50 · 나사 없는 구조 · 60mm급 분쇄면) 미확인 스텝리스(0~9 다이얼 — life x 시리즈와 동일 계열로 추정, 공식 단계 표기 미확인) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음; 에스프레소·필터 겸용) 미확인 (공식: espresso and filter) 없음 ceado 공식 2026-12-28 확인. wam(weight-based dose management) 내장 로드셀로 g 단위 도징 또는 초 단위 도징(2개 프로그램+수동) · 220-240v 50-60hz 300w · 1380/1650 rpm · 1.6 g/s(50hz)/1.9 g/s(60hz) · 5.4kg(총 6.0kg) · 150×200×390h mm · 퍼널 약 30g · 2.4인치 컬러 터치 · 호퍼 250g(본문) ↔ 약 300g(테크 데이터) 상충 → conflicts. 0 1 미검증 공식 페이지에서 xb50 50mm 블라인드 버·300w·1.6/1.9 g/s·5.4kg·터치·wam 확인. 호퍼 250↔300g·스텝리스 단계 표기 상충 → conflicts. 2026-12-28 false"
+    },
+    {
+      "id": "mahlkonig-e64-ws",
+      "major": "그라인더",
+      "medium": "Mahlkönig",
+      "minor": "말코닉 E64 WS (Mahlkönig E64 WS Espresso Home Grinder — Grind-by-Weight)",
+      "name": "말코닉 E64 WS (Mahlkönig E64 WS Espresso Home Grinder — Grind-by-Weight)",
+      "category": "그라인더",
+      "brand": "Mahlkönig",
+      "generation_variant": "E64 WS (Mahlkönig Home 첫 에스프레소 홈 그라인더 · 2025-11 발표)",
+      "model_code": "E64 WS",
+      "colors": [
+        "매트 블랙",
+        "매트 화이트"
+      ],
+      "colors_text": "매트 블랙, 매트 화이트",
+      "type": "전동",
+      "burr_type_mm": "플랫 64mm 스페셜 스틸(Special steel)",
+      "material": "미확인",
+      "step_unit": "전자식 버 위치 조절 — Disc Distance Detection (DDD) µm 단위 · 1N~3레시피 저장 · 변경 시 자동 이동",
+      "adjust_style": "전자식",
+      "micron_per_step": "DDD 전자식 µm 단위(제조사 µm 스텝 수치 미공개)",
+      "espresso_range": "미확인 (제조사 수치 도표 없음; Grind-by-Weight ~0.1g · Grind-by-Sync 자동 조정)",
+      "brew_range": "미확인 (에스프레소 홈 전용 — 2~3.5 g/s fine~coarse)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Mahlkönig 공식 페이지 — 수치형 7단계 도표 없음. 전자식 DDD",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/mahlkonig-e64-ws_side.png",
+      "notes": "Mahlkönig(스위스/독일 Hemro) 공식 2026-12-28 확인. 200W · 공회전 1950rpm · 220-240V/120V/100V · 평균 2~3.5 g/s(에스프레소 최소 3 g/s) · 호퍼 약 250g · 15.4×39×21.8cm(호퍼 포함) · 5.8kg(총 8.5kg) · 내장 체중계 Grind-by-Weight(약 0.1g) · Grind-by-Sync(Wi-Fi 2.4GHz·Mahlkönig Sync 앱·Xenia/동기화 기기와 자동 조절) · 구형 분쇄 프로파일 3개 · 볼조인트 스파우트 · 앰비언트 LED · 2025-11-04 발표(미국).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지에서 64mm 스틸 버·200W·1950rpm·250g·5.8kg·Grind-by-Weight·DDD·Sync 확인. 분쇄 범위표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-28",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (에스프레소 홈 전용)","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 전자식 DDD."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.mahlkoenig.com/en-de/products/e64-ws-espresso-home-grinder","domain":"www.mahlkoenig.com","kind":"제조사 공식","source":"Mahlkönig E64 WS Espresso Home Grinder"},{"url":"https://www.mahlkoenig.us/blogs/news/introducing-the-e64-ws-espresso-home-grinder","domain":"www.mahlkoenig.us","kind":"제조사 공식 뉴스(2025-11-04)","source":"Introducing the E64 WS Espresso Home Grinder"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/mahlkonig-e64-ws_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 mahlkönig 말코닉 e64 ws (mahlkönig e64 ws espresso home grinder — grind-by-weight) e64 ws (mahlkönig home 첫 에스프레소 홈 그라인더 · 2025-11 발표) e64 ws 매트 블랙 매트 화이트 매트 블랙, 매트 화이트 전동 플랫 64mm 스페셜 스틸(special steel) 미확인 전자식 버 위치 조절 — disc distance detection (ddd) µm 단위 · 1n~3레시피 저장 · 변경 시 자동 이동 전자식 ddd 전자식 µm 단위(제조사 µm 스텝 수치 미공개) 미확인 (제조사 수치 도표 없음; grind-by-weight ~0.1g · grind-by-sync 자동 조정) 미확인 (에스프레소 홈 전용 — 2~3.5 g/s fine~coarse) 없음 mahlkönig(스위스/독일 hemro) 공식 2026-12-28 확인. 200w · 공회전 1950rpm · 220-240v/120v/100v · 평균 2~3.5 g/s(에스프레소 최소 3 g/s) · 호퍼 약 250g · 15.4×39×21.8cm(호퍼 포함) · 5.8kg(총 8.5kg) · 내장 체중계 grind-by-weight(약 0.1g) · grind-by-sync(wi-fi 2.4ghz·mahlkönig sync 앱·xenia/동기화 기기와 자동 조절) · 구형 분쇄 프로파일 3개 · 볼조인트 스파우트 · 앰비언트 led · 2025-11-04 발표(미국). 0 2 미검증 공식 페이지에서 64mm 스틸 버·200w·1950rpm·250g·5.8kg·grind-by-weight·ddd·sync 확인. 분쇄 범위표 없음 → 7단계 미확인. 2026-12-28 false"
     },
     {
       "id": "ikape-alkaid-i9",
@@ -22269,6 +23282,58 @@
       "owned": false,
       "app_default": false,
       "search_text": "수동머신 bincoo 빙쿠 h3 포터블 에스프레소 머신 (bincoo h3 portable espresso machine) h3 (2026-10-14 예고 · \"coming soon\" 출시 전) h3 미확인 58 (바텀리스 포터필터) 18~20g 150w 가열·15,000mah 배터리·30w 고속충전, 최대 20bar(일정압 9bar 모드·다단 가변압·수동 가변압 3모드), bluetooth 미니프로그램·디스플레이, 자동 퍼크 배출 2026-10-14 bincoo 신제품 예고(\"coming soon\"). 58mm 상용 규격 바텀리스 포터필터, 18~20g, 3가지 추출 모드(일정압 9bar·다단 가변압·수동 가변압), 최대 20bar, 150w 히터·15,000mah 배터리·30w 고속충전, bluetooth 연결 미니프로그램(추출 파라미터·데이터·예약), 자동 퍼크 배출, 디스플레이. 출시일·가격 미정 → 보류(출시 전). 출처: bincoo.com 발표 블로그(2026-10-14)."
+    },
+    {
+      "id": "nurri-leva-sa",
+      "major": "수동머신",
+      "medium": "Nurri",
+      "minor": "누리 L-타입 레바 S.A (Nurri L-Type Leva S.A · 서보 어시스트 레버)",
+      "name": "누리 L-타입 레바 S.A (Nurri L-Type Leva S.A · 서보 어시스트 레버)",
+      "category": "수동머신",
+      "brand": "Nurri",
+      "generation_variant": "L-Type Leva S.A — 서보 어시스트 레버 + 사이드 패들 (이탈리아 나폴리 제작)",
+      "model_code": "L-TYPE LEVA S.A",
+      "colors": [
+        "스테인리스(304) + 우드 상부 패널 옵션(블랙 올리브·블랙 월넛·스테인리스 제브라노 등 · 독일 RB-Crafts 제작)"
+      ],
+      "colors_text": "스테인리스(304) + 우드 상부 패널 옵션(블랙 올리브·블랙 월넛·스테인리스 제브라노 등 · 독일 RB-Crafts 제작)",
+      "portafilter_mm": "54",
+      "dose_range_g": "8~21 (카탈로그 동봉 바스켓 8g·17g·21g + 블라인드 ↔ 딜러 표기 9g·18g·21g 상충)",
+      "material": "본체 스테인리스 304 · 보일러 AISI 316 (스팀 1.8L 1000W + 커피 0.8L 1000W) · 그룹 54mm",
+      "pressure_preheat_spec": "서보 어시스트 레버 그룹(열전대) · 로터리 펌프(외부 수동 프리인퓨전 압력 조절) · 3프로브 PID · 9 bar 권장 · 예열 약 15분(2차) · 탱크 또는 직수 · 360×580×450mm(레버 올림 최대 580mm·딜러 79cm 표기 상충) · 최소 35kg · 최대 2.3kW(카탈로그 '2.35W' 오기 표기)",
+      "img_45_slot": "assets/db/espresso/nurri-leva-sa_45.png",
+      "notes": "Nurri Coffee(이탈리아 나폴리, Antonio Nurri) 공식 페이지·카탈로그·딜러(1st-line·STOLL Espresso) 확인 2026-12-28. 스팀·온수 쿨터치 완드(조이스틱) · 듀얼 압력계(추출·스팀) · 탱크 2.3L(1st-line) · 우드 세트 옵션 · 딜러 가격 약 €5,999(STOLL · 2차) · ADI Design Index 선정(2차). 'Leva S.A'의 S.A = Servo Assisted.",
+      "images": {
+        "angle45": "assets/db/espresso/nurri-leva-sa_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 nurri 누리 l-타입 레바 s.a (nurri l-type leva s.a · 서보 어시스트 레버) l-type leva s.a — 서보 어시스트 레버 + 사이드 패들 (이탈리아 나폴리 제작) l-type leva s.a 스테인리스(304) + 우드 상부 패널 옵션(블랙 올리브·블랙 월넛·스테인리스 제브라노 등 · 독일 rb-crafts 제작) 54 8~21 (카탈로그 동봉 바스켓 8g·17g·21g + 블라인드 ↔ 딜러 표기 9g·18g·21g 상충) 본체 스테인리스 304 · 보일러 aisi 316 (스팀 1.8l 1000w + 커피 0.8l 1000w) · 그룹 54mm 서보 어시스트 레버 그룹(열전대) · 로터리 펌프(외부 수동 프리인퓨전 압력 조절) · 3프로브 pid · 9 bar 권장 · 예열 약 15분(2차) · 탱크 또는 직수 · 360×580×450mm(레버 올림 최대 580mm·딜러 79cm 표기 상충) · 최소 35kg · 최대 2.3kw(카탈로그 '2.35w' 오기 표기) nurri coffee(이탈리아 나폴리, antonio nurri) 공식 페이지·카탈로그·딜러(1st-line·stoll espresso) 확인 2026-12-28. 스팀·온수 쿨터치 완드(조이스틱) · 듀얼 압력계(추출·스팀) · 탱크 2.3l(1st-line) · 우드 세트 옵션 · 딜러 가격 약 €5,999(stoll · 2차) · adi design index 선정(2차). 'leva s.a'의 s.a = servo assisted."
+    },
+    {
+      "id": "bezzera-strega",
+      "major": "수동머신",
+      "medium": "Bezzera",
+      "minor": "베제라 스트레가 (Bezzera Strega — AL · S/R/TOP)",
+      "name": "베제라 스트레가 (Bezzera Strega — AL · S/R/TOP)",
+      "category": "수동머신",
+      "brand": "Bezzera",
+      "generation_variant": "Strega AL — 2스프링 레버 그룹 + 열교환기 (S: 탱크형 · R: 직수형 · TOP: 탱크+직수)",
+      "model_code": "Strega AL (S / R / TOP)",
+      "colors": [],
+      "colors_text": "미확인 (공식 페이지 색상 목록 미표기)",
+      "portafilter_mm": "미확인 (공식 페이지 미표기)",
+      "dose_range_g": "미확인 (공식: 1컵·2컵 필터 동봉)",
+      "material": "보일러 2L 열교환기(구리 — 딜러 2차) · 외장 AISI 304 · 레버 그룹 전기 히터 내장",
+      "pressure_preheat_spec": "2스프링 레버 그룹(펌프 정지 후 스프링이 추출 압력 형성 · 딜러 2차 9.5→5.5 bar) · 진동 펌프로 그룹 프리인퓨전(S·TOP) · S 4L 탱크 · R 직수 G3/8\"(최소 2 bar) · TOP 탱크+직수+프로 압력스위치 · 1250~1450W(220-240V)/1350W(110-120V) · 330×450×710mm · 28kg(S)/31kg(R)/30kg(TOP)",
+      "img_45_slot": "assets/db/espresso/bezzera-strega_45.png",
+      "notes": "Bezzera(이탈리아 로사테) 공식 제품 페이지·기술표(9942612.03 ED.06/21) 확인 2026-12-28. 자동 보일러 보충 · 보일러 압력계 · 저수위 시 가열 차단. 포터필터 지름·도징·가격은 공식 페이지 미표기 → 미확인.",
+      "images": {
+        "angle45": "assets/db/espresso/bezzera-strega_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 bezzera 베제라 스트레가 (bezzera strega — al · s/r/top) strega al — 2스프링 레버 그룹 + 열교환기 (s: 탱크형 · r: 직수형 · top: 탱크+직수) strega al (s / r / top) 미확인 (공식 페이지 색상 목록 미표기) 미확인 (공식 페이지 미표기) 미확인 (공식: 1컵·2컵 필터 동봉) 보일러 2l 열교환기(구리 — 딜러 2차) · 외장 aisi 304 · 레버 그룹 전기 히터 내장 2스프링 레버 그룹(펌프 정지 후 스프링이 추출 압력 형성 · 딜러 2차 9.5→5.5 bar) · 진동 펌프로 그룹 프리인퓨전(s·top) · s 4l 탱크 · r 직수 g3/8\"(최소 2 bar) · top 탱크+직수+프로 압력스위치 · 1250~1450w(220-240v)/1350w(110-120v) · 330×450×710mm · 28kg(s)/31kg(r)/30kg(top) bezzera(이탈리아 로사테) 공식 제품 페이지·기술표(9942612.03 ed.06/21) 확인 2026-12-28. 자동 보일러 보충 · 보일러 압력계 · 저수위 시 가열 차단. 포터필터 지름·도징·가격은 공식 페이지 미표기 → 미확인."
     },
     {
       "id": "ims-big-bang-21-5",
@@ -27077,6 +28142,34 @@
       "search_text": "포터필터 weber workshops 웨버 유니필터 49mm (weber workshops unifilter 49mm) 49mm 유니바디 (cremina·la pavoni pre-2000) unifilter 49 fkm 블랙 러버 핸들 / 티크 우드 핸들(스테인리스 코어) unifilter 유니바디 49mm 퍽 (16~18g) — 190×63×27mm 스테인리스 304 단일 강괴 가공, 핸들 스테인리스 코어 + fkm 러버/티크 olympia cremina(1967~전 세대)·la pavoni 49mm pre-millennium(2000-08 이전); la pavoni 51mm(2000-08 이후) 비호환 400 49mm 바스켓은 측벽 경사로 사용 가능 홀 지름 약 37mm인 반면 유니필터 49는 직벽·전면 홀로 유효 면적 75% 증가(43% 손실 제거). 49mm 전용 커스텀 탬퍼(스테인리스 코어·티크 핸들) 동봉 가격 $380. 58mm 유니필터와 동일 가공·재질. 출처: weberworkshops.com/products/unifilter49."
     },
     {
+      "id": "weber-buck",
+      "major": "포터필터",
+      "medium": "Weber Workshops",
+      "minor": "웨버 벅 네이키드 포터필터 (Weber Workshops Buck — 58mm)",
+      "name": "웨버 벅 네이키드 포터필터 (Weber Workshops Buck — 58mm)",
+      "category": "포터필터",
+      "brand": "Weber Workshops",
+      "generation_variant": "Buck (2023-06 출시 · 컵받침 평면 거치형)",
+      "model_code": "Buck",
+      "colors": [
+        "FKM 러버 핸들 / 솔리드 티크 핸들 · Maple Onyx"
+      ],
+      "colors_text": "FKM 러버 핸들 / 솔리드 티크 핸들 · Maple Onyx",
+      "series": "Buck",
+      "spec_size": "지름 75mm × 높이 65mm (2차 프레스 릴리스)",
+      "material": "단조 스테인리스 스틸 블록 가공·연마 · 핸들 코어 스테인리스",
+      "fit_mm": "58",
+      "weight_g": "미확인",
+      "spec_detail": "카운터에 평평하게 서는 네이키드 포터필터 · Unibasket 전 사이즈 최적화, 모든 표준 58mm 바스켓 호환 · 58mm EPF 필터 1팩·바스켓 스프링 동봉",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "Weber Workshops(미국) 공식 2026-12-28 확인. US$150(FKM 러버·티크 공식 페이지 $150; 2023 프레스 릴리스는 러버 $150·티크 $180 표기 → conflicts). E61 등 표준 58mm 머신 대응(La Marzocco KB-90 제외 · 2차). 출처: weberworkshops.com/products/buck",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "포터필터 weber workshops 웨버 벅 네이키드 포터필터 (weber workshops buck — 58mm) buck (2023-06 출시 · 컵받침 평면 거치형) buck fkm 러버 핸들 / 솔리드 티크 핸들 · maple onyx 지름 75mm × 높이 65mm (2차 프레스 릴리스) 단조 스테인리스 스틸 블록 가공·연마 · 핸들 코어 스테인리스 58 미확인 카운터에 평평하게 서는 네이키드 포터필터 · unibasket 전 사이즈 최적화, 모든 표준 58mm 바스켓 호환 · 58mm epf 필터 1팩·바스켓 스프링 동봉 weber workshops(미국) 공식 2026-12-28 확인. us$150(fkm 러버·티크 공식 페이지 $150; 2023 프레스 릴리스는 러버 $150·티크 $180 표기 → conflicts). e61 등 표준 58mm 머신 대응(la marzocco kb-90 제외 · 2차). 출처: weberworkshops.com/products/buck"
+    },
+    {
       "id": "mhw-assassin-kettle",
       "major": "케틀",
       "medium": "MHW-3BOMBER",
@@ -28217,6 +29310,60 @@
       "owned": false,
       "app_default": false,
       "search_text": "기타도구 stc (specialty turkish coffee) stc i pro 2 수제 구리 세즈베 (specialty turkish coffee · 2잔) stc i pro ® 2 (2잔) 미확인 은도금·주석도금 내부 선택 · 구리 외부 stc i pro 2잔 · full capacity 240 ml / 8 oz 수제 단조 구리 1.5 mm · 내부 은/주석 도금 · 특수 합금 손잡이 돔형 바닥·좁아진 목·양쪽 스파우트(2잔 동시) · 뉴올리언스 설계 · 튀르키예 수제 가격: 세일 $92.65–101.15 (원가 $109.00–119.00 표기). 출처: specialtyturkishcoffee.com/product/stcpro-2/."
+    },
+    {
+      "id": "sibarist-cone",
+      "major": "기타도구",
+      "medium": "SIBARIST",
+      "minor": "시바리스트 콘 필터 (SIBARIST CONE — V60 전용 특수 필터 · FAST/B3)",
+      "name": "시바리스트 콘 필터 (SIBARIST CONE — V60 전용 특수 필터 · FAST/B3)",
+      "category": "기타도구",
+      "brand": "SIBARIST",
+      "generation_variant": "CONE (V60 전용 · FAST / B3 · S/M/L · 25/100매)",
+      "model_code": "CONE",
+      "colors": [],
+      "colors_text": "미확인",
+      "series": "CONE",
+      "spec_size": "S: 1~2컵(V60 01) / M: 2~4컵(V60 02) / L: Chemex Classic·V60 03(90° 접기) · 25매/100매",
+      "material": "특수 커피 필터 페이퍼(FAST 또는 B3 기술) — 100% 유기 · 스페인 바르셀로나 제조 · FSC 인증 종이 포장",
+      "fit_mm": "V60 01/02/03 · Chemex Classic",
+      "weight_g": "미확인",
+      "spec_detail": "FAST: 더 빠르고 균일한 드로다운(깨끗·실키한 컵) / B3: 균일한 추출·일정한 난류·단맛, 두께와 낮은 공다공성으로 바이패스 억제·투명도 향상",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "SIBARIST(스페인) 공식 2026-12-28 확인. From €13.60(FAST/S/25). CONE L €16.00~. ※12-26 watchlist에 'Sibarist CONE(€29.20)'로 적었던 값은 BOOSTER CONE(€29.20) 가격 — 필터 CONE와 별개 제품(정정). 출처: sibarist.coffee/products/cone",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 sibarist 시바리스트 콘 필터 (sibarist cone — v60 전용 특수 필터 · fast/b3) cone (v60 전용 · fast / b3 · s/m/l · 25/100매) cone 미확인 s: 1~2컵(v60 01) / m: 2~4컵(v60 02) / l: chemex classic·v60 03(90° 접기) · 25매/100매 특수 커피 필터 페이퍼(fast 또는 b3 기술) — 100% 유기 · 스페인 바르셀로나 제조 · fsc 인증 종이 포장 v60 01/02/03 · chemex classic fast: 더 빠르고 균일한 드로다운(깨끗·실키한 컵) / b3: 균일한 추출·일정한 난류·단맛, 두께와 낮은 공다공성으로 바이패스 억제·투명도 향상 sibarist(스페인) 공식 2026-12-28 확인. from €13.60(fast/s/25). cone l €16.00~. ※12-26 watchlist에 'sibarist cone(€29.20)'로 적었던 값은 booster cone(€29.20) 가격 — 필터 cone와 별개 제품(정정). 출처: sibarist.coffee/products/cone"
+    },
+    {
+      "id": "sibarist-dual-v2",
+      "major": "기타도구",
+      "medium": "SIBARIST",
+      "minor": "시바리스트 듀얼 v2 (SIBARIST DUAL v2 — 듀얼 챔버 프리시전 스크린 · CONE/FLAT/O1)",
+      "name": "시바리스트 듀얼 v2 (SIBARIST DUAL v2 — 듀얼 챔버 프리시전 스크린 · CONE/FLAT/O1)",
+      "category": "기타도구",
+      "brand": "SIBARIST",
+      "generation_variant": "DUAL v2 (CONE / FLAT / OREA O1 · 스테인리스 골드 도금)",
+      "model_code": "DUAL v2",
+      "colors": [
+        "골드(스테인리스 골드 플레이팅 — 국내 유통 표기)"
+      ],
+      "colors_text": "골드(스테인리스 골드 플레이팅 — 국내 유통 표기)",
+      "series": "DUAL",
+      "spec_size": "CONE: 60° 원뿔 드리퍼 / FLAT: Kalita 185 등 플랫베드 / O1: OREA O1 전용 · 높이 95mm, 상단 가로 110mm(카페뮤제오 2차)",
+      "material": "AISI 304 스테인리스 스틸(골드 플레이팅) 정밀 스크린",
+      "fit_mm": "60° 콘 · Kalita 185급 플랫 · OREA O1",
+      "weight_g": "미확인",
+      "spec_detail": "연삭 공간을 두 개의 챔버로 분할 — 서로 다른 커피·분쇄도·비율을 한 번의 추출에서 분리 추출(챔버별 산미/단맛 조절)",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "SIBARIST(스페인) 공식 2026-12-28 확인. €19.40. 국내 유통가 40,000원(카페뮤제오 · 2차). BOOSTER 시리즈(12-26 등재)와 별개 제품. 출처: sibarist.coffee/products/dual-2",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 sibarist 시바리스트 듀얼 v2 (sibarist dual v2 — 듀얼 챔버 프리시전 스크린 · cone/flat/o1) dual v2 (cone / flat / orea o1 · 스테인리스 골드 도금) dual v2 골드(스테인리스 골드 플레이팅 — 국내 유통 표기) dual cone: 60° 원뿔 드리퍼 / flat: kalita 185 등 플랫베드 / o1: orea o1 전용 · 높이 95mm, 상단 가로 110mm(카페뮤제오 2차) aisi 304 스테인리스 스틸(골드 플레이팅) 정밀 스크린 60° 콘 · kalita 185급 플랫 · orea o1 미확인 연삭 공간을 두 개의 챔버로 분할 — 서로 다른 커피·분쇄도·비율을 한 번의 추출에서 분리 추출(챔버별 산미/단맛 조절) sibarist(스페인) 공식 2026-12-28 확인. €19.40. 국내 유통가 40,000원(카페뮤제오 · 2차). booster 시리즈(12-26 등재)와 별개 제품. 출처: sibarist.coffee/products/dual-2"
     }
   ]
 }

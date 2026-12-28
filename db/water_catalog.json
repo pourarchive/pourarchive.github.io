@@ -14,9 +14,9 @@
       "minor": "소분류 — name(제품명)"
     },
     "counts": {
-      "total": 27,
+      "total": 30,
       "by_major": {
-        "시판 생수": 22,
+        "시판 생수": 25,
         "가정 정수물": 1,
         "조합 기준수": 4
       }
@@ -70,7 +70,7 @@
   "taxonomy": [
     {
       "major": "시판 생수",
-      "count": 22,
+      "count": 25,
       "mediums": [
         {
           "medium": "(주)아워홈 (제조원: (주)화인바이오)",
@@ -103,12 +103,32 @@
           ]
         },
         {
+          "medium": "Buxton (Nestlé Waters UK, 영국)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "벅스턴 (Buxton — Still)",
+              "id": "buxton"
+            }
+          ]
+        },
+        {
           "medium": "CG Roxane",
           "count": 1,
           "minors": [
             {
               "minor": "크리스탈 가이저 (Crystal Geyser)",
               "id": "crystal-geyser"
+            }
+          ]
+        },
+        {
+          "medium": "Contrex (Nestlé Waters, 프랑스)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "콩트렉스 (Contrex)",
+              "id": "contrex"
             }
           ]
         },
@@ -139,6 +159,16 @@
             {
               "minor": "게롤슈타이너 (Gerolsteiner Sprudel)",
               "id": "gerolsteiner"
+            }
+          ]
+        },
+        {
+          "medium": "Highland Spring Group (영국 스코틀랜드)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "하이랜드 스프링 (Highland Spring — Still)",
+              "id": "highland-spring"
             }
           ]
         },
@@ -1486,6 +1516,117 @@
       },
       "notes": "오리온 공식 영문 사이트 기준 2L당 Ca 132mg·K 44mg·Mg 18mg, 경도 200mg/L(경수), 330mL·530mL·2L. 수치는 1L 환산. pH 8.1(2021 오리온 보도자료)·8.1~8.9(매경 칼럼). TDS는 보도자료 \"300mg/L 초과\" ↔ 칼럼 \"93mg/L\" 상충 → 미확인. Na·HCO3 미보고. 미네랄 보충 혼합음료로 식약처 관리(업계 보도). 출처: orionjejuyongamsoo.com(공식), oriongroup.co.kr 보도자료(2021-03-22), mk.co.kr 칼럼(2020-09-07).",
       "search_text": "시판 생수 오리온 (orion) 닥터유 제주용암수 (dr.you jeju yongamsoo) 제주 용암해수(지하 암반 대수층 · 지하 150m) 기반 — 혼합음료 66 (2l 기준 132mg) 9 (2l 기준 18mg) 미확인 22 (2l 기준 44mg) 미확인 200 (제조사 표기 경도) 미확인 미확인 (상충: 오리온 2021 보도자료 300mg/l 초과 ↔ 매경 칼럼 93mg/l) 8.1 (보도자료) / 8.1~8.9 (칼럼) 용암해수 원수(혼합음료 — 먹는샘물 아님) true water_blending_formulas.json gh_from_ca_mg mixing_weighted_average 오리온 공식 영문 사이트 기준 2l당 ca 132mg·k 44mg·mg 18mg, 경도 200mg/l(경수), 330ml·530ml·2l. 수치는 1l 환산. ph 8.1(2021 오리온 보도자료)·8.1~8.9(매경 칼럼). tds는 보도자료 \"300mg/l 초과\" ↔ 칼럼 \"93mg/l\" 상충 → 미확인. na·hco3 미보고. 미네랄 보충 혼합음료로 식약처 관리(업계 보도). 출처: orionjejuyongamsoo.com(공식), oriongroup.co.kr 보도자료(2021-03-22), mk.co.kr 칼럼(2020-09-07)."
+    },
+    {
+      "id": "contrex",
+      "major": "시판 생수",
+      "medium": "Contrex (Nestlé Waters, 프랑스)",
+      "minor": "콩트렉스 (Contrex)",
+      "name": "콩트렉스 (Contrex)",
+      "brand": "Contrex (Nestlé Waters, 프랑스)",
+      "origin": "프랑스 보주(Vosges) 콩트렉세빌(Contrexéville) — 천연 미네랄워터(비탄산)",
+      "minerals": {
+        "ca_mg_l": 479,
+        "mg_mg_l": 72.2,
+        "na_mg_l": 8,
+        "k_mg_l": "2.8 (구 라벨·fr.wikipedia — 현행 공식 페이지 미표기 → 참고값)",
+        "hco3_mg_l": 378
+      },
+      "hardness": {
+        "gh_ppm": 1493.4,
+        "kh_ppm": 309.8,
+        "tds_ppm": "2073 (공식 건조잔류 180℃) ↔ 2078 (구 라벨·위키) 상충",
+        "ph": "미확인 (현행 공식 페이지 pH 미표기; 위키·2014 자료 7.4 → 참고)"
+      },
+      "source_type": "단일 수원지(프랑스 보주)",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average",
+          "target_ratio"
+        ],
+        "presets": []
+      },
+      "notes": "contrex.fr 공식 성분 페이지(2026-12-28): Ca 479·Mg 72.2·Na 8·SO4 1148·HCO3 378·건조잔류 2073 mg/L. 구 라벨(Nestlé France 2024 표·fr.wikipedia): Ca 468·Mg 74.5·Na 9.4·K 2.8·HCO3 372·SO4 1121·Cl 7.6·NO3 2.9·F 0.36·TDS 2078·pH 7.4 → 상충 기록. GH·KH는 공식 현행 Ca·Mg·HCO3로 계산(GH=Ca×2.497+Mg×4.118, KH=HCO3×0.8197). GH 약 1493·KH 약 310의 초고경도 — 에스프레소 머신 스케일 위험(참고용).",
+      "search_text": "시판 생수 contrex (nestlé waters, 프랑스) 콩트렉스 (contrex) 프랑스 보주(vosges) 콩트렉세빌(contrexéville) — 천연 미네랄워터(비탄산) 479 72.2 8 2.8 (구 라벨·fr.wikipedia — 현행 공식 페이지 미표기 → 참고값) 378 1493.4 309.8 2073 (공식 건조잔류 180℃) ↔ 2078 (구 라벨·위키) 상충 미확인 (현행 공식 페이지 ph 미표기; 위키·2014 자료 7.4 → 참고) 단일 수원지(프랑스 보주) true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average target_ratio contrex.fr 공식 성분 페이지(2026-12-28): ca 479·mg 72.2·na 8·so4 1148·hco3 378·건조잔류 2073 mg/l. 구 라벨(nestlé france 2024 표·fr.wikipedia): ca 468·mg 74.5·na 9.4·k 2.8·hco3 372·so4 1121·cl 7.6·no3 2.9·f 0.36·tds 2078·ph 7.4 → 상충 기록. gh·kh는 공식 현행 ca·mg·hco3로 계산(gh=ca×2.497+mg×4.118, kh=hco3×0.8197). gh 약 1493·kh 약 310의 초고경도 — 에스프레소 머신 스케일 위험(참고용)."
+    },
+    {
+      "id": "highland-spring",
+      "major": "시판 생수",
+      "medium": "Highland Spring Group (영국 스코틀랜드)",
+      "minor": "하이랜드 스프링 (Highland Spring — Still)",
+      "name": "하이랜드 스프링 (Highland Spring — Still)",
+      "brand": "Highland Spring Group (영국 스코틀랜드)",
+      "origin": "스코틀랜드 오칠 힐스(Ochil Hills) — 현무암층을 평균 약 15년 통과한 천연 스프링수(시추공 최대 150m)",
+      "minerals": {
+        "ca_mg_l": 40.5,
+        "mg_mg_l": 10.1,
+        "na_mg_l": 5.6,
+        "k_mg_l": 0.7,
+        "hco3_mg_l": 150
+      },
+      "hardness": {
+        "gh_ppm": 142.7,
+        "kh_ppm": 123,
+        "tds_ppm": "170 (건조잔류 180℃ · lightly mineralised)",
+        "ph": "7.8 (공식 '약 pH 7.8'; 탄산 버전은 첨가 CO2로 pH 4~5)"
+      },
+      "source_type": "단일 수원지(스코틀랜드 오칠 힐스)",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average",
+          "target_ratio"
+        ],
+        "presets": []
+      },
+      "notes": "highlandspring.com 공식 분석표(2026-12-28): HCO3 150·Ca 40.5·Cl 6.1·Mg 10.1·NO3(as NO3) 3.1·K 0.7·Na 5.6·SO4 5.3·건조잔류 180℃ 170 mg/L. pH 7.8은 공식 'our water' 페이지(Still). GH·KH는 공식 Ca·Mg·HCO3로 계산. Still·Sparkling 성분 동일, Sparkling은 CO2 첨가로 pH 4~5. 스틸 330ml·500ml·750ml·1.5L·2L.",
+      "search_text": "시판 생수 highland spring group (영국 스코틀랜드) 하이랜드 스프링 (highland spring — still) 스코틀랜드 오칠 힐스(ochil hills) — 현무암층을 평균 약 15년 통과한 천연 스프링수(시추공 최대 150m) 40.5 10.1 5.6 0.7 150 142.7 123.0 170 (건조잔류 180℃ · lightly mineralised) 7.8 (공식 '약 ph 7.8'; 탄산 버전은 첨가 co2로 ph 4~5) 단일 수원지(스코틀랜드 오칠 힐스) true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average target_ratio highlandspring.com 공식 분석표(2026-12-28): hco3 150·ca 40.5·cl 6.1·mg 10.1·no3(as no3) 3.1·k 0.7·na 5.6·so4 5.3·건조잔류 180℃ 170 mg/l. ph 7.8은 공식 'our water' 페이지(still). gh·kh는 공식 ca·mg·hco3로 계산. still·sparkling 성분 동일, sparkling은 co2 첨가로 ph 4~5. 스틸 330ml·500ml·750ml·1.5l·2l."
+    },
+    {
+      "id": "buxton",
+      "major": "시판 생수",
+      "medium": "Buxton (Nestlé Waters UK, 영국)",
+      "minor": "벅스턴 (Buxton — Still)",
+      "name": "벅스턴 (Buxton — Still)",
+      "brand": "Buxton (Nestlé Waters UK, 영국)",
+      "origin": "영국 피크 디스트릭트(Peak District) — 석회암층 약 1마일(1.6km)을 통과해 용출(샘물, '5,000년의 이야기')",
+      "minerals": {
+        "ca_mg_l": 55,
+        "mg_mg_l": 19,
+        "na_mg_l": 24,
+        "k_mg_l": 1,
+        "hco3_mg_l": 248
+      },
+      "hardness": {
+        "gh_ppm": 215.6,
+        "kh_ppm": 203.3,
+        "tds_ppm": "280 (건조잔류 180℃)",
+        "ph": "7.4 (원수 기준; Sparkling 5.2)"
+      },
+      "source_type": "단일 수원지(영국 피크 디스트릭트 석회암)",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average",
+          "target_ratio"
+        ],
+        "presets": []
+      },
+      "notes": "buxtonwater.co.uk 공식 분석표(2026-12-28): Ca 55·Mg 19·K 1·Na 24·HCO3 248·Cl 37·SO4 13·NO3 <0.1·건조잔류 180℃ 280 mg/L · pH at source 7.4(공식 페이지 단위를 'mg'로 오기 표기). Sparkling 동일 성분·pH 5.2(공식 FAQ). GH·KH는 공식 Ca·Mg·HCO3로 계산. 2024 유통사 한 곳의 SO4 23 mg/L 표기와 공식 13 mg/L 상충(공식 채택).",
+      "search_text": "시판 생수 buxton (nestlé waters uk, 영국) 벅스턴 (buxton — still) 영국 피크 디스트릭트(peak district) — 석회암층 약 1마일(1.6km)을 통과해 용출(샘물, '5,000년의 이야기') 55 19 24 1 248 215.6 203.3 280 (건조잔류 180℃) 7.4 (원수 기준; sparkling 5.2) 단일 수원지(영국 피크 디스트릭트 석회암) true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average target_ratio buxtonwater.co.uk 공식 분석표(2026-12-28): ca 55·mg 19·k 1·na 24·hco3 248·cl 37·so4 13·no3 <0.1·건조잔류 180℃ 280 mg/l · ph at source 7.4(공식 페이지 단위를 'mg'로 오기 표기). sparkling 동일 성분·ph 5.2(공식 faq). gh·kh는 공식 ca·mg·hco3로 계산. 2024 유통사 한 곳의 so4 23 mg/l 표기와 공식 13 mg/l 상충(공식 채택)."
     },
     {
       "id": "home-purifier",
