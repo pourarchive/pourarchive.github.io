@@ -13,12 +13,12 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 415,
-      "farm_rows": 379,
-      "region_rows": 36,
+      "total": 417,
+      "farm_rows": 380,
+      "region_rows": 37,
       "by_major": {
-        "브라질": 36,
-        "에티오피아": 36,
+        "브라질": 37,
+        "에티오피아": 37,
         "콜롬비아": 28,
         "르완다": 26,
         "파나마": 25,
@@ -52,7 +52,7 @@
       },
       "by_verification": {
         "L3_AUTHORITATIVE": 76,
-        "L2_CROSS_CHECKED": 142,
+        "L2_CROSS_CHECKED": 144,
         "L1_UNVERIFIED": 197
       }
     },
@@ -132,6 +132,17 @@
       ],
       "added_rows_2026_12_29_master": 2,
       "added_rows_2026_12_29_master_note": "2026-12-29 마스터 요청 원두 2종 — 에티오피아 서구지 아바야(et-abaya) · 구지 안페라라(et-anferara). 에센티아 팩토리 구매 원두 상세 캡처 + 생두 수입·유통·로스터리 교차(L2_CROSS_CHECKED · 중분류 구지 · 품종 Heirloom · Natural/Washed). 유통명 Abaya Gesha(실제 품종 Heirloom). 원두 413 → 415종",
+      "source_workbook_2026_12_29_naver": "attachments/2026-12-29/원두DB 네이버 원두 수집 추가본-430f7143cc5c4c9abfe7131c8e194d22.xlsx",
+      "added_rows_2026_12_29_naver": 2,
+      "added_rows_2026_12_29_naver_note": "2026-12-29 네이버 원두 수집 추가본(네이버 스마트스토어 상품 6건) 승인분 — 신규 2종: et-koke(에티오피아 예가체프 코케허니 · Koke Washing Station · L2_CROSS_CHECKED) · br-pantano-de-santa-cruz(브라질 세하도 판타노 데 산타크루즈 · 지역 대표 region_rep · L2_CROSS_CHECKED). 중복 3건(아바야 게이샤 → et-abaya) 제외 · 블렌드 1건(오티스 게이샤 블렌드) 보류 · 기존 행 보강 0. 원두 415 → 417종",
+      "duplicate_products_2026_12_29_naver": [
+        1,
+        2,
+        6
+      ],
+      "held_candidates_2026_12_29_naver": [
+        "naver-2026-12-29-02"
+      ],
       "policy": "L1 단일/미기록 → L2 독립 출처 2곳 일치 → L3 농장(사실)+기관(등급) 대조 완료. L1 은 승격 금지, 충돌 시 CONFLICT_FLAG.",
       "levels": {
         "L3_AUTHORITATIVE": "농장(사실)+기관(등급) 대조 완료",
@@ -180,13 +191,13 @@
   "taxonomy": [
     {
       "major": "🇧🇷 브라질",
-      "count": 36,
+      "count": 37,
       "country": "브라질",
       "flag": "🇧🇷",
       "mediums": [
         {
           "medium": "세하도",
-          "count": 10,
+          "count": 11,
           "minors": [
             {
               "minor": "세하도 지역 대표",
@@ -227,6 +238,10 @@
             {
               "minor": "Fazenda Água Limpa",
               "id": "br-fazenda-agua-limpa-campos-altos"
+            },
+            {
+              "minor": "판타노 데 산타크루즈 지역 대표",
+              "id": "br-pantano-de-santa-cruz"
             }
           ]
         },
@@ -410,7 +425,7 @@
     },
     {
       "major": "🇪🇹 에티오피아",
-      "count": 36,
+      "count": 37,
       "country": "에티오피아",
       "flag": "🇪🇹",
       "mediums": [
@@ -554,7 +569,7 @@
         },
         {
           "medium": "예가체프",
-          "count": 3,
+          "count": 4,
           "minors": [
             {
               "minor": "예가체프 지역 대표",
@@ -567,6 +582,10 @@
             {
               "minor": "Konga Washing Station",
               "id": "et-konga"
+            },
+            {
+              "minor": "코케 (Koke · Koké Washing Station)",
+              "id": "et-koke"
             }
           ]
         },
@@ -20996,6 +21015,94 @@
       "verify_url": "https://royalcoffee.com/products/37746 ; https://interamericancoffee.com/ethiopia-guji-ocfcu-g3-natural-organic-2/ ; https://typica.coffee/en/lots/et-2025-008-guji-mb-coffee-g1-natural ; https://www.proudmarycoffee.com.au/products/ethiopia-anferara-heirloom-natural ; https://cheerbeans.com/manorcategory.php?farm=301 ; https://www.coffeelist.co/b/five-senses/guji-anferara-natural",
       "verify_note": "Anferara(안페라라)는 구지(Guji) 아도라(Adola) 워레다의 안페라라 워싱스테이션·지역 — 교차: Royal Coffee(Adola district, Guji zone · 1,750~2,300m · Indigenous landraces and heirloom cultivars · Fully washed · Mada Buna Anfarara 협동조합) · InterAmerican(1,950~2,300m · Indigenous heirloom · Natural) · TYPICA(MB Coffee · Anferara · 2,000m · Heirloom · Natural · 72ha) · Proud Mary(Adola, Guji · 1,850~2,000m · Heirloom · Natural) · 群果貿易(Adola · Anferara station · Heirloom · G1 · 1,900~2,000m · 水洗/日曬/厭氧) · Genuine Origin(Adola Washing Station near Anferara · 1,850~1,900m · Heirloom · Natural/Washed) · Five Senses/Coffee List(1,800~2,200m · 74110 표기).",
       "candidate_note": "마스터 구매 원두 — 에센티아 팩토리 #02 에티오피아 구지 안페라라 G1(내추럴 · 시티 · HEIRLOOM · 산미 4/7 · 고소함 4/7 · 바디감 3/7 · \"잘 익은 베리류의 다채로운 플레이버, 밀크초콜릿과 같은 풍부한 단맛\"). Anferara 는 구지 아도라(Adola) 워레다 — 생산자 표기가 Mada Buna Anfarara 협동조합(OCFCU) · MB Coffee Anferara 농장(72ha) · Anferara 워싱스테이션 등으로 갈림. 출처별 고도: Royal 1,750~2,300m · InterAmerican 1,950~2,300m · 群果貿易 1,900~2,000m · Proud Mary 1,850~2,000m · Five Senses 1,800~2,200m · TYPICA 2,000m · Genuine Origin 1,850~1,900m.",
+      "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인"
+    },
+    {
+      "id": "et-koke",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "예가체프",
+      "minor": "코케 (Koke · Koké Washing Station)",
+      "minor_kind": "farm",
+      "region_farm": "예가체프 · 코케허니 (Yirgacheffe · Koke Honey · Gedeo · Koke)",
+      "farm_station": "Koke Washing Station (Koké · Yirgacheffe · Gedeo)",
+      "altitude_m": "1,800~2,100",
+      "varieties": "Heirloom (쿠루메·데가·월리쇼)",
+      "processes": "Honey (허니 프로세싱), Natural (내추럴 — 국내 유통 표기)",
+      "roast_level_default": "약배전~중약배전 (라이트~시티)",
+      "roast_notes": {
+        "light": "베르가못, 자스민, 오렌지, 복숭아",
+        "medium": "잘 익은 베리, 꿀, 바닐라, 홍차",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "7~10",
+      "roast_date_slot": "roast_date",
+      "purpose": "브루잉",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 예가체프 코케 (koke · koké washing station) farm 예가체프 · 코케허니 (yirgacheffe · koke honey · gedeo · koke) koke washing station (koké · yirgacheffe · gedeo) 1,800~2,100 heirloom (쿠루메·데가·월리쇼) honey (허니 프로세싱), natural (내추럴 — 국내 유통 표기) 약배전~중약배전 (라이트~시티) 베르가못, 자스민, 오렌지, 복숭아 잘 익은 베리, 꿀, 바닐라, 홍차 미확인 미확인 7~10 roast_date 브루잉",
+      "entity_type": "farm",
+      "canonical_key": "et|yirgacheffe|koke",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "생두상+로스터리",
+      "source_urls": "[1차|수출·생두(Ally Coffee · Yirgacheffe Koke Honey GR1)] https://www.allycoffee.com/coffees/yirgacheffee-koke-honey/\n[2차|생두 수입(Malkin's Green Coffee · Koke Honey G1)] https://www.malkinsgreencoffee.com/portfolio/ethiopia-yirgacheffee-koke-honey-g1/\n[2차|로스터리(Presta Coffee · Koke Honey)] https://prestacoffee.com/products/ethiopia-koke-honey-process\n[2차|로스터리(Fogline Coffee · Koké Station Grade 1)] https://foglinecoffee.com/products/koke-station-grade-1-ethiopia\n[2차|로스터리(Burman Coffee · Koke Coop Honey G1)] https://burmancoffee.com/product/green-coffee-beans/ethiopian-koke-honey/\n[2차|로스터리(Golden Fleece Coffee · Koke Honey)] https://goldenfleececoffee.com/products/ethiopia-koke-honey\n[2차|로스터리(235 Coffee Roastery · Koke G1)] https://235coffeeroastery.com/products/ethiopia-yirgacheffe-koke-g1-honey\n[2차|생두사(알마씨엘로 · 코케 허니 예가체프 G1 2026 CROP)] https://www.almacielo.com/shop/detail.php?pno=E0EC453E28E061CC58AC43F91DC2F3F0\n[2차|로스터리(베아트리체 커피 · 코케허니 G1)] https://beatrice-coffee.com/beans/ethiopia-yirgacheffe-koke-honey-g1/\n[2차|로스터리(더블유빈 · 코케허니 G1 내추럴)] https://www.wbeans.com/goods/goods_view.php?goodsNo=1000010846",
+      "field_sources": "사실(국가·지역·고도·품종·가공·배전도·향미)=수출·생두(Ally Coffee) + 생두 수입(Malkin's)·로스터리(Presta·Fogline·Burman·Golden Fleece·235)·국내 생두사(알마씨엘로)·로스터리(베아트리체·더블유빈) 교차 / 등급=G1(Ally Coffee·Malkin's·235 표기).",
+      "last_checked_at": "2026-12-29",
+      "next_check_at": "2027-01-28",
+      "content_hash": "c666128b403f48a0",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Koke Honey · Koké · 코케 허니 · 코케허니 G1 (Ethiopia Yirgacheffe Koke G1)",
+      "grade_score": "G1 (Ally Coffee·Malkin's·235 표기)",
+      "source_grade": "수출·생두(Ally Coffee) 상품정보 + 생두 수입·로스터리 공개 정보",
+      "verify_source": "생두 수입(Malkin's) + 로스터리(Presta·Fogline·Burman·Golden Fleece·235) + 생두사(알마씨엘로)·로스터리(베아트리체·더블유빈) 교차",
+      "verify_url": "https://www.allycoffee.com/coffees/yirgacheffee-koke-honey/ ; https://www.malkinsgreencoffee.com/portfolio/ethiopia-yirgacheffee-koke-honey-g1/ ; https://prestacoffee.com/products/ethiopia-koke-honey-process ; https://foglinecoffee.com/products/koke-station-grade-1-ethiopia ; https://burmancoffee.com/product/green-coffee-beans/ethiopian-koke-honey/ ; https://235coffeeroastery.com/products/ethiopia-yirgacheffe-koke-g1-honey ; https://www.almacielo.com/shop/detail.php?pno=E0EC453E28E061CC58AC43F91DC2F3F0 ; https://beatrice-coffee.com/beans/ethiopia-yirgacheffe-koke-honey-g1/ ; https://www.wbeans.com/goods/goods_view.php?goodsNo=1000010846",
+      "verify_note": "코케(Koke · Koké)는 예가체프 워레다(게데오 존) 코케 케벨레의 워싱스테이션·지역 — 교차: Ally Coffee(Yirgacheffe · Gedeo Zone · Yirgacheffe Woreda · Koke Kebele · 1,800m · Kurume·Dega·Wolisho · Honey · Koke 워싱스테이션 2011년 설립 · 2022년 Birbes Kela 워싱스테이션 추가 · 5개 케벨레 약 1,200 소농) · Malkin's(Yirgacheffe · Heirloom · 1,800m · Honey · G1 · 88점) · Presta/Fogline/Burman/Golden Fleece(1,800m · Kurume·Dega·Wolisho · Honey) · 235(1,900~2,100m · Heirloom · Honey · G1) · 알마씨엘로(1,900m · HEIRLOOM · HONEY · 2026 CROP) · 베아트리체(1,900~2,100m · G1 · 라이트 미디엄) · 더블유빈(Gedeo · Yirgacheffe · 1,900~1,950m · Heirloom · Natural 표기). 가공 표기 혼용: 국제 거래(Ally·Presta·Malkin's·235) Honey(체리 2일 발효 후 펄핑·건조) vs 국내 유통 다수 \"코케 허니 내추럴\" Natural 표기(블랙와인·GSC·더블유빈·로밍블랙) — \"허니 프로세싱\"을 Natural 로 옮긴 국내 표기로 보이며 원산지 스펙은 Honey. 생산 주체 표기 혼용: Koke 협동조합(YCFCU 가입 2002 · 1,153 농가, Burman) vs Koke 워싱스테이션(Semira Negash · 2020, Fogline — Ally 기준 Birbes Kela 워싱스테이션 설명과 일치).",
+      "candidate_note": "2026-12-29 마스터 첨부 \"원두DB 네이버 원두 수집 추가본\"의 코케허니 G1 3건 — 뉴웨스트커피(아바야 게이샤+코케허니 500g+500g 묶음) · 바라던커피(500g · Heirloom · 허니 프로세싱 · 약배전) · 원두반점(1kg · 약배전)이 가리키는 원두. 네이버 스마트스토어는 정본 출처가 아니라 DB 스키마(원본 출처만)에 따라 source_urls 에 넣지 않고 수출·생두사·로스터리 교차로만 등록. 판매처 표기 배전도: 약배전(바라던커피·그로스팅)~라이트 미디엄(베아트리체).",
+      "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인"
+    },
+    {
+      "id": "br-pantano-de-santa-cruz",
+      "major": "🇧🇷 브라질",
+      "country": "브라질",
+      "flag": "🇧🇷",
+      "medium": "세하도",
+      "minor": "판타노 데 산타크루즈 지역 대표",
+      "minor_kind": "region",
+      "region_farm": "세하도(세하도 미네이루) · 코로만델 · 판타노 데 산타크루즈 (Cerrado Mineiro · Coromandel · Pântano de Santa Cruz · Pantano de Santa Cruz 지구)",
+      "farm_station": "",
+      "altitude_m": "800~1,300 (지구 약 1,000~1,150)",
+      "varieties": "카투아이, 부르봉, 파라이소 등 (Catuai · Bourbon · Paraíso etc.)",
+      "processes": "Natural (내추럴)",
+      "roast_level_default": "중강배전 (풀시티)",
+      "roast_notes": {
+        "light": "구운 아몬드, 브라운 슈가, 카라멜",
+        "medium": "밀크초콜릿, 볶은 아몬드, 브라운 슈가, 견과",
+        "medium_dark": "다크초콜릿, 구운 견과, 카라멜",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "10~14",
+      "roast_date_slot": "roast_date",
+      "purpose": "겸용",
+      "search_text": "🇧🇷 브라질 브라질 🇧🇷 세하도 판타노 데 산타크루즈 지역 대표 region 세하도(세하도 미네이루) · 코로만델 · 판타노 데 산타크루즈 (cerrado mineiro · coromandel · pântano de santa cruz · pantano de santa cruz 지구) 800~1,300 (지구 약 1,000~1,150) 카투아이, 부르봉, 파라이소 등 (catuai · bourbon · paraíso etc.) natural (내추럴) 중강배전 (풀시티) 구운 아몬드, 브라운 슈가, 카라멜 밀크초콜릿, 볶은 아몬드, 브라운 슈가, 견과 다크초콜릿, 구운 견과, 카라멜 미확인 10~14 roast_date 겸용",
+      "entity_type": "region_rep",
+      "canonical_key": "br|coromandel-pantano-de-santa-cruz|region_rep",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "생두사+로스터리",
+      "source_urls": "[1차|수입·생두(코웍커피 = Expocacer 한국 지사)] https://www.cw.coffee/\n[2차|전시·기업 소개(서울카페쇼 · 코웍커피 Expocacer 판타노 데 산타크루즈)] http://eng.cafeshow.com/eng/cafeshow/exhibitor_view.asp?idx=6125\n[2차|로스터리(어나더미네스 · 브라질 판타노 데 산타크루즈)] https://www.anothermines.com/49/?idx=433\n[2차|로스터리(CoffeebyMe · 오지메이커 판타노 데 산타크루즈 내추럴)] https://www.coffeebyme.com/kr/coffee/3365\n[2차|로스터리(CoffeebyMe · 비컴 로스터리 판타노 데 산타크루즈)] https://www.coffeebyme.com/kr/coffee/3501\n[2차|로스터리(코케비즈 · 볼라드커피 블렌드 구성 \"판타노 데 산타크루즈 17/18 NY2 Fine Cup\")] https://biz.koke.kr/products/6013\n[2차|생두·유통(김성민커피 · NY2 FC SC 17/18 판타노 데 산타크루즈)] https://kimsungmin.co.kr/coffee_samerica_brazil/?idx=75\n[2차|지역(코로만델 시 판타노 데 산타크루즈 지구)] https://redescobrindoosvales.tur.br/alto-paranaiba/microrregiao-de-patrocinio/coromandel/distrito-de-pantano-de-santa-cruz.php",
+      "field_sources": "사실(국가·지역·고도·품종·가공·향미)=수입·생두(코웍커피=Expocacer 한국 지사)·로스터리(어나더미네스·오지메이커·비컴·볼라드커피·김성민커피) 교차 / 등급=NY2 FC SC 17/18(코웍커피·김성민커피 표기). 판매자 표기 \"농장명 PANTANO DE SANTA CRUZ\"는 실제로는 코로만델 시의 지구(distrito)명 — 단일 농장이 아님.",
+      "last_checked_at": "2026-12-29",
+      "next_check_at": "2027-01-28",
+      "content_hash": "70ee85f8110f3e2d",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Pântano de Santa Cruz · Pantano de Santa Cruz · 판타노 데 산타크루즈 (코로만델 지구명 — 단일 농장 아님)",
+      "grade_score": "NY2 FC SC 17/18 (코웍커피·김성민커피 표기 · 프리미엄 등급)",
+      "source_grade": "수입·생두(코웍커피) 상품정보 + 로스터리 공개 정보",
+      "verify_source": "로스터리(어나더미네스·오지메이커·비컴·볼라드커피) + 생두·유통(김성민커피) + 지역 정보",
+      "verify_url": "https://www.cw.coffee/ ; http://eng.cafeshow.com/eng/cafeshow/exhibitor_view.asp?idx=6125 ; https://www.anothermines.com/49/?idx=433 ; https://www.coffeebyme.com/kr/coffee/3365 ; https://www.coffeebyme.com/kr/coffee/3501 ; https://biz.koke.kr/products/6013 ; https://kimsungmin.co.kr/coffee_samerica_brazil/?idx=75",
+      "verify_note": "판타노 데 산타크루즈(Pântano de Santa Cruz)는 미나스제라이스주 코로만델 시의 지구(distrito) 이름으로 세하도 미네이루 산지 — 단일 농장명이 아님(같은 지구에 Fazenda Sucuri·Fazenda Rio Brilhante·Fazenda Pântano 등이 있음). 코웍커피(Expocacer 한국 지사)가 \"브라질 세하도 NY2 FC SC 17/18 판타노 데 산타크루즈\"를 대표 수입 상품으로 판매(서울카페쇼 소개: Expocacer 최대 협동조합 · 판타노 데 산타크루즈 스테디셀러) · 어나더미네스(Coromandel 시 판타노 데 산타크루즈 지역 · 약 1,000m · 재배고도 800~1,300m · Natural · Catuai·Bourbon·Paraiso etc · 견과·브라운 슈가·구운 아몬드·밀크초콜릿) · 오지메이커(내추럴 · 미디엄 다크 · 구운 아몬드·밀크초콜릿·카라멜) · 비컴 로스터리(내추럴 · 미디엄 · 밀크초콜릿·브라운 슈가·카라멜·볶은 아몬드 — \"농장\" 표기) · 볼라드커피 블렌드 구성(판타노 데 산타크루즈 17/18 NY2 Fine Cup) · 김성민커피(NY2 FC SC 17/18).",
+      "candidate_note": "2026-12-29 마스터 첨부 \"원두DB 네이버 원두 수집 추가본\" 6건 중 1건 — 더써드로스터스 \"브라질 세하도 싱글오리진 고소한 산미없는 커피원두 홀빈 500g\"(상품 11316056453 · 판매자 표기 농장명 PANTANO DE SANTA CRUZ · 내추럴 · FULL CITY)이 가리키는 산지. 판매자 표기 \"농장명\"은 실제로는 지구명이라 region_rep(지역 대표)로 등록. 네이버 스마트스토어는 정본 출처가 아니라 source_urls 에 넣지 않음. 배전도 FULL CITY 는 판매자 표기로 기본 배전도 \"중강배전 (풀시티)\"에 대응.",
       "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인"
     }
   ]
