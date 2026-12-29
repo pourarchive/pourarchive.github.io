@@ -1,4 +1,9 @@
-/* POUR ARCHIVE 서비스워커 v86 (2026-12-29)
+/* POUR ARCHIVE 서비스워커 v87 (2026-12-29)
+ *  v87 — 2026-12-29 세로 상태바 숨김 + 아카(ARCA) 박스 안쪽 모서리 빼꼼 — Android MainActivity 세로 기본 모드에서 상단 상태바(statusBars)만 숨기고
+ *        하단 내비게이션 바(navigationBars)는 유지(가로는 기존처럼 systemBars 전체 숨김 · BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE · Android 10 이하 legacy 플래그도 상태바만 FULLSCREEN) ·
+ *        아카(ARCA) SD 홈 루프 v3 — HomePeek 을 박스 바깥 → 박스 '안쪽' 모서리(옆면과 하단이 맞닿는 내부 코너)로: 클립 cardInside(카드 둥근 사각형 안쪽 1px 인셋)만 표시,
+ *        현재 카드 안쪽 하단 모서리로 내려가 카드 밖으로 쏙 사라졌다가 반대 카드 안쪽 하단 모서리 안으로 들어오며 얼굴·손 빼꼼 · ④ HomeWrite 첫 상승도 cardInside 클립(머리끝이 상단 테두리에 닿으면 해제) ·
+ *        아틀라스·rig-data.json(v2) 변경 없음 · 실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v87-2026-12-29)
  *  v86 — 2026-12-29 아카(ARCA) SD 홈 루프 v2 배포 — 홈 화면 카드 위에 아카 요정 가이드(2D 파츠 관절 캔버스 · 4단계 루프: 걸터앉기→빗자루질→빼꼼→노트 기록) ·
  *        아틀라스 assets/arca-rig/arca-rig-atlas.webp(512×512) + rig-data.json(v2): 크기 40%(U0 0.076) · 입 4종 정중앙 보정 · 빼꼼 = 카드 하단 모서리 숨기/빼꼼 ·
  *        빗자루질 팔·손 앞쪽 z-order · 걸터앉기 팔 앞쪽 배치 · 빗자루 손잡이 오른손목 앵커 · rig-data·아틀라스 오프라인 프리캐시 포함
@@ -89,8 +94,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v86-2026-12-29';
-var CACHE_NAME = CACHE_PREFIX + 'v86-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v87-2026-12-29';
+var CACHE_NAME = CACHE_PREFIX + 'v87-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
