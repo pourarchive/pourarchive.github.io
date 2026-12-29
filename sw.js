@@ -1,4 +1,9 @@
-/* POUR ARCHIVE 서비스워커 v91 (2026-12-29)
+/* POUR ARCHIVE 서비스워커 v92 (2026-12-30)
+ *  v92 — 2026-12-30 계정 보존 핫픽스 — 계정 상태(DB.account)가 시작·저장·업데이트 과정에서 지워지던 버그 수정 —
+ *        계정 코어(normalizeAccountState · ACCT_CODE_RE · ACCT_HASH_ITER · accountNickKey · accountRandomHex · accountBytesToHex)를
+ *        데이터·상태 스크립트보다 앞선 accountCore 스크립트로 분리(init() 이 accountModule 평가 전에 돌아도 normalizeDB 가 계정을 null 로 덮지 않음) ·
+ *        normalizeDB 방어 폴백(raw.account 가 계정 모양이면 깊은 복사 보존) · mergeStoredIntoDB 에 계정 병합 추가(다른 탭 저장본의 계정 채택 · id 별 병합 ·
+ *        currentId 는 저장본 기준 · logsInIdb 분기 포함) · 설정 맨 하단 `POUR ARCHIVE · v92`(4개 국어) · 앱 셸 변경 → 캐시 v92-2026-12-30
  *  v91 — 2026-12-29 아카(ARCA) 49종 투명 PNG 시메지 엔진 · 설정 이중 토글 · 모션 변경 간격 5/10/15초 · 설정 맨 하단 앱 버전 표기 —
  *        v86/v87 임시 벡터 리그(아틀라스·rig-data) 제거 → assets/arca/P01~P49 128×128 투명 PNG 196장(4단계 키포즈) 인라인 메타(window.ARCA_SHIMEJI_META) +
  *        이중 레이어 크로스페이드(img a/b opacity .12s) 시메지 엔진: P01·P05 걷기 · P22 레시피북 전용 · P23 원두·물 전용(03↔04) · P02 뛰기 · P03 카드 틈 점프 ·
@@ -110,8 +115,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v91-2026-12-29';
-var CACHE_NAME = CACHE_PREFIX + 'v91-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v92-2026-12-30';
+var CACHE_NAME = CACHE_PREFIX + 'v92-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
