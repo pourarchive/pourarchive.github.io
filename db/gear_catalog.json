@@ -17,20 +17,20 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 675,
+      "total": 709,
       "by_major": {
-        "드리퍼": 195,
-        "침출장비": 42,
-        "그라인더": 163,
-        "수동머신": 57,
-        "바스켓": 45,
-        "저울": 16,
-        "탬퍼": 37,
-        "분배기/WDT": 35,
+        "드리퍼": 199,
+        "침출장비": 46,
+        "그라인더": 170,
+        "수동머신": 61,
+        "바스켓": 47,
+        "저울": 22,
+        "탬퍼": 38,
+        "분배기/WDT": 36,
         "도징/퍽스크린": 32,
         "포터필터": 10,
-        "케틀": 13,
-        "기타도구": 30
+        "케틀": 14,
+        "기타도구": 34
       }
     },
     "grind_bands_um": {
@@ -273,7 +273,7 @@
   "taxonomy": [
     {
       "major": "드리퍼",
-      "count": 195,
+      "count": 199,
       "mediums": [
         {
           "medium": "HARIO",
@@ -1036,6 +1036,20 @@
           ]
         },
         {
+          "medium": "Saint Anthony Industries",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "세인트 앤소니 F70 세라믹 드리퍼 (S.A.I. F70)",
+              "id": "sai-f70-ceramic"
+            },
+            {
+              "minor": "세인트 앤소니 피닉스70 (Saint Anthony Industries Phoenix70)",
+              "id": "sai-phoenix70"
+            }
+          ]
+        },
+        {
           "medium": "Sworksdesign",
           "count": 2,
           "minors": [
@@ -1234,16 +1248,6 @@
           ]
         },
         {
-          "medium": "Saint Anthony Industries",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "세인트 앤소니 F70 세라믹 드리퍼 (S.A.I. F70)",
-              "id": "sai-f70-ceramic"
-            }
-          ]
-        },
-        {
           "medium": "Shelbru",
           "count": 1,
           "minors": [
@@ -1304,6 +1308,36 @@
           ]
         },
         {
+          "medium": "Verve Coffee Roasters",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "버브 드웰 드리퍼 키트 (Verve Dwell Dripper Kit)",
+              "id": "verve-dwell-dripper-kit"
+            }
+          ]
+        },
+        {
+          "medium": "Wacaco",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "와카코 커파모카 (Wacaco Cuppamoka)",
+              "id": "wacaco-cuppamoka"
+            }
+          ]
+        },
+        {
+          "medium": "YEOYU",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "여유 드리퍼 (YEOYU Dripper)",
+              "id": "yeoyu-dripper"
+            }
+          ]
+        },
+        {
           "medium": "Yasukiyo",
           "count": 1,
           "minors": [
@@ -1347,7 +1381,7 @@
     },
     {
       "major": "침출장비",
-      "count": 42,
+      "count": 46,
       "mediums": [
         {
           "medium": "AeroPress",
@@ -1532,6 +1566,16 @@
           ]
         },
         {
+          "medium": "April",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "에이프릴 하이브리드 브루어 (April Hybrid Brewer)",
+              "id": "april-hybrid-brewer"
+            }
+          ]
+        },
+        {
           "medium": "Asobu",
           "count": 1,
           "minors": [
@@ -1572,6 +1616,16 @@
           ]
         },
         {
+          "medium": "Delter Coffee",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "델터 커피 프레스 (Delter Coffee Press — Clear)",
+              "id": "delter-coffee-press"
+            }
+          ]
+        },
+        {
           "medium": "Espro",
           "count": 1,
           "minors": [
@@ -1588,6 +1642,26 @@
             {
               "minor": "펠로우 에이든 프리시전 커피 메이커 (Fellow Aiden Precision Coffee Maker)",
               "id": "fellow-aiden"
+            }
+          ]
+        },
+        {
+          "medium": "Mazelab",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "마젤랩 솔로 스핀 (Mazelab SOLO SPIN)",
+              "id": "solo-spin"
+            }
+          ]
+        },
+        {
+          "medium": "Pivotte Lab",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "피보테 (Pivotte Lab Pivotte)",
+              "id": "pivotte"
             }
           ]
         },
@@ -1635,7 +1709,7 @@
     },
     {
       "major": "그라인더",
-      "count": 163,
+      "count": 170,
       "mediums": [
         {
           "medium": "TIMEMORE",
@@ -1808,6 +1882,48 @@
           ]
         },
         {
+          "medium": "Eureka",
+          "count": 9,
+          "minors": [
+            {
+              "minor": "유레카 미뇽 스페치알리타 (Eureka Mignon Specialita)",
+              "id": "eureka-mignon-specialita"
+            },
+            {
+              "minor": "유레카 오로 싱글도즈 (Eureka Oro Single Dose)",
+              "id": "eureka-oro-single-dose"
+            },
+            {
+              "minor": "유레카 제우스 (Eureka Oro Zeus)",
+              "id": "eureka-zeus"
+            },
+            {
+              "minor": "유레카 미뇽 제로 (Eureka Mignon Zero)",
+              "id": "eureka-mignon-zero"
+            },
+            {
+              "minor": "유레카 미뇽 제로 55S (Eureka Mignon Zero 55s)",
+              "id": "eureka-mignon-zero-55s"
+            },
+            {
+              "minor": "유레카 미뇽 제로 65 올퍼포즈 (Eureka Mignon Zero 65 All Purpose)",
+              "id": "eureka-mignon-zero-65-all-purpose"
+            },
+            {
+              "minor": "유레카 미뇽 제로 65 스피디 (Eureka Mignon Zero 65 Speedy)",
+              "id": "eureka-mignon-zero-65-speedy"
+            },
+            {
+              "minor": "유레카 미뇽 제로 브루 (Eureka Mignon Zero Brew)",
+              "id": "eureka-mignon-zero-brew"
+            },
+            {
+              "minor": "유레카 미뇽 리브라 65 올퍼포즈 (Eureka Mignon Libra 65 All Purpose)",
+              "id": "eureka-mignon-libra-65-all-purpose"
+            }
+          ]
+        },
+        {
           "medium": "Kinu",
           "count": 9,
           "minors": [
@@ -1846,44 +1962,6 @@
             {
               "minor": "키누 M47 피닉스 브루 (Kinu M47 Phoenix Brew)",
               "id": "kinu-m47-phoenix-brew"
-            }
-          ]
-        },
-        {
-          "medium": "Eureka",
-          "count": 8,
-          "minors": [
-            {
-              "minor": "유레카 미뇽 스페치알리타 (Eureka Mignon Specialita)",
-              "id": "eureka-mignon-specialita"
-            },
-            {
-              "minor": "유레카 오로 싱글도즈 (Eureka Oro Single Dose)",
-              "id": "eureka-oro-single-dose"
-            },
-            {
-              "minor": "유레카 제우스 (Eureka Oro Zeus)",
-              "id": "eureka-zeus"
-            },
-            {
-              "minor": "유레카 미뇽 제로 (Eureka Mignon Zero)",
-              "id": "eureka-mignon-zero"
-            },
-            {
-              "minor": "유레카 미뇽 제로 55S (Eureka Mignon Zero 55s)",
-              "id": "eureka-mignon-zero-55s"
-            },
-            {
-              "minor": "유레카 미뇽 제로 65 올퍼포즈 (Eureka Mignon Zero 65 All Purpose)",
-              "id": "eureka-mignon-zero-65-all-purpose"
-            },
-            {
-              "minor": "유레카 미뇽 제로 65 스피디 (Eureka Mignon Zero 65 Speedy)",
-              "id": "eureka-mignon-zero-65-speedy"
-            },
-            {
-              "minor": "유레카 미뇽 제로 브루 (Eureka Mignon Zero Brew)",
-              "id": "eureka-mignon-zero-brew"
             }
           ]
         },
@@ -2206,6 +2284,24 @@
           ]
         },
         {
+          "medium": "DF64 Coffee / DF Grinders",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "DF64 Gen 2 (V2.x)",
+              "id": "df64-gen2"
+            },
+            {
+              "minor": "DF64V Gen 3 (DF64V V3 · 가변 회전수)",
+              "id": "df64v-gen-3"
+            },
+            {
+              "minor": "DF64 DF54 (DF64 Coffee DF54 — 54mm 플랫 · 싱글도징)",
+              "id": "df54"
+            }
+          ]
+        },
+        {
           "medium": "Ditting",
           "count": 3,
           "minors": [
@@ -2260,6 +2356,24 @@
           ]
         },
         {
+          "medium": "La Marzocco",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "라 마르조코 피코 (La Marzocco Pico)",
+              "id": "la-marzocco-pico"
+            },
+            {
+              "minor": "라 마르조코 제이 (La Marzocco Jay)",
+              "id": "la-marzocco-jay"
+            },
+            {
+              "minor": "라 마르조코 스완 (La Marzocco Swan)",
+              "id": "la-marzocco-swan"
+            }
+          ]
+        },
+        {
           "medium": "MHW-3BOMBER",
           "count": 3,
           "minors": [
@@ -2274,6 +2388,24 @@
             {
               "minor": "쓰리바머 스나이퍼 전동 그라인더 (MHW-3BOMBER Sniper Electric Coffee Grinder)",
               "id": "mhw-3bomber-sniper-electric"
+            }
+          ]
+        },
+        {
+          "medium": "Varia",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "바리아 VS3 2세대 (Varia VS3 Gen 2)",
+              "id": "varia-vs3-gen2"
+            },
+            {
+              "minor": "바리아 VS6 (Varia VS6)",
+              "id": "varia-vs6"
+            },
+            {
+              "minor": "바리아 VS4 (Varia VS4)",
+              "id": "varia-vs4"
             }
           ]
         },
@@ -2310,20 +2442,6 @@
           ]
         },
         {
-          "medium": "DF64 Coffee / DF Grinders",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "DF64 Gen 2 (V2.x)",
-              "id": "df64-gen2"
-            },
-            {
-              "minor": "DF64V Gen 3 (DF64V V3 · 가변 회전수)",
-              "id": "df64v-gen-3"
-            }
-          ]
-        },
-        {
           "medium": "Kalita",
           "count": 2,
           "minors": [
@@ -2334,20 +2452,6 @@
             {
               "minor": "칼리타 넥스트 G2 (Kalita Next G2)",
               "id": "kalita-next-g2"
-            }
-          ]
-        },
-        {
-          "medium": "La Marzocco",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "라 마르조코 피코 (La Marzocco Pico)",
-              "id": "la-marzocco-pico"
-            },
-            {
-              "minor": "라 마르조코 제이 (La Marzocco Jay)",
-              "id": "la-marzocco-jay"
             }
           ]
         },
@@ -2524,12 +2628,12 @@
           ]
         },
         {
-          "medium": "Varia",
+          "medium": "Profitec",
           "count": 1,
           "minors": [
             {
-              "minor": "바리아 VS3 2세대 (Varia VS3 Gen 2)",
-              "id": "varia-vs3-gen2"
+              "minor": "프로피텍 트위스트 SD54 (Profitec TWIST SD54)",
+              "id": "profitec-twist-sd54"
             }
           ]
         },
@@ -2540,6 +2644,16 @@
             {
               "minor": "버살라브 M4 (Versalab M4)",
               "id": "versalab-m4"
+            }
+          ]
+        },
+        {
+          "medium": "Wacaco",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "와카코 엑사그라인드 프로-E (Wacaco Exagrind Pro-E)",
+              "id": "wacaco-exagrind-pro-e"
             }
           ]
         },
@@ -2557,7 +2671,7 @@
     },
     {
       "major": "수동머신",
-      "count": 57,
+      "count": 61,
       "mediums": [
         {
           "medium": "Flair Espresso",
@@ -2792,6 +2906,20 @@
           ]
         },
         {
+          "medium": "Londinium",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "런디니움 벡티스 (Londinium Vectis)",
+              "id": "londinium-vectis"
+            },
+            {
+              "minor": "런디니움 R24 (Londinium R24)",
+              "id": "londinium-r24"
+            }
+          ]
+        },
+        {
           "medium": "Aram",
           "count": 1,
           "minors": [
@@ -2852,12 +2980,12 @@
           ]
         },
         {
-          "medium": "Londinium",
+          "medium": "Kees van der Westen",
           "count": 1,
           "minors": [
             {
-              "minor": "런디니움 벡티스 (Londinium Vectis)",
-              "id": "londinium-vectis"
+              "minor": "키스 반 더 베스텐 스피리텔로 (Kees van der Westen Spiritello)",
+              "id": "kees-van-der-westen-spiritello"
             }
           ]
         },
@@ -2902,6 +3030,16 @@
           ]
         },
         {
+          "medium": "Portaspresso",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "포타스프레소 로사 HC (Portaspresso Rossa HC)",
+              "id": "portaspresso-rossa-hc"
+            }
+          ]
+        },
+        {
           "medium": "Profitec",
           "count": 1,
           "minors": [
@@ -2930,12 +3068,22 @@
               "id": "strietman-ct2"
             }
           ]
+        },
+        {
+          "medium": "UniTerra",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "유니테라 노마드 (UniTerra Nomad)",
+              "id": "uniterra-nomad"
+            }
+          ]
         }
       ]
     },
     {
       "major": "바스켓",
-      "count": 45,
+      "count": 47,
       "mediums": [
         {
           "medium": "Pesado",
@@ -3180,6 +3328,20 @@
           ]
         },
         {
+          "medium": "WAFO Espresso",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "와포 SOE 클래식 바스켓 (WAFO Espresso SOE Classic)",
+              "id": "wafo-soe-classic"
+            },
+            {
+              "minor": "와포 SOE 스피릿 바스켓 (WAFO Espresso SOE Spirit)",
+              "id": "wafo-soe-spirit"
+            }
+          ]
+        },
+        {
           "medium": "Mischief Workshop",
           "count": 1,
           "minors": [
@@ -3193,11 +3355,11 @@
     },
     {
       "major": "저울",
-      "count": 16,
+      "count": 22,
       "mediums": [
         {
           "medium": "Acaia",
-          "count": 6,
+          "count": 10,
           "minors": [
             {
               "minor": "아카이아 루나 2021 (Acaia Lunar 2021)",
@@ -3206,6 +3368,10 @@
             {
               "minor": "아카이아 펄 오리지널 (Acaia Pearl Original)",
               "id": "acaia-pearl"
+            },
+            {
+              "minor": "아카이아 펄 2021 (Acaia Pearl 2021)",
+              "id": "acaia-pearl-2021"
             },
             {
               "minor": "아카이아 픽시스 (Acaia Pyxis)",
@@ -3222,6 +3388,18 @@
             {
               "minor": "아카이아 옴브라 듀오 (Acaia Umbra Duo)",
               "id": "acaia-umbra-duo"
+            },
+            {
+              "minor": "아카이아 펄 모델 S 2022 (Acaia Pearl Model S 2022)",
+              "id": "acaia-pearl-model-s-2022"
+            },
+            {
+              "minor": "아카이아 루나 구형 (Acaia Lunar — 2021 이전형)",
+              "id": "acaia-lunar-pre-2021"
+            },
+            {
+              "minor": "아카이아 친코 5주년 한정판 (Acaia Cinco Anniversary Edition)",
+              "id": "acaia-cinco"
             }
           ]
         },
@@ -3258,6 +3436,20 @@
           ]
         },
         {
+          "medium": "Decent",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "디센트 하프 디센트 스케일 (Half Decent Scale, HDS)",
+              "id": "decent-half-decent-scale"
+            },
+            {
+              "minor": "디센트 스케일 (Decent Scale — 오리지널)",
+              "id": "decent-scale-original"
+            }
+          ]
+        },
+        {
           "medium": "DiFluid",
           "count": 2,
           "minors": [
@@ -3286,12 +3478,12 @@
           ]
         },
         {
-          "medium": "Decent",
+          "medium": "WeighMyBru (031DevStudios)",
           "count": 1,
           "minors": [
             {
-              "minor": "디센트 하프 디센트 스케일 (Half Decent Scale, HDS)",
-              "id": "decent-half-decent-scale"
+              "minor": "웨이마이브루 2 (WeighMyBru² — 오픈소스 DIY 저울)",
+              "id": "weighmybru2"
             }
           ]
         }
@@ -3299,7 +3491,7 @@
     },
     {
       "major": "탬퍼",
-      "count": 37,
+      "count": 38,
       "mediums": [
         {
           "medium": "IKAPE",
@@ -3488,6 +3680,16 @@
           ]
         },
         {
+          "medium": "Decent",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "디센트 템퍼 V6 (Decent Tamper V6 / Wiedecent Tamper V6)",
+              "id": "decent-tamper-v6"
+            }
+          ]
+        },
+        {
           "medium": "Kopel Labs (DigiTamper)",
           "count": 1,
           "minors": [
@@ -3531,7 +3733,7 @@
     },
     {
       "major": "분배기/WDT",
-      "count": 35,
+      "count": 36,
       "mediums": [
         {
           "medium": "IKAPE",
@@ -3706,6 +3908,16 @@
             {
               "minor": "서브미니멀 플럭스 전동 WDT (Subminimal Flux WDT)",
               "id": "subminimal-flux"
+            }
+          ]
+        },
+        {
+          "medium": "Barista Hustle Tools",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "바리스타 허슬 오토콤브 블랙 (Barista Hustle AutoComb — Black)",
+              "id": "barista-hustle-autocomb-black"
             }
           ]
         },
@@ -4001,7 +4213,7 @@
     },
     {
       "major": "케틀",
-      "count": 13,
+      "count": 14,
       "mediums": [
         {
           "medium": "Bincoo",
@@ -4102,16 +4314,26 @@
               "id": "mhw-assassin-kettle"
             }
           ]
+        },
+        {
+          "medium": "Varia",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "바리아 아우라 스마트 케틀 0.8L (Varia AURA Smart Kettle 0.8L)",
+              "id": "varia-aura-0-8l"
+            }
+          ]
         }
       ]
     },
     {
       "major": "기타도구",
-      "count": 30,
+      "count": 34,
       "mediums": [
         {
           "medium": "SIBARIST",
-          "count": 7,
+          "count": 8,
           "minors": [
             {
               "minor": "시바리스트 부스터 45 (SIBARIST BOOSTER 45 — Precision Flow Tool)",
@@ -4140,12 +4362,16 @@
             {
               "minor": "시바리스트 듀얼 v2 (SIBARIST DUAL v2 — 듀얼 챔버 프리시전 스크린 · CONE/FLAT/O1)",
               "id": "sibarist-dual-v2"
+            },
+            {
+              "minor": "시바리스트 ADV F/S 필터 (SIBARIST ADV F/S — ADVANCED Series)",
+              "id": "sibarist-adv-fs"
             }
           ]
         },
         {
           "medium": "MHW-3BOMBER",
-          "count": 4,
+          "count": 5,
           "minors": [
             {
               "minor": "쓰리바머 에스프레소 칠링볼 30mm 2개 (Espresso Chilling Ball)",
@@ -4162,6 +4388,10 @@
             {
               "minor": "쓰리바머 아로마 커피 서버 (MHW-3BOMBER Aroma Coffee Server · WBrC Champion Collaboration)",
               "id": "mhw-3bomber-aroma-coffee-server"
+            },
+            {
+              "minor": "쓰리바머 스무스 푸어오버 칠링볼 스탠드 (MHW-3BOMBER Smooth Pour Over Chilling Ball Stand)",
+              "id": "mhw-smooth-chilling-ball-stand"
             }
           ]
         },
@@ -4272,6 +4502,16 @@
           ]
         },
         {
+          "medium": "CremaLoop",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "크레마루프 디채퍼 (CremaLoop Dechaffer — 커피 채프 분리기)",
+              "id": "cremaloop-dechaffer"
+            }
+          ]
+        },
+        {
           "medium": "Flair Espresso",
           "count": 1,
           "minors": [
@@ -4288,6 +4528,16 @@
             {
               "minor": "무브나 패싱 Hz 에스프레소 칠링 락 (MUVNA Passing Hz)",
               "id": "muvna-passing-hz-chilling-rock"
+            }
+          ]
+        },
+        {
+          "medium": "ORIGAMI",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "오리가미 아로마 커피 서버 (ORIGAMI Aroma Coffee Server)",
+              "id": "origami-aroma-coffee-server"
             }
           ]
         },
@@ -10881,6 +11131,130 @@
       "search_text": "드리퍼 sworksdesign 스워크스디자인 글라스 바텀리스 드리퍼 (sworksdesign glass bottomless dripper) glass bottomless dripper (붕규산 유리 수제 원뿔 · ecozen 버전 $85의 유리 버전) 미확인 투명 유리 · 밸브 블랙(실링 블랙 기본/레드 옵션) 10~18g 1인분 · 155 플랫·웨이브 필터 붕규산 유리(수제) · delrin/acetal 밸브 · 금속 스크린 6종 155 플랫 또는 155 웨이브 필터 (웨이브 100매 동봉) 니들 밸브로 유량 조절 (분쇄가 굵으면 밸브를 닫아 늦춤 · 블랙 밸브에 레이저 눈금) 원뿔 미확인 (155 플랫/웨이브 필터 기반) sworksdesign(미국) 공식 2026-12-29: $95 · 스왑 가능한 메탈 스크린 6종·155 웨이브 필터 100매 포함 · 바닥 고무 푸팅 · 밸브를 돌려(베이스 또는 브루어 회전) 흐름 조절. 기존 db에 sworksdesign-bottomless-dripper(ecozen·$85)만 등재 → 유리 버전 별도 등재 제안. 출처: sworksdesign.com/glass-bottomless-dripper-p666323405."
     },
     {
+      "id": "verve-dwell-dripper-kit",
+      "major": "드리퍼",
+      "medium": "Verve Coffee Roasters",
+      "minor": "버브 드웰 드리퍼 키트 (Verve Dwell Dripper Kit)",
+      "name": "버브 드웰 드리퍼 키트 (Verve Dwell Dripper Kit)",
+      "category": "드리퍼",
+      "brand": "Verve Coffee Roasters",
+      "generation_variant": "Dwell Dripper Kit (2024-10 출시 · 10oz · 스쿱 포함)",
+      "model_code": "Dwell Dripper Kit",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "10oz 컵 기준",
+      "material": "BPA-free 실리콘",
+      "compatible_filters": "Dwell 전용 플랫바텀 및 Kalita Wave 185 등 Wave 필터 호환",
+      "flow_profile": "바텀리스(개방형 바닥) 고벽 구조 · 스쿱 3회+라인까지 3회 주수(3×3)",
+      "shape": "플랫바텀",
+      "angle_deg": "미확인",
+      "compatibility": "미확인",
+      "notes": "Verve Coffee Roasters 공식 2026-12-29 확인: BPA-free 실리콘 · 10oz 컵 기준 · Dwell 전용 플랫바텀 및 Kalita Wave 185 등 Wave 필터 호환 · 스쿱 포함 · 2024-10 출시 보도 · $30.00(공식 현재가, 출시가 $24.99 보도) · 공식 권장 분쇄도 미디엄. 출처: vervecoffee.com/products/dwell-dripper-kit · dailycoffeenews.com/2024/11/04/verve-coffee-roasters-latest-fixation-is-the-dwell-dripper/.",
+      "img_side_slot": "assets/db/drippers/verve-dwell-dripper-kit_side.png",
+      "img_top_slot": "assets/db/drippers/verve-dwell-dripper-kit_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/verve-dwell-dripper-kit_side.png",
+        "top": "assets/db/drippers/verve-dwell-dripper-kit_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 verve coffee roasters 버브 드웰 드리퍼 키트 (verve dwell dripper kit) dwell dripper kit (2024-10 출시 · 10oz · 스쿱 포함) dwell dripper kit 미확인 10oz 컵 기준 bpa-free 실리콘 dwell 전용 플랫바텀 및 kalita wave 185 등 wave 필터 호환 바텀리스(개방형 바닥) 고벽 구조 · 스쿱 3회+라인까지 3회 주수(3×3) 플랫바텀 verve coffee roasters 공식 2026-12-29 확인: bpa-free 실리콘 · 10oz 컵 기준 · dwell 전용 플랫바텀 및 kalita wave 185 등 wave 필터 호환 · 스쿱 포함 · 2024-10 출시 보도 · $30.00(공식 현재가, 출시가 $24.99 보도) · 공식 권장 분쇄도 미디엄. 출처: vervecoffee.com/products/dwell-dripper-kit · dailycoffeenews.com/2024/11/04/verve-coffee-roasters-latest-fixation-is-the-dwell-dripper/."
+    },
+    {
+      "id": "yeoyu-dripper",
+      "major": "드리퍼",
+      "medium": "YEOYU",
+      "minor": "여유 드리퍼 (YEOYU Dripper)",
+      "name": "여유 드리퍼 (YEOYU Dripper)",
+      "category": "드리퍼",
+      "brand": "YEOYU",
+      "generation_variant": "Yeoyu Dripper (304 SS 이중벽 샌드블라스트 · 탈착식 퍽 채널)",
+      "model_code": "미확인",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "미확인",
+      "material": "304 스테인리스 이중벽 샌드블라스트 · 실리콘 개스킷·패드 · 폴리카보네이트 홀더",
+      "compatible_filters": "플랫바텀 (Osmo·Kalita·Hiflux·Sibarist·April·Origami Wave) 호환",
+      "flow_profile": "플랫바텀 퍼콜레이션 — 퍽 내부 다중 채널로 흐름 유도(탈착식 퍽 채널)",
+      "shape": "플랫바텀",
+      "angle_deg": "미확인",
+      "compatibility": "미확인",
+      "notes": "YEOYU 공식 2026-12-29 확인: 304 스테인리스 이중벽 샌드블라스트 · 실리콘 개스킷·패드 · 폴리카보네이트 홀더 · 플랫바텀(Osmo·Kalita·Hiflux·Sibarist·April·Origami Wave) 호환 · 탈착식 퍽 채널 구조 · 사이즈·용량·분쇄도 미확인 · 140.00 CAD(공식 현재가). 출처: yeoyu.co/products/yeoyu-dripper · mugjoys.com/product/yeoyu-pour-over-dripper/.",
+      "img_side_slot": "assets/db/drippers/yeoyu-dripper_side.png",
+      "img_top_slot": "assets/db/drippers/yeoyu-dripper_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/yeoyu-dripper_side.png",
+        "top": "assets/db/drippers/yeoyu-dripper_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 yeoyu 여유 드리퍼 (yeoyu dripper) yeoyu dripper (304 ss 이중벽 샌드블라스트 · 탈착식 퍽 채널) 미확인 304 스테인리스 이중벽 샌드블라스트 · 실리콘 개스킷·패드 · 폴리카보네이트 홀더 플랫바텀 (osmo·kalita·hiflux·sibarist·april·origami wave) 호환 플랫바텀 퍼콜레이션 — 퍽 내부 다중 채널로 흐름 유도(탈착식 퍽 채널) 플랫바텀 yeoyu 공식 2026-12-29 확인: 304 스테인리스 이중벽 샌드블라스트 · 실리콘 개스킷·패드 · 폴리카보네이트 홀더 · 플랫바텀(osmo·kalita·hiflux·sibarist·april·origami wave) 호환 · 탈착식 퍽 채널 구조 · 사이즈·용량·분쇄도 미확인 · 140.00 cad(공식 현재가). 출처: yeoyu.co/products/yeoyu-dripper · mugjoys.com/product/yeoyu-pour-over-dripper/."
+    },
+    {
+      "id": "sai-phoenix70",
+      "major": "드리퍼",
+      "medium": "Saint Anthony Industries",
+      "minor": "세인트 앤소니 피닉스70 (Saint Anthony Industries Phoenix70)",
+      "name": "세인트 앤소니 피닉스70 (Saint Anthony Industries Phoenix70)",
+      "category": "드리퍼",
+      "brand": "Saint Anthony Industries",
+      "generation_variant": "Phoenix70 Pourover Dripper (프레임형 코니컬 70° · 전용 Dual Wall 필터)",
+      "model_code": "Phoenix70",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "미확인",
+      "material": "메탈 프레임 (세부 재질 공식 미확인)",
+      "compatible_filters": "전용 Dual Wall Perfect Paper Filters",
+      "flow_profile": "벽 없는 프레임형 코니컬 퍼어오버 · 프레임+필터로 70° 추출 컬럼 형성",
+      "shape": "원뿔(프레임형 70°)",
+      "angle_deg": "70",
+      "compatibility": "미확인",
+      "notes": "Saint Anthony Industries 공식 2026-12-29 확인: 벽 없는 프레임형 코니컬(70° 컬럼) · 전용 Dual Wall Perfect Paper Filters · 사이즈·용량·분쇄도 미확인 · $69.00(공식 현재가). 출처: stanthonyind.com/products/phoenix70 · coffeeronin.ca/blogs/about-coffee-gears/introduction-of-saint-anthony-industries-phoenix-70.",
+      "img_side_slot": "assets/db/drippers/sai-phoenix70_side.png",
+      "img_top_slot": "assets/db/drippers/sai-phoenix70_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/sai-phoenix70_side.png",
+        "top": "assets/db/drippers/sai-phoenix70_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 saint anthony industries 세인트 앤소니 피닉스70 (saint anthony industries phoenix70) phoenix70 pourover dripper (프레임형 코니컬 70° · 전용 dual wall 필터) phoenix70 미확인 메탈 프레임 (세부 재질 공식 미확인) 전용 dual wall perfect paper filters 벽 없는 프레임형 코니컬 퍼어오버 · 프레임+필터로 70° 추출 컬럼 형성 원뿔(프레임형 70°) 70 saint anthony industries 공식 2026-12-29 확인: 벽 없는 프레임형 코니컬(70° 컬럼) · 전용 dual wall perfect paper filters · 사이즈·용량·분쇄도 미확인 · $69.00(공식 현재가). 출처: stanthonyind.com/products/phoenix70 · coffeeronin.ca/blogs/about-coffee-gears/introduction-of-saint-anthony-industries-phoenix-70."
+    },
+    {
+      "id": "wacaco-cuppamoka",
+      "major": "드리퍼",
+      "medium": "Wacaco",
+      "minor": "와카코 커파모카 (Wacaco Cuppamoka)",
+      "name": "와카코 커파모카 (Wacaco Cuppamoka)",
+      "category": "드리퍼",
+      "brand": "Wacaco",
+      "generation_variant": "Cuppamoka (드리퍼+머그 일체형 · 300ml)",
+      "model_code": "Cuppamoka",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "Ø89×169mm · 316g · 물 300ml · 원두 20g",
+      "material": "스테인리스·PP·트라이탄·실리콘 (이중벽 스테인리스 머그)",
+      "compatible_filters": "코니컬 종이 필터 (V형 1~2컵)",
+      "flow_profile": "내장 드리퍼 퍼어오버 후 머그로 음용 · 누수 방지 리드",
+      "shape": "원뿔",
+      "angle_deg": "미확인",
+      "compatibility": "일체형(자체 머그)",
+      "notes": "Wacaco 공식 2026-12-29 확인: 스테인리스·PP·트라이탄·실리콘 · Ø89×169mm · 316g · 물 300ml · 원두 20g · 코니컬 종이 필터(V형 1~2컵) · 이중벽 스테인리스 머그 일체형 · 누수 방지 리드 · $34.90(공식 현재가) · 분쇄도 미확인. 출처: wacaco.com/products/cuppamoka · tomsguide.com/home/coffee-makers/wacaco-cuppamoka-review.",
+      "img_side_slot": "assets/db/drippers/wacaco-cuppamoka_side.png",
+      "img_top_slot": "assets/db/drippers/wacaco-cuppamoka_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/wacaco-cuppamoka_side.png",
+        "top": "assets/db/drippers/wacaco-cuppamoka_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 wacaco 와카코 커파모카 (wacaco cuppamoka) cuppamoka (드리퍼+머그 일체형 · 300ml) cuppamoka 미확인 ø89×169mm · 316g · 물 300ml · 원두 20g 스테인리스·pp·트라이탄·실리콘 (이중벽 스테인리스 머그) 코니컬 종이 필터 (v형 1~2컵) 내장 드리퍼 퍼어오버 후 머그로 음용 · 누수 방지 리드 원뿔 일체형(자체 머그) wacaco 공식 2026-12-29 확인: 스테인리스·pp·트라이탄·실리콘 · ø89×169mm · 316g · 물 300ml · 원두 20g · 코니컬 종이 필터(v형 1~2컵) · 이중벽 스테인리스 머그 일체형 · 누수 방지 리드 · $34.90(공식 현재가) · 분쇄도 미확인. 출처: wacaco.com/products/cuppamoka · tomsguide.com/home/coffee-makers/wacaco-cuppamoka-review."
+    },
+    {
       "id": "hario-v60-switch-02-glass",
       "major": "침출장비",
       "medium": "HARIO",
@@ -12308,6 +12682,132 @@
       "owned": false,
       "app_default": false,
       "search_text": "침출장비 xbloom 엑스블룸 스튜디오 (xbloom studio — 올인원 그라인더·브루어·저울) studio (2024~ · j15 · 5-in-1) j15 midnight black · moonlight white · sage green · twilight (국내 유통 4색) 170×204×426mm · 물탱크 946ml(32oz) · 5.1kg 식품용 플라스틱·실리콘(bpa-free) · 스테인리스 · 알루미늄 전용 옴니 드리퍼(탈착 마그네틱) — 재이용 드리퍼용 종이 필터 규격 공식 미표기 푸어 패턴 3종(centered·circular·spiral) · 유량 3.0~3.5ml/s (국내 유통 표기) 원형 미확인 일체형(자체 브루어) — xpod nfc 레시피 카드 · 앱 · autopilot/copilot/freesolo xbloom(미국 캘리포니아) 공식 2026-12-29: 5-in-1(그라인더·브루어·티 브루어·0.1g 내장 저울·온수 디스펜서) · 48mm 코니컬 버(이오나이저·스위퍼) 80단계(18.75µm/step) · 60~120 rpm · 즉시 가열(나노필름 히팅 튜브) · 저울 최대 2000g(0.5~1000g 0.1g · 1000~2000g 1g) · bluetooth 5.0 · 120v/60hz 1400w(us 공식) ↔ 220-240v 1200w(국내 유통) · 2년 보증 · $599(국내 1,200,000원 · lg 홈스타일 2026-03 모델 · 카페뮤제오). 'studio는 에스프레소 추출은 안 되고 에스프레소 분쇄도로 갈아줄 수는 있다'(공식 faq). 도징 5~18g(국내 유통 표기). 기존 침출장비(aiden·ratio·ottomatic)와 같은 분류. 출처: xbloom.com/products/xbloom-studio, caffemuseo.co.kr goodsno=36026."
+    },
+    {
+      "id": "april-hybrid-brewer",
+      "major": "침출장비",
+      "medium": "April",
+      "minor": "에이프릴 하이브리드 브루어 (April Hybrid Brewer)",
+      "name": "에이프릴 하이브리드 브루어 (April Hybrid Brewer)",
+      "category": "침출장비",
+      "brand": "April",
+      "generation_variant": "Hybrid Brewer (2024-06 WoC 공개 · 2024-11 본격 출시 · 유리 브루어+침지 베이스)",
+      "model_code": "April Hybrid Brewer",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "미확인",
+      "material": "유리 브루어+침지 베이스 (세부 재질 미확인)",
+      "compatible_filters": "플랫바텀(칼리타 스타일 바스켓) 필터",
+      "flow_profile": "베이스 개폐 밸브로 추출 중 퍼컬레이션↔침지 전환",
+      "shape": "하이브리드(침지 베이스+플랫바텀)",
+      "angle_deg": "미확인",
+      "compatibility": "미확인 (자체 침지 베이스 일체형)",
+      "notes": "April 공식 2026-12-29 확인: 유리 브루어+침지 베이스(공식 프로젝트 페이지 기준, 세부 재질·용량 미확인) · 필터는 플랫바텀(칼리타 스타일 바스켓) · 2024-06 World of Coffee Copenhagen 공개, 한정 250개 후 2024-11 본격 출시 보도 · DKK 800(공식 현재가, 출시 보도 799 DKK) · 권장 분쇄도 미확인. 출처: aprilcoffeeroasters.com/product/april-hybrid-brewer · dailycoffeenews.com/2024/09/18/the-april-hybrid-brewer-springing-forth-this-fall/.",
+      "img_side_slot": "assets/db/drippers/april-hybrid-brewer_side.png",
+      "img_top_slot": "assets/db/drippers/april-hybrid-brewer_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/april-hybrid-brewer_side.png",
+        "top": "assets/db/drippers/april-hybrid-brewer_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 april 에이프릴 하이브리드 브루어 (april hybrid brewer) hybrid brewer (2024-06 woc 공개 · 2024-11 본격 출시 · 유리 브루어+침지 베이스) april hybrid brewer 미확인 유리 브루어+침지 베이스 (세부 재질 미확인) 플랫바텀(칼리타 스타일 바스켓) 필터 베이스 개폐 밸브로 추출 중 퍼컬레이션↔침지 전환 하이브리드(침지 베이스+플랫바텀) 미확인 (자체 침지 베이스 일체형) april 공식 2026-12-29 확인: 유리 브루어+침지 베이스(공식 프로젝트 페이지 기준, 세부 재질·용량 미확인) · 필터는 플랫바텀(칼리타 스타일 바스켓) · 2024-06 world of coffee copenhagen 공개, 한정 250개 후 2024-11 본격 출시 보도 · dkk 800(공식 현재가, 출시 보도 799 dkk) · 권장 분쇄도 미확인. 출처: aprilcoffeeroasters.com/product/april-hybrid-brewer · dailycoffeenews.com/2024/09/18/the-april-hybrid-brewer-springing-forth-this-fall/."
+    },
+    {
+      "id": "solo-spin",
+      "major": "침출장비",
+      "medium": "Mazelab",
+      "minor": "마젤랩 솔로 스핀 (Mazelab SOLO SPIN)",
+      "name": "마젤랩 솔로 스핀 (Mazelab SOLO SPIN)",
+      "category": "침출장비",
+      "brand": "Mazelab",
+      "generation_variant": "SOLO SPIN (SOLO G1 Large Tritan + SPIN base — 기존 SOLO v1 PCTG와 별개 세트)",
+      "model_code": "SOLO G1 Large Tritan + SPIN base",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "103×134×172mm",
+      "material": "트라이탄 드리퍼+실리콘 밸브 베이스",
+      "compatible_filters": "표준 185 사이즈 종이 필터",
+      "flow_profile": "회전식 가변 밸브로 정지·감속·배출 조절 · 한 번의 추출에서 침지↔퍼컬레이션 전환 · 공식 레시피 14g/200ml 2단계·PIP",
+      "shape": "베이스(침지 밸브)+트라이탄 드리퍼",
+      "angle_deg": "미확인",
+      "compatibility": "일체형(자체 SPIN 베이스)",
+      "notes": "Mazelab 공식 2026-12-29 확인: SOLO G1 Large Tritan 드리퍼+SPIN 실리콘 밸브 베이스 세트 · 103×134×172mm · 표준 185 사이즈 종이 필터 · 공식 레시피 14g/200ml 2단계·PIP · 분쇄도 미확인(공식 SPIN 레시피에 표기 없음) · 1,990 CZK(공식 현재가). 기존 SOLO v1(PCTG)과 별개 세트. 출처: mazelabcoffee.com/products/solo-spin · slowpoursupply.co/collections/solo-dripper-by-mazelab.",
+      "img_side_slot": "assets/db/drippers/solo-spin_side.png",
+      "img_top_slot": "assets/db/drippers/solo-spin_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/solo-spin_side.png",
+        "top": "assets/db/drippers/solo-spin_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 mazelab 마젤랩 솔로 스핀 (mazelab solo spin) solo spin (solo g1 large tritan + spin base — 기존 solo v1 pctg와 별개 세트) solo g1 large tritan + spin base 미확인 103×134×172mm 트라이탄 드리퍼+실리콘 밸브 베이스 표준 185 사이즈 종이 필터 회전식 가변 밸브로 정지·감속·배출 조절 · 한 번의 추출에서 침지↔퍼컬레이션 전환 · 공식 레시피 14g/200ml 2단계·pip 베이스(침지 밸브)+트라이탄 드리퍼 일체형(자체 spin 베이스) mazelab 공식 2026-12-29 확인: solo g1 large tritan 드리퍼+spin 실리콘 밸브 베이스 세트 · 103×134×172mm · 표준 185 사이즈 종이 필터 · 공식 레시피 14g/200ml 2단계·pip · 분쇄도 미확인(공식 spin 레시피에 표기 없음) · 1,990 czk(공식 현재가). 기존 solo v1(pctg)과 별개 세트. 출처: mazelabcoffee.com/products/solo-spin · slowpoursupply.co/collections/solo-dripper-by-mazelab."
+    },
+    {
+      "id": "pivotte",
+      "major": "침출장비",
+      "medium": "Pivotte Lab",
+      "minor": "피보테 (Pivotte Lab Pivotte)",
+      "name": "피보테 (Pivotte Lab Pivotte)",
+      "category": "침출장비",
+      "brand": "Pivotte Lab",
+      "generation_variant": "Pivotte (2026 Kickstarter · 2027-02 발송 예정)",
+      "model_code": "Pivotte",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "미확인",
+      "material": "미확인 (보도: 세라믹 컵·종이 필터·금속 티 필터 디스크 포함 세트)",
+      "compatible_filters": "미확인 (종이 필터 포함 세트 — 규격 미확인)",
+      "flow_profile": "바스켓+플레이트 2홀 패턴 회전 정렬로 추출 중 유량 조절·침지 전환 (보도 기준 24단계)",
+      "shape": "미확인 (보도: 모듈형 플랫바텀)",
+      "angle_deg": "미확인",
+      "compatibility": "미확인",
+      "notes": "Pivotte Lab 공식(Kickstarter) 2026-12-29 확인: 재질·용량·필터 규격 공식 페이지에서 미확인(크로스체크 보도: 모듈형 플랫바텀, 세라믹 컵·종이 필터·금속 티 필터 디스크 포함 세트) · 2026 Kickstarter · 2027-02 발송 예정 보도 · $59 얼리버드(보도 기준, 공식 페이지 가격 미확인). 신뢰도 하. 출처: kickstarter.com/projects/1570264582/pivotte-2-in-1-smart-flow-control-coffee-and-tea-brewer · sprudge.com/meet-the-pivotte-a-cool-new-hybrid-immersion-coffee-brewer-1530432.html.",
+      "img_side_slot": "assets/db/drippers/pivotte_side.png",
+      "img_top_slot": "assets/db/drippers/pivotte_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/pivotte_side.png",
+        "top": "assets/db/drippers/pivotte_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 pivotte lab 피보테 (pivotte lab pivotte) pivotte (2026 kickstarter · 2027-02 발송 예정) pivotte 미확인 미확인 (보도: 세라믹 컵·종이 필터·금속 티 필터 디스크 포함 세트) 미확인 (종이 필터 포함 세트 — 규격 미확인) 바스켓+플레이트 2홀 패턴 회전 정렬로 추출 중 유량 조절·침지 전환 (보도 기준 24단계) 미확인 (보도: 모듈형 플랫바텀) pivotte lab 공식(kickstarter) 2026-12-29 확인: 재질·용량·필터 규격 공식 페이지에서 미확인(크로스체크 보도: 모듈형 플랫바텀, 세라믹 컵·종이 필터·금속 티 필터 디스크 포함 세트) · 2026 kickstarter · 2027-02 발송 예정 보도 · $59 얼리버드(보도 기준, 공식 페이지 가격 미확인). 신뢰도 하. 출처: kickstarter.com/projects/1570264582/pivotte-2-in-1-smart-flow-control-coffee-and-tea-brewer · sprudge.com/meet-the-pivotte-a-cool-new-hybrid-immersion-coffee-brewer-1530432.html."
+    },
+    {
+      "id": "delter-coffee-press",
+      "major": "침출장비",
+      "medium": "Delter Coffee",
+      "minor": "델터 커피 프레스 (Delter Coffee Press — Clear)",
+      "name": "델터 커피 프레스 (Delter Coffee Press — Clear)",
+      "category": "침출장비",
+      "brand": "Delter Coffee",
+      "generation_variant": "Delter Coffee Press (Clear) · 2018 출시",
+      "model_code": "Delter Coffee Press",
+      "colors": [
+        "클리어(투명)"
+      ],
+      "colors_text": "클리어(투명)",
+      "spec_size": "1회 220ml · 250g 미만",
+      "material": "트라이탄 (BPA·프탈레이트 프리)",
+      "compatible_filters": "180마이크론 304 스테인리스 재사용 필터 또는 Delter 마이크로 종이 필터",
+      "flow_profile": "Jet-Seal 인젝션 추출(물과 원두 분리 후 프레스로 주입, 침지·교반 없음) · 공식 15g/220ml 3~4분",
+      "shape": "프레스형(인젝션)",
+      "angle_deg": "미확인",
+      "compatibility": "미확인",
+      "notes": "Delter Coffee 공식 2026-12-29 확인: 트라이탄(BPA·프탈레이트 프리) · 1회 220ml, 250g 미만 · 180마이크론 304 스테인리스 재사용 필터 또는 Delter 마이크로 종이 필터 · 노바이패스 · 2018 출시 · 공식 15g/220ml 3~4분 · 공식 권장 분쇄도 미디엄(푸어오버 수준) · 59.95 AUD(공식 현재가). 출처: deltercoffee.com.au/products/delter-coffee-press · dailyextraction.com/methods/delter-press/.",
+      "img_side_slot": "assets/db/drippers/delter-coffee-press_side.png",
+      "img_top_slot": "assets/db/drippers/delter-coffee-press_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/delter-coffee-press_side.png",
+        "top": "assets/db/drippers/delter-coffee-press_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 delter coffee 델터 커피 프레스 (delter coffee press — clear) delter coffee press (clear) · 2018 출시 delter coffee press 클리어(투명) 1회 220ml · 250g 미만 트라이탄 (bpa·프탈레이트 프리) 180마이크론 304 스테인리스 재사용 필터 또는 delter 마이크로 종이 필터 jet-seal 인젝션 추출(물과 원두 분리 후 프레스로 주입, 침지·교반 없음) · 공식 15g/220ml 3~4분 프레스형(인젝션) 미확인 delter coffee 공식 2026-12-29 확인: 트라이탄(bpa·프탈레이트 프리) · 1회 220ml, 250g 미만 · 180마이크론 304 스테인리스 재사용 필터 또는 delter 마이크로 종이 필터 · 노바이패스 · 2018 출시 · 공식 15g/220ml 3~4분 · 공식 권장 분쇄도 미디엄(푸어오버 수준) · 59.95 aud(공식 현재가). 출처: deltercoffee.com.au/products/delter-coffee-press · dailyextraction.com/methods/delter-press/."
     },
     {
       "id": "mahlkonig-x64-sd",
@@ -22341,6 +22841,419 @@
       "search_text": "그라인더 orphan espresso 오펀 에스프레소 에이펙스 (orphan espresso apex) apex (현행 oe 핸드 그라인더 5종 최상위 · 좌/우손 버전) apex (oe-ap) 미확인 (공식 페이지 텍스트 미표기) 핸드 플랫 75mm 미확인 상단 슬라이더 조절 (스텝리스) 상단 조절식 미확인(스텝리스) 미확인 (2차: 에스프레소·터키쉬 부적합 · 필터용 설계) 없음 orphan espresso(미국 아이다호) 공식 2026-12-29 확인: $495(정가)/$445(세일 10%) · 품절 아님(in stock). 공식 핸드 그라인더 목록(smol·lido og 2.0·fixie·oe lido·apex) 중 최상위. 75mm 플랫 버·4배 감속 기어·상단 슬라이더 조절·좌/우손 버전은 2차(coffeegeek 2026-07-22) · 공식 페이지 본문에는 미표기 → 미확인 다수. 별매: apex air blower·apex burr cover·apex funnel·apex hopper lid. 12-22 회차에 lido og·lido basic·fixie·smol을 등재했으나 apex·pharos 2.0은 미조사였음. pharos 2.0은 현행 핸드 그라인더 목록에 없음(레거시) → watchlist. 0 2 미검증 공식 페이지는 가격($495/$445)·재고만 확인. 75mm 플랫·4배 감속·상단 슬라이더는 2차(coffeegeek) → 공식 매뉴얼 확인 필요. 2026-12-29 false"
     },
     {
+      "id": "df54",
+      "major": "그라인더",
+      "medium": "DF64 Coffee / DF Grinders",
+      "minor": "DF64 DF54 (DF64 Coffee DF54 — 54mm 플랫 · 싱글도징)",
+      "name": "DF64 DF54 (DF64 Coffee DF54 — 54mm 플랫 · 싱글도징)",
+      "category": "그라인더",
+      "brand": "DF64 Coffee / DF Grinders",
+      "generation_variant": "DF54 (54mm 플랫 스테인리스 커스텀 버 · 스텝리스 · 싱글도징)",
+      "model_code": "DF54",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 54mm 스테인리스 커스텀 버",
+      "material": "스테인리스 버 (본체 재질 미확인)",
+      "step_unit": "스텝리스 (외부 상단 다이얼)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 수치 도표 없음 · 필터·에스프레소 겸용만 명시)",
+      "brew_range": "미확인 (제조사 수치 도표 없음 · 필터·에스프레소 겸용만 명시)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "DF64 Coffee 공식 — 수치형 7단계 도표 없음(필터·에스프레소 겸용만 명시). 실사용 보정: Coffee Chronicler 수개월 테스트에서 에스프레소~푸어오버 모두 가능, 에스프레소 14g 분쇄 24초. 다이얼 수치(에스프레소 약 15 등)는 2차 집계에서만 확인돼 미채택 — 개체별 영점 차이 주의.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/df54_side.png",
+      "notes": "DF64 Coffee / DF Grinders 공식 2026-12-29 확인: 플랫 54mm 스테인리스 커스텀 버 · 150W AC · 1400rpm · 싱글도징 · 플라즈마 이오나이저 · 호퍼 벨로우즈 없이 20g/있으면 50g · 리텐션 <0.1g(공식 주장) · 4.7kg · 외부 상단 다이얼 스텝리스. 출시가 미확인(공식 현재가 $230, 정가 $260). 출처: df64coffee.com/products/df54 · coffeechronicler.com/df54-review/.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(플랫 54mm SS 버 · 150W·1400rpm · 4.7kg · 현재가 $230·정가 $260). 분쇄도 수치표 없음 → 7단계 미확인. 실사용 리뷰 1건(Coffee Chronicler) — 에스프레소~푸어오버 가능, 에스프레소 14g 24초. 2차 집계 다이얼 수치는 미채택.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (제조사 수치 도표 없음 · 필터·에스프레소 겸용만 명시)","brew_range":"미확인 (제조사 수치 도표 없음 · 필터·에스프레소 겸용만 명시)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스(외부 상단 다이얼)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://df64coffee.com/products/df54","domain":"df64coffee.com","kind":"제조사 공식","source":"DF64 Coffee / DF Grinders DF54"},{"url":"https://coffeechronicler.com/df54-review/","domain":"coffeechronicler.com","kind":"리뷰·측정","source":"Coffee Chronicler DF54 review"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/df54_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 df64 coffee / df grinders df64 df54 (df64 coffee df54 — 54mm 플랫 · 싱글도징) df54 (54mm 플랫 스테인리스 커스텀 버 · 스텝리스 · 싱글도징) df54 미확인 전동 플랫 54mm 스테인리스 커스텀 버 스테인리스 버 (본체 재질 미확인) 스텝리스 (외부 상단 다이얼) 외부 다이얼 미확인(스텝리스) 미확인 (제조사 수치 도표 없음 · 필터·에스프레소 겸용만 명시) 없음 df64 coffee / df grinders 공식 2026-12-29 확인: 플랫 54mm 스테인리스 커스텀 버 · 150w ac · 1400rpm · 싱글도징 · 플라즈마 이오나이저 · 호퍼 벨로우즈 없이 20g/있으면 50g · 리텐션 <0.1g(공식 주장) · 4.7kg · 외부 상단 다이얼 스텝리스. 출시가 미확인(공식 현재가 $230, 정가 $260). 출처: df64coffee.com/products/df54 · coffeechronicler.com/df54-review/. 0 2 미검증 공식 페이지 확인(플랫 54mm ss 버 · 150w·1400rpm · 4.7kg · 현재가 $230·정가 $260). 분쇄도 수치표 없음 → 7단계 미확인. 실사용 리뷰 1건(coffee chronicler) — 에스프레소~푸어오버 가능, 에스프레소 14g 24초. 2차 집계 다이얼 수치는 미채택. 2026-12-29 false"
+    },
+    {
+      "id": "la-marzocco-swan",
+      "major": "그라인더",
+      "medium": "La Marzocco",
+      "minor": "라 마르조코 스완 (La Marzocco Swan)",
+      "name": "라 마르조코 스완 (La Marzocco Swan)",
+      "category": "그라인더",
+      "brand": "La Marzocco",
+      "generation_variant": "Swan (2026 · 상업용 · 코니컬 83mm · 벨트 드라이브)",
+      "model_code": "Swan",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "코니컬 83mm (La Marzocco Design 전용 버)",
+      "material": "미확인",
+      "step_unit": "스텝리스 (조절 위치 공식 미확인 · 클릭 없음)",
+      "adjust_style": "미확인",
+      "micron_per_step": "미확인",
+      "espresso_range": "미확인 (상업용 에스프레소용 · 프로그램 가능 도즈만 명시 · 수치 도표 없음)",
+      "brew_range": "미확인 (수치 도표 없음)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "La Marzocco 공식 — 에스프레소 상업용·프로그램 가능 도즈만 명시, 분쇄도 수치 미확인. 실사용 보정: 수치 미확인(리뷰에서도 설정값 미공개, 전용 버·상업용으로 홈 실사용 자료 부족).",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/la-marzocco-swan_side.png",
+      "notes": "La Marzocco 공식 2026-12-29 확인: 코니컬 83mm(La Marzocco Design 전용 버) · 100/150/200rpm · 2.5~4g/s · 호퍼 1.7kg · 25kg · 벨트 드라이브 · 대전 방지 전기장 · 버 회전수 기반 도징 · 포터필터 전도도 감지 자동 시작 · 상업용 · 스텝리스. 출시가 미확인(공식 가격 미공개). 출처: lamarzocco.com/ca/en/commercial-products/coffee-grinders/swan/ · roastaroma.com/gear/la-marzocco-swan.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(코니컬 83mm · 100/150/200rpm · 2.5~4g/s · 25kg · 상업용). 가격·분쇄도 수치표 미공개 → 미확인. 실사용 출처 Roastaroma 1건(설정값 미공개).",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (상업용 에스프레소용 · 프로그램 가능 도즈만 명시 · 수치 도표 없음)","brew_range":"미확인 (수치 도표 없음)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스(조절 위치 공식 미확인)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.lamarzocco.com/ca/en/commercial-products/coffee-grinders/swan/","domain":"www.lamarzocco.com","kind":"제조사 공식","source":"La Marzocco Swan"},{"url":"https://roastaroma.com/gear/la-marzocco-swan","domain":"roastaroma.com","kind":"리뷰·측정","source":"Roastaroma La Marzocco Swan"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/la-marzocco-swan_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 la marzocco 라 마르조코 스완 (la marzocco swan) swan (2026 · 상업용 · 코니컬 83mm · 벨트 드라이브) swan 미확인 전동 코니컬 83mm (la marzocco design 전용 버) 스텝리스 (조절 위치 공식 미확인 · 클릭 없음) 미확인 (상업용 에스프레소용 · 프로그램 가능 도즈만 명시 · 수치 도표 없음) 미확인 (수치 도표 없음) 없음 la marzocco 공식 2026-12-29 확인: 코니컬 83mm(la marzocco design 전용 버) · 100/150/200rpm · 2.5~4g/s · 호퍼 1.7kg · 25kg · 벨트 드라이브 · 대전 방지 전기장 · 버 회전수 기반 도징 · 포터필터 전도도 감지 자동 시작 · 상업용 · 스텝리스. 출시가 미확인(공식 가격 미공개). 출처: lamarzocco.com/ca/en/commercial-products/coffee-grinders/swan/ · roastaroma.com/gear/la-marzocco-swan. 0 2 미검증 공식 페이지 확인(코니컬 83mm · 100/150/200rpm · 2.5~4g/s · 25kg · 상업용). 가격·분쇄도 수치표 미공개 → 미확인. 실사용 출처 roastaroma 1건(설정값 미공개). 2026-12-29 false"
+    },
+    {
+      "id": "profitec-twist-sd54",
+      "major": "그라인더",
+      "medium": "Profitec",
+      "minor": "프로피텍 트위스트 SD54 (Profitec TWIST SD54)",
+      "name": "프로피텍 트위스트 SD54 (Profitec TWIST SD54)",
+      "category": "그라인더",
+      "brand": "Profitec",
+      "generation_variant": "TWIST SD54 (싱글도징 · 54mm 플랫 · 외부 웜기어 스텝리스)",
+      "model_code": "TWIST SD54",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 54mm 스틸 버 (공식 54mm·무단계 확인 · 플랫 형상은 실사용 리뷰 확인)",
+      "material": "스틸 버 (본체 재질 미확인)",
+      "step_unit": "스텝리스 (외부 웜기어)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (에스프레소 싱글도징 지향만 명시 · 수치 도표 없음)",
+      "brew_range": "미확인 (필터는 최대로 굵게 해야 겨우 가능 — 실사용 리뷰)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Profitec 공식 — 에스프레소 싱글도징 지향, 수치 미확인. 실사용 보정: Kaffeemacher 테스트 에스프레소 18g 약 15초, 입자 주피크 약 200μm, 필터는 최대로 굵게 해야 겨우 가능해 강점 아님.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/profitec-twist-sd54_side.png",
+      "notes": "Profitec 공식 2026-12-29 확인: 플랫 54mm 스틸 버(공식 54mm·무단계, 플랫 형상은 실사용 리뷰) · 싱글도징 · 커피 벨로우즈+자석 도징컵+레벨러 · 외부 웜기어 스텝리스. 모터 235W·1400rpm은 공식 페이지에서 확인 안 돼 미확인. 실사용: 에스프레소→필터 이동에 다이얼 다회전 필요. 출시가 미확인(공식 가격 미공개). 출처: profitec-espresso.com/en/products/twist-sd54 · kaffeemacher.ch/en/blogs/kaffeewissen/profitec-twist-sd5.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(54mm 스틸 버 · 스텝리스 외부 웜기어 · 싱글도징 · 벨로우즈+자석 도징컵). 모터 235W·1400rpm 공식 페이지 미확인. Kaffeemacher 리뷰 1건(에스프레소 18g 약 15초 · 주피크 약 200μm). 분쇄도 수치표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (에스프레소 싱글도징 지향만 명시 · 수치 도표 없음)","brew_range":"미확인 (필터는 최대로 굵게 해야 겨우 가능 — 실사용 리뷰)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스(외부 웜기어)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.profitec-espresso.com/en/products/twist-sd54","domain":"www.profitec-espresso.com","kind":"제조사 공식","source":"Profitec TWIST SD54"},{"url":"https://kaffeemacher.ch/en/blogs/kaffeewissen/profitec-twist-sd5","domain":"kaffeemacher.ch","kind":"리뷰·측정","source":"Kaffeemacher Profitec TWIST SD54 test"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/profitec-twist-sd54_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 profitec 프로피텍 트위스트 sd54 (profitec twist sd54) twist sd54 (싱글도징 · 54mm 플랫 · 외부 웜기어 스텝리스) twist sd54 미확인 전동 플랫 54mm 스틸 버 (공식 54mm·무단계 확인 · 플랫 형상은 실사용 리뷰 확인) 스틸 버 (본체 재질 미확인) 스텝리스 (외부 웜기어) 외부 다이얼 미확인(스텝리스) 미확인 (에스프레소 싱글도징 지향만 명시 · 수치 도표 없음) 미확인 (필터는 최대로 굵게 해야 겨우 가능 — 실사용 리뷰) 없음 profitec 공식 2026-12-29 확인: 플랫 54mm 스틸 버(공식 54mm·무단계, 플랫 형상은 실사용 리뷰) · 싱글도징 · 커피 벨로우즈+자석 도징컵+레벨러 · 외부 웜기어 스텝리스. 모터 235w·1400rpm은 공식 페이지에서 확인 안 돼 미확인. 실사용: 에스프레소→필터 이동에 다이얼 다회전 필요. 출시가 미확인(공식 가격 미공개). 출처: profitec-espresso.com/en/products/twist-sd54 · kaffeemacher.ch/en/blogs/kaffeewissen/profitec-twist-sd5. 0 2 미검증 공식 페이지 확인(54mm 스틸 버 · 스텝리스 외부 웜기어 · 싱글도징 · 벨로우즈+자석 도징컵). 모터 235w·1400rpm 공식 페이지 미확인. kaffeemacher 리뷰 1건(에스프레소 18g 약 15초 · 주피크 약 200μm). 분쇄도 수치표 없음 → 7단계 미확인. 2026-12-29 false"
+    },
+    {
+      "id": "varia-vs6",
+      "major": "그라인더",
+      "medium": "Varia",
+      "minor": "바리아 VS6 (Varia VS6)",
+      "name": "바리아 VS6 (Varia VS6)",
+      "category": "그라인더",
+      "brand": "Varia",
+      "generation_variant": "VS6 (플랫 58mm Supernova 기본 · 코니컬 63mm 옵션 · 500~1600rpm)",
+      "model_code": "VS6",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "기본 플랫 58mm Supernova 스테인리스 (옵션 코니컬 63mm 교체 가능 · 별매)",
+      "material": "스테인리스 버 (본체 재질 미확인)",
+      "step_unit": "스텝리스 (외부 상단 다이얼+회전 카운터)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "5 (눈금당 버 이동 μm 공식 · 입자 크기 아님)",
+      "espresso_range": "공식: 2~5 (0~1 구간 분쇄 금지)",
+      "brew_range": "공식: 푸어오버 7~10 · 프렌치프레스 10~14 · 콜드브루 14~20 · 모카 5~7 · 터키시 1~2",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Varia 공식(기본 58mm 플랫): 터키시 1~2, 에스프레소 2~5, 모카 5~7, 푸어오버 7~10, 프렌치프레스 10~14, 콜드브루 14~20 — 0~1 구간 분쇄 금지. 실사용 보정: 개체에 따라 최세 설정에서도 에스프레소가 안 나올 만큼 굵은 사례와 심(shim) 보정 사례가 리뷰 집계에서 확인됨 — 공식 범위보다 영점 개체차 확인 필요.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/varia-vs6_side.png",
+      "notes": "Varia 공식 2026-12-29 확인: 기본 플랫 58mm Supernova 스테인리스 · 옵션 코니컬 63mm 교체 가능(별매) · 300W 브러시리스 · 500~1600rpm · 호퍼 80g · 10.7kg · 이오나이제이션 · 외부 상단 다이얼 스텝리스+회전 카운터 · 눈금당 5μm 버 이동(공식, 입자 크기 아님). 출시가 미확인(공식 현재가 US$749). 출처: variabrewing.com/products/varia-vs6-grinder · espressorated.com/reviews/varia-vs6.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(플랫 58mm Supernova · 코니컬 63mm 옵션 · 300W·500~1600rpm · 10.7kg · 현재가 US$749 · 눈금당 5μm). 공식 구간은 있으나 μm 환산 도표 없음 → 7단계 미확인. Espresso Rated 리뷰 1건 — 개체별 영점 차이 확인.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"공식: 2~5 (0~1 구간 분쇄 금지)","brew_range":"공식: 푸어오버 7~10 · 프렌치프레스 10~14 · 콜드브루 14~20 · 모카 5~7 · 터키시 1~2"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음(μm). 공식 다이얼 구간: 터키시 1~2 · 에스프레소 2~5 · 모카 5~7 · 푸어오버 7~10 · 프렌치프레스 10~14 · 콜드브루 14~20(0~1 구간 분쇄 금지) — 눈금당 5μm 버 이동."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.variabrewing.com/products/varia-vs6-grinder?view=explore-varia-vs6-grinder","domain":"www.variabrewing.com","kind":"제조사 공식","source":"Varia VS6"},{"url":"https://espressorated.com/reviews/varia-vs6","domain":"espressorated.com","kind":"리뷰·측정","source":"Espresso Rated Varia VS6 review"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/varia-vs6_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 varia 바리아 vs6 (varia vs6) vs6 (플랫 58mm supernova 기본 · 코니컬 63mm 옵션 · 500~1600rpm) vs6 미확인 전동 기본 플랫 58mm supernova 스테인리스 (옵션 코니컬 63mm 교체 가능 · 별매) 스테인리스 버 (본체 재질 미확인) 스텝리스 (외부 상단 다이얼+회전 카운터) 외부 다이얼 5 (눈금당 버 이동 μm 공식 · 입자 크기 아님) 공식: 2~5 (0~1 구간 분쇄 금지) 공식: 푸어오버 7~10 · 프렌치프레스 10~14 · 콜드브루 14~20 · 모카 5~7 · 터키시 1~2 없음 varia 공식 2026-12-29 확인: 기본 플랫 58mm supernova 스테인리스 · 옵션 코니컬 63mm 교체 가능(별매) · 300w 브러시리스 · 500~1600rpm · 호퍼 80g · 10.7kg · 이오나이제이션 · 외부 상단 다이얼 스텝리스+회전 카운터 · 눈금당 5μm 버 이동(공식, 입자 크기 아님). 출시가 미확인(공식 현재가 us$749). 출처: variabrewing.com/products/varia-vs6-grinder · espressorated.com/reviews/varia-vs6. 0 2 미검증 공식 페이지 확인(플랫 58mm supernova · 코니컬 63mm 옵션 · 300w·500~1600rpm · 10.7kg · 현재가 us$749 · 눈금당 5μm). 공식 구간은 있으나 μm 환산 도표 없음 → 7단계 미확인. espresso rated 리뷰 1건 — 개체별 영점 차이 확인. 2026-12-29 false"
+    },
+    {
+      "id": "varia-vs4",
+      "major": "그라인더",
+      "medium": "Varia",
+      "minor": "바리아 VS4 (Varia VS4)",
+      "name": "바리아 VS4 (Varia VS4)",
+      "category": "그라인더",
+      "brand": "Varia",
+      "generation_variant": "VS4 (코니컬 53mm 58HRC · 150~300rpm · SCA 2026 Best New Product)",
+      "model_code": "VS4",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "코니컬 53mm 스테인리스 (약 58HRC)",
+      "material": "스테인리스 버 (본체 재질 미확인)",
+      "step_unit": "스텝리스 (외부 상단 칼라)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "약 10 (눈금당 버 이동 μm 공식)",
+      "espresso_range": "미확인 (에스프레소~콜드브루 가능만 명시 · 수치 차트 없음)",
+      "brew_range": "미확인 (수치 차트 없음)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Varia 공식 — 에스프레소~콜드브루 가능만 명시, 수치 차트 미확인. 실사용 보정: Kaffeemacher 2대·약 반년 테스트, 1눈금≈추출 1~1.5초(최악 2초), 150rpm 권장, 리텐션 총 약 2g으로 싱글도징치고 큼 — 정기 청소 전제.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/varia-vs4_side.png",
+      "notes": "Varia 공식 2026-12-29 확인: 코니컬 53mm 스테인리스(약 58HRC) · 200W 브러시리스+유성기어 · 150~300rpm · 싱글도징 · 퀵릴리스 호퍼(설정 유지) · 5.27kg · 눈금당 약 10μm 버 이동(공식) · SCA Best New Product World of Coffee San Diego 2026(공식). 출시가 미확인(공식 현재가 US$499.90). 출처: variabrewing.com/products/varia-vs4-grinder · kaffeemacher.ch/en/blogs/kaffeewissen/varia-vs4.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(코니컬 53mm 58HRC · 200W · 150~300rpm · 5.27kg · 현재가 US$499.90 · SCA 2026 Best New Product). 공식 눈금당 약 10μm(버 이동) 외 수치 도표 없음 → 7단계 미확인. Kaffeemacher 2대·약 반년 테스트 1건(1눈금≈1~1.5초 · 리텐션 약 2g).",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (에스프레소~콜드브루 가능만 명시 · 수치 차트 없음)","brew_range":"미확인 (수치 차트 없음)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스(외부 상단 칼라) · 눈금당 약 10μm 버 이동."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.variabrewing.com/products/varia-vs4-grinder","domain":"www.variabrewing.com","kind":"제조사 공식","source":"Varia VS4"},{"url":"https://kaffeemacher.ch/en/blogs/kaffeewissen/varia-vs4","domain":"kaffeemacher.ch","kind":"리뷰·측정","source":"Kaffeemacher Varia VS4 test"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/varia-vs4_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 varia 바리아 vs4 (varia vs4) vs4 (코니컬 53mm 58hrc · 150~300rpm · sca 2026 best new product) vs4 미확인 전동 코니컬 53mm 스테인리스 (약 58hrc) 스테인리스 버 (본체 재질 미확인) 스텝리스 (외부 상단 칼라) 외부 다이얼 약 10 (눈금당 버 이동 μm 공식) 미확인 (에스프레소~콜드브루 가능만 명시 · 수치 차트 없음) 미확인 (수치 차트 없음) 없음 varia 공식 2026-12-29 확인: 코니컬 53mm 스테인리스(약 58hrc) · 200w 브러시리스+유성기어 · 150~300rpm · 싱글도징 · 퀵릴리스 호퍼(설정 유지) · 5.27kg · 눈금당 약 10μm 버 이동(공식) · sca best new product world of coffee san diego 2026(공식). 출시가 미확인(공식 현재가 us$499.90). 출처: variabrewing.com/products/varia-vs4-grinder · kaffeemacher.ch/en/blogs/kaffeewissen/varia-vs4. 0 2 미검증 공식 페이지 확인(코니컬 53mm 58hrc · 200w · 150~300rpm · 5.27kg · 현재가 us$499.90 · sca 2026 best new product). 공식 눈금당 약 10μm(버 이동) 외 수치 도표 없음 → 7단계 미확인. kaffeemacher 2대·약 반년 테스트 1건(1눈금≈1~1.5초 · 리텐션 약 2g). 2026-12-29 false"
+    },
+    {
+      "id": "eureka-mignon-libra-65-all-purpose",
+      "major": "그라인더",
+      "medium": "Eureka",
+      "minor": "유레카 미뇽 리브라 65 올퍼포즈 (Eureka Mignon Libra 65 All Purpose)",
+      "name": "유레카 미뇽 리브라 65 올퍼포즈 (Eureka Mignon Libra 65 All Purpose)",
+      "category": "그라인더",
+      "brand": "Eureka",
+      "generation_variant": "Mignon Libra 65 All Purpose (GBW · 65mm 플랫 · 2도즈+연속)",
+      "model_code": "Mignon Libra 65 All Purpose (Libra 65 AP)",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 65mm 경화 스틸 (블라인드 상부 버)",
+      "material": "경화 스틸 버 (본체 재질 미확인)",
+      "step_unit": "스텝리스 (외부 상단 King Size 다이얼+회전 카운터)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "공식: 에스프레소 0.8~1.2g/s (생산성 표기 · 설정 수치 미확인)",
+      "brew_range": "공식: 브루 2.5~3.0g/s (생산성 표기 · 설정 수치 미확인)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Eureka 공식 — 에스프레소 0.8~1.2g/s · 브루 2.5~3.0g/s 생산성만 명시, 설정 수치 미확인. 실사용 보정: 공개된 분쇄 수치 없음, 에스프레소↔필터 이동에 1~2회전 필요, 이동 후 3g 퍼지 운용 사례.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/eureka-mignon-libra-65-all-purpose_side.png",
+      "notes": "Eureka 공식 2026-12-29 확인: 플랫 65mm 경화 스틸(블라인드 상부 버) · 1350rpm · 310W · 그라인드 바이 웨이트 ±0.2g · 2도즈+연속 · 호퍼 350g · 6.5kg · 라이트 로스트 권장(공식) · 외부 상단 King Size 다이얼+회전 카운터 스텝리스. 출시가 미확인(공식 가격 미공개). 출처: eureka.co.it/en/products/eureka+1920/prosumer+grinders/gbw+range/115/ · slowdrip.studio/brew/grinders/eureka-mignon-libra-65-ap.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(플랫 65mm 경화 스틸 · 1350rpm·310W · 그라인드 바이 웨이트 ±0.2g · 호퍼 350g · 6.5kg · 가격 미공개). 생산성(g/s)만 명시 · 설정 수치 없음 → 7단계 미확인. Slowdrip Studio 리뷰 1건.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"공식: 에스프레소 0.8~1.2g/s (생산성 표기 · 설정 수치 미확인)","brew_range":"공식: 브루 2.5~3.0g/s (생산성 표기 · 설정 수치 미확인)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 생산성 에스프레소 0.8~1.2g/s · 브루 2.5~3.0g/s."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.eureka.co.it/en/products/eureka+1920/prosumer+grinders/gbw+range/115/","domain":"www.eureka.co.it","kind":"제조사 공식","source":"Eureka Mignon Libra 65 All Purpose (Libra 65 AP)"},{"url":"https://slowdrip.studio/brew/grinders/eureka-mignon-libra-65-ap","domain":"slowdrip.studio","kind":"리뷰·측정","source":"Slowdrip Studio Eureka Mignon Libra 65 AP"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/eureka-mignon-libra-65-all-purpose_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 eureka 유레카 미뇽 리브라 65 올퍼포즈 (eureka mignon libra 65 all purpose) mignon libra 65 all purpose (gbw · 65mm 플랫 · 2도즈+연속) mignon libra 65 all purpose (libra 65 ap) 미확인 전동 플랫 65mm 경화 스틸 (블라인드 상부 버) 경화 스틸 버 (본체 재질 미확인) 스텝리스 (외부 상단 king size 다이얼+회전 카운터) 외부 다이얼 미확인(스텝리스) 공식: 에스프레소 0.8~1.2g/s (생산성 표기 · 설정 수치 미확인) 공식: 브루 2.5~3.0g/s (생산성 표기 · 설정 수치 미확인) 없음 eureka 공식 2026-12-29 확인: 플랫 65mm 경화 스틸(블라인드 상부 버) · 1350rpm · 310w · 그라인드 바이 웨이트 ±0.2g · 2도즈+연속 · 호퍼 350g · 6.5kg · 라이트 로스트 권장(공식) · 외부 상단 king size 다이얼+회전 카운터 스텝리스. 출시가 미확인(공식 가격 미공개). 출처: eureka.co.it/en/products/eureka+1920/prosumer+grinders/gbw+range/115/ · slowdrip.studio/brew/grinders/eureka-mignon-libra-65-ap. 0 2 미검증 공식 페이지 확인(플랫 65mm 경화 스틸 · 1350rpm·310w · 그라인드 바이 웨이트 ±0.2g · 호퍼 350g · 6.5kg · 가격 미공개). 생산성(g/s)만 명시 · 설정 수치 없음 → 7단계 미확인. slowdrip studio 리뷰 1건. 2026-12-29 false"
+    },
+    {
+      "id": "wacaco-exagrind-pro-e",
+      "major": "그라인더",
+      "medium": "Wacaco",
+      "minor": "와카코 엑사그라인드 프로-E (Wacaco Exagrind Pro-E)",
+      "name": "와카코 엑사그라인드 프로-E (Wacaco Exagrind Pro-E)",
+      "category": "그라인더",
+      "brand": "Wacaco",
+      "generation_variant": "Exagrind Pro-E (코니컬 38mm · 외부 클릭 링 · 69클릭/회전 · 총 207포지션)",
+      "model_code": "Exagrind Pro-E",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "핸드",
+      "burr_type_mm": "코니컬 38mm 스테인리스 (420 스테인리스)",
+      "material": "스테인리스 버 · 알루미늄 유니바디",
+      "step_unit": "클릭식 (외부 상단 링 · 69클릭/회전 · 총 207포지션 3회전)",
+      "adjust_style": "외부 조절식",
+      "micron_per_step": "14.5 (클릭당 버 이동 μm 공식)",
+      "espresso_range": "공식: 0~69클릭 (에스프레소 구간)",
+      "brew_range": "공식: 모카·프레셔프레스 70~138클릭 · 푸어오버·프렌치프레스·콜드브루 139~207클릭",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Wacaco 공식: 0~69 에스프레소, 70~138 모카·프레셔프레스, 139~207 푸어오버·프렌치프레스·콜드브루(공식 이미지 표기). 실사용 보정: 인쇄 0이 실제 시작점이 아닌 개체 있음(리뷰 개체 -10), 시작점 기준 비압력 에스프레소 30~40클릭, 푸어오버 90~110클릭 — 공식 구간보다 훨씬 세분화해 써야 함.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/wacaco-exagrind-pro-e_side.png",
+      "notes": "Wacaco 공식 2026-12-29 확인: 코니컬 38mm 스테인리스 420 · 외부 상단 링 클릭식 · 클릭당 14.5μm 버 이동 · 69클릭/회전 · 총 207포지션(3회전) · 투입 24g · 550g · 알루미늄 유니바디 · Picopresso 호환. 출시가 미확인(공식 현재가 $99.90). 출처: wacaco.com/products/exagrind-pro-e · techcenturion.com/wacaco-exagrind-pro-e-review.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(코니컬 38mm 420 SS · 클릭당 14.5μm · 69클릭/회전 · 총 207포지션 · 투입 24g · 550g · 현재가 $99.90). 공식 클릭 구간은 있으나 μm 환산표 없음 → 7단계 미확인. TechCenturion 리뷰 1건 — 인쇄 0이 시작점이 아닌 개체 있음.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"공식: 0~69클릭 (에스프레소 구간)","brew_range":"공식: 모카·프레셔프레스 70~138클릭 · 푸어오버·프렌치프레스·콜드브루 139~207클릭"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음(μm). 공식 클릭 구간: 에스프레소 0~69 · 모카·프레셔프레스 70~138 · 푸어오버·프렌치프레스·콜드브루 139~207. 클릭당 14.5μm · 69클릭/회전 · 총 207포지션."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.wacaco.com/products/exagrind-pro-e","domain":"www.wacaco.com","kind":"제조사 공식","source":"Wacaco Exagrind Pro-E"},{"url":"https://www.techcenturion.com/wacaco-exagrind-pro-e-review","domain":"www.techcenturion.com","kind":"리뷰·측정","source":"TechCenturion Wacaco Exagrind Pro-E review"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/wacaco-exagrind-pro-e_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 wacaco 와카코 엑사그라인드 프로-e (wacaco exagrind pro-e) exagrind pro-e (코니컬 38mm · 외부 클릭 링 · 69클릭/회전 · 총 207포지션) exagrind pro-e 미확인 핸드 코니컬 38mm 스테인리스 (420 스테인리스) 스테인리스 버 · 알루미늄 유니바디 클릭식 (외부 상단 링 · 69클릭/회전 · 총 207포지션 3회전) 외부 조절식 14.5 (클릭당 버 이동 μm 공식) 공식: 0~69클릭 (에스프레소 구간) 공식: 모카·프레셔프레스 70~138클릭 · 푸어오버·프렌치프레스·콜드브루 139~207클릭 없음 wacaco 공식 2026-12-29 확인: 코니컬 38mm 스테인리스 420 · 외부 상단 링 클릭식 · 클릭당 14.5μm 버 이동 · 69클릭/회전 · 총 207포지션(3회전) · 투입 24g · 550g · 알루미늄 유니바디 · picopresso 호환. 출시가 미확인(공식 현재가 $99.90). 출처: wacaco.com/products/exagrind-pro-e · techcenturion.com/wacaco-exagrind-pro-e-review. 0 2 미검증 공식 페이지 확인(코니컬 38mm 420 ss · 클릭당 14.5μm · 69클릭/회전 · 총 207포지션 · 투입 24g · 550g · 현재가 $99.90). 공식 클릭 구간은 있으나 μm 환산표 없음 → 7단계 미확인. techcenturion 리뷰 1건 — 인쇄 0이 시작점이 아닌 개체 있음. 2026-12-29 false"
+    },
+    {
       "id": "ikape-alkaid-i9",
       "major": "수동머신",
       "medium": "IKAPE",
@@ -23848,6 +24761,106 @@
       "search_text": "수동머신 bezzera 베제라 스트레가 (bezzera strega — al · s/r/top) strega al — 2스프링 레버 그룹 + 열교환기 (s: 탱크형 · r: 직수형 · top: 탱크+직수) strega al (s / r / top) 미확인 (공식 페이지 색상 목록 미표기) 미확인 (공식 페이지 미표기) 미확인 (공식: 1컵·2컵 필터 동봉) 보일러 2l 열교환기(구리 — 딜러 2차) · 외장 aisi 304 · 레버 그룹 전기 히터 내장 2스프링 레버 그룹(펌프 정지 후 스프링이 추출 압력 형성 · 딜러 2차 9.5→5.5 bar) · 진동 펌프로 그룹 프리인퓨전(s·top) · s 4l 탱크 · r 직수 g3/8\"(최소 2 bar) · top 탱크+직수+프로 압력스위치 · 1250~1450w(220-240v)/1350w(110-120v) · 330×450×710mm · 28kg(s)/31kg(r)/30kg(top) bezzera(이탈리아 로사테) 공식 제품 페이지·기술표(9942612.03 ed.06/21) 확인 2026-12-28. 자동 보일러 보충 · 보일러 압력계 · 저수위 시 가열 차단. 포터필터 지름·도징·가격은 공식 페이지 미표기 → 미확인."
     },
     {
+      "id": "kees-van-der-westen-spiritello",
+      "major": "수동머신",
+      "medium": "Kees van der Westen",
+      "minor": "키스 반 더 베스텐 스피리텔로 (Kees van der Westen Spiritello)",
+      "name": "키스 반 더 베스텐 스피리텔로 (Kees van der Westen Spiritello)",
+      "category": "수동머신",
+      "brand": "Kees van der Westen",
+      "generation_variant": "Spiritello (2024-07 공개 · Idrocompresso 스프링 레버 · 싱글 그룹)",
+      "model_code": "Spiritello",
+      "colors": [],
+      "colors_text": "미확인",
+      "portafilter_mm": "미확인",
+      "dose_range_g": "미확인",
+      "material": "316L 스테인리스 보일러",
+      "pressure_preheat_spec": "스프링 레버(Idrocompresso 그룹) · 듀얼 보일러(커피 0.8L·스팀 3.5L) · 물탱크 3.5L · 로터리 펌프 · 레버 잠금 시 펌프 프리인퓨전 1.5~4bar 수동 노브 조절 · 해제 후 스프링 추출(압력 하강) · 자동 스톱 2종·스톱/플러시 버튼 · PID",
+      "notes": "Kees van der Westen 공식 2026-12-29 확인: 스프링 레버(Idrocompresso 그룹) · 듀얼 보일러(커피 0.8L·스팀 3.5L, 316L 스테인리스) · 물탱크 3.5L · 로터리 펌프 · 45kg · 포터필터 규격·분쇄도 미확인 · 출시가 미확인(공식 페이지 가격 없음). 출처: keesvanderwesten.com/spiritello/ · dailycoffeenews.com/2024/07/09/kees-van-der-westen-launches-luxe-single-group-machine-the-spiritello/.",
+      "img_45_slot": "assets/db/espresso/kees-van-der-westen-spiritello_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/kees-van-der-westen-spiritello_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 kees van der westen 키스 반 더 베스텐 스피리텔로 (kees van der westen spiritello) spiritello (2024-07 공개 · idrocompresso 스프링 레버 · 싱글 그룹) spiritello 미확인 316l 스테인리스 보일러 스프링 레버(idrocompresso 그룹) · 듀얼 보일러(커피 0.8l·스팀 3.5l) · 물탱크 3.5l · 로터리 펌프 · 레버 잠금 시 펌프 프리인퓨전 1.5~4bar 수동 노브 조절 · 해제 후 스프링 추출(압력 하강) · 자동 스톱 2종·스톱/플러시 버튼 · pid kees van der westen 공식 2026-12-29 확인: 스프링 레버(idrocompresso 그룹) · 듀얼 보일러(커피 0.8l·스팀 3.5l, 316l 스테인리스) · 물탱크 3.5l · 로터리 펌프 · 45kg · 포터필터 규격·분쇄도 미확인 · 출시가 미확인(공식 페이지 가격 없음). 출처: keesvanderwesten.com/spiritello/ · dailycoffeenews.com/2024/07/09/kees-van-der-westen-launches-luxe-single-group-machine-the-spiritello/."
+    },
+    {
+      "id": "londinium-r24",
+      "major": "수동머신",
+      "medium": "Londinium",
+      "minor": "런디니움 R24 (Londinium R24)",
+      "name": "런디니움 R24 (Londinium R24)",
+      "category": "수동머신",
+      "brand": "Londinium",
+      "generation_variant": "LONDINIUM R24 (58mm 스프링 레버 · Wi-Fi 앱 프리인퓨전)",
+      "model_code": "R24",
+      "colors": [],
+      "colors_text": "미확인",
+      "portafilter_mm": "58",
+      "dose_range_g": "16 (16g 바스켓 동봉)",
+      "material": "순동 보일러 2.3L(HX·써모사이펀) · 물탱크 3.0L · 24V 로터리 펌프",
+      "pressure_preheat_spec": "앱(Wi-Fi) 디지털 프리인퓨전 압력 1.0~6.0bar 조절 · 스마트 타이머 · 레버 해제 후 스프링 추출",
+      "notes": "Londinium 공식 2026-12-29 확인: 58mm 상업용 그룹 · 스프링 레버 · 순동 보일러 2.3L(HX·써모사이펀) · 물탱크 3.0L · 24V 로터리 펌프 · 16g 바스켓 동봉 · Wi-Fi 앱 프리인퓨전 1.0~6.0bar · £3,333 ex VAT(공식 스토어 표기) · 분쇄도 미확인. 출처: londiniumespresso.com/products/londinium-r24 · home-barista.com/levers/londinium-r24-t65994-400.html.",
+      "img_45_slot": "assets/db/espresso/londinium-r24_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/londinium-r24_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 londinium 런디니움 r24 (londinium r24) londinium r24 (58mm 스프링 레버 · wi-fi 앱 프리인퓨전) r24 미확인 58 16 (16g 바스켓 동봉) 순동 보일러 2.3l(hx·써모사이펀) · 물탱크 3.0l · 24v 로터리 펌프 앱(wi-fi) 디지털 프리인퓨전 압력 1.0~6.0bar 조절 · 스마트 타이머 · 레버 해제 후 스프링 추출 londinium 공식 2026-12-29 확인: 58mm 상업용 그룹 · 스프링 레버 · 순동 보일러 2.3l(hx·써모사이펀) · 물탱크 3.0l · 24v 로터리 펌프 · 16g 바스켓 동봉 · wi-fi 앱 프리인퓨전 1.0~6.0bar · £3,333 ex vat(공식 스토어 표기) · 분쇄도 미확인. 출처: londiniumespresso.com/products/londinium-r24 · home-barista.com/levers/londinium-r24-t65994-400.html."
+    },
+    {
+      "id": "uniterra-nomad",
+      "major": "수동머신",
+      "medium": "UniTerra",
+      "minor": "유니테라 노마드 (UniTerra Nomad)",
+      "name": "유니테라 노마드 (UniTerra Nomad)",
+      "category": "수동머신",
+      "brand": "UniTerra",
+      "generation_variant": "Nomad (바스켓 50mm · 300cc · 무전원 포터블)",
+      "model_code": "Nomad",
+      "colors": [],
+      "colors_text": "미확인",
+      "portafilter_mm": "50",
+      "dose_range_g": "미확인",
+      "material": "미확인",
+      "pressure_preheat_spec": "시소형 마이크로 레버 펌핑으로 압력 유지 · 추출 압력 6~9bar · 압력계 0~14bar · 무전원(전기·배터리·가스 불필요, 보일러 없음·온수 주입) · True Crema Valve 탈착 가능",
+      "notes": "UniTerra 공식 2026-12-29 확인: 바스켓 50mm · 물 용량 300cc · 추출 압력 6~9bar · 압력계 0~14bar · 1.18kg · 무전원(온수 주입) · 보일러 없음 · 공식 권장 분쇄도는 에스프레소용 매우 곱고 정밀한 분쇄(수치 미확인) · 출시가 미확인(공식 페이지 가격 없음). 출처: kickstartnomad.wixsite.com/uniterra-nomad/support · ineedcoffee.com/uniterra-nomad-espresso-machine-review/.",
+      "img_45_slot": "assets/db/espresso/uniterra-nomad_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/uniterra-nomad_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 uniterra 유니테라 노마드 (uniterra nomad) nomad (바스켓 50mm · 300cc · 무전원 포터블) nomad 미확인 50 시소형 마이크로 레버 펌핑으로 압력 유지 · 추출 압력 6~9bar · 압력계 0~14bar · 무전원(전기·배터리·가스 불필요, 보일러 없음·온수 주입) · true crema valve 탈착 가능 uniterra 공식 2026-12-29 확인: 바스켓 50mm · 물 용량 300cc · 추출 압력 6~9bar · 압력계 0~14bar · 1.18kg · 무전원(온수 주입) · 보일러 없음 · 공식 권장 분쇄도는 에스프레소용 매우 곱고 정밀한 분쇄(수치 미확인) · 출시가 미확인(공식 페이지 가격 없음). 출처: kickstartnomad.wixsite.com/uniterra-nomad/support · ineedcoffee.com/uniterra-nomad-espresso-machine-review/."
+    },
+    {
+      "id": "portaspresso-rossa-hc",
+      "major": "수동머신",
+      "medium": "Portaspresso",
+      "minor": "포타스프레소 로사 HC (Portaspresso Rossa HC)",
+      "name": "포타스프레소 로사 HC (Portaspresso Rossa HC)",
+      "category": "수동머신",
+      "brand": "Portaspresso",
+      "generation_variant": "Rossa HC Hand Espresso (핸드 크랭크 · 무전원 · 핸들 탈착식 개량형)",
+      "model_code": "Rossa HC",
+      "colors": [],
+      "colors_text": "미확인",
+      "portafilter_mm": "미확인",
+      "dose_range_g": "미확인",
+      "material": "미확인",
+      "pressure_preheat_spec": "크랭크 회전으로 피스톤 압축해 추출 · 무전원·보일러 없음(예열 후 온수 사용) · 압력 어댑터(별매)로 게이지 장착 가능",
+      "notes": "Portaspresso 공식 2026-12-29 확인: 핸드 크랭크(스핀들) 수동 · 무전원·보일러 없음(예열 후 온수 사용) · 핸들 탈착식 개량형 · 포터필터/바스켓 규격·압력 수치·출시가 AUD 625(공식 스토어 표기) 외 스펙 미확인. 출처: portaspresso.com/rossa-hc-hand-espresso · coffeesnobs.com.au 포럼 스레드(Rossa HC).",
+      "img_45_slot": "assets/db/espresso/portaspresso-rossa-hc_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/portaspresso-rossa-hc_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 portaspresso 포타스프레소 로사 hc (portaspresso rossa hc) rossa hc hand espresso (핸드 크랭크 · 무전원 · 핸들 탈착식 개량형) rossa hc 미확인 크랭크 회전으로 피스톤 압축해 추출 · 무전원·보일러 없음(예열 후 온수 사용) · 압력 어댑터(별매)로 게이지 장착 가능 portaspresso 공식 2026-12-29 확인: 핸드 크랭크(스핀들) 수동 · 무전원·보일러 없음(예열 후 온수 사용) · 핸들 탈착식 개량형 · 포터필터/바스켓 규격·압력 수치·출시가 aud 625(공식 스토어 표기) 외 스펙 미확인. 출처: portaspresso.com/rossa-hc-hand-espresso · coffeesnobs.com.au 포럼 스레드(rossa hc)."
+    },
+    {
       "id": "ims-big-bang-21-5",
       "major": "바스켓",
       "medium": "IMS Filtri",
@@ -25065,6 +26078,60 @@
       "search_text": "바스켓 sworksdesign 스워크스디자인 테이퍼드 빌렛 바스켓 (sworksdesign tapered billet basket) tapered billet basket (절두원뿔형 · 49·55·58mm) 58mm 10-12g / 14-16g / 18-20g 스테인리스 원색 49 / 55 / 58 (58은 추출면 47mm · 립 외경 70mm · 내경 58.8mm) 58mm 10–12(20mm) / 14–16(24mm) / 18–20(28mm) · 55mm 16–18(27mm) · 49mm 18–20(28mm) 17-4 ph 경화 스테인리스 · 두께 0.75mm 미확인 — 절두원뿔(truncated cone) 프로파일로 더 블렌디드한 표현(공식) sworksdesign 공식 2026-12-29: $200 · 58mm reduced flow 약 600홀 / high flow 약 2000홀 · 55mm reduced ~550홀(18–20g 품절 'x' 표기)·high ~2000홀. 58mm 47mm 종이 필터(49mm). 기존 sworksdesign-high-flow-58과 별도 변형. 출처: sworksdesign.com/tapered-billet-basket-p683084561."
     },
     {
+      "id": "wafo-soe-classic",
+      "major": "바스켓",
+      "medium": "WAFO Espresso",
+      "minor": "와포 SOE 클래식 바스켓 (WAFO Espresso SOE Classic)",
+      "name": "와포 SOE 클래식 바스켓 (WAFO Espresso SOE Classic)",
+      "category": "바스켓",
+      "brand": "WAFO Espresso",
+      "generation_variant": "SOE Classic (58mm · SAE 316L · SOE 풀패턴 홀)",
+      "model_code": "SOE/CLASSIC",
+      "colors": [
+        "스테인리스 원색"
+      ],
+      "colors_text": "스테인리스 원색",
+      "portafilter_mm": "58",
+      "dose_range_g": "10~19 (권장)",
+      "material": "SAE 316L 스테인리스(비자성) · 내부 릿지리스·외부 릿지 · 탬퍼 58.2mm",
+      "pressure_preheat_spec": "권장 압력 라이트 6~8bar · 미디엄~다크 7~9bar(10bar 이하) · 프리인퓨전 0.5~2bar 5초 이내 · 바텀 페이퍼 비권장 · 일반 바스켓보다 곱게(3 노치/인터벌, μm 미확인) · SOE 균일 추출 풀 패턴 홀(홀 수 공식 미확인)",
+      "notes": "WAFO Espresso 공식 2026-12-29 확인: 58mm · SAE 316L 스테인리스(비자성) · SOE 균일 추출 풀 패턴 홀(홀 수 공식 미확인) · 내부 릿지리스·외부 릿지 · 권장 도징 10~19g · 탬퍼 58.2mm · USD 200부터(공식 스토어, 옵션별 상이). 출처: wafoespresso.com/products/soe-classic · rmckeon.medium.com/wafo-soe-classic-vs-vst-for-espresso-1e01d677edbd.",
+      "img_45_slot": "assets/db/espresso/wafo-soe-classic_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/wafo-soe-classic_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "바스켓 wafo espresso 와포 soe 클래식 바스켓 (wafo espresso soe classic) soe classic (58mm · sae 316l · soe 풀패턴 홀) soe/classic 스테인리스 원색 58 10~19 (권장) sae 316l 스테인리스(비자성) · 내부 릿지리스·외부 릿지 · 탬퍼 58.2mm 권장 압력 라이트 6~8bar · 미디엄~다크 7~9bar(10bar 이하) · 프리인퓨전 0.5~2bar 5초 이내 · 바텀 페이퍼 비권장 · 일반 바스켓보다 곱게(3 노치/인터벌, μm 미확인) · soe 균일 추출 풀 패턴 홀(홀 수 공식 미확인) wafo espresso 공식 2026-12-29 확인: 58mm · sae 316l 스테인리스(비자성) · soe 균일 추출 풀 패턴 홀(홀 수 공식 미확인) · 내부 릿지리스·외부 릿지 · 권장 도징 10~19g · 탬퍼 58.2mm · usd 200부터(공식 스토어, 옵션별 상이). 출처: wafoespresso.com/products/soe-classic · rmckeon.medium.com/wafo-soe-classic-vs-vst-for-espresso-1e01d677edbd."
+    },
+    {
+      "id": "wafo-soe-spirit",
+      "major": "바스켓",
+      "medium": "WAFO Espresso",
+      "minor": "와포 SOE 스피릿 바스켓 (WAFO Espresso SOE Spirit)",
+      "name": "와포 SOE 스피릿 바스켓 (WAFO Espresso SOE Spirit)",
+      "category": "바스켓",
+      "brand": "WAFO Espresso",
+      "generation_variant": "SOE Spirit (58mm · SAE 316L · SOE 풀패턴 홀)",
+      "model_code": "SOE/SPIRIT",
+      "colors": [
+        "스테인리스 원색"
+      ],
+      "colors_text": "스테인리스 원색",
+      "portafilter_mm": "58",
+      "dose_range_g": "10~19 (권장)",
+      "material": "SAE 316L 스테인리스(비자성) · 내부 릿지리스·외부 릿지 · 탬퍼 58.2mm",
+      "pressure_preheat_spec": "권장 압력 라이트 6~8bar · 미디엄~다크 7~9bar(10bar 이하) · 프리인퓨전 0.5~2bar 5초 이내 · 바텀 페이퍼 비권장 · 일반 바스켓보다 곱게(3 노치/인터벌, μm 미확인) · SOE 균일 추출 풀 패턴 홀(홀 수 공식 미확인 · 실사용 자료에서 2,916홀 언급)",
+      "notes": "WAFO Espresso 공식 2026-12-29 확인: 58mm · SAE 316L 스테인리스(비자성) · SOE 균일 추출 풀 패턴 홀(홀 수 공식 미확인; 실사용 자료에서 2,916홀 언급) · 내부 릿지리스·외부 릿지 · 권장 도징 10~19g · 탬퍼 58.2mm · USD 200부터(공식 스토어, 옵션별 상이). 출처: wafoespresso.com/products/soe-spirit · caffeinated.science/posts/edge-extraction-wafo/.",
+      "img_45_slot": "assets/db/espresso/wafo-soe-spirit_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/wafo-soe-spirit_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "바스켓 wafo espresso 와포 soe 스피릿 바스켓 (wafo espresso soe spirit) soe spirit (58mm · sae 316l · soe 풀패턴 홀) soe/spirit 스테인리스 원색 58 10~19 (권장) sae 316l 스테인리스(비자성) · 내부 릿지리스·외부 릿지 · 탬퍼 58.2mm 권장 압력 라이트 6~8bar · 미디엄~다크 7~9bar(10bar 이하) · 프리인퓨전 0.5~2bar 5초 이내 · 바텀 페이퍼 비권장 · 일반 바스켓보다 곱게(3 노치/인터벌, μm 미확인) · soe 균일 추출 풀 패턴 홀(홀 수 공식 미확인 · 실사용 자료에서 2,916홀 언급) wafo espresso 공식 2026-12-29 확인: 58mm · sae 316l 스테인리스(비자성) · soe 균일 추출 풀 패턴 홀(홀 수 공식 미확인; 실사용 자료에서 2,916홀 언급) · 내부 릿지리스·외부 릿지 · 권장 도징 10~19g · 탬퍼 58.2mm · usd 200부터(공식 스토어, 옵션별 상이). 출처: wafoespresso.com/products/soe-spirit · caffeinated.science/posts/edge-extraction-wafo/."
+    },
+    {
       "id": "timemore-black-mirror-basic-3-link",
       "major": "저울",
       "medium": "TIMEMORE",
@@ -25273,6 +26340,37 @@
       "owned": false,
       "app_default": false,
       "search_text": "저울 acaia 아카이아 펄 오리지널 (acaia pearl original) pearl original (bluetooth 4.0) ap001at / ap004at 블랙 화이트 블랙, 화이트 ble연동 2000 0.1 지원중 acaia 구형 ef dd 프레임 · 서비스 0x1820 · 0x2a80(읽기·쓰기 공용) 1100mah 리튬이온 · micro-usb · 최대 25시간 방수 아님(제조사) 160×160×32 500g, pc 소재, 푸어오버용 대형 플랫폼, led. pour archive index.html은 0x2a80을 '아카이아 구형(pearl <2.0·lunar pre-2021)'으로 판별한다. 2021년 이후 펄(pearl 2021, ap007~009)은 bluetooth 5.0·모던 서비스 계열이라 별도 행."
+    },
+    {
+      "id": "acaia-pearl-2021",
+      "major": "저울",
+      "medium": "Acaia",
+      "minor": "아카이아 펄 2021 (Acaia Pearl 2021)",
+      "name": "아카이아 펄 2021 (Acaia Pearl 2021)",
+      "category": "저울",
+      "brand": "Acaia",
+      "generation_variant": "Pearl 2021 (AP007/AP008/AP009 · 2,000g · BLE 5.0)",
+      "model_code": "AP007 / AP008 / AP009",
+      "colors": [],
+      "colors_text": "미확인",
+      "scale_type": "BLE연동",
+      "max_weight_g": "2000",
+      "resolution_g": "0.1",
+      "ble_support": "프로토콜공개",
+      "ble_protocol": "Acaia 공식 오픈 프로토콜(SDK Apache-2.0 · 명세 CC BY 4.0 · §7 PEARL) — 무게·영점·타이머·배터리. 서비스 UUID 미기재(0x1820 / 49535343… / 0000FE40… 중 미확인 · 앱 BLE_SERVICES에 FE40 없음) — 실기 확인 후 연결",
+      "battery_charge": "미확인",
+      "waterproof_rating": "미확인",
+      "dimensions_mm": "160×160×32",
+      "notes": "최대 2,000g · 0.1g · 무게 알림 기본 0.1초 간격(10Hz)·센서 반응속도 미확인 · Bluetooth 5.0 · US$150(공식 스토어 현행가). 기존 acaia-pearl(AP001/AP004)과 다른 모델. 크로스체크 메모: Home Assistant Acaia 통합 Pearl 실기 테스트 완료 목록. 출처: acaia.co/products/pearl · github.com/acaia/AcaiaSDK/blob/main/protocol/acaia-open-protocol.md · acaia.co/pages/sdk-technology · home-assistant.io/integrations/acaia.",
+      "img_top_slot": "assets/db/scales/acaia-pearl-2021_top.png",
+      "img_side_slot": "assets/db/scales/acaia-pearl-2021_side.png",
+      "images": {
+        "side": "assets/db/scales/acaia-pearl-2021_side.png",
+        "top": "assets/db/scales/acaia-pearl-2021_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "저울 acaia 아카이아 펄 2021 (acaia pearl 2021) pearl 2021 (ap007/ap008/ap009 · 2,000g · ble 5.0) ap007 / ap008 / ap009 미확인 ble연동 2000 0.1 프로토콜공개 acaia 공식 오픈 프로토콜(sdk apache-2.0 · 명세 cc by 4.0 · §7 pearl) — 무게·영점·타이머·배터리. 서비스 uuid 미기재(0x1820 / 49535343… / 0000fe40… 중 미확인 · 앱 ble_services에 fe40 없음) — 실기 확인 후 연결 160×160×32 최대 2,000g · 0.1g · 무게 알림 기본 0.1초 간격(10hz)·센서 반응속도 미확인 · bluetooth 5.0 · us$150(공식 스토어 현행가). 기존 acaia-pearl(ap001/ap004)과 다른 모델. 크로스체크 메모: home assistant acaia 통합 pearl 실기 테스트 완료 목록. 출처: acaia.co/products/pearl · github.com/acaia/acaiasdk/blob/main/protocol/acaia-open-protocol.md · acaia.co/pages/sdk-technology · home-assistant.io/integrations/acaia."
     },
     {
       "id": "acaia-pyxis",
@@ -25602,6 +26700,161 @@
       "owned": false,
       "app_default": false,
       "search_text": "저울 felicita 펠리시타 패러럴 (felicita parallel) parallel (푸어오버·에스프레소 겸용 대형) parallel (품번 미확인) 블랙 화이트 블랙, 화이트 ble연동 2000 0.1 지원중 felicita ble (ascii 18b, 01 02 프레임) · 서비스 0xffe0 · 0xffe1(읽기·쓰기) — arc와 동일 계열(오픈소스 드라이버·filtru·gota·decentbridge가 arc·parallel 함께 지원) 1100mah 리튬이온 · 마이크로 usb · 최대 20시간 생활 방수(제조사 'water protection' — ip 등급 미확인) 160×212×35 약 560g. 공식: 2000g·0.1g, bluetooth 4.0(felicita coffee 앱), 160×212×35mm, 리튬이온 usb 충전, 자동 영점·자동 타이머, 스마트 자동 꺼짐, $120. kafava: 최대 20시간, 선형성 ±0.2g, 표시 한계 2060g, 자동 꺼짐 10분, 5v/500ma, 100g 보정 추·내열 패드·마이크로 usb 케이블 동봉. tmall 비교표: 1100mah, 5모드(무게 / 타이머+무게 / 푸어오버 자동 타이머 / 에스프레소 타이머 / 에스프레소 자동 타이머)·유량 표시, 비율 모드 없음. pour archive index.html의 펠리시타 파서(0xffe0/0xffe1, 01 02 ascii 18바이트, felicita 이름 접두어)와 같은 서비스·프레임으로 알려짐(오픈소스 드라이버·filtru·gota·decentbridge 지원) — pour archive 실기 연결 검증은 아직 없음."
+    },
+    {
+      "id": "acaia-pearl-model-s-2022",
+      "major": "저울",
+      "medium": "Acaia",
+      "minor": "아카이아 펄 모델 S 2022 (Acaia Pearl Model S 2022)",
+      "name": "아카이아 펄 모델 S 2022 (Acaia Pearl Model S 2022)",
+      "category": "저울",
+      "brand": "Acaia",
+      "generation_variant": "Pearl Model S 2022 (PS003/PS004 · 3,000g · 도트매트릭스 LED · BLE 5.0)",
+      "model_code": "PS003 / PS004",
+      "colors": [],
+      "colors_text": "미확인",
+      "scale_type": "BLE연동",
+      "max_weight_g": "3000",
+      "resolution_g": "0.1",
+      "ble_support": "프로토콜공개",
+      "ble_protocol": "Acaia 공식 오픈 프로토콜(SDK Apache-2.0 · 명세 CC BY 4.0 · §7 PEARLS) — 무게·영점·타이머·배터리. 서비스 UUID 미기재(0x1820 / 49535343… / 0000FE40… 중 미확인 · 앱 BLE_SERVICES에 FE40 없음) — 실기 확인 후 연결",
+      "battery_charge": "미확인",
+      "waterproof_rating": "미확인",
+      "dimensions_mm": "160×160×32",
+      "notes": "최대 3,000g · 0.1g · 무게 알림 기본 0.1초 간격(10Hz)·센서 반응속도 미확인 · Bluetooth 5.0 · 도트매트릭스 LED · 160×160×32mm · US$220(공식 스토어 현행가, 품절 표기). 크로스체크 메모: Home Assistant Acaia 통합 Pearl S 실기 테스트 완료 목록. 출처: acaia.co/products/pearl-model-s · github.com/acaia/AcaiaSDK/blob/main/protocol/acaia-open-protocol.md · home-assistant.io/integrations/acaia.",
+      "img_top_slot": "assets/db/scales/acaia-pearl-model-s-2022_top.png",
+      "img_side_slot": "assets/db/scales/acaia-pearl-model-s-2022_side.png",
+      "images": {
+        "side": "assets/db/scales/acaia-pearl-model-s-2022_side.png",
+        "top": "assets/db/scales/acaia-pearl-model-s-2022_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "저울 acaia 아카이아 펄 모델 s 2022 (acaia pearl model s 2022) pearl model s 2022 (ps003/ps004 · 3,000g · 도트매트릭스 led · ble 5.0) ps003 / ps004 미확인 ble연동 3000 0.1 프로토콜공개 acaia 공식 오픈 프로토콜(sdk apache-2.0 · 명세 cc by 4.0 · §7 pearls) — 무게·영점·타이머·배터리. 서비스 uuid 미기재(0x1820 / 49535343… / 0000fe40… 중 미확인 · 앱 ble_services에 fe40 없음) — 실기 확인 후 연결 160×160×32 최대 3,000g · 0.1g · 무게 알림 기본 0.1초 간격(10hz)·센서 반응속도 미확인 · bluetooth 5.0 · 도트매트릭스 led · 160×160×32mm · us$220(공식 스토어 현행가, 품절 표기). 크로스체크 메모: home assistant acaia 통합 pearl s 실기 테스트 완료 목록. 출처: acaia.co/products/pearl-model-s · github.com/acaia/acaiasdk/blob/main/protocol/acaia-open-protocol.md · home-assistant.io/integrations/acaia."
+    },
+    {
+      "id": "acaia-lunar-pre-2021",
+      "major": "저울",
+      "medium": "Acaia",
+      "minor": "아카이아 루나 구형 (Acaia Lunar — 2021 이전형)",
+      "name": "아카이아 루나 구형 (Acaia Lunar — 2021 이전형)",
+      "category": "저울",
+      "brand": "Acaia",
+      "generation_variant": "Lunar 구형 (AL001/AL006/AL007 · 2021 이전형 · BLE 4.0 · micro USB)",
+      "model_code": "AL001 / AL006 / AL007",
+      "colors": [],
+      "colors_text": "미확인",
+      "scale_type": "BLE연동",
+      "max_weight_g": "2000",
+      "resolution_g": "0.1",
+      "ble_support": "지원중",
+      "ble_protocol": "Acaia 구형 EF DD 프레임 · 서비스 00001820 · notify 0x2A80 (앱 아카이아 파서 0x2A80 — Pearl <2.0 · Lunar pre-2021 지원)",
+      "battery_charge": "미확인 (micro USB)",
+      "waterproof_rating": "미확인",
+      "dimensions_mm": "105×105×15",
+      "notes": "최대 2,000g · 0.1g · 무게 알림 기본 0.1초 간격(10Hz)·센서 반응속도 미확인 · Bluetooth 4.0 · micro USB · 105×105×15mm. 2021년 이전 Lunar(AL001/AL006/AL007)는 구형 서비스(0x1820/0x2A80) — 기존 acaia-lunar-2021(AL008+, 신형 서비스 49535343…/0x1E4D·0x8841)과 별개, 혼동 금지. 단종·공식 현행가 없음. 크로스체크 메모: Home Assistant Acaia 통합 Lunar 실기 테스트 완료 목록. 출처: help.acaia.co Acaia Scale Comparison Table · github.com/acaia/AcaiaSDK/blob/main/protocol/acaia-open-protocol.md · home-assistant.io/integrations/acaia.",
+      "img_top_slot": "assets/db/scales/acaia-lunar-pre-2021_top.png",
+      "img_side_slot": "assets/db/scales/acaia-lunar-pre-2021_side.png",
+      "images": {
+        "side": "assets/db/scales/acaia-lunar-pre-2021_side.png",
+        "top": "assets/db/scales/acaia-lunar-pre-2021_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "저울 acaia 아카이아 루나 구형 (acaia lunar — 2021 이전형) lunar 구형 (al001/al006/al007 · 2021 이전형 · ble 4.0 · micro usb) al001 / al006 / al007 미확인 ble연동 2000 0.1 지원중 acaia 구형 ef dd 프레임 · 서비스 00001820 · notify 0x2a80 (앱 아카이아 파서 0x2a80 — pearl <2.0 · lunar pre-2021 지원) 미확인 (micro usb) 105×105×15 최대 2,000g · 0.1g · 무게 알림 기본 0.1초 간격(10hz)·센서 반응속도 미확인 · bluetooth 4.0 · micro usb · 105×105×15mm. 2021년 이전 lunar(al001/al006/al007)는 구형 서비스(0x1820/0x2a80) — 기존 acaia-lunar-2021(al008+, 신형 서비스 49535343…/0x1e4d·0x8841)과 별개, 혼동 금지. 단종·공식 현행가 없음. 크로스체크 메모: home assistant acaia 통합 lunar 실기 테스트 완료 목록. 출처: help.acaia.co acaia scale comparison table · github.com/acaia/acaiasdk/blob/main/protocol/acaia-open-protocol.md · home-assistant.io/integrations/acaia."
+    },
+    {
+      "id": "acaia-cinco",
+      "major": "저울",
+      "medium": "Acaia",
+      "minor": "아카이아 친코 5주년 한정판 (Acaia Cinco Anniversary Edition)",
+      "name": "아카이아 친코 5주년 한정판 (Acaia Cinco Anniversary Edition)",
+      "category": "저울",
+      "brand": "Acaia",
+      "generation_variant": "Cinco 5주년 한정판 (AC001 · 2018 · 1,000대 한정·단종 · 500g · BLE 4.0)",
+      "model_code": "AC001",
+      "colors": [],
+      "colors_text": "미확인",
+      "scale_type": "BLE연동",
+      "max_weight_g": "500",
+      "resolution_g": "0.01 / 0.05",
+      "ble_support": "프로토콜공개",
+      "ble_protocol": "Acaia 공식 오픈 프로토콜 명세 §7 CINCO — 무게·영점·타이머·배터리. 서비스 UUID 미기재(BLE 4.0) — 실기 확인 후 연결",
+      "battery_charge": "미확인",
+      "waterproof_rating": "미확인",
+      "dimensions_mm": "65×65×13",
+      "notes": "최대 500g · 0.01/0.05g · 무게 알림 기본 0.1초 간격(10Hz)·센서 반응속도 미확인 · Bluetooth 4.0 · 1,000대 한정·단종 · 65×65×13mm · US$250(2018년 출시가, 공식 블로그). 크로스체크 메모: Coffee Omega 유통사 스펙 대조. 출처: cdn.acaia.co/web/doc/manuals/cinco/Cinco_MAN_AE7F1712_EN.pdf · github.com/acaia/AcaiaSDK/blob/main/protocol/acaia-open-protocol.md · coffeeomega.co.uk/product/acaia-cino/.",
+      "img_top_slot": "assets/db/scales/acaia-cinco_top.png",
+      "img_side_slot": "assets/db/scales/acaia-cinco_side.png",
+      "images": {
+        "side": "assets/db/scales/acaia-cinco_side.png",
+        "top": "assets/db/scales/acaia-cinco_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "저울 acaia 아카이아 친코 5주년 한정판 (acaia cinco anniversary edition) cinco 5주년 한정판 (ac001 · 2018 · 1,000대 한정·단종 · 500g · ble 4.0) ac001 미확인 ble연동 500 0.01 / 0.05 프로토콜공개 acaia 공식 오픈 프로토콜 명세 §7 cinco — 무게·영점·타이머·배터리. 서비스 uuid 미기재(ble 4.0) — 실기 확인 후 연결 65×65×13 최대 500g · 0.01/0.05g · 무게 알림 기본 0.1초 간격(10hz)·센서 반응속도 미확인 · bluetooth 4.0 · 1,000대 한정·단종 · 65×65×13mm · us$250(2018년 출시가, 공식 블로그). 크로스체크 메모: coffee omega 유통사 스펙 대조. 출처: cdn.acaia.co/web/doc/manuals/cinco/cinco_man_ae7f1712_en.pdf · github.com/acaia/acaiasdk/blob/main/protocol/acaia-open-protocol.md · coffeeomega.co.uk/product/acaia-cino/."
+    },
+    {
+      "id": "decent-scale-original",
+      "major": "저울",
+      "medium": "Decent",
+      "minor": "디센트 스케일 (Decent Scale — 오리지널)",
+      "name": "디센트 스케일 (Decent Scale — 오리지널)",
+      "category": "저울",
+      "brand": "Decent",
+      "generation_variant": "Decent Scale 오리지널 (2,000g · 10Hz · AA×4/micro USB)",
+      "model_code": "Decent Scale",
+      "colors": [],
+      "colors_text": "미확인",
+      "scale_type": "BLE연동",
+      "max_weight_g": "2000",
+      "resolution_g": "0.1",
+      "ble_support": "지원중",
+      "ble_protocol": "Decent 오픈 API (03 CE 프레임 · 서비스 0xFFF0 · notify 0xFFF4 · write 0x36F5) — 앱 디센트 파서와 동일",
+      "battery_charge": "AA 4개 또는 micro USB",
+      "waterproof_rating": "미확인",
+      "dimensions_mm": "미확인",
+      "notes": "최대 2,000g · 0.1g(무게×10 정수 전송) · 무게 전송 10Hz · 스무딩 없는 원시값 · 제조사 공식 API 문서 전면 공개(무게 알림·영점·타이머·LED·버튼 탭, 패킷 구조·UUID 명시) · 단종·공식 현행가 없음 · 기존 decent-half-decent-scale(HDS v1.1)과 별개 모델. 크로스체크 메모: Beanconqueror 호환 목록 — 품절이나 계속 지원 명시. 출처: decentespresso.com/docs/decentscale_api.",
+      "img_top_slot": "assets/db/scales/decent-scale-original_top.png",
+      "img_side_slot": "assets/db/scales/decent-scale-original_side.png",
+      "images": {
+        "side": "assets/db/scales/decent-scale-original_side.png",
+        "top": "assets/db/scales/decent-scale-original_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "저울 decent 디센트 스케일 (decent scale — 오리지널) decent scale 오리지널 (2,000g · 10hz · aa×4/micro usb) decent scale 미확인 ble연동 2000 0.1 지원중 decent 오픈 api (03 ce 프레임 · 서비스 0xfff0 · notify 0xfff4 · write 0x36f5) — 앱 디센트 파서와 동일 aa 4개 또는 micro usb 최대 2,000g · 0.1g(무게×10 정수 전송) · 무게 전송 10hz · 스무딩 없는 원시값 · 제조사 공식 api 문서 전면 공개(무게 알림·영점·타이머·led·버튼 탭, 패킷 구조·uuid 명시) · 단종·공식 현행가 없음 · 기존 decent-half-decent-scale(hds v1.1)과 별개 모델. 크로스체크 메모: beanconqueror 호환 목록 — 품절이나 계속 지원 명시. 출처: decentespresso.com/docs/decentscale_api."
+    },
+    {
+      "id": "weighmybru2",
+      "major": "저울",
+      "medium": "WeighMyBru (031DevStudios)",
+      "minor": "웨이마이브루 2 (WeighMyBru² — 오픈소스 DIY 저울)",
+      "name": "웨이마이브루 2 (WeighMyBru² — 오픈소스 DIY 저울)",
+      "category": "저울",
+      "brand": "WeighMyBru (031DevStudios)",
+      "generation_variant": "WeighMyBru² (ESP32-S3+HX711 · DIY 오픈소스 · BLE+Wi-Fi · OLED)",
+      "model_code": "WeighMyBru²",
+      "colors": [],
+      "colors_text": "미확인",
+      "scale_type": "BLE연동",
+      "max_weight_g": "미확인",
+      "resolution_g": "미확인",
+      "ble_support": "프로토콜공개",
+      "ble_protocol": "BLE GATT로 무게 전송·영점/타이머 제어 — 펌웨어·하드웨어 전체 오픈소스(CC BY-NC-SA 4.0). 앱 파서 없음(미구현)",
+      "battery_charge": "미확인",
+      "waterproof_rating": "미확인",
+      "dimensions_mm": "미확인",
+      "notes": "DIY 오픈소스 저울(ESP32-S3+HX711) · 최대 용량·해상도·반응속도는 제작자가 고르는 로드셀·필터 설정에 따라 달라 공식 고정 스펙 미확인 · BLE+Wi-Fi · OLED · 웹 캘리브레이션 · 완제품 판매가 없음(부품비 DIY). 크로스체크 메모: Beanconqueror 호환 목록(지원). 출처: weighmybru.com/features/ · github.com/031devstudios/weighmybru2 · github.com/beanconqueror/beanconqueror.github.io/blob/HEAD/content/english/blog/Compatibel-Devices.md.",
+      "img_top_slot": "assets/db/scales/weighmybru2_top.png",
+      "img_side_slot": "assets/db/scales/weighmybru2_side.png",
+      "images": {
+        "side": "assets/db/scales/weighmybru2_side.png",
+        "top": "assets/db/scales/weighmybru2_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "저울 weighmybru (031devstudios) 웨이마이브루 2 (weighmybru² — 오픈소스 diy 저울) weighmybru² (esp32-s3+hx711 · diy 오픈소스 · ble+wi-fi · oled) weighmybru² 미확인 ble연동 프로토콜공개 ble gatt로 무게 전송·영점/타이머 제어 — 펌웨어·하드웨어 전체 오픈소스(cc by-nc-sa 4.0). 앱 파서 없음(미구현) diy 오픈소스 저울(esp32-s3+hx711) · 최대 용량·해상도·반응속도는 제작자가 고르는 로드셀·필터 설정에 따라 달라 공식 고정 스펙 미확인 · ble+wi-fi · oled · 웹 캘리브레이션 · 완제품 판매가 없음(부품비 diy). 크로스체크 메모: beanconqueror 호환 목록(지원). 출처: weighmybru.com/features/ · github.com/031devstudios/weighmybru2 · github.com/beanconqueror/beanconqueror.github.io/blob/head/content/english/blog/compatibel-devices.md."
     },
     {
       "id": "mhw-yu-force-impact-tamper",
@@ -26640,6 +27893,34 @@
       "search_text": "탬퍼 kopel labs (digitamper) 디지탬퍼 디지털 에스프레소 탬퍼 (digitamper — kopel labs) digitamper dtv1 (58mm / 53.3mm · 2026) dtv1-580 / dtv1-533 블랙 digitamper 58mm / 53.3mm (패키지 4.9×3.4×3.3in) 304 식품용 스테인리스 베이스 · 알루미늄 58 / 53.3 미확인 산업용 로드셀 실시간 탬핑 압력 표시(lcd) · 5~40 lb 범위 · ±0.1 lb · 자체 수평(셀프레벨링) 플랜지 · usb-c 충전 · 자동 꺼짐 · 제로 보정 버튼 · 1년 보증 kopel labs(미국 · nasa 출신 엔지니어 david kopel) 공식 2026-12-29: 예약 $79(정가 $99 · digitamper.com) · amazon $51.99(재고 있음) · 제3자 유통 $143.99. 2026-04 woc 샌디에이고 전시. 스프링 탬퍼(고정 압)와 달리 실제 가한 힘을 표시. 측정 정확도 ±0.1 lb 주장. 출처: digitamper.com/products/digitamper-58mm, amazon.com/dp/b0hbr84wp1."
     },
     {
+      "id": "decent-tamper-v6",
+      "major": "탬퍼",
+      "medium": "Decent",
+      "minor": "디센트 템퍼 V6 (Decent Tamper V6 / Wiedecent Tamper V6)",
+      "name": "디센트 템퍼 V6 (Decent Tamper V6 / Wiedecent Tamper V6)",
+      "category": "탬퍼",
+      "brand": "Decent",
+      "generation_variant": "Decent Tamper V6 (이중 스프링 셀프레벨링+정압 · 58.35mm)",
+      "model_code": "Decent Tamper V6",
+      "colors": [
+        "우드 핸들(오크·스모크오크·월넛·올리브 — Wiedemann 협업) · 메탈 핸들"
+      ],
+      "colors_text": "우드 핸들(오크·스모크오크·월넛·올리브 — Wiedemann 협업) · 메탈 핸들",
+      "series": "Decent Tamper",
+      "spec_size": "베이스 58.35mm (±0.05mm)",
+      "material": "비자성 스테인리스 베이스",
+      "fit_mm": "58",
+      "weight_g": "미확인",
+      "spec_detail": "이중 스프링: 셀프레벨링 + 정압(공식 테스트 기준 15lb에서 완전 압축) · 부싱으로 흔들림 억제 · 58mm 표준·E61 바스켓 호환",
+      "notes": "Decent Espresso 공식 2026-12-29 확인: 베이스 58.35mm(공식 정확도 0.05mm) · 비자성 스테인리스 베이스 · 58mm 표준·E61 바스켓 호환 · 우드 핸들(오크·스모크오크·월넛·올리브, Wiedemann 협업) 및 메탈 핸들 · 이중 스프링 셀프레벨링+정압(15lb에서 완전 압축) · 출시가 미확인(공식 페이지에서 가격 확인 안 됨). 출처: decentespresso.com/tamper · harmonycoffee.co.uk/blogs/blog/best-coffee-tampers.",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "탬퍼 decent 디센트 템퍼 v6 (decent tamper v6 / wiedecent tamper v6) decent tamper v6 (이중 스프링 셀프레벨링+정압 · 58.35mm) decent tamper v6 우드 핸들(오크·스모크오크·월넛·올리브 — wiedemann 협업) · 메탈 핸들 decent tamper 베이스 58.35mm (±0.05mm) 비자성 스테인리스 베이스 58 미확인 이중 스프링: 셀프레벨링 + 정압(공식 테스트 기준 15lb에서 완전 압축) · 부싱으로 흔들림 억제 · 58mm 표준·e61 바스켓 호환 decent espresso 공식 2026-12-29 확인: 베이스 58.35mm(공식 정확도 0.05mm) · 비자성 스테인리스 베이스 · 58mm 표준·e61 바스켓 호환 · 우드 핸들(오크·스모크오크·월넛·올리브, wiedemann 협업) 및 메탈 핸들 · 이중 스프링 셀프레벨링+정압(15lb에서 완전 압축) · 출시가 미확인(공식 페이지에서 가격 확인 안 됨). 출처: decentespresso.com/tamper · harmonycoffee.co.uk/blogs/blog/best-coffee-tampers."
+    },
+    {
       "id": "mhw-cd-distributor",
       "major": "분배기/WDT",
       "medium": "MHW-3BOMBER",
@@ -27627,6 +28908,34 @@
       "owned": false,
       "app_default": false,
       "search_text": "분배기/wdt laybird 레이버드 트리스핀 디스트리뷰터 58mm (laybird tri-spin) 58mm 레이버드 트리스핀 58mm 미확인 트리스핀 58mm 바스켓 회전식 디스트리뷰터 모먼트브루 80,000원, 카페뮤제오 79,900원. 상세 스펙은 유통사 페이지에 미기재."
+    },
+    {
+      "id": "barista-hustle-autocomb-black",
+      "major": "분배기/WDT",
+      "medium": "Barista Hustle Tools",
+      "minor": "바리스타 허슬 오토콤브 블랙 (Barista Hustle AutoComb — Black)",
+      "name": "바리스타 허슬 오토콤브 블랙 (Barista Hustle AutoComb — Black)",
+      "category": "분배기/WDT",
+      "brand": "Barista Hustle Tools",
+      "generation_variant": "AutoComb — Black (fast/smooth 베어링 · 2026-03-04 런칭)",
+      "model_code": "AutoComb Black",
+      "colors": [
+        "올블랙"
+      ],
+      "colors_text": "올블랙",
+      "series": "AutoComb",
+      "spec_size": "미확인",
+      "material": "미확인",
+      "fit_mm": "미확인",
+      "weight_g": "미확인",
+      "spec_detail": "fast/smooth 베어링 장착 · 베어링 슬라이드 분리 교체 · 개선된 피트 · 예비 베어링 2개 동봉 · 바늘 개수·깊이 등 세부 수치·구동 방식 공식 페이지에서 확인 안 돼 미확인",
+      "notes": "Barista Hustle Tools 공식 2026-12-29 확인: 올블랙 버전 · fast/smooth 베어링 장착 · 베어링 슬라이드 분리 교체 · 개선된 피트 · 예비 베어링 2개 동봉 · 공식 뉴스레터 2026-03-04 런칭 공지 · US$220.00(공식 스토어 표기, 출시가인지 미확인). 출처: baristahustletools.com/products/autocomb-black · thebasicbarista.com/blogs/reviews/bh-autocomb-vs-subminimal-flick-wdt-tool-battle.",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "분배기/wdt barista hustle tools 바리스타 허슬 오토콤브 블랙 (barista hustle autocomb — black) autocomb — black (fast/smooth 베어링 · 2026-03-04 런칭) autocomb black 올블랙 autocomb 미확인 fast/smooth 베어링 장착 · 베어링 슬라이드 분리 교체 · 개선된 피트 · 예비 베어링 2개 동봉 · 바늘 개수·깊이 등 세부 수치·구동 방식 공식 페이지에서 확인 안 돼 미확인 barista hustle tools 공식 2026-12-29 확인: 올블랙 버전 · fast/smooth 베어링 장착 · 베어링 슬라이드 분리 교체 · 개선된 피트 · 예비 베어링 2개 동봉 · 공식 뉴스레터 2026-03-04 런칭 공지 · us$220.00(공식 스토어 표기, 출시가인지 미확인). 출처: baristahustletools.com/products/autocomb-black · thebasicbarista.com/blogs/reviews/bh-autocomb-vs-subminimal-flick-wdt-tool-battle."
     },
     {
       "id": "mhw-puck-screen-08",
@@ -29196,6 +30505,32 @@
       "search_text": "케틀 kalita 칼리타 웨이브 드립포트 1.0l (kalita wave pot, 52073) 1.0l 52073 실버 + 목재 손잡이 웨이브 1.0l · 바닥 지름 123mm · 높이 18cm 스테인리스(0.6mm 도금), 18% 크롬 베이스, 목재 손잡이 — 미확인 핀치 립 구즈넥, 손잡이 분리 세척 공식 안내상 인덕션·가스 사용 불가(일부 유통사 표기와 다름). 일본 제작."
     },
     {
+      "id": "varia-aura-0-8l",
+      "major": "케틀",
+      "medium": "Varia",
+      "minor": "바리아 아우라 스마트 케틀 0.8L (Varia AURA Smart Kettle 0.8L)",
+      "name": "바리아 아우라 스마트 케틀 0.8L (Varia AURA Smart Kettle 0.8L)",
+      "category": "케틀",
+      "brand": "Varia",
+      "generation_variant": "AURA Smart Kettle 0.8L (VARIA-AURA-0.8L · 0.1℃ PID)",
+      "model_code": "VARIA-AURA-0.8L",
+      "colors": [],
+      "colors_text": "미확인",
+      "series": "AURA",
+      "spec_size": "800mL 구즈넥 · 292×172×182mm · 1.235kg",
+      "material": "304 스테인리스 본체·뚜껑",
+      "fit_mm": "—",
+      "weight_g": "1235",
+      "spec_detail": "800–1200W · 0.1℃ 단위 PID 온도제어 · 로터리 다이얼+다기능 버튼 · 최대 90분 보온 · 웨이크업 모드 · 건식가열·들면 자동 꺼짐 · 500mL 25→100℃ 2분50초(220–240V 공식 표기) · 최대 73dB",
+      "notes": "Varia 공식 2026-12-29 확인: 800mL 구즈넥 · 800–1200W · 304 스테인리스 본체·뚜껑 · 292×172×182mm · 1.235kg · 0.1℃ PID · 최대 90분 보온 · US$129.90(공식 스토어 표기, 출시가인지 미확인). 출처: variabrewing.com/products/varia-aura-smart-kettle-0-8l · coffeerecs.com/kettles/varia-aura-smart-kettle.",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "케틀 varia 바리아 아우라 스마트 케틀 0.8l (varia aura smart kettle 0.8l) aura smart kettle 0.8l (varia-aura-0.8l · 0.1℃ pid) varia-aura-0.8l 미확인 aura 800ml 구즈넥 · 292×172×182mm · 1.235kg 304 스테인리스 본체·뚜껑 — 1235 800–1200w · 0.1℃ 단위 pid 온도제어 · 로터리 다이얼+다기능 버튼 · 최대 90분 보온 · 웨이크업 모드 · 건식가열·들면 자동 꺼짐 · 500ml 25→100℃ 2분50초(220–240v 공식 표기) · 최대 73db varia 공식 2026-12-29 확인: 800ml 구즈넥 · 800–1200w · 304 스테인리스 본체·뚜껑 · 292×172×182mm · 1.235kg · 0.1℃ pid · 최대 90분 보온 · us$129.90(공식 스토어 표기, 출시가인지 미확인). 출처: variabrewing.com/products/varia-aura-smart-kettle-0-8l · coffeerecs.com/kettles/varia-aura-smart-kettle."
+    },
+    {
       "id": "mhw-espresso-chilling-ball",
       "major": "기타도구",
       "medium": "MHW-3BOMBER",
@@ -30039,6 +31374,113 @@
       "owned": false,
       "app_default": false,
       "search_text": "기타도구 flair espresso 플레어 이위저드 전기 밀크 스티머 (flair ewizard electric milk steamer — 110v) ewizard electric milk steamer 110v (2026) 0w120525b 미확인 ewizard 19×19×33cm (7.5×7.5×13in) · 탱크 700ml · 2.72kg (6 lb) — 2720 스탠드얼론 전기 스팀 완드 · 쿨터치 완드(좌우 270°·상하 15°) · 팁 2종(1홀/3홀) · 내장 압력계(steaming range 표시) · 압력 유지 시스템 · 약 5분 예열 · 1회 물통으로 우유 약 1.9l(½ gallon)를 60℃까지 · 110v 전용(220v 비호환) · 저수위 플로트 스위치 · 자동 압력 방출 밸브 flair espresso 공식 2026-12-29: $325(리퍼비시 $244) · 밀크 저그 미포함 · 1년 보증 · 상업용 아님 · 110v 전용. 2026-04 woc 샌디에이고 공개(daily coffee news 2026-04-08). 수동 에스프레소 머신(flair 49 pro 등)과 함께 쓰는 전기 스팀 보일러·완드. 출처: flairespresso.com/products/flair-ewizard-electric-milk-steamer."
+    },
+    {
+      "id": "origami-aroma-coffee-server",
+      "major": "기타도구",
+      "medium": "ORIGAMI",
+      "minor": "오리가미 아로마 커피 서버 (ORIGAMI Aroma Coffee Server)",
+      "name": "오리가미 아로마 커피 서버 (ORIGAMI Aroma Coffee Server)",
+      "category": "기타도구",
+      "brand": "ORIGAMI",
+      "generation_variant": "Aroma Coffee Server (세라믹 400mL · SKU 78021460)",
+      "model_code": "78021460 (SKU)",
+      "colors": [],
+      "colors_text": "미확인",
+      "series": "Aroma Coffee Server",
+      "spec_size": "400mL(만수) · W140×D100×H92mm",
+      "material": "세라믹 (내열 120℃ · 전자레인지·식기세척기 가능)",
+      "fit_mm": "—",
+      "weight_g": "340",
+      "spec_detail": "1~2잔 · 약 340g · ORIGAMI 드리퍼·AeroPress 장착 가능 · 별매 뚜껑 시 티팟 사용",
+      "notes": "ORIGAMI 공식 2026-12-29 확인: 세라믹 · 400mL(만수) · W140×D100×H92mm · 약 340g · 내열 120℃ · 전자레인지·식기세척기 가능 · 1~2잔 · ORIGAMI 드리퍼·AeroPress 장착 가능 · 별매 뚜껑 시 티팟 · ¥4,290(공식 스토어 표기, 출시가인지 미확인). 출처: origami-kai.com/en/products/aromacoffeeserver · kofio.co/coffee-equipment/origami-aroma-glass-coffee-server-460-ml/15251.",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 origami 오리가미 아로마 커피 서버 (origami aroma coffee server) aroma coffee server (세라믹 400ml · sku 78021460) 78021460 (sku) 미확인 aroma coffee server 400ml(만수) · w140×d100×h92mm 세라믹 (내열 120℃ · 전자레인지·식기세척기 가능) — 340 1~2잔 · 약 340g · origami 드리퍼·aeropress 장착 가능 · 별매 뚜껑 시 티팟 사용 origami 공식 2026-12-29 확인: 세라믹 · 400ml(만수) · w140×d100×h92mm · 약 340g · 내열 120℃ · 전자레인지·식기세척기 가능 · 1~2잔 · origami 드리퍼·aeropress 장착 가능 · 별매 뚜껑 시 티팟 · ¥4,290(공식 스토어 표기, 출시가인지 미확인). 출처: origami-kai.com/en/products/aromacoffeeserver · kofio.co/coffee-equipment/origami-aroma-glass-coffee-server-460-ml/15251."
+    },
+    {
+      "id": "mhw-smooth-chilling-ball-stand",
+      "major": "기타도구",
+      "medium": "MHW-3BOMBER",
+      "minor": "쓰리바머 스무스 푸어오버 칠링볼 스탠드 (MHW-3BOMBER Smooth Pour Over Chilling Ball Stand)",
+      "name": "쓰리바머 스무스 푸어오버 칠링볼 스탠드 (MHW-3BOMBER Smooth Pour Over Chilling Ball Stand)",
+      "category": "기타도구",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "Smooth Pour Over Chilling Ball Stand (Space Silver·Obsidian Black · 스탠드 단품)",
+      "model_code": "미확인",
+      "colors": [
+        "Space Silver",
+        "Obsidian Black"
+      ],
+      "colors_text": "Space Silver, Obsidian Black",
+      "series": "칠링볼",
+      "spec_size": "미확인",
+      "material": "공식 블로그 SUS304 ↔ 판매처 테스트 알루미늄 합금 — 충돌, 확정 미확인",
+      "fit_mm": "V60·에그형 드리퍼·에스프레소 필터·칠링볼 수용",
+      "weight_g": "미확인",
+      "spec_detail": "360° 회전 트레이 + 15mm 스케일 마킹으로 높이 미세조정 · 분리형 구조 · 양면 실리콘 패딩 · 다기능 필터 메시·드립 트레이 포함 · 칠링볼 본체(42mm 등)는 기존 DB에 있어 이 행은 스탠드만 채택",
+      "notes": "MHW-3BOMBER 공식 블로그 2026-12-29 확인: V60·에그형 드리퍼·에스프레소 필터·칠링볼 수용 · 다기능 필터 메시·드립 트레이 포함 · 양면 실리콘 패딩 · Space Silver·Obsidian Black · 360° 회전 트레이+15mm 스케일 · 분리형 구조 · 재질 SUS304(공식) ↔ 알루미늄 합금(판매처) 충돌 · 출시가 미확인. 출처: mhw3bomber.com/blogs/blog/smooth-pour-over-espresso-chilling-ball-with-stand · m2.coffeeparts.mamis.app/mhw-smooth-pour-over-chilling-ball-stand-silver.",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 mhw-3bomber 쓰리바머 스무스 푸어오버 칠링볼 스탠드 (mhw-3bomber smooth pour over chilling ball stand) smooth pour over chilling ball stand (space silver·obsidian black · 스탠드 단품) 미확인 space silver obsidian black space silver, obsidian black 칠링볼 공식 블로그 sus304 ↔ 판매처 테스트 알루미늄 합금 — 충돌, 확정 미확인 v60·에그형 드리퍼·에스프레소 필터·칠링볼 수용 360° 회전 트레이 + 15mm 스케일 마킹으로 높이 미세조정 · 분리형 구조 · 양면 실리콘 패딩 · 다기능 필터 메시·드립 트레이 포함 · 칠링볼 본체(42mm 등)는 기존 db에 있어 이 행은 스탠드만 채택 mhw-3bomber 공식 블로그 2026-12-29 확인: v60·에그형 드리퍼·에스프레소 필터·칠링볼 수용 · 다기능 필터 메시·드립 트레이 포함 · 양면 실리콘 패딩 · space silver·obsidian black · 360° 회전 트레이+15mm 스케일 · 분리형 구조 · 재질 sus304(공식) ↔ 알루미늄 합금(판매처) 충돌 · 출시가 미확인. 출처: mhw3bomber.com/blogs/blog/smooth-pour-over-espresso-chilling-ball-with-stand · m2.coffeeparts.mamis.app/mhw-smooth-pour-over-chilling-ball-stand-silver."
+    },
+    {
+      "id": "cremaloop-dechaffer",
+      "major": "기타도구",
+      "medium": "CremaLoop",
+      "minor": "크레마루프 디채퍼 (CremaLoop Dechaffer — 커피 채프 분리기)",
+      "name": "크레마루프 디채퍼 (CremaLoop Dechaffer — 커피 채프 분리기)",
+      "category": "기타도구",
+      "brand": "CremaLoop",
+      "generation_variant": "Dechaffer (2026-11 프리오더 · Wave 3 2027-04~05 발송)",
+      "model_code": "Dechaffer",
+      "colors": [],
+      "colors_text": "미확인",
+      "series": "Dechaffer",
+      "spec_size": "200×100×160mm · 큰 유리 120mm×Ø66mm · 작은 유리 Ø53×59.5mm",
+      "material": "미확인 (유리 2종)",
+      "fit_mm": "—",
+      "weight_g": "615",
+      "spec_detail": "필터 커피 전용(에스프레소 비권장 공식 표기) · 최대 25g/회 · 10~30초/회 · USB-C 충전·약 8시간 구동 · 버튼 1개+다이얼 2개(유리 회전 속도·풍량) · 수동/자동 모드(자동은 프리셋 속도로 3분 후 자동 종료) · 고운 분쇄는 약한 바람·굵은 분쇄는 강한 바람(공식 안내) · 스위스 설계·특허 출원 중(CH)",
+      "notes": "CremaLoop 공식 2026-12-29 확인: 필터 커피 전용(에스프레소 비권장) · 최대 25g/회 · 10~30초/회 · 200×100×160mm · 615g · USB-C 충전·약 8시간 구동 · 큰 유리 120mm×Ø66mm·작은 유리 Ø53×59.5mm · 2026-11 프리오더 개시·Wave 3는 2027-04~05 발송 · CHF 119(공식 스토어 프리오더 표기, 정가인지 미확인). 출처: cremaloop.com/collections/you-may-also-like/products/dechaffer · dailycoffeenews.com/2026/12/17/cremaloop-separates-chaff-from-grounds-with-new-dechaffer/.",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 cremaloop 크레마루프 디채퍼 (cremaloop dechaffer — 커피 채프 분리기) dechaffer (2026-11 프리오더 · wave 3 2027-04~05 발송) dechaffer 미확인 200×100×160mm · 큰 유리 120mm×ø66mm · 작은 유리 ø53×59.5mm 미확인 (유리 2종) — 615 필터 커피 전용(에스프레소 비권장 공식 표기) · 최대 25g/회 · 10~30초/회 · usb-c 충전·약 8시간 구동 · 버튼 1개+다이얼 2개(유리 회전 속도·풍량) · 수동/자동 모드(자동은 프리셋 속도로 3분 후 자동 종료) · 고운 분쇄는 약한 바람·굵은 분쇄는 강한 바람(공식 안내) · 스위스 설계·특허 출원 중(ch) cremaloop 공식 2026-12-29 확인: 필터 커피 전용(에스프레소 비권장) · 최대 25g/회 · 10~30초/회 · 200×100×160mm · 615g · usb-c 충전·약 8시간 구동 · 큰 유리 120mm×ø66mm·작은 유리 ø53×59.5mm · 2026-11 프리오더 개시·wave 3는 2027-04~05 발송 · chf 119(공식 스토어 프리오더 표기, 정가인지 미확인). 출처: cremaloop.com/collections/you-may-also-like/products/dechaffer · dailycoffeenews.com/2026/12/17/cremaloop-separates-chaff-from-grounds-with-new-dechaffer/."
+    },
+    {
+      "id": "sibarist-adv-fs",
+      "major": "기타도구",
+      "medium": "SIBARIST",
+      "minor": "시바리스트 ADV F/S 필터 (SIBARIST ADV F/S — ADVANCED Series)",
+      "name": "시바리스트 ADV F/S 필터 (SIBARIST ADV F/S — ADVANCED Series)",
+      "category": "기타도구",
+      "brand": "SIBARIST",
+      "generation_variant": "ADV F/S (ADVANCED Series · 2026-09 1차 생산분)",
+      "model_code": "ADV F/S",
+      "colors": [],
+      "colors_text": "미확인",
+      "series": "ADV",
+      "spec_size": "매수·규격 세부 미확인",
+      "material": "100% 오가닉 · 스페인 바르셀로나 제작",
+      "fit_mm": "CONE M(02) · 중공 V60",
+      "weight_g": "미확인",
+      "spec_detail": "하부 추출존 45mm FAST + 상부 SLOW 이중 투과 구조 · 이중 투과 존으로 바이패스 억제·추출 경로 제어 · ADV 전용 공식 권장 분쇄도 없음",
+      "notes": "SIBARIST 공식 2026-12-29 확인: 하부 추출존 45mm FAST + 상부 SLOW 이중 투과 구조 · CONE M(02)·중공 V60 호환 · 100% 오가닉·바르셀로나 제작 · 2026-09 말 1차 생산분 발송 프리오더 · €22.47(공식 스토어 프리오더 표기, 출시가인지 미확인) · 매수·규격 세부 미확인. 출처: sibarist.coffee/products/adv-f-s-preorder · nordicbrewlab.com/pages/sibarist-filters.",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 sibarist 시바리스트 adv f/s 필터 (sibarist adv f/s — advanced series) adv f/s (advanced series · 2026-09 1차 생산분) adv f/s 미확인 adv 매수·규격 세부 미확인 100% 오가닉 · 스페인 바르셀로나 제작 cone m(02) · 중공 v60 하부 추출존 45mm fast + 상부 slow 이중 투과 구조 · 이중 투과 존으로 바이패스 억제·추출 경로 제어 · adv 전용 공식 권장 분쇄도 없음 sibarist 공식 2026-12-29 확인: 하부 추출존 45mm fast + 상부 slow 이중 투과 구조 · cone m(02)·중공 v60 호환 · 100% 오가닉·바르셀로나 제작 · 2026-09 말 1차 생산분 발송 프리오더 · €22.47(공식 스토어 프리오더 표기, 출시가인지 미확인) · 매수·규격 세부 미확인. 출처: sibarist.coffee/products/adv-f-s-preorder · nordicbrewlab.com/pages/sibarist-filters."
     }
   ]
 }

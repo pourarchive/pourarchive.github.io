@@ -1,4 +1,7 @@
-/* POUR ARCHIVE 서비스워커 v89 (2026-12-29)
+/* POUR ARCHIVE 서비스워커 v90 (2026-12-29)
+ *  v90 — 2026-12-29 토탈DB 반영 + 원두 L1 후보 뱃지 — 원두 470종(417 + L1 후보 53 · 중복 4건 제외 · L1 250 · L2 144 · L3 76 · 35개국: 말라위 🇲🇼 · 네팔 🇳🇵 · 라오스 🇱🇦 추가) ·
+ *        장비 709종(675 + 34: 그라인더 7 · 드리퍼·침출 8 · 에스프레소 6 · 저울 6 · 도구 7) · L2 4건(et-abaya · et-anferara · et-koke · br-pantano-de-santa-cruz) conflict_flag 부여 ·
+ *        앱: verification_status·conflict_flag 로 'L1 후보' 뱃지 · '⚠ 출처 충돌' 칩 · 산지 카운트 분리(검증 220 · 후보 250) · L1 자동 채움 시 미검증 안내 · 새 국가 국기·영문·ISO 매핑 · i18n 1,717 → 1,721키 · 캐시 버전 갱신(v90-2026-12-29)
  *  v89 — 2026-12-29 원두 DB 417종 — 2026-12-29 네이버 원두 수집 추가본 승인분 2종 추가: 에티오피아 예가체프 · 코케허니 et-koke(Koke Washing Station · Heirloom · Honey/내추럴 표기 · 1,800~2,100m · L2_CROSS_CHECKED) ·
  *        브라질 세하도 · 판타노 데 산타크루즈 br-pantano-de-santa-cruz(지역 대표 region_rep · 800~1,300m · Natural · L2_CROSS_CHECKED) ·
  *        아바야 게이샤 3건은 기존 et-abaya 중복 · 오티스 게이샤 블렌드 1건 보류 · index.html 변동 없음 · 실기기가 새 DB JSON 을 받아오도록 캐시 버전 갱신(v89-2026-12-29)
@@ -100,8 +103,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v89-2026-12-29';
-var CACHE_NAME = CACHE_PREFIX + 'v89-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v90-2026-12-29';
+var CACHE_NAME = CACHE_PREFIX + 'v90-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
