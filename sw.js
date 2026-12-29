@@ -1,4 +1,8 @@
-/* POUR ARCHIVE 서비스워커 v83 (2026-12-28)
+/* POUR ARCHIVE 서비스워커 v84 (2026-12-29)
+ *  v84 — 2026-12-29 잔여 다국어·가로 넘침 전수 수정 + 저울 프리즈 — 에스프레소 추출 화면(6초·[샷 시작] 안내·Target 36g·압력은 기록 안 함·샷 · +36g)·평가 노트(실제 샷 시간·PI 6초 합산·늦음)·스마트 레시피 추천 시트(REC_* 문구·추천 드리퍼 영문명)·추출 관리 빈 상태(에스프레소 레시피가 없습니다.) 4개 국어 번역,
+ *        평가 노트·추천 시트의 390px 가로 넘침(520px) 원인 `.ana-row b{white-space:nowrap}` 수정 · 블렌딩 등록 시트 Process 표시값 4개 국어(Blend·ブレンド·綜合配方, 저장 정본 '블렌드' 유지) · Brewer/Roast 배지 장비 등록명(괄호 없는 한글명) 영문 카탈로그 매칭 + 배전도 4개 국어 · 저울 연결 토스트·상태 배지·가드·자동 영점 안내 번역
+ *        대기 취소 가로 `#edStart`(Cancel wait·待機キャンセル·取消等待) · 대기 중 문구(#pourArmHint·#btnBrewCancel·샷 대기/완료) · 추출 완료 모달 상태 라벨(` · 컷`/`· 완료`)
+ *        저울 프리즈 신규 — 추출 중 탭 토글(세로 `#btnScaleFreeze` · 가로 `#edFreeze` pill, Freeze Scale·スケール固定·秤重鎖定) + 자동 1.5초(밸브 닫힘→열림 전환·전환 ±2초 급상승 스파이크) 시 무게·유량만 홀드(타이머는 계속, 그래프·최종 무게에서 스파이크 제외) · 배지 `#scaleFreezeBadge`/`#edFreezeBadge` · i18n 사전 1,581키 → 1,712키 · 실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v84-2026-12-29)
  *  v83 — 2026-12-28 디개싱 기본 일수 상향 + 개인 블렌딩 배전 편차 보정 — `ROAST_STEPS.days` 에스프레소·브루잉 공용 현실 기준(#95 16 · #85 15 · #75 14 · #65 11 · #55 9 · #45 8 · #35 7 · #25 6일),
  *        개인 블렌딩 자동 추천 = 구성 원두 배전도 기본 일수의 비율(pct) 가중 평균(반올림) + 배전 편차 보정(Agtron 최대–최소 ≥30→+3일 · ≥20→+2일 · ≥10→+1일 · <10→+0일) — 예 '체리 카라멜' 풀시티 #45 8일×40% + 미디엄 #75 14일×60% = 가중 평균 12일 + 편차 보정 3일 = 15일
  *        원두 시트 디개싱 미리보기(#bDegasPreview)·추천 칩(#bDegasChips)·원두 카드에 계산 근거 표시('가중 평균 12일 + 배전 편차 보정 3일 = 15일', 4개 국어 i18n), 사용자가 직접 입력·수정한 값(degasAuto:false)은 존중
@@ -73,8 +77,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v83-2026-12-28';
-var CACHE_NAME = CACHE_PREFIX + 'v83-2026-12-28';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v84-2026-12-29';
+var CACHE_NAME = CACHE_PREFIX + 'v84-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
