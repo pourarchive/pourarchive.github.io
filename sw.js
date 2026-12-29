@@ -1,4 +1,7 @@
-/* POUR ARCHIVE 서비스워커 v87 (2026-12-29)
+/* POUR ARCHIVE 서비스워커 v88 (2026-12-29)
+ *  v88 — 2026-12-29 원두 DB 415종 — 2026-12-29 마스터 요청 2종 추가: 에티오피아 서구지 · 아바야(et-abaya) · 구지 · 안페라라(et-anferara),
+ *        에센티아 팩토리 구매 원두(상품 상세 캡처 + 생두 수입·유통·로스터리 교차 · L2_CROSS_CHECKED · 중분류 '구지' · 품종 Heirloom · Natural/Washed) ·
+ *        아바야는 유통명 Abaya Gesha(실제 품종 Heirloom — 구매처 공지) · 실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v88-2026-12-29)
  *  v87 — 2026-12-29 세로 상태바 숨김 + 아카(ARCA) 박스 안쪽 모서리 빼꼼 — Android MainActivity 세로 기본 모드에서 상단 상태바(statusBars)만 숨기고
  *        하단 내비게이션 바(navigationBars)는 유지(가로는 기존처럼 systemBars 전체 숨김 · BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE · Android 10 이하 legacy 플래그도 상태바만 FULLSCREEN) ·
  *        아카(ARCA) SD 홈 루프 v3 — HomePeek 을 박스 바깥 → 박스 '안쪽' 모서리(옆면과 하단이 맞닿는 내부 코너)로: 클립 cardInside(카드 둥근 사각형 안쪽 1px 인셋)만 표시,
@@ -94,8 +97,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v87-2026-12-29';
-var CACHE_NAME = CACHE_PREFIX + 'v87-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v88-2026-12-29';
+var CACHE_NAME = CACHE_PREFIX + 'v88-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

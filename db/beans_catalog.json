@@ -13,12 +13,12 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 413,
-      "farm_rows": 377,
+      "total": 415,
+      "farm_rows": 379,
       "region_rows": 36,
       "by_major": {
         "브라질": 36,
-        "에티오피아": 34,
+        "에티오피아": 36,
         "콜롬비아": 28,
         "르완다": 26,
         "파나마": 25,
@@ -52,7 +52,7 @@
       },
       "by_verification": {
         "L3_AUTHORITATIVE": 76,
-        "L2_CROSS_CHECKED": 140,
+        "L2_CROSS_CHECKED": 142,
         "L1_UNVERIFIED": 197
       }
     },
@@ -130,6 +130,8 @@
       "ponderosa_history_2026_12_28": [
         "pe-finca-la-ponderosa"
       ],
+      "added_rows_2026_12_29_master": 2,
+      "added_rows_2026_12_29_master_note": "2026-12-29 마스터 요청 원두 2종 — 에티오피아 서구지 아바야(et-abaya) · 구지 안페라라(et-anferara). 에센티아 팩토리 구매 원두 상세 캡처 + 생두 수입·유통·로스터리 교차(L2_CROSS_CHECKED · 중분류 구지 · 품종 Heirloom · Natural/Washed). 유통명 Abaya Gesha(실제 품종 Heirloom). 원두 413 → 415종",
       "policy": "L1 단일/미기록 → L2 독립 출처 2곳 일치 → L3 농장(사실)+기관(등급) 대조 완료. L1 은 승격 금지, 충돌 시 CONFLICT_FLAG.",
       "levels": {
         "L3_AUTHORITATIVE": "농장(사실)+기관(등급) 대조 완료",
@@ -408,7 +410,7 @@
     },
     {
       "major": "🇪🇹 에티오피아",
-      "count": 34,
+      "count": 36,
       "country": "에티오피아",
       "flag": "🇪🇹",
       "mediums": [
@@ -480,7 +482,7 @@
         },
         {
           "medium": "구지",
-          "count": 8,
+          "count": 10,
           "minors": [
             {
               "minor": "구지 지역 대표",
@@ -513,6 +515,14 @@
             {
               "minor": "Raro Boda Wet Mill",
               "id": "et-raro-boda"
+            },
+            {
+              "minor": "아바야 (Abaya · Gelana Abaya)",
+              "id": "et-abaya"
+            },
+            {
+              "minor": "안페라라 (Anferara · Adola)",
+              "id": "et-anferara"
             }
           ]
         },
@@ -20899,6 +20909,94 @@
       "verify_note": "가족 농장, 규모 미확인, 2023 브랜드 론칭. 농장 공식에 GW-02 2위 Washed·GN-08 8위 Natural·생산자·지역·품종·가공이 SCAP과 일치해 L3(클로드 L1 제안은 쪼잉 실접속으로 상향). Bambito Estate와 별개 농장, 병합 금지",
       "candidate_note": "가족 농장, 규모 미확인, 2023 브랜드 론칭. 농장 공식에 GW-02 2위 Washed·GN-08 8위 Natural·생산자·지역·품종·가공이 SCAP과 일치해 L3(클로드 L1 제안은 쪼잉 실접속으로 상향). Bambito Estate와 별개 농장, 병합 금지",
       "next_step": "L3 유지: next_check_at 재확인"
+    },
+    {
+      "id": "et-abaya",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "구지",
+      "minor": "아바야 (Abaya · Gelana Abaya)",
+      "minor_kind": "farm",
+      "region_farm": "서구지 · 아바야 (West Guji · Abaya / Gelana Abaya)",
+      "farm_station": "Abaya (Gelana Abaya)",
+      "altitude_m": "1,800~2,150",
+      "varieties": "Heirloom",
+      "processes": "Natural (내추럴), Washed (워시드)",
+      "roast_level_default": "중약배전 (시티)",
+      "roast_notes": {
+        "light": "딸기, 복숭아, 자스민, 베르가못",
+        "medium": "딸기, 붉은 과일, 달콤함, 부드러운 목넘김 · 유통명 Abaya Gesha(실제 품종 Heirloom)",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "7~10",
+      "roast_date_slot": "roast_date",
+      "purpose": "브루잉",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 구지 아바야 (abaya · gelana abaya) farm 서구지 · 아바야 (west guji · abaya / gelana abaya) abaya (gelana abaya) 1,800~2,150 heirloom natural (내추럴), washed (워시드) 중약배전 (시티) 딸기, 복숭아, 자스민, 베르가못 딸기, 붉은 과일, 달콤함, 부드러운 목넘김 · 유통명 abaya gesha(실제 품종 heirloom) 미확인 미확인 7~10 roast_date 브루잉",
+      "entity_type": "farm",
+      "canonical_key": "et|west-guji|abaya",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "생두상+로스터리",
+      "source_urls": "[1차|구매처(에센티아 팩토리) 상품정보·공지] https://essentiafactory.com/product/%EC%97%90%ED%8B%B0%EC%98%A4%ED%94%BC%EC%95%84-%EC%95%84%EB%B0%94%EC%95%BC-%EA%B2%8C%EC%9D%B4%EC%83%A4-g1-%EC%9B%90%EB%91%90-%EC%BB%A4%ED%94%BC/61/category/63/display/1/\n[1차|생두 수입·유통(WNM Beans) 상품정보] https://www.wnmbeans.com/goods/goods_view.php?goodsNo=1000000065\n[2차|생두·수입(Funt Coffee · Gelan Abaya)] https://funt.coffee/en/product/253\n[2차|로스터리(Madheads · Gelan Abaya)] https://madheadscoffee.com/en/p/fVCPzPJwNqw-6545ed97\n[2차|로스터리(베아트리체 커피)] https://beatrice-coffee.com/beans/ethiopia-abaya-geisha-g1/\n[2차|로스터리(후일리커피)] https://hulili.co.kr/product/EthiopiaAbayaN-616-826\n[2차|지역·계약 분류(Roast to Cup)] https://roasttocup.coffee/dictionary/ethiopia-guji-region/\n[2차|수출·현장(Gobez Coffee · Abaya Gelana)] https://www.gobezcoffee.com/",
+      "field_sources": "사실(국가·지역·고도·품종·가공·배전도·향미)=구매처 에센티아 팩토리 상품정보 + 생두 수입·유통(WNM Beans)·로스터리(베아트리체·후일리·Madheads)·Funt Coffee 교차 / 등급=G1(에센티아·WNM 표기). 유통명 Abaya Gesha(실제 품종 Heirloom) — 에센티아 팩토리 공지.",
+      "last_checked_at": "2026-12-29",
+      "next_check_at": "2027-01-28",
+      "content_hash": "3fc1f15d56bb13b2",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Abaya Gesha · Abaya Geisha · 아바야 게이샤 (유통명 Abaya Gesha · 실제 품종 Heirloom)",
+      "grade_score": "G1 (에센티아 팩토리·WNM Beans 표기)",
+      "source_grade": "구매처(에센티아 팩토리) 상품정보 + 생두·로스터리 공개 정보",
+      "verify_source": "생두 수입·유통(WNM Beans·Funt Coffee) + 로스터리(베아트리체·후일리·Madheads) 교차",
+      "verify_url": "https://www.wnmbeans.com/goods/goods_view.php?goodsNo=1000000065 ; https://funt.coffee/en/product/253 ; https://beatrice-coffee.com/beans/ethiopia-abaya-geisha-g1/ ; https://hulili.co.kr/product/EthiopiaAbayaN-616-826 ; https://madheadscoffee.com/en/p/fVCPzPJwNqw-6545ed97",
+      "verify_note": "유통명 Abaya Gesha(실제 품종 Heirloom) — 에센티아 팩토리 공지: 관세청 통관 수입신고필증 명칭이 ABAYA GESHA·ABAYA GEISHA 이나 실제 식물학적 품종은 에티오피아 고유 \"에어룸(Heirloom, 토착종)\"임. 교차: WNM Beans(Gelana Abaya · 1,800~2,100m · Heirloom · Natural · G1) · 후일리(1,900~2,100m · Ethiopia Heirloom · Natural · G1) · 베아트리체(1,900~2,150m · Natural) · Funt/Madheads(겔란 아바야 워싱스테이션 2,095~2,122m · Washed) · Gobez(Abaya·Gelana 워레다 · Washed/Natural) · Roast to Cup(Abaya·Gelana 는 현재 West Guji Zone, GELENA ABAYA 계약).",
+      "candidate_note": "마스터 구매 원두 — 에센티아 팩토리 #01 에티오피아 아바야 게이샤 G1(내추럴 · 시티 · HEIRLOOM · 산미 4/7 · 바디감 4/7 · \"딸기를 베어문 듯한 상큼함과 뒤에서 오는 달콤함\"). 유통명 Abaya Gesha(실제 품종 Heirloom). 출처별 고도: WNM 1,800~2,100m · 후일리 1,900~2,100m · 베아트리체 1,900~2,150m · 겔란 아바야 워싱스테이션 2,095~2,122m. 구지/서구지 표기 혼용(West Guji Zone) — 에센티아 원두 표기는 \"에티오피아 아바야 게이샤 G1\".",
+      "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인"
+    },
+    {
+      "id": "et-anferara",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "구지",
+      "minor": "안페라라 (Anferara · Adola)",
+      "minor_kind": "farm",
+      "region_farm": "구지 · 아도라 안페라라 (Guji · Adola · Anferara)",
+      "farm_station": "Anferara (Adola)",
+      "altitude_m": "1,800~2,300",
+      "varieties": "Heirloom",
+      "processes": "Natural (내추럴), Washed (워시드)",
+      "roast_level_default": "중약배전 (시티)",
+      "roast_notes": {
+        "light": "베리, 열대과일, 레몬그라스, 캐러멜",
+        "medium": "잘 익은 베리, 밀크초콜릿, 부드러운 질감, 긴 여운",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "7~10",
+      "roast_date_slot": "roast_date",
+      "purpose": "브루잉",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 구지 안페라라 (anferara · adola) farm 구지 · 아도라 안페라라 (guji · adola · anferara) anferara (adola) 1,800~2,300 heirloom natural (내추럴), washed (워시드) 중약배전 (시티) 베리, 열대과일, 레몬그라스, 캐러멜 잘 익은 베리, 밀크초콜릿, 부드러운 질감, 긴 여운 미확인 미확인 7~10 roast_date 브루잉",
+      "entity_type": "farm",
+      "canonical_key": "et|guji-adola|anferara",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "생두상+로스터리",
+      "source_urls": "[1차|구매처(에센티아 팩토리) 상품정보] https://essentiafactory.com/product/%EC%97%90%ED%8B%B0%EC%98%A4%ED%94%BC%EC%95%84-%EA%B5%AC%EC%A7%80-%EC%95%88%ED%8E%98%EB%9D%BC%EB%9D%BC-g1-%EB%93%9C%EB%A6%BD%EB%B0%B1-5%EA%B0%9C%EC%9E%85-1box/295/\n[1차|수출·생두(Royal Coffee · Mada Buna Anfarara)] https://royalcoffee.com/products/37746\n[2차|수입(InterAmerican Coffee · Mada Buna Anfarara)] https://interamericancoffee.com/ethiopia-guji-ocfcu-g3-natural-organic-2/\n[2차|거래 플랫폼(TYPICA · MB Coffee Anferara)] https://typica.coffee/en/lots/et-2025-008-guji-mb-coffee-g1-natural\n[2차|로스터리(Proud Mary · Anferara)] https://www.proudmarycoffee.com.au/products/ethiopia-anferara-heirloom-natural\n[2차|수출상(群果貿易 CHEER BEANS · 안페라라 처리장)] https://cheerbeans.com/manorcategory.php?farm=301\n[2차|수입(Genuine Origin · Adola Washing Station)] https://www.genuineorigin.com/site/images/factsheets/factsheet-GEN21ETQ.pdf\n[2차|로스터리(Five Senses · Guji Anferara · Coffee List)] https://www.coffeelist.co/b/five-senses/guji-anferara-natural",
+      "field_sources": "사실(국가·지역·고도·품종·가공·배전도·향미)=구매처 에센티아 팩토리 상품정보 + 수출·생두(Royal Coffee·InterAmerican·Genuine Origin)·로스터리(Proud Mary·Five Senses)·群果貿易 교차 / 등급=G1(에센티아·群果貿易 표기).",
+      "last_checked_at": "2026-12-29",
+      "next_check_at": "2027-01-28",
+      "content_hash": "2b42387a898f7a3f",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Guji Anferara · Anfarara · 안페라라 (Adola, Guji)",
+      "grade_score": "G1 (에센티아 팩토리·群果貿易 표기)",
+      "source_grade": "구매처(에센티아 팩토리) 상품정보 + 수출·생두·로스터리 공개 정보",
+      "verify_source": "수출·생두(Royal Coffee·InterAmerican·Genuine Origin) + 거래·로스터리(TYPICA·Proud Mary·群果貿易·Five Senses) 교차",
+      "verify_url": "https://royalcoffee.com/products/37746 ; https://interamericancoffee.com/ethiopia-guji-ocfcu-g3-natural-organic-2/ ; https://typica.coffee/en/lots/et-2025-008-guji-mb-coffee-g1-natural ; https://www.proudmarycoffee.com.au/products/ethiopia-anferara-heirloom-natural ; https://cheerbeans.com/manorcategory.php?farm=301 ; https://www.coffeelist.co/b/five-senses/guji-anferara-natural",
+      "verify_note": "Anferara(안페라라)는 구지(Guji) 아도라(Adola) 워레다의 안페라라 워싱스테이션·지역 — 교차: Royal Coffee(Adola district, Guji zone · 1,750~2,300m · Indigenous landraces and heirloom cultivars · Fully washed · Mada Buna Anfarara 협동조합) · InterAmerican(1,950~2,300m · Indigenous heirloom · Natural) · TYPICA(MB Coffee · Anferara · 2,000m · Heirloom · Natural · 72ha) · Proud Mary(Adola, Guji · 1,850~2,000m · Heirloom · Natural) · 群果貿易(Adola · Anferara station · Heirloom · G1 · 1,900~2,000m · 水洗/日曬/厭氧) · Genuine Origin(Adola Washing Station near Anferara · 1,850~1,900m · Heirloom · Natural/Washed) · Five Senses/Coffee List(1,800~2,200m · 74110 표기).",
+      "candidate_note": "마스터 구매 원두 — 에센티아 팩토리 #02 에티오피아 구지 안페라라 G1(내추럴 · 시티 · HEIRLOOM · 산미 4/7 · 고소함 4/7 · 바디감 3/7 · \"잘 익은 베리류의 다채로운 플레이버, 밀크초콜릿과 같은 풍부한 단맛\"). Anferara 는 구지 아도라(Adola) 워레다 — 생산자 표기가 Mada Buna Anfarara 협동조합(OCFCU) · MB Coffee Anferara 농장(72ha) · Anferara 워싱스테이션 등으로 갈림. 출처별 고도: Royal 1,750~2,300m · InterAmerican 1,950~2,300m · 群果貿易 1,900~2,000m · Proud Mary 1,850~2,000m · Five Senses 1,800~2,200m · TYPICA 2,000m · Genuine Origin 1,850~1,900m.",
+      "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인"
     }
   ]
 }
