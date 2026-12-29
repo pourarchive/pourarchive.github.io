@@ -13,15 +13,15 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 412,
-      "farm_rows": 376,
+      "total": 413,
+      "farm_rows": 377,
       "region_rows": 36,
       "by_major": {
         "브라질": 36,
         "에티오피아": 34,
         "콜롬비아": 28,
         "르완다": 26,
-        "파나마": 24,
+        "파나마": 25,
         "코스타리카": 23,
         "페루": 23,
         "인도네시아": 19,
@@ -51,7 +51,7 @@
         "호주": 1
       },
       "by_verification": {
-        "L3_AUTHORITATIVE": 75,
+        "L3_AUTHORITATIVE": 76,
         "L2_CROSS_CHECKED": 140,
         "L1_UNVERIFIED": 197
       }
@@ -970,7 +970,7 @@
     },
     {
       "major": "🇵🇦 파나마",
-      "count": 24,
+      "count": 25,
       "country": "파나마",
       "flag": "🇵🇦",
       "mediums": [
@@ -1092,11 +1092,15 @@
         },
         {
           "medium": "티에라스 알타스",
-          "count": 1,
+          "count": 2,
           "minors": [
             {
               "minor": "Mount Totumas Coffee",
               "id": "pa-mount-totumas"
+            },
+            {
+              "minor": "Finca El Pergamino",
+              "id": "pa-finca-el-pergamino"
             }
           ]
         }
@@ -20850,6 +20854,50 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/costa-rica-2026/ ; https://sagazcoffee.com/finca-rio-blanco/",
       "verify_note": "개별 농장, 규모 미확인, 2022년 Solís Cordero 가문 인수. cr-finca-voo 자매 농장 별도 행. ACE+농장 공식 농장명·산지·품종·가공·1위 일치, 고도 농장 공식으로 L3. 개인 생산자명은 ACE 단독",
       "candidate_note": "개별 농장, 규모 미확인, 2022년 Solís Cordero 가문 인수. cr-finca-voo 자매 농장 별도 행. ACE+농장 공식 농장명·산지·품종·가공·1위 일치, 고도 농장 공식으로 L3. 개인 생산자명은 ACE 단독",
+      "next_step": "L3 유지: next_check_at 재확인"
+    },
+    {
+      "id": "pa-finca-el-pergamino",
+      "major": "🇵🇦 파나마",
+      "country": "파나마",
+      "flag": "🇵🇦",
+      "medium": "티에라스 알타스",
+      "minor": "Finca El Pergamino",
+      "minor_kind": "farm",
+      "region_farm": "Alto de los Guerra, Bambito, Tierras Altas, Chiriquí · Finca El Pergamino (Familia Lucich Guerra, Yaneth de Lucich)",
+      "farm_station": "Finca El Pergamino (Familia Lucich Guerra, Yaneth de Lucich)",
+      "altitude_m": "1800+",
+      "varieties": "Geisha, Bourbon, Catuai",
+      "processes": "Washed, Natural, Honey, Anaerobic, Cold Room",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇦 파나마 파나마 🇵🇦 티에라스 알타스 finca el pergamino farm alto de los guerra, bambito, tierras altas, chiriquí · finca el pergamino (familia lucich guerra, yaneth de lucich) finca el pergamino (familia lucich guerra, yaneth de lucich) 1800+ geisha, bourbon, catuai washed, natural, honey, anaerobic, cold room 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "pa|bambito-tierras-altas|finca-el-pergamino",
+      "verification_status": "L3_AUTHORITATIVE",
+      "source_tier": "기관",
+      "source_urls": "[1차|농장 공식 + 기관 공식(SCAP)] https://www.elpergamino.com.pa/\n[1차|농장 공식 + 기관 공식(SCAP)] https://scap-panama.com/lamastus-lerida-y-altieri-lideran-el-best-of-panama-hacienda-la-esmeralda-conquista-la-copa-panama/\n[1차|농장 공식 + 기관 공식(SCAP)] https://app.bestofpanama.auction/auction/timeless-resonance",
+      "field_sources": "지역·고도·품종·가공·생산자=농장 공식 / 점수·순위=SCAP",
+      "last_checked_at": "2026-12-29",
+      "next_check_at": "2027-01-28",
+      "content_hash": "344e25f60b15ef73",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "Best of Panama 2026 Geisha Washed 2위 96.00 (GW-02 Holy Bean) / Geisha Natural 8위 93.88 (GN-08)",
+      "source_grade": "농장 공식 + 기관 공식(SCAP)",
+      "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 교차검증(SCAP·농장 공식 실접속)",
+      "verify_url": "https://www.elpergamino.com.pa/ ; https://scap-panama.com/lamastus-lerida-y-altieri-lideran-el-best-of-panama-hacienda-la-esmeralda-conquista-la-copa-panama/ ; https://app.bestofpanama.auction/auction/timeless-resonance",
+      "verify_note": "가족 농장, 규모 미확인, 2023 브랜드 론칭. 농장 공식에 GW-02 2위 Washed·GN-08 8위 Natural·생산자·지역·품종·가공이 SCAP과 일치해 L3(클로드 L1 제안은 쪼잉 실접속으로 상향). Bambito Estate와 별개 농장, 병합 금지",
+      "candidate_note": "가족 농장, 규모 미확인, 2023 브랜드 론칭. 농장 공식에 GW-02 2위 Washed·GN-08 8위 Natural·생산자·지역·품종·가공이 SCAP과 일치해 L3(클로드 L1 제안은 쪼잉 실접속으로 상향). Bambito Estate와 별개 농장, 병합 금지",
       "next_step": "L3 유지: next_check_at 재확인"
     }
   ]

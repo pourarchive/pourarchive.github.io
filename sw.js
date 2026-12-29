@@ -1,4 +1,11 @@
-/* POUR ARCHIVE 서비스워커 v84 (2026-12-29)
+/* POUR ARCHIVE 서비스워커 v85 (2026-12-29)
+ *  v85 — 2026-12-29 핫픽스 3종 + DB 취합 — ① 평가 노트 화면 가로 밀림 수정: html·body overflow-x hidden(지원 시 clip)·max-width 100% +
+ *        .meta-grid·.meta-cell·.ana-*(.ana-row·.ana-row b·.ana-line 등)·향미 칩/강도(.sf)·점수 슬라이더(.scorerow·range)·메모 min-width:0·max-width:100%·overflow-wrap:anywhere 보정
+ *        ② 가로모드 전체화면 몰입(Android MainActivity — ORIENTATION_LANDSCAPE 에서 상태바·내비게이션 바 숨김, 세로 복귀 시 표시 · BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE)
+ *        ③ '무게 수신 중단' 과잉 판정 수정 — 에스프레소 초반 프리인퓨전(첫 방울 전 disp<0.5g · 시작 15초 안)은 flowfrozen 으로 판정하지 않고,
+ *        추출 종료·저장 시 무게가 정상 복구되어 끝까지 추출됐으면 weightStall 해제(weightStallForLog · 종료 시점 stallReason 이 남은 세션은 기존대로 측정 데이터 부족)
+ *        + 2026-12-29 DB — 원두 413종(+L3 1 pa-finca-el-pergamino) · 장비 675(드리퍼·침출 237 · 그라인더 163 · 에스프레소 102 · 도구 157 · 저울 16) ·
+ *        로스터리 블렌딩 96(+20 북미) · 생수 35(+5 북미) · 추천 프로파일 43(브루잉 29+샷 14) · weber-eg-1 notes 갱신 · 실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v85-2026-12-29)
  *  v84 — 2026-12-29 잔여 다국어·가로 넘침 전수 수정 + 저울 프리즈 — 에스프레소 추출 화면(6초·[샷 시작] 안내·Target 36g·압력은 기록 안 함·샷 · +36g)·평가 노트(실제 샷 시간·PI 6초 합산·늦음)·스마트 레시피 추천 시트(REC_* 문구·추천 드리퍼 영문명)·추출 관리 빈 상태(에스프레소 레시피가 없습니다.) 4개 국어 번역,
  *        평가 노트·추천 시트의 390px 가로 넘침(520px) 원인 `.ana-row b{white-space:nowrap}` 수정 · 블렌딩 등록 시트 Process 표시값 4개 국어(Blend·ブレンド·綜合配方, 저장 정본 '블렌드' 유지) · Brewer/Roast 배지 장비 등록명(괄호 없는 한글명) 영문 카탈로그 매칭 + 배전도 4개 국어 · 저울 연결 토스트·상태 배지·가드·자동 영점 안내 번역
  *        대기 취소 가로 `#edStart`(Cancel wait·待機キャンセル·取消等待) · 대기 중 문구(#pourArmHint·#btnBrewCancel·샷 대기/완료) · 추출 완료 모달 상태 라벨(` · 컷`/`· 완료`)
@@ -77,8 +84,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v84-2026-12-29';
-var CACHE_NAME = CACHE_PREFIX + 'v84-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v85-2026-12-29';
+var CACHE_NAME = CACHE_PREFIX + 'v85-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

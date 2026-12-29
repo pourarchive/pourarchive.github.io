@@ -17,20 +17,20 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 661,
+      "total": 675,
       "by_major": {
-        "드리퍼": 194,
-        "침출장비": 41,
-        "그라인더": 157,
+        "드리퍼": 195,
+        "침출장비": 42,
+        "그라인더": 163,
         "수동머신": 57,
-        "바스켓": 42,
+        "바스켓": 45,
         "저울": 16,
-        "탬퍼": 36,
+        "탬퍼": 37,
         "분배기/WDT": 35,
         "도징/퍽스크린": 32,
-        "포터필터": 9,
+        "포터필터": 10,
         "케틀": 13,
-        "기타도구": 29
+        "기타도구": 30
       }
     },
     "grind_bands_um": {
@@ -273,7 +273,7 @@
   "taxonomy": [
     {
       "major": "드리퍼",
-      "count": 194,
+      "count": 195,
       "mediums": [
         {
           "medium": "HARIO",
@@ -1036,6 +1036,20 @@
           ]
         },
         {
+          "medium": "Sworksdesign",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "스웍스디자인 바텀리스 드리퍼 (Sworksdesign Bottomless)",
+              "id": "sworksdesign-bottomless-dripper"
+            },
+            {
+              "minor": "스워크스디자인 글라스 바텀리스 드리퍼 (Sworksdesign Glass Bottomless Dripper)",
+              "id": "sworksdesign-glass-bottomless-dripper"
+            }
+          ]
+        },
+        {
           "medium": "Torch",
           "count": 2,
           "minors": [
@@ -1270,16 +1284,6 @@
           ]
         },
         {
-          "medium": "Sworksdesign",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "스웍스디자인 바텀리스 드리퍼 (Sworksdesign Bottomless)",
-              "id": "sworksdesign-bottomless-dripper"
-            }
-          ]
-        },
-        {
           "medium": "Tricolate",
           "count": 1,
           "minors": [
@@ -1343,7 +1347,7 @@
     },
     {
       "major": "침출장비",
-      "count": 41,
+      "count": 42,
       "mediums": [
         {
           "medium": "AeroPress",
@@ -1616,12 +1620,22 @@
               "id": "walkure-bayreuth"
             }
           ]
+        },
+        {
+          "medium": "xBloom",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "엑스블룸 스튜디오 (xBloom Studio — 올인원 그라인더·브루어·저울)",
+              "id": "xbloom-studio"
+            }
+          ]
         }
       ]
     },
     {
       "major": "그라인더",
-      "count": 157,
+      "count": 163,
       "mediums": [
         {
           "medium": "TIMEMORE",
@@ -2145,7 +2159,7 @@
         },
         {
           "medium": "Orphan Espresso",
-          "count": 4,
+          "count": 5,
           "minors": [
             {
               "minor": "오펀 에스프레소 리도 OG (Orphan Espresso Lido OG 2.0)",
@@ -2162,6 +2176,32 @@
             {
               "minor": "오펀 에스프레소 스몰 (Orphan Espresso Smol)",
               "id": "orphan-espresso-smol"
+            },
+            {
+              "minor": "오펀 에스프레소 에이펙스 (Orphan Espresso Apex)",
+              "id": "orphan-espresso-apex"
+            }
+          ]
+        },
+        {
+          "medium": "KafaTek",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "카파텍 모노리스 코니컬 (KafaTek Monolith Conical — MC6)",
+              "id": "kafatek-monolith-conical"
+            },
+            {
+              "minor": "카파텍 모노리스 플랫 맥스 (KafaTek Monolith Flat MAX — MAX3)",
+              "id": "kafatek-monolith-flat-max"
+            },
+            {
+              "minor": "카파텍 모노리스 플랫 SDRM 타이탄 (KafaTek Monolith Titan SDRM Flat)",
+              "id": "kafatek-monolith-flat-sdrm"
+            },
+            {
+              "minor": "카파텍 M98V (KafaTek M98V — Monolith 98mm 버티컬 플랫)",
+              "id": "kafatek-m98v"
             }
           ]
         },
@@ -2490,6 +2530,16 @@
             {
               "minor": "바리아 VS3 2세대 (Varia VS3 Gen 2)",
               "id": "varia-vs3-gen2"
+            }
+          ]
+        },
+        {
+          "medium": "Versalab",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "버살라브 M4 (Versalab M4)",
+              "id": "versalab-m4"
             }
           ]
         },
@@ -2885,7 +2935,7 @@
     },
     {
       "major": "바스켓",
-      "count": 42,
+      "count": 45,
       "mediums": [
         {
           "medium": "Pesado",
@@ -3052,6 +3102,42 @@
           ]
         },
         {
+          "medium": "Normcore",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "노름코어 하이 익스트랙션 58mm 18g (Normcore HE 18g)",
+              "id": "normcore-he-18"
+            },
+            {
+              "minor": "노름코어 하이 익스트랙션 드롭릿 바스켓 58.5mm 18g",
+              "id": "normcore-he-droplet-58-18g"
+            },
+            {
+              "minor": "노름코어 컨벡스 빌렛 바스켓 (Normcore Convex Billet Portafilter Basket — Ø32mm 추출면)",
+              "id": "normcore-convex-billet-basket"
+            }
+          ]
+        },
+        {
+          "medium": "Sworksdesign",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "스워크스디자인 빌렛 바스켓 하이 플로우 58mm (Sworksdesign Billet Basket High Flow)",
+              "id": "sworksdesign-high-flow-58"
+            },
+            {
+              "minor": "스워크스디자인 컨벡스 빌렛 바스켓 (Sworksdesign Convex Billet Basket)",
+              "id": "sworksdesign-convex-billet-basket"
+            },
+            {
+              "minor": "스워크스디자인 테이퍼드 빌렛 바스켓 (Sworksdesign Tapered Billet Basket)",
+              "id": "sworksdesign-tapered-billet-basket"
+            }
+          ]
+        },
+        {
           "medium": "Bincoo",
           "count": 2,
           "minors": [
@@ -3094,36 +3180,12 @@
           ]
         },
         {
-          "medium": "Normcore",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "노름코어 하이 익스트랙션 58mm 18g (Normcore HE 18g)",
-              "id": "normcore-he-18"
-            },
-            {
-              "minor": "노름코어 하이 익스트랙션 드롭릿 바스켓 58.5mm 18g",
-              "id": "normcore-he-droplet-58-18g"
-            }
-          ]
-        },
-        {
           "medium": "Mischief Workshop",
           "count": 1,
           "minors": [
             {
               "minor": "미스치프 워크샵 골든 바스켓 스피릿 58mm (Mischief Golden Basket Spirit)",
               "id": "mischief-spirit-58"
-            }
-          ]
-        },
-        {
-          "medium": "Sworksdesign",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "스워크스디자인 빌렛 바스켓 하이 플로우 58mm (Sworksdesign Billet Basket High Flow)",
-              "id": "sworksdesign-high-flow-58"
             }
           ]
         }
@@ -3237,7 +3299,7 @@
     },
     {
       "major": "탬퍼",
-      "count": 36,
+      "count": 37,
       "mediums": [
         {
           "medium": "IKAPE",
@@ -3422,6 +3484,16 @@
             {
               "minor": "알리키스카페 30lb 정압 탬퍼 58mm (ALIKISSCAFE Calibrated Tamper)",
               "id": "alikisscafe-tamper-58"
+            }
+          ]
+        },
+        {
+          "medium": "Kopel Labs (DigiTamper)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "디지탬퍼 디지털 에스프레소 탬퍼 (DigiTamper — Kopel Labs)",
+              "id": "digitamper"
             }
           ]
         },
@@ -3853,7 +3925,7 @@
     },
     {
       "major": "포터필터",
-      "count": 9,
+      "count": 10,
       "mediums": [
         {
           "medium": "Weber Workshops",
@@ -3912,6 +3984,16 @@
             {
               "minor": "페사도 하이브리드 포터필터 E61 5mm (Hybrid Portafilter)",
               "id": "pesado-hybrid-portafilter-e61"
+            }
+          ]
+        },
+        {
+          "medium": "Normcore",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "노름코어 레이플랫 포터필터 (Normcore Lay-Flat Portafilter — 카본 파이버 핸들)",
+              "id": "normcore-lay-flat-portafilter"
             }
           ]
         }
@@ -4025,7 +4107,7 @@
     },
     {
       "major": "기타도구",
-      "count": 29,
+      "count": 30,
       "mediums": [
         {
           "medium": "SIBARIST",
@@ -4186,6 +4268,16 @@
             {
               "minor": "빙쿠 GYKF2471 모카포트 분배 툴 (Bincoo Moka Pot Distribution Tool)",
               "id": "bincoo-gykf2471-moka-tool"
+            }
+          ]
+        },
+        {
+          "medium": "Flair Espresso",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "플레어 이위저드 전기 밀크 스티머 (Flair eWizard Electric Milk Steamer — 110V)",
+              "id": "flair-ewizard"
             }
           ]
         },
@@ -10756,6 +10848,39 @@
       "search_text": "드리퍼 hario 하리오 × 노리타케 v60 透過 드리퍼 02 (hario×noritake v60 dripper 02) 노리타케 콜라보 02 (2026-06-11 발매) nr-vdc-02-hg / -hp / -lgb / -lgbe 햄프셔 골드(hg) 햄프셔 플래티나(hp) 레이스우드 골드 블루(lgb) 레이스우드 골드 베이지(lgbe) 햄프셔 골드(hg), 햄프셔 플래티나(hp), 레이스우드 골드 블루(lgb), 레이스우드 골드 베이지(lgbe) 02 (1~4컵) w140×d113×h98mm, 약 360g(개별박스 포함 435g) 파인 포슬린(자기) — 스리랑카 제 하리오 v60 02 필터 빠름 원뿔 60 하리오 스위치 베이스 호환 미확인 (v60 透過 드리퍼 표준 형상) hario × 노리타케(1904년 창립) 협업 v60 透過 드리퍼 02. 2026-06-11 발매(유통 표기), ¥13,200(세금 포함). 노리타케의 푸른빛 흰 자기·금彩·백성(白盛) 장식 4종. 필터 미포함. 출처: shop.hariocorp.co.jp/products/nr-vdc-02, tonya.co.jp(2026-06-11), coffee-station.jp(2026-06-07). 미확인"
     },
     {
+      "id": "sworksdesign-glass-bottomless-dripper",
+      "major": "드리퍼",
+      "medium": "Sworksdesign",
+      "minor": "스워크스디자인 글라스 바텀리스 드리퍼 (Sworksdesign Glass Bottomless Dripper)",
+      "name": "스워크스디자인 글라스 바텀리스 드리퍼 (Sworksdesign Glass Bottomless Dripper)",
+      "category": "드리퍼",
+      "brand": "Sworksdesign",
+      "generation_variant": "Glass Bottomless Dripper (붕규산 유리 수제 원뿔 · Ecozen 버전 $85의 유리 버전)",
+      "model_code": "미확인",
+      "colors": [
+        "투명 유리 · 밸브 블랙(실링 블랙 기본/레드 옵션)"
+      ],
+      "colors_text": "투명 유리 · 밸브 블랙(실링 블랙 기본/레드 옵션)",
+      "spec_size": "10~18g 1인분 · 155 플랫·웨이브 필터",
+      "material": "붕규산 유리(수제) · Delrin/Acetal 밸브 · 금속 스크린 6종",
+      "compatible_filters": "155 플랫 또는 155 웨이브 필터 (웨이브 100매 동봉)",
+      "flow_profile": "니들 밸브로 유량 조절 (분쇄가 굵으면 밸브를 닫아 늦춤 · 블랙 밸브에 레이저 눈금)",
+      "shape": "원뿔",
+      "angle_deg": "미확인",
+      "compatibility": "미확인 (155 플랫/웨이브 필터 기반)",
+      "img_side_slot": "assets/db/drippers/sworksdesign-glass-bottomless-dripper_side.png",
+      "img_top_slot": "assets/db/drippers/sworksdesign-glass-bottomless-dripper_top.png",
+      "notes": "Sworksdesign(미국) 공식 2026-12-29: $95 · 스왑 가능한 메탈 스크린 6종·155 웨이브 필터 100매 포함 · 바닥 고무 푸팅 · 밸브를 돌려(베이스 또는 브루어 회전) 흐름 조절. 기존 DB에 sworksdesign-bottomless-dripper(Ecozen·$85)만 등재 → 유리 버전 별도 등재 제안. 출처: sworksdesign.com/Glass-Bottomless-Dripper-p666323405.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/sworksdesign-glass-bottomless-dripper_side.png",
+        "top": "assets/db/drippers/sworksdesign-glass-bottomless-dripper_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "드리퍼 sworksdesign 스워크스디자인 글라스 바텀리스 드리퍼 (sworksdesign glass bottomless dripper) glass bottomless dripper (붕규산 유리 수제 원뿔 · ecozen 버전 $85의 유리 버전) 미확인 투명 유리 · 밸브 블랙(실링 블랙 기본/레드 옵션) 10~18g 1인분 · 155 플랫·웨이브 필터 붕규산 유리(수제) · delrin/acetal 밸브 · 금속 스크린 6종 155 플랫 또는 155 웨이브 필터 (웨이브 100매 동봉) 니들 밸브로 유량 조절 (분쇄가 굵으면 밸브를 닫아 늦춤 · 블랙 밸브에 레이저 눈금) 원뿔 미확인 (155 플랫/웨이브 필터 기반) sworksdesign(미국) 공식 2026-12-29: $95 · 스왑 가능한 메탈 스크린 6종·155 웨이브 필터 100매 포함 · 바닥 고무 푸팅 · 밸브를 돌려(베이스 또는 브루어 회전) 흐름 조절. 기존 db에 sworksdesign-bottomless-dripper(ecozen·$85)만 등재 → 유리 버전 별도 등재 제안. 출처: sworksdesign.com/glass-bottomless-dripper-p666323405."
+    },
+    {
       "id": "hario-v60-switch-02-glass",
       "major": "침출장비",
       "medium": "HARIO",
@@ -12150,6 +12275,39 @@
       "owned": false,
       "app_default": false,
       "search_text": "침출장비 mhw-3bomber 쓰리바머 프레시 아이스 드리퍼 (mhw-3bomber fresh ice dripper cold drip coffee maker) fresh ice dripper (2024-08 공개 · 국내 2024-11 표기 · 콜드 드립) fresh ice drip coffee maker 투명 블랙 투명, 블랙 약 400ml · 무게 약 620g pctg, sus304, pp, 실리콘 탈착식 고밀도 필터(내장) 정압 적하(일방향 배기 밸브)·정밀 유량 제어 밸브·적하 관찰창 콜드 드립 타워(적하식) 콜드 드립 전용 — 약 400ml 2024년 여름 공개·국내 2024-11 출시 표기. 일방향 배기 밸브로 적하 속도 저하 방지·정압 유지, 유량 제어 밸브·적하 관찰창, pctg·sus304, 탈착식 고밀도 필터. 400ml·620g. 공식가 €103.95(글로벌 us$90). 국내 84,900원(오늘의집). 출처: mhw3bomber.com/zh-cn/products/mhw-3bomber-fresh-ice-drip-coffee-maker, bomb3rglobal.com, 제조사 발표 블로그. 미확인"
+    },
+    {
+      "id": "xbloom-studio",
+      "major": "침출장비",
+      "medium": "xBloom",
+      "minor": "엑스블룸 스튜디오 (xBloom Studio — 올인원 그라인더·브루어·저울)",
+      "name": "엑스블룸 스튜디오 (xBloom Studio — 올인원 그라인더·브루어·저울)",
+      "category": "침출장비",
+      "brand": "xBloom",
+      "generation_variant": "Studio (2024~ · J15 · 5-in-1)",
+      "model_code": "J15",
+      "colors": [
+        "Midnight Black · Moonlight White · Sage Green · Twilight (국내 유통 4색)"
+      ],
+      "colors_text": "Midnight Black · Moonlight White · Sage Green · Twilight (국내 유통 4색)",
+      "spec_size": "170×204×426mm · 물탱크 946mL(32oz) · 5.1kg",
+      "material": "식품용 플라스틱·실리콘(BPA-free) · 스테인리스 · 알루미늄",
+      "compatible_filters": "전용 옴니 드리퍼(탈착 마그네틱) — 재이용 드리퍼용 종이 필터 규격 공식 미표기",
+      "flow_profile": "푸어 패턴 3종(centered·circular·spiral) · 유량 3.0~3.5mL/s (국내 유통 표기)",
+      "shape": "원형",
+      "angle_deg": "미확인",
+      "compatibility": "일체형(자체 브루어) — xPod NFC 레시피 카드 · 앱 · Autopilot/Copilot/Freesolo",
+      "img_side_slot": "assets/db/drippers/xbloom-studio_side.png",
+      "img_top_slot": "assets/db/drippers/xbloom-studio_top.png",
+      "notes": "xBloom(미국 캘리포니아) 공식 2026-12-29: 5-in-1(그라인더·브루어·티 브루어·0.1g 내장 저울·온수 디스펜서) · 48mm 코니컬 버(이오나이저·스위퍼) 80단계(18.75µm/step) · 60~120 RPM · 즉시 가열(나노필름 히팅 튜브) · 저울 최대 2000g(0.5~1000g 0.1g · 1000~2000g 1g) · Bluetooth 5.0 · 120V/60Hz 1400W(US 공식) ↔ 220-240V 1200W(국내 유통) · 2년 보증 · $599(국내 1,200,000원 · LG 홈스타일 2026-03 모델 · 카페뮤제오). 'Studio는 에스프레소 추출은 안 되고 에스프레소 분쇄도로 갈아줄 수는 있다'(공식 FAQ). 도징 5~18g(국내 유통 표기). 기존 침출장비(Aiden·Ratio·Ottomatic)와 같은 분류. 출처: xbloom.com/products/xbloom-studio, caffemuseo.co.kr goodsNo=36026.",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/xbloom-studio_side.png",
+        "top": "assets/db/drippers/xbloom-studio_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 xbloom 엑스블룸 스튜디오 (xbloom studio — 올인원 그라인더·브루어·저울) studio (2024~ · j15 · 5-in-1) j15 midnight black · moonlight white · sage green · twilight (국내 유통 4색) 170×204×426mm · 물탱크 946ml(32oz) · 5.1kg 식품용 플라스틱·실리콘(bpa-free) · 스테인리스 · 알루미늄 전용 옴니 드리퍼(탈착 마그네틱) — 재이용 드리퍼용 종이 필터 규격 공식 미표기 푸어 패턴 3종(centered·circular·spiral) · 유량 3.0~3.5ml/s (국내 유통 표기) 원형 미확인 일체형(자체 브루어) — xpod nfc 레시피 카드 · 앱 · autopilot/copilot/freesolo xbloom(미국 캘리포니아) 공식 2026-12-29: 5-in-1(그라인더·브루어·티 브루어·0.1g 내장 저울·온수 디스펜서) · 48mm 코니컬 버(이오나이저·스위퍼) 80단계(18.75µm/step) · 60~120 rpm · 즉시 가열(나노필름 히팅 튜브) · 저울 최대 2000g(0.5~1000g 0.1g · 1000~2000g 1g) · bluetooth 5.0 · 120v/60hz 1400w(us 공식) ↔ 220-240v 1200w(국내 유통) · 2년 보증 · $599(국내 1,200,000원 · lg 홈스타일 2026-03 모델 · 카페뮤제오). 'studio는 에스프레소 추출은 안 되고 에스프레소 분쇄도로 갈아줄 수는 있다'(공식 faq). 도징 5~18g(국내 유통 표기). 기존 침출장비(aiden·ratio·ottomatic)와 같은 분류. 출처: xbloom.com/products/xbloom-studio, caffemuseo.co.kr goodsno=36026."
     },
     {
       "id": "mahlkonig-x64-sd",
@@ -15592,7 +15750,7 @@
       "micron_per_step": "5",
       "espresso_range": "CORE 버로 에스프레소~푸어오버",
       "brew_range": "CORE 전 구간 / ULTRA 필터 특화(에스프레소 부적합)",
-      "notes": "315~385W 가변속, 13.5kg, 235×245×459mm, 90~240V. 버 교체·청소 후에도 세팅 유지(자석 챔버), 이오나이저·바이브톤·통합 빈 피더. ULTRA는 미분을 극단적으로 줄인 필터 전용(SSP 제작). 미국 US$4,450. ※ 2026-12 기준 공식 스토어: EG-1(신형 재설계) $4,450 / EG-1 Mk.3 Renewed $3,600(정가 $3,960) 병행 판매. 라인업: The Key Mk.2 $1,999 · The HG-2 $1,560 · The SG-1 $54,749(Sold Out).",
+      "notes": "315~385W 가변속, 13.5kg, 235×245×459mm, 90~240V. 버 교체·청소 후에도 세팅 유지(자석 챔버), 이오나이저·바이브톤·통합 빈 피더. ULTRA는 미분을 극단적으로 줄인 필터 전용(SSP 제작). 미국 US$4,450. ※ 2026-12 기준 공식 스토어: EG-1(신형 재설계) $4,450 / EG-1 Mk.3 Renewed $3,600(정가 $3,960) 병행 판매. 라인업: The Key Mk.2 $1,999 · The HG-2 $1,560 · The SG-1 $54,749(Sold Out). 2026-12-29 공식 스토어 확인: 재설계 EG-1 현재가 $4,570 (CORE 버 기본 장착 · Bean Feeder 포함 · 3~4주 배송). 2026-10 발표 당시 $4,450 → $4,570 인상. Mk.3 Renewed $3,600 병행.",
       "ble_support": "",
       "ble_protocol": "",
       "adjust_style": "외부 다이얼",
@@ -15631,7 +15789,7 @@
       "owned": false,
       "app_default": false,
       "grind": {"notation":"dial","unit":"버록 기준 눈금","range_um":"0 – 1400","step_um":"5","source":"Honest Coffee Guide 'weber-eg-1' 분쇄도표","url":"https://honestcoffeeguide.com/weber-workshops-eg-1-grind-settings/","note":"","methods":{"turkish":{"u":["+0.8","+4.4"],"n":[0.8,4.4],"um":[40,220],"notation":"plus"},"espresso":{"u":["+3.6","+7.6"],"n":[3.6,7.6],"um":[180,380],"notation":"plus"},"moka":{"u":["+7.2","+13.2"],"n":[7.2,13.2],"um":[360,660],"notation":"plus"},"aeropress":{"u":["+6.4","+19.2"],"n":[6.4,19.2],"um":[320,960],"notation":"plus"},"pourover":{"u":["+8.2","+18.6"],"n":[8.2,18.6],"um":[410,930],"notation":"plus"},"french_press":{"u":["+13.8","+26"],"n":[13.8,26.0],"um":[690,1300],"notation":"plus"},"cold_brew":{"u":["+16","+28"],"n":[16.0,28.0],"um":[800,1400],"notation":"plus"},"v60":{"u":["+8","+14"],"n":[8.0,14.0],"um":[400,700],"notation":"plus"}}},
-      "search_text": "그라인더 weber workshops 웨버 eg-1 (weber workshops eg-1 mk.3) eg-1 mk.3 (core·ultra 버 선택) eg-1 mk.3 미확인 전동 플랫 80mm (core / ssp ultra, 자석 장착) 알루미늄·스테인리스 하우징 스텝(5µm/스텝, 다이얼) 5 core 버로 에스프레소~푸어오버 core 전 구간 / ultra 필터 특화(에스프레소 부적합) 315~385w 가변속, 13.5kg, 235×245×459mm, 90~240v. 버 교체·청소 후에도 세팅 유지(자석 챔버), 이오나이저·바이브톤·통합 빈 피더. ultra는 미분을 극단적으로 줄인 필터 전용(ssp 제작). 미국 us$4,450. ※ 2026-12 기준 공식 스토어: eg-1(신형 재설계) $4,450 / eg-1 mk.3 renewed $3,600(정가 $3,960) 병행 판매. 라인업: the key mk.2 $1,999 · the hg-2 $1,560 · the sg-1 $54,749(sold out). 외부 다이얼 0 1 미검증 2026-12-22 false"
+      "search_text": "그라인더 weber workshops 웨버 eg-1 (weber workshops eg-1 mk.3) eg-1 mk.3 (core·ultra 버 선택) eg-1 mk.3 미확인 전동 플랫 80mm (core / ssp ultra, 자석 장착) 알루미늄·스테인리스 하우징 스텝(5µm/스텝, 다이얼) 5 core 버로 에스프레소~푸어오버 core 전 구간 / ultra 필터 특화(에스프레소 부적합) 315~385w 가변속, 13.5kg, 235×245×459mm, 90~240v. 버 교체·청소 후에도 세팅 유지(자석 챔버), 이오나이저·바이브톤·통합 빈 피더. ultra는 미분을 극단적으로 줄인 필터 전용(ssp 제작). 미국 us$4,450. ※ 2026-12 기준 공식 스토어: eg-1(신형 재설계) $4,450 / eg-1 mk.3 renewed $3,600(정가 $3,960) 병행 판매. 라인업: the key mk.2 $1,999 · the hg-2 $1,560 · the sg-1 $54,749(sold out). 2026-12-29 공식 스토어 확인: 재설계 eg-1 현재가 $4,570 (core 버 기본 장착 · bean feeder 포함 · 3~4주 배송). 2026-10 발표 당시 $4,450 → $4,570 인상. mk.3 renewed $3,600 병행. 외부 다이얼 0 1 미검증 2026-12-22 false"
     },
     {
       "id": "weber-key-mk2",
@@ -21829,6 +21987,360 @@
       "search_text": "그라인더 mahlkönig 말코닉 e64 ws (mahlkönig e64 ws espresso home grinder — grind-by-weight) e64 ws (mahlkönig home 첫 에스프레소 홈 그라인더 · 2025-11 발표) e64 ws 매트 블랙 매트 화이트 매트 블랙, 매트 화이트 전동 플랫 64mm 스페셜 스틸(special steel) 미확인 전자식 버 위치 조절 — disc distance detection (ddd) µm 단위 · 1n~3레시피 저장 · 변경 시 자동 이동 전자식 ddd 전자식 µm 단위(제조사 µm 스텝 수치 미공개) 미확인 (제조사 수치 도표 없음; grind-by-weight ~0.1g · grind-by-sync 자동 조정) 미확인 (에스프레소 홈 전용 — 2~3.5 g/s fine~coarse) 없음 mahlkönig(스위스/독일 hemro) 공식 2026-12-28 확인. 200w · 공회전 1950rpm · 220-240v/120v/100v · 평균 2~3.5 g/s(에스프레소 최소 3 g/s) · 호퍼 약 250g · 15.4×39×21.8cm(호퍼 포함) · 5.8kg(총 8.5kg) · 내장 체중계 grind-by-weight(약 0.1g) · grind-by-sync(wi-fi 2.4ghz·mahlkönig sync 앱·xenia/동기화 기기와 자동 조절) · 구형 분쇄 프로파일 3개 · 볼조인트 스파우트 · 앰비언트 led · 2025-11-04 발표(미국). 0 2 미검증 공식 페이지에서 64mm 스틸 버·200w·1950rpm·250g·5.8kg·grind-by-weight·ddd·sync 확인. 분쇄 범위표 없음 → 7단계 미확인. 2026-12-28 false"
     },
     {
+      "id": "kafatek-monolith-conical",
+      "major": "그라인더",
+      "medium": "KafaTek",
+      "minor": "카파텍 모노리스 코니컬 (KafaTek Monolith Conical — MC6)",
+      "name": "카파텍 모노리스 코니컬 (KafaTek Monolith Conical — MC6)",
+      "category": "그라인더",
+      "brand": "KafaTek",
+      "generation_variant": "Monolith Conical (MC6 · 71mm Shurikone 듀얼 코니컬 · 2027-03 배치 예약 판매) / 별도 'Monolith Conical v4 Classic' $1,750 현행 판매",
+      "model_code": "Monolith Conical (71mm Titan Conical / MC6)",
+      "colors": [],
+      "colors_text": "미확인 (공식 제품 페이지 색상 표기 없음; v4 Classic 은 올블랙)",
+      "type": "전동",
+      "burr_type_mm": "코니컬 71mm Shurikone (듀얼 코니컬 2단 · 71mm 팬케이크 프리크러셔 + 71mm Shurikone)",
+      "material": "미확인",
+      "step_unit": "스텝리스 (깔때기 회전 조절 · 락 없음)",
+      "adjust_style": "상단 조절식",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 수치형 분쇄도 도표 없음)",
+      "brew_range": "미확인 (제조사 수치형 분쇄도 도표 없음)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "KafaTek 공식 제품 페이지 — 수치형 7단계 도표 없음(스텝리스 · 중~다크 로스트 에스프레소용 설계)",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kafatek-monolith-conical_side.png",
+      "notes": "KafaTek(미국 워싱턴주 벨뷰 · 자체 설계·가공) 공식 2026-12-29 확인. 71mm Shurikone 듀얼 코니컬(2단) · 10~200 RPM 가변 · 스텝리스(깔때기 회전) · 높이 약 370mm · 약 10.9kg · 베이스 204×153mm · 110–127V 또는 220–240V 50/60Hz · 40,000시간 정격 브러시리스 DC 모터 · SKF 베어링 · Thwacker(잔량 털기) · 짧은 출구 슈트 · 12개월 비상업 보증. WDT·RDT 스프레이·58mm 도징 퍼널·Mr Puff·110V 케이블 동봉. 가격: 베이스 $2,550(예약금 $1,100 + 잔금 $1,450 · 2027-01 제조 배치 · 2027-03 배치 예약 열림; 발송일 미확정). 별도 'Monolith Conical v4 Classic' $1,750(71mm Mazzer 186c 버 · 단일 속도 110RPM · 30 lbs · 14×12×18in · 110V 전용 · 올블랙 · 2025-02 출시 · 추후 Shurikone 업그레이드 가능). DB에 KafaTek 브랜드 자체가 없음. 출처: kafatek.com/grinders/monolith-conical/, kafatek.com/product/monolith-conical-grinder-deposit/, kafatek.com/product/mc4-classic/.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 3,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지·예약 페이지 확인(버 71mm Shurikone · 10~200 RPM · 약 10.9kg · 370mm · $2,550/$1,750). 분쇄도 수치표 없음 → 7단계 미확인. 독립 실사용 출처 미수집.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kafatek.com/grinders/monolith-conical/","domain":"kafatek.com","kind":"제조사 공식","source":"KafaTek Monolith Conical"},{"url":"https://kafatek.com/product/monolith-conical-grinder-deposit/","domain":"kafatek.com","kind":"제조사 공식(예약)","source":"Monolith 71mm Titan Conical Deposit"},{"url":"https://kafatek.com/product/mc4-classic/","domain":"kafatek.com","kind":"제조사 공식(v4 Classic)","source":"Monolith Conical v4 Classic"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kafatek-monolith-conical_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kafatek 카파텍 모노리스 코니컬 (kafatek monolith conical — mc6) monolith conical (mc6 · 71mm shurikone 듀얼 코니컬 · 2027-03 배치 예약 판매) / 별도 'monolith conical v4 classic' $1,750 현행 판매 monolith conical (71mm titan conical / mc6) 미확인 (공식 제품 페이지 색상 표기 없음; v4 classic 은 올블랙) 전동 코니컬 71mm shurikone (듀얼 코니컬 2단 · 71mm 팬케이크 프리크러셔 + 71mm shurikone) 미확인 스텝리스 (깔때기 회전 조절 · 락 없음) 상단 조절식 미확인(스텝리스) 미확인 (제조사 수치형 분쇄도 도표 없음) 없음 kafatek(미국 워싱턴주 벨뷰 · 자체 설계·가공) 공식 2026-12-29 확인. 71mm shurikone 듀얼 코니컬(2단) · 10~200 rpm 가변 · 스텝리스(깔때기 회전) · 높이 약 370mm · 약 10.9kg · 베이스 204×153mm · 110–127v 또는 220–240v 50/60hz · 40,000시간 정격 브러시리스 dc 모터 · skf 베어링 · thwacker(잔량 털기) · 짧은 출구 슈트 · 12개월 비상업 보증. wdt·rdt 스프레이·58mm 도징 퍼널·mr puff·110v 케이블 동봉. 가격: 베이스 $2,550(예약금 $1,100 + 잔금 $1,450 · 2027-01 제조 배치 · 2027-03 배치 예약 열림; 발송일 미확정). 별도 'monolith conical v4 classic' $1,750(71mm mazzer 186c 버 · 단일 속도 110rpm · 30 lbs · 14×12×18in · 110v 전용 · 올블랙 · 2025-02 출시 · 추후 shurikone 업그레이드 가능). db에 kafatek 브랜드 자체가 없음. 출처: kafatek.com/grinders/monolith-conical/, kafatek.com/product/monolith-conical-grinder-deposit/, kafatek.com/product/mc4-classic/. 0 3 미검증 공식 페이지·예약 페이지 확인(버 71mm shurikone · 10~200 rpm · 약 10.9kg · 370mm · $2,550/$1,750). 분쇄도 수치표 없음 → 7단계 미확인. 독립 실사용 출처 미수집. 2026-12-29 false"
+    },
+    {
+      "id": "kafatek-monolith-flat-max",
+      "major": "그라인더",
+      "medium": "KafaTek",
+      "minor": "카파텍 모노리스 플랫 맥스 (KafaTek Monolith Flat MAX — MAX3)",
+      "name": "카파텍 모노리스 플랫 맥스 (KafaTek Monolith Flat MAX — MAX3)",
+      "category": "그라인더",
+      "brand": "KafaTek",
+      "generation_variant": "Monolith Flat MAX (MAX3 · 98mm Alpha-coated blind Shuriken · 2단 · 2027-03 배치 예약)",
+      "model_code": "Monolith Flat MAX (MAX3)",
+      "colors": [],
+      "colors_text": "미확인 (공식 페이지 색상 표기 없음)",
+      "type": "전동",
+      "burr_type_mm": "플랫 98mm Alpha-coated blind Shuriken (+ 코니컬 팬케이크 프리크러셔 · 2단 그라인딩)",
+      "material": "미확인",
+      "step_unit": "스텝리스·락리스 (Stepless and lockless)",
+      "adjust_style": "미확인",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (제조사 수치형 분쇄도 도표 없음 · 라이트 로스트 에스프레소용 설계)",
+      "brew_range": "미확인",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "KafaTek 공식 제품 페이지 — 수치형 7단계 도표 없음(스텝리스·락리스)",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kafatek-monolith-flat-max_side.png",
+      "notes": "KafaTek 공식 2026-12-29 확인. 98mm Alpha-coated blind Shuriken 플랫 버 + 코니컬 팬케이크 프리크러셔(2단) · 22~400 RPM 가변 · 190×220×406mm · 14.52kg · 110–127V 또는 220–240V 50/60Hz · 스텝리스·락리스 · 핵심 부품 공차 ±0.005mm · 40,000시간 정격 브러시리스 DC 모터 · SKF 베어링 · Thwacker · 12개월 비상업 보증. WDT·RDT 스프레이·58mm 도징 퍼널·Mr Puff 동봉. 가격: 베이스 $3,700(예약금 $1,450 + 잔금 $2,250 · 2027-01 제조 배치; 예약 페이지 제목은 'MAX3 · March 2027'). 라이트 로스트 중심 설계, 중·다크에는 SDRM/Conical 안내. 출처: kafatek.com/grinders/monolith-flat-max/, kafatek.com/product/monolith-max-grinder-deposit/.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지·예약 페이지 확인(98mm Shuriken · 22~400 RPM · 14.52kg · 190×220×406mm · $3,700). 가격은 2026-10 DCN 보도 $4,450와 상충 → 공식 $3,700 채택. 분쇄도 수치표 없음 → 7단계 미확인.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 스텝리스·락리스."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kafatek.com/grinders/monolith-flat-max/","domain":"kafatek.com","kind":"제조사 공식","source":"KafaTek Monolith Flat MAX"},{"url":"https://kafatek.com/product/monolith-max-grinder-deposit/","domain":"kafatek.com","kind":"제조사 공식(예약)","source":"Monolith MAX3 Flat Burr Grinder Deposit"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kafatek-monolith-flat-max_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kafatek 카파텍 모노리스 플랫 맥스 (kafatek monolith flat max — max3) monolith flat max (max3 · 98mm alpha-coated blind shuriken · 2단 · 2027-03 배치 예약) monolith flat max (max3) 미확인 (공식 페이지 색상 표기 없음) 전동 플랫 98mm alpha-coated blind shuriken (+ 코니컬 팬케이크 프리크러셔 · 2단 그라인딩) 미확인 스텝리스·락리스 (stepless and lockless) 미확인(스텝리스) 미확인 (제조사 수치형 분쇄도 도표 없음 · 라이트 로스트 에스프레소용 설계) 없음 kafatek 공식 2026-12-29 확인. 98mm alpha-coated blind shuriken 플랫 버 + 코니컬 팬케이크 프리크러셔(2단) · 22~400 rpm 가변 · 190×220×406mm · 14.52kg · 110–127v 또는 220–240v 50/60hz · 스텝리스·락리스 · 핵심 부품 공차 ±0.005mm · 40,000시간 정격 브러시리스 dc 모터 · skf 베어링 · thwacker · 12개월 비상업 보증. wdt·rdt 스프레이·58mm 도징 퍼널·mr puff 동봉. 가격: 베이스 $3,700(예약금 $1,450 + 잔금 $2,250 · 2027-01 제조 배치; 예약 페이지 제목은 'max3 · march 2027'). 라이트 로스트 중심 설계, 중·다크에는 sdrm/conical 안내. 출처: kafatek.com/grinders/monolith-flat-max/, kafatek.com/product/monolith-max-grinder-deposit/. 0 2 미검증 공식 페이지·예약 페이지 확인(98mm shuriken · 22~400 rpm · 14.52kg · 190×220×406mm · $3,700). 가격은 2026-10 dcn 보도 $4,450와 상충 → 공식 $3,700 채택. 분쇄도 수치표 없음 → 7단계 미확인. 2026-12-29 false"
+    },
+    {
+      "id": "kafatek-monolith-flat-sdrm",
+      "major": "그라인더",
+      "medium": "KafaTek",
+      "minor": "카파텍 모노리스 플랫 SDRM 타이탄 (KafaTek Monolith Titan SDRM Flat)",
+      "name": "카파텍 모노리스 플랫 SDRM 타이탄 (KafaTek Monolith Titan SDRM Flat)",
+      "category": "그라인더",
+      "brand": "KafaTek",
+      "generation_variant": "Monolith Flat SDRM (Titan SDRM · 80mm Alpha Shuriken · 2027-03 배치 예약)",
+      "model_code": "Monolith Flat SDRM (Titan SDRM)",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 80mm Alpha Shuriken",
+      "material": "미확인",
+      "step_unit": "미확인 (공개 예약 페이지 미표기)",
+      "adjust_style": "미확인",
+      "micron_per_step": "미확인",
+      "espresso_range": "미확인",
+      "brew_range": "미확인",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "KafaTek 공식 예약 페이지 — 분쇄도 도표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kafatek-monolith-flat-sdrm_side.png",
+      "notes": "KafaTek 공식 예약 페이지 2026-12-29 확인: 80mm Alpha Shuriken 플랫 버 · 베이스 $2,750(예약금 $1,500 + 잔금 $1,250 · 2027-01 제조 배치 · 예약 페이지 제목 'March 2027') · 58mm 바스켓용 액세서리 포함. RPM·무게·치수·조절 방식 등 상세 스펙은 공개 페이지에 미표기 → 미확인. KafaTek 안내: 중~다크 로스트에는 Flat SDRM 또는 Conical이 다른 표현을 낸다고 소개.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "예약 페이지만 확인(80mm Alpha Shuriken · $2,750). 상세 스펙 미공개 → 미확인 다수. 후속 확인 필요.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 공개 상세 스펙 미표기."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kafatek.com/product/monolith-sdrm-grinder-deposit/","domain":"kafatek.com","kind":"제조사 공식(예약)","source":"Monolith Titan SDRM Flat Burr Grinder Deposit"},{"url":"https://kafatek.com/product-category/grinders/","domain":"kafatek.com","kind":"제조사 공식(목록)","source":"KafaTek Grinders"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kafatek-monolith-flat-sdrm_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kafatek 카파텍 모노리스 플랫 sdrm 타이탄 (kafatek monolith titan sdrm flat) monolith flat sdrm (titan sdrm · 80mm alpha shuriken · 2027-03 배치 예약) monolith flat sdrm (titan sdrm) 미확인 전동 플랫 80mm alpha shuriken 미확인 (공개 예약 페이지 미표기) 없음 kafatek 공식 예약 페이지 2026-12-29 확인: 80mm alpha shuriken 플랫 버 · 베이스 $2,750(예약금 $1,500 + 잔금 $1,250 · 2027-01 제조 배치 · 예약 페이지 제목 'march 2027') · 58mm 바스켓용 액세서리 포함. rpm·무게·치수·조절 방식 등 상세 스펙은 공개 페이지에 미표기 → 미확인. kafatek 안내: 중~다크 로스트에는 flat sdrm 또는 conical이 다른 표현을 낸다고 소개. 0 2 미검증 예약 페이지만 확인(80mm alpha shuriken · $2,750). 상세 스펙 미공개 → 미확인 다수. 후속 확인 필요. 2026-12-29 false"
+    },
+    {
+      "id": "kafatek-m98v",
+      "major": "그라인더",
+      "medium": "KafaTek",
+      "minor": "카파텍 M98V (KafaTek M98V — Monolith 98mm 버티컬 플랫)",
+      "name": "카파텍 M98V (KafaTek M98V — Monolith 98mm 버티컬 플랫)",
+      "category": "그라인더",
+      "brand": "KafaTek",
+      "generation_variant": "M98V (98mm blind Shuriken CR v4 · 버티컬 플랫 · 브루/푸어오버용 · 2027 제작 주문)",
+      "model_code": "M98V",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 98mm blind Shuriken CR v4 (수직 버티컬)",
+      "material": "미확인",
+      "step_unit": "미확인 (공개 예약 페이지 미표기)",
+      "adjust_style": "미확인",
+      "micron_per_step": "미확인",
+      "espresso_range": "미확인 (제조사: 브루/푸어오버용 설계)",
+      "brew_range": "미확인",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "KafaTek 공식 예약 페이지 — 분쇄도 도표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/kafatek-m98v_side.png",
+      "notes": "KafaTek 공식 예약 페이지 2026-12-29 확인: 98mm blind Shuriken CR v4 버티컬 플랫 · 브루/푸어오버 그라인더 · 베이스 $4,200(예약금 $2,200 + 잔금 $2,000 · 2027년 제작 주문 · 통상 리드타임 8~12주) · 캐치 컵·스몰 호퍼·호퍼 리드 포함. RPM·무게·치수·조절 방식 공개 페이지 미표기 → 미확인.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "예약 페이지만 확인(98mm Shuriken CR v4 · $4,200). 상세 스펙 미공개 → 미확인 다수. 후속 확인 필요.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://kafatek.com/product/m98v-grinder-deposit/","domain":"kafatek.com","kind":"제조사 공식(예약)","source":"M98V – Monolith 98mm Vertical Flat Burr Grinder Deposit"},{"url":"https://kafatek.com/product-category/grinders/","domain":"kafatek.com","kind":"제조사 공식(목록)","source":"KafaTek Grinders"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/kafatek-m98v_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 kafatek 카파텍 m98v (kafatek m98v — monolith 98mm 버티컬 플랫) m98v (98mm blind shuriken cr v4 · 버티컬 플랫 · 브루/푸어오버용 · 2027 제작 주문) m98v 미확인 전동 플랫 98mm blind shuriken cr v4 (수직 버티컬) 미확인 (공개 예약 페이지 미표기) 미확인 (제조사: 브루/푸어오버용 설계) 없음 kafatek 공식 예약 페이지 2026-12-29 확인: 98mm blind shuriken cr v4 버티컬 플랫 · 브루/푸어오버 그라인더 · 베이스 $4,200(예약금 $2,200 + 잔금 $2,000 · 2027년 제작 주문 · 통상 리드타임 8~12주) · 캐치 컵·스몰 호퍼·호퍼 리드 포함. rpm·무게·치수·조절 방식 공개 페이지 미표기 → 미확인. 0 2 미검증 예약 페이지만 확인(98mm shuriken cr v4 · $4,200). 상세 스펙 미공개 → 미확인 다수. 후속 확인 필요. 2026-12-29 false"
+    },
+    {
+      "id": "versalab-m4",
+      "major": "그라인더",
+      "medium": "Versalab",
+      "minor": "버살라브 M4 (Versalab M4)",
+      "name": "버살라브 M4 (Versalab M4)",
+      "category": "그라인더",
+      "brand": "Versalab",
+      "generation_variant": "M4 (2019~ · M3 업그레이드 키트 $525 별매)",
+      "model_code": "Versalab M4",
+      "colors": [],
+      "colors_text": "미확인 (공식 페이지 색상 표기 없음)",
+      "type": "전동",
+      "burr_type_mm": "코니컬 + 플랫 68mm 복합 (SSP D2 공구강 버 · 총 분쇄 경로 40.6mm ≈ 96mm+ 플랫 등가)",
+      "material": "미확인",
+      "step_unit": "스텝리스 (상단 깔때기 회전 · ∞ 가변 · 약 0.00005in ≈ 1.3µm)",
+      "adjust_style": "상단 조절식",
+      "micron_per_step": "약 1.3µm (0.00005in · 제조사 표기)",
+      "espresso_range": "미확인 (제조사 수치형 도표 없음)",
+      "brew_range": "미확인 (제조사: 터키쉬·프렌치프레스 분쇄도 가능하나 수치 없음)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Versalab 공식 GRINDER 페이지 — 수치형 7단계 도표 없음",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/versalab-m4_side.png",
+      "notes": "Versalab(미국 뉴멕시코 알버커키 · 부품은 항공·방위 가공업체 제작) 공식 2026-12-29 확인. DC 모터 500 rpm(연혁 항목에 2019년 '480 rpm' 표기 — 상충) · 37 lbs(약 16.8kg) · 6×13×8in(호퍼 제외 · 1kg 호퍼 장착 시 높이 25¾in) · 115–240V 50/60Hz · 공장 인도(FOB 뉴멕시코) · 주문 제작·반품 불가 · 1년 보증. 가격: 그라인더 $3,480 / 포터필터 홀더 포함 $3,665 (2019년 출시 당시 $2,970 — 가격 인상). 1kg 도징 호퍼 $475 / ½·1lb $495 / 도징 링 세트 $92 / 상단 깔때기 리드 $28. SPSS③(SSP) 버 표준. ‘2005년 첫 싱글도징 에스프레소 그라인더’ 자칭. 출처: versalab.com/GRINDER, home-barista.com/marketplace/versalab-m4-t57621.html(제조사 게시 2019).",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(복합 버 68mm 플랫+코니컬 · 500rpm · 37 lbs · $3,480/$3,665). 분쇄도 수치표 없음 → 7단계 미확인. 독립 실사용 출처 미수집.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://versalab.com/GRINDER","domain":"versalab.com","kind":"제조사 공식","source":"Versalab GRINDER (M4)"},{"url":"https://www.home-barista.com/marketplace/versalab-m4-t57621.html","domain":"www.home-barista.com","kind":"제조사 게시글(2019)","source":"Versalab M4 — Marketplace"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/versalab-m4_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 versalab 버살라브 m4 (versalab m4) m4 (2019~ · m3 업그레이드 키트 $525 별매) versalab m4 미확인 (공식 페이지 색상 표기 없음) 전동 코니컬 + 플랫 68mm 복합 (ssp d2 공구강 버 · 총 분쇄 경로 40.6mm ≈ 96mm+ 플랫 등가) 미확인 스텝리스 (상단 깔때기 회전 · ∞ 가변 · 약 0.00005in ≈ 1.3µm) 상단 조절식 약 1.3µm (0.00005in · 제조사 표기) 미확인 (제조사 수치형 도표 없음) 미확인 (제조사: 터키쉬·프렌치프레스 분쇄도 가능하나 수치 없음) 없음 versalab(미국 뉴멕시코 알버커키 · 부품은 항공·방위 가공업체 제작) 공식 2026-12-29 확인. dc 모터 500 rpm(연혁 항목에 2019년 '480 rpm' 표기 — 상충) · 37 lbs(약 16.8kg) · 6×13×8in(호퍼 제외 · 1kg 호퍼 장착 시 높이 25¾in) · 115–240v 50/60hz · 공장 인도(fob 뉴멕시코) · 주문 제작·반품 불가 · 1년 보증. 가격: 그라인더 $3,480 / 포터필터 홀더 포함 $3,665 (2019년 출시 당시 $2,970 — 가격 인상). 1kg 도징 호퍼 $475 / ½·1lb $495 / 도징 링 세트 $92 / 상단 깔때기 리드 $28. spss③(ssp) 버 표준. ‘2005년 첫 싱글도징 에스프레소 그라인더’ 자칭. 출처: versalab.com/grinder, home-barista.com/marketplace/versalab-m4-t57621.html(제조사 게시 2019). 0 2 미검증 공식 페이지 확인(복합 버 68mm 플랫+코니컬 · 500rpm · 37 lbs · $3,480/$3,665). 분쇄도 수치표 없음 → 7단계 미확인. 독립 실사용 출처 미수집. 2026-12-29 false"
+    },
+    {
+      "id": "orphan-espresso-apex",
+      "major": "그라인더",
+      "medium": "Orphan Espresso",
+      "minor": "오펀 에스프레소 에이펙스 (Orphan Espresso Apex)",
+      "name": "오펀 에스프레소 에이펙스 (Orphan Espresso Apex)",
+      "category": "그라인더",
+      "brand": "Orphan Espresso",
+      "generation_variant": "Apex (현행 OE 핸드 그라인더 5종 최상위 · 좌/우손 버전)",
+      "model_code": "Apex (OE-AP)",
+      "colors": [],
+      "colors_text": "미확인 (공식 페이지 텍스트 미표기)",
+      "type": "핸드",
+      "burr_type_mm": "플랫 75mm",
+      "material": "미확인",
+      "step_unit": "상단 슬라이더 조절 (스텝리스)",
+      "adjust_style": "상단 조절식",
+      "micron_per_step": "미확인(스텝리스)",
+      "espresso_range": "미확인 (2차: 에스프레소·터키쉬 부적합 · 필터용 설계)",
+      "brew_range": "미확인",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Orphan Espresso 공식 제품 페이지 — 가격·버 외 상세 스펙 미표기",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/orphan-espresso-apex_side.png",
+      "notes": "Orphan Espresso(미국 아이다호) 공식 2026-12-29 확인: $495(정가)/$445(세일 10%) · 품절 아님(In Stock). 공식 핸드 그라인더 목록(Smol·Lido OG 2.0·Fixie·OE LIDO·Apex) 중 최상위. 75mm 플랫 버·4배 감속 기어·상단 슬라이더 조절·좌/우손 버전은 2차(CoffeeGeek 2026-07-22) · 공식 페이지 본문에는 미표기 → 미확인 다수. 별매: Apex Air Blower·Apex Burr Cover·Apex Funnel·Apex Hopper Lid. 12-22 회차에 Lido OG·Lido Basic·Fixie·Smol을 등재했으나 Apex·Pharos 2.0은 미조사였음. Pharos 2.0은 현행 핸드 그라인더 목록에 없음(레거시) → watchlist.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지는 가격($495/$445)·재고만 확인. 75mm 플랫·4배 감속·상단 슬라이더는 2차(CoffeeGeek) → 공식 매뉴얼 확인 필요.",
+      "modified_date": "2026-12-29",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인","brew_range":"미확인"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.orphanespresso.com/apex-manual-coffee-grinder","domain":"www.orphanespresso.com","kind":"제조사 공식","source":"Apex Manual Coffee Grinder"},{"url":"https://www.orphanespresso.com/orphan-espresso-hand-coffee-grinders","domain":"www.orphanespresso.com","kind":"제조사 공식(목록)","source":"OE Hand Coffee Grinders (5종)"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/orphan-espresso-apex_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 orphan espresso 오펀 에스프레소 에이펙스 (orphan espresso apex) apex (현행 oe 핸드 그라인더 5종 최상위 · 좌/우손 버전) apex (oe-ap) 미확인 (공식 페이지 텍스트 미표기) 핸드 플랫 75mm 미확인 상단 슬라이더 조절 (스텝리스) 상단 조절식 미확인(스텝리스) 미확인 (2차: 에스프레소·터키쉬 부적합 · 필터용 설계) 없음 orphan espresso(미국 아이다호) 공식 2026-12-29 확인: $495(정가)/$445(세일 10%) · 품절 아님(in stock). 공식 핸드 그라인더 목록(smol·lido og 2.0·fixie·oe lido·apex) 중 최상위. 75mm 플랫 버·4배 감속 기어·상단 슬라이더 조절·좌/우손 버전은 2차(coffeegeek 2026-07-22) · 공식 페이지 본문에는 미표기 → 미확인 다수. 별매: apex air blower·apex burr cover·apex funnel·apex hopper lid. 12-22 회차에 lido og·lido basic·fixie·smol을 등재했으나 apex·pharos 2.0은 미조사였음. pharos 2.0은 현행 핸드 그라인더 목록에 없음(레거시) → watchlist. 0 2 미검증 공식 페이지는 가격($495/$445)·재고만 확인. 75mm 플랫·4배 감속·상단 슬라이더는 2차(coffeegeek) → 공식 매뉴얼 확인 필요. 2026-12-29 false"
+    },
+    {
       "id": "ikape-alkaid-i9",
       "major": "수동머신",
       "medium": "IKAPE",
@@ -24472,6 +24984,87 @@
       "search_text": "바스켓 mhw-3bomber 쓰리바머 dh 필터 바스켓 58mm (mhw-3bomber dh filter basket) dh (depth) — 중·강배전용 · 580홀 3종 홀 크기 dh filter basket 내추럴 티타늄 블랙 티타늄 골드 이리데슨트 내추럴, 티타늄 블랙, 티타늄 골드, 이리데슨트 58.5 (58mm) 18g aisi304 스테인리스 없음(바스켓) 중·강배전(다크 로스트) 전용 설계. 580홀 동심원 등거리 크로스 배열, 홀 지름 0.2mm(외곽)/0.25mm·0.3mm(내부 교대), 직벽·평저·무홈. 제조사 비교표: bep 745홀·dex 872홀·jusbean 1800홀(중국 한정)·dh 580홀. 공식가 €53.95(2026-12-23 품절 표기). 출처: mhw3bomber.com/products/mhw-3bomber-dh-filter-basket, 제조사 발표 블로그."
     },
     {
+      "id": "normcore-convex-billet-basket",
+      "major": "바스켓",
+      "medium": "Normcore",
+      "minor": "노름코어 컨벡스 빌렛 바스켓 (Normcore Convex Billet Portafilter Basket — Ø32mm 추출면)",
+      "name": "노름코어 컨벡스 빌렛 바스켓 (Normcore Convex Billet Portafilter Basket — Ø32mm 추출면)",
+      "category": "바스켓",
+      "brand": "Normcore",
+      "generation_variant": "Convex Billet (2026 · 54mm/58mm · Low/Standard Flow · 18g·22g)",
+      "model_code": "54mm 18g H33 · 58mm 18g H32 · 58mm 22g H38",
+      "colors": [
+        "스테인리스 원색 (CNC 빌렛)"
+      ],
+      "colors_text": "스테인리스 원색 (CNC 빌렛)",
+      "portafilter_mm": "54 / 58 (내부 추출면 Ø32mm)",
+      "dose_range_g": "18 (54mm·58mm) / 22 (58mm 딥 38mm)",
+      "material": "CNC 가공 304 스테인리스 일체형 (두께 미표기)",
+      "pressure_preheat_spec": "미확인 — 볼록 형상으로 내부 추출면을 Ø32mm로 좁혀 퍽 깊이·저항을 키움(가는 분쇄 대신 기하로 저항 형성)",
+      "img_45_slot": "assets/db/espresso/normcore-convex-billet-basket_45.png",
+      "notes": "Normcore 공식 2026-12-29: Low Flow(0.18mm 홀 · 54mm 1353홀 / 58mm 1473홀) · Standard Flow(0.28mm 홀 · 444홀) · 58mm 딥 22g은 H38mm. 가격 $46.99~(Basket Only) / Kit $69.99(0.8mm 퍽스크린+200 필터 페이퍼; Amazon $39.99 프로모션). 깊은 볼록 형상 때문에 58mm 바텀리스·네이키드 포터필터 권장(머신 간섭 확인). CNC 바스켓은 자성 도징 퍼널이 들러붙지 않을 수 있음(공식). 출처: normcorewares.com/products/normcore-convex-billet-portafilter-basket-kit.",
+      "images": {
+        "angle45": "assets/db/espresso/normcore-convex-billet-basket_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "바스켓 normcore 노름코어 컨벡스 빌렛 바스켓 (normcore convex billet portafilter basket — ø32mm 추출면) convex billet (2026 · 54mm/58mm · low/standard flow · 18g·22g) 54mm 18g h33 · 58mm 18g h32 · 58mm 22g h38 스테인리스 원색 (cnc 빌렛) 54 / 58 (내부 추출면 ø32mm) 18 (54mm·58mm) / 22 (58mm 딥 38mm) cnc 가공 304 스테인리스 일체형 (두께 미표기) 미확인 — 볼록 형상으로 내부 추출면을 ø32mm로 좁혀 퍽 깊이·저항을 키움(가는 분쇄 대신 기하로 저항 형성) normcore 공식 2026-12-29: low flow(0.18mm 홀 · 54mm 1353홀 / 58mm 1473홀) · standard flow(0.28mm 홀 · 444홀) · 58mm 딥 22g은 h38mm. 가격 $46.99~(basket only) / kit $69.99(0.8mm 퍽스크린+200 필터 페이퍼; amazon $39.99 프로모션). 깊은 볼록 형상 때문에 58mm 바텀리스·네이키드 포터필터 권장(머신 간섭 확인). cnc 바스켓은 자성 도징 퍼널이 들러붙지 않을 수 있음(공식). 출처: normcorewares.com/products/normcore-convex-billet-portafilter-basket-kit."
+    },
+    {
+      "id": "sworksdesign-convex-billet-basket",
+      "major": "바스켓",
+      "medium": "Sworksdesign",
+      "minor": "스워크스디자인 컨벡스 빌렛 바스켓 (Sworksdesign Convex Billet Basket)",
+      "name": "스워크스디자인 컨벡스 빌렛 바스켓 (Sworksdesign Convex Billet Basket)",
+      "category": "바스켓",
+      "brand": "Sworksdesign",
+      "generation_variant": "Convex Billet Basket (58/32 · 49/27 · 55/30 · 2025~)",
+      "model_code": "58/32-24 · 58/32-34 · 58/32-38 · 58/32-48",
+      "colors": [
+        "스테인리스 원색"
+      ],
+      "colors_text": "스테인리스 원색",
+      "portafilter_mm": "49 / 55 / 58 (58은 추출면 32mm · 립 외경 70mm · 내경 58.8mm)",
+      "dose_range_g": "58mm 8–10 / 14–16 / 18–20 / 24–26 (높이 24/34/38/48mm)",
+      "material": "17-4 PH 경화 스테인리스 · 두께 0.75mm (Billet Basket 설계 사양 기준)",
+      "pressure_preheat_spec": "미확인 — 볼록 프로파일로 퍽 저항을 크게 높여 의외로 굵은 분쇄를 요구(공식)",
+      "img_45_slot": "assets/db/espresso/sworksdesign-convex-billet-basket_45.png",
+      "notes": "Sworksdesign 공식 2026-12-29: $235 · 블루밍 샷에 적합(다크=짧은 블룸 · 라이트=긴 블룸). 58mm 32mm 추출면 · 약 900홀 · 32mm 종이 필터(58/32) · 49mm(27mm)·55mm(30mm) 변형(49/27-30/38/45 · 55/30-30/39). 기존 DB의 sworksdesign-high-flow-58(빌렛 하이플로우)과 별도 변형. 출처: sworksdesign.com/Convex-Billet-Basket-p706281256.",
+      "images": {
+        "angle45": "assets/db/espresso/sworksdesign-convex-billet-basket_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "바스켓 sworksdesign 스워크스디자인 컨벡스 빌렛 바스켓 (sworksdesign convex billet basket) convex billet basket (58/32 · 49/27 · 55/30 · 2025~) 58/32-24 · 58/32-34 · 58/32-38 · 58/32-48 스테인리스 원색 49 / 55 / 58 (58은 추출면 32mm · 립 외경 70mm · 내경 58.8mm) 58mm 8–10 / 14–16 / 18–20 / 24–26 (높이 24/34/38/48mm) 17-4 ph 경화 스테인리스 · 두께 0.75mm (billet basket 설계 사양 기준) 미확인 — 볼록 프로파일로 퍽 저항을 크게 높여 의외로 굵은 분쇄를 요구(공식) sworksdesign 공식 2026-12-29: $235 · 블루밍 샷에 적합(다크=짧은 블룸 · 라이트=긴 블룸). 58mm 32mm 추출면 · 약 900홀 · 32mm 종이 필터(58/32) · 49mm(27mm)·55mm(30mm) 변형(49/27-30/38/45 · 55/30-30/39). 기존 db의 sworksdesign-high-flow-58(빌렛 하이플로우)과 별도 변형. 출처: sworksdesign.com/convex-billet-basket-p706281256."
+    },
+    {
+      "id": "sworksdesign-tapered-billet-basket",
+      "major": "바스켓",
+      "medium": "Sworksdesign",
+      "minor": "스워크스디자인 테이퍼드 빌렛 바스켓 (Sworksdesign Tapered Billet Basket)",
+      "name": "스워크스디자인 테이퍼드 빌렛 바스켓 (Sworksdesign Tapered Billet Basket)",
+      "category": "바스켓",
+      "brand": "Sworksdesign",
+      "generation_variant": "Tapered Billet Basket (절두원뿔형 · 49·55·58mm)",
+      "model_code": "58mm 10-12g / 14-16g / 18-20g",
+      "colors": [
+        "스테인리스 원색"
+      ],
+      "colors_text": "스테인리스 원색",
+      "portafilter_mm": "49 / 55 / 58 (58은 추출면 47mm · 립 외경 70mm · 내경 58.8mm)",
+      "dose_range_g": "58mm 10–12(20mm) / 14–16(24mm) / 18–20(28mm) · 55mm 16–18(27mm) · 49mm 18–20(28mm)",
+      "material": "17-4 PH 경화 스테인리스 · 두께 0.75mm",
+      "pressure_preheat_spec": "미확인 — 절두원뿔(truncated cone) 프로파일로 더 블렌디드한 표현(공식)",
+      "img_45_slot": "assets/db/espresso/sworksdesign-tapered-billet-basket_45.png",
+      "notes": "Sworksdesign 공식 2026-12-29: $200 · 58mm Reduced Flow 약 600홀 / High Flow 약 2000홀 · 55mm Reduced ~550홀(18–20g 품절 'X' 표기)·High ~2000홀. 58mm 47mm 종이 필터(49mm). 기존 sworksdesign-high-flow-58과 별도 변형. 출처: sworksdesign.com/Tapered-Billet-Basket-p683084561.",
+      "images": {
+        "angle45": "assets/db/espresso/sworksdesign-tapered-billet-basket_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "바스켓 sworksdesign 스워크스디자인 테이퍼드 빌렛 바스켓 (sworksdesign tapered billet basket) tapered billet basket (절두원뿔형 · 49·55·58mm) 58mm 10-12g / 14-16g / 18-20g 스테인리스 원색 49 / 55 / 58 (58은 추출면 47mm · 립 외경 70mm · 내경 58.8mm) 58mm 10–12(20mm) / 14–16(24mm) / 18–20(28mm) · 55mm 16–18(27mm) · 49mm 18–20(28mm) 17-4 ph 경화 스테인리스 · 두께 0.75mm 미확인 — 절두원뿔(truncated cone) 프로파일로 더 블렌디드한 표현(공식) sworksdesign 공식 2026-12-29: $200 · 58mm reduced flow 약 600홀 / high flow 약 2000홀 · 55mm reduced ~550홀(18–20g 품절 'x' 표기)·high ~2000홀. 58mm 47mm 종이 필터(49mm). 기존 sworksdesign-high-flow-58과 별도 변형. 출처: sworksdesign.com/tapered-billet-basket-p683084561."
+    },
+    {
       "id": "timemore-black-mirror-basic-3-link",
       "major": "저울",
       "medium": "TIMEMORE",
@@ -26017,6 +26610,34 @@
       "owned": false,
       "app_default": false,
       "search_text": "탬퍼 alikisscafe 알리키스카페 30lb 정압 탬퍼 58mm (alikisscafe calibrated tamper) 플랫 베이스 alikisscafe 30lb tamper 58mm 미확인 정압 58mm 58mm 바스켓 30lb 정압 캘리브레이션, 플랫 베이스 aliexpress 계열 브랜드. 외부 리뷰 매체(watchmarks espresso)가 58mm 기본 바스켓용 추천으로 소개. 마스터가 쓰는 '알리키스 고수율 바스켓'과 같은 계열로 보이나 바스켓 자체의 공식 모델은 확인하지 못함."
+    },
+    {
+      "id": "digitamper",
+      "major": "탬퍼",
+      "medium": "Kopel Labs (DigiTamper)",
+      "minor": "디지탬퍼 디지털 에스프레소 탬퍼 (DigiTamper — Kopel Labs)",
+      "name": "디지탬퍼 디지털 에스프레소 탬퍼 (DigiTamper — Kopel Labs)",
+      "category": "탬퍼",
+      "brand": "Kopel Labs (DigiTamper)",
+      "generation_variant": "DigiTamper DTv1 (58mm / 53.3mm · 2026)",
+      "model_code": "DTv1-580 / DTv1-533",
+      "colors": [
+        "블랙"
+      ],
+      "colors_text": "블랙",
+      "series": "DigiTamper",
+      "spec_size": "58mm / 53.3mm (패키지 4.9×3.4×3.3in)",
+      "material": "304 식품용 스테인리스 베이스 · 알루미늄",
+      "fit_mm": "58 / 53.3",
+      "weight_g": "미확인",
+      "spec_detail": "산업용 로드셀 실시간 탬핑 압력 표시(LCD) · 5~40 lb 범위 · ±0.1 lb · 자체 수평(셀프레벨링) 플랜지 · USB-C 충전 · 자동 꺼짐 · 제로 보정 버튼 · 1년 보증",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "Kopel Labs(미국 · NASA 출신 엔지니어 David Kopel) 공식 2026-12-29: 예약 $79(정가 $99 · digitamper.com) · Amazon $51.99(재고 있음) · 제3자 유통 $143.99. 2026-04 WOC 샌디에이고 전시. 스프링 탬퍼(고정 압)와 달리 실제 가한 힘을 표시. 측정 정확도 ±0.1 lb 주장. 출처: digitamper.com/products/digitamper-58mm, amazon.com/dp/B0HBR84WP1.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "탬퍼 kopel labs (digitamper) 디지탬퍼 디지털 에스프레소 탬퍼 (digitamper — kopel labs) digitamper dtv1 (58mm / 53.3mm · 2026) dtv1-580 / dtv1-533 블랙 digitamper 58mm / 53.3mm (패키지 4.9×3.4×3.3in) 304 식품용 스테인리스 베이스 · 알루미늄 58 / 53.3 미확인 산업용 로드셀 실시간 탬핑 압력 표시(lcd) · 5~40 lb 범위 · ±0.1 lb · 자체 수평(셀프레벨링) 플랜지 · usb-c 충전 · 자동 꺼짐 · 제로 보정 버튼 · 1년 보증 kopel labs(미국 · nasa 출신 엔지니어 david kopel) 공식 2026-12-29: 예약 $79(정가 $99 · digitamper.com) · amazon $51.99(재고 있음) · 제3자 유통 $143.99. 2026-04 woc 샌디에이고 전시. 스프링 탬퍼(고정 압)와 달리 실제 가한 힘을 표시. 측정 정확도 ±0.1 lb 주장. 출처: digitamper.com/products/digitamper-58mm, amazon.com/dp/b0hbr84wp1."
     },
     {
       "id": "mhw-cd-distributor",
@@ -28170,6 +28791,34 @@
       "search_text": "포터필터 weber workshops 웨버 벅 네이키드 포터필터 (weber workshops buck — 58mm) buck (2023-06 출시 · 컵받침 평면 거치형) buck fkm 러버 핸들 / 솔리드 티크 핸들 · maple onyx 지름 75mm × 높이 65mm (2차 프레스 릴리스) 단조 스테인리스 스틸 블록 가공·연마 · 핸들 코어 스테인리스 58 미확인 카운터에 평평하게 서는 네이키드 포터필터 · unibasket 전 사이즈 최적화, 모든 표준 58mm 바스켓 호환 · 58mm epf 필터 1팩·바스켓 스프링 동봉 weber workshops(미국) 공식 2026-12-28 확인. us$150(fkm 러버·티크 공식 페이지 $150; 2023 프레스 릴리스는 러버 $150·티크 $180 표기 → conflicts). e61 등 표준 58mm 머신 대응(la marzocco kb-90 제외 · 2차). 출처: weberworkshops.com/products/buck"
     },
     {
+      "id": "normcore-lay-flat-portafilter",
+      "major": "포터필터",
+      "medium": "Normcore",
+      "minor": "노름코어 레이플랫 포터필터 (Normcore Lay-Flat Portafilter — 카본 파이버 핸들)",
+      "name": "노름코어 레이플랫 포터필터 (Normcore Lay-Flat Portafilter — 카본 파이버 핸들)",
+      "category": "포터필터",
+      "brand": "Normcore",
+      "generation_variant": "Lay-Flat Portafilter with Carbon Fiber Handle (2026 New Release)",
+      "model_code": "미확인",
+      "colors": [
+        "카본 파이버 핸들 (전스테인리스 별도 모델 $99.99)"
+      ],
+      "colors_text": "카본 파이버 핸들 (전스테인리스 별도 모델 $99.99)",
+      "series": "Lay-Flat Portafilter",
+      "spec_size": "미확인",
+      "material": "스테인리스 · 카본 파이버 핸들",
+      "fit_mm": "58 (54mm Breville/Sage 변형 별도 존재)",
+      "weight_g": "미확인",
+      "spec_detail": "평평하게 눕는 포터필터(거치대 불필요) — Normcore 공식 New Releases 등재",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "Normcore 공식 2026-12-29(normcorewares.com/collections/new-releases): 'Normcore Lay-Flat Portafilter with Carbon Fiber Handle — From $79.99' · 'Normcore All Stainless Steel Lay-Flat Portafilter — $99.99'. 상세 스펙(무게·구성) 페이지 텍스트 미확인. 출처: normcorewares.com/collections/new-releases.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "포터필터 normcore 노름코어 레이플랫 포터필터 (normcore lay-flat portafilter — 카본 파이버 핸들) lay-flat portafilter with carbon fiber handle (2026 new release) 미확인 카본 파이버 핸들 (전스테인리스 별도 모델 $99.99) lay-flat portafilter 스테인리스 · 카본 파이버 핸들 58 (54mm breville/sage 변형 별도 존재) 평평하게 눕는 포터필터(거치대 불필요) — normcore 공식 new releases 등재 normcore 공식 2026-12-29(normcorewares.com/collections/new-releases): 'normcore lay-flat portafilter with carbon fiber handle — from $79.99' · 'normcore all stainless steel lay-flat portafilter — $99.99'. 상세 스펙(무게·구성) 페이지 텍스트 미확인. 출처: normcorewares.com/collections/new-releases."
+    },
+    {
       "id": "mhw-assassin-kettle",
       "major": "케틀",
       "medium": "MHW-3BOMBER",
@@ -29364,6 +30013,32 @@
       "owned": false,
       "app_default": false,
       "search_text": "기타도구 sibarist 시바리스트 듀얼 v2 (sibarist dual v2 — 듀얼 챔버 프리시전 스크린 · cone/flat/o1) dual v2 (cone / flat / orea o1 · 스테인리스 골드 도금) dual v2 골드(스테인리스 골드 플레이팅 — 국내 유통 표기) dual cone: 60° 원뿔 드리퍼 / flat: kalita 185 등 플랫베드 / o1: orea o1 전용 · 높이 95mm, 상단 가로 110mm(카페뮤제오 2차) aisi 304 스테인리스 스틸(골드 플레이팅) 정밀 스크린 60° 콘 · kalita 185급 플랫 · orea o1 미확인 연삭 공간을 두 개의 챔버로 분할 — 서로 다른 커피·분쇄도·비율을 한 번의 추출에서 분리 추출(챔버별 산미/단맛 조절) sibarist(스페인) 공식 2026-12-28 확인. €19.40. 국내 유통가 40,000원(카페뮤제오 · 2차). booster 시리즈(12-26 등재)와 별개 제품. 출처: sibarist.coffee/products/dual-2"
+    },
+    {
+      "id": "flair-ewizard",
+      "major": "기타도구",
+      "medium": "Flair Espresso",
+      "minor": "플레어 이위저드 전기 밀크 스티머 (Flair eWizard Electric Milk Steamer — 110V)",
+      "name": "플레어 이위저드 전기 밀크 스티머 (Flair eWizard Electric Milk Steamer — 110V)",
+      "category": "기타도구",
+      "brand": "Flair Espresso",
+      "generation_variant": "eWizard Electric Milk Steamer 110V (2026)",
+      "model_code": "0W120525B",
+      "colors": [],
+      "colors_text": "미확인",
+      "series": "eWizard",
+      "spec_size": "19×19×33cm (7.5×7.5×13in) · 탱크 700mL · 2.72kg (6 lb)",
+      "material": "미확인",
+      "fit_mm": "—",
+      "weight_g": "2720",
+      "spec_detail": "스탠드얼론 전기 스팀 완드 · 쿨터치 완드(좌우 270°·상하 15°) · 팁 2종(1홀/3홀) · 내장 압력계(Steaming Range 표시) · 압력 유지 시스템 · 약 5분 예열 · 1회 물통으로 우유 약 1.9L(½ gallon)를 60℃까지 · 110V 전용(220V 비호환) · 저수위 플로트 스위치 · 자동 압력 방출 밸브",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "notes": "Flair Espresso 공식 2026-12-29: $325(리퍼비시 $244) · 밀크 저그 미포함 · 1년 보증 · 상업용 아님 · 110V 전용. 2026-04 WOC 샌디에이고 공개(Daily Coffee News 2026-04-08). 수동 에스프레소 머신(Flair 49 Pro 등)과 함께 쓰는 전기 스팀 보일러·완드. 출처: flairespresso.com/products/flair-ewizard-electric-milk-steamer.",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "기타도구 flair espresso 플레어 이위저드 전기 밀크 스티머 (flair ewizard electric milk steamer — 110v) ewizard electric milk steamer 110v (2026) 0w120525b 미확인 ewizard 19×19×33cm (7.5×7.5×13in) · 탱크 700ml · 2.72kg (6 lb) — 2720 스탠드얼론 전기 스팀 완드 · 쿨터치 완드(좌우 270°·상하 15°) · 팁 2종(1홀/3홀) · 내장 압력계(steaming range 표시) · 압력 유지 시스템 · 약 5분 예열 · 1회 물통으로 우유 약 1.9l(½ gallon)를 60℃까지 · 110v 전용(220v 비호환) · 저수위 플로트 스위치 · 자동 압력 방출 밸브 flair espresso 공식 2026-12-29: $325(리퍼비시 $244) · 밀크 저그 미포함 · 1년 보증 · 상업용 아님 · 110v 전용. 2026-04 woc 샌디에이고 공개(daily coffee news 2026-04-08). 수동 에스프레소 머신(flair 49 pro 등)과 함께 쓰는 전기 스팀 보일러·완드. 출처: flairespresso.com/products/flair-ewizard-electric-milk-steamer."
     }
   ]
 }

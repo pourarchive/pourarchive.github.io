@@ -14,9 +14,9 @@
       "minor": "소분류 — name(제품명)"
     },
     "counts": {
-      "total": 30,
+      "total": 35,
       "by_major": {
-        "시판 생수": 25,
+        "시판 생수": 30,
         "가정 정수물": 1,
         "조합 기준수": 4
       }
@@ -70,7 +70,7 @@
   "taxonomy": [
     {
       "major": "시판 생수",
-      "count": 25,
+      "count": 30,
       "mediums": [
         {
           "medium": "(주)아워홈 (제조원: (주)화인바이오)",
@@ -89,6 +89,16 @@
             {
               "minor": "아쿠아 판나 (Acqua Panna)",
               "id": "acquapanna"
+            }
+          ]
+        },
+        {
+          "medium": "Arrowhead (BlueTriton Brands — 현 Primo Brands)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "애로우헤드 마운틴 스프링 워터 (Arrowhead Mountain Spring Water)",
+              "id": "arrowhead"
             }
           ]
         },
@@ -133,6 +143,26 @@
           ]
         },
         {
+          "medium": "Deer Park (BlueTriton Brands — 현 Primo Brands)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "디어 파크 내추럴 스프링 워터 (Deer Park Natural Spring Water)",
+              "id": "deer-park"
+            }
+          ]
+        },
+        {
+          "medium": "Essentia Water (미국)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "에센시아 이온수 (Essentia Water — 9.5 pH Ionized Alkaline Water)",
+              "id": "essentia"
+            }
+          ]
+        },
+        {
           "medium": "Evian (다논)",
           "count": 1,
           "minors": [
@@ -169,6 +199,16 @@
             {
               "minor": "하이랜드 스프링 (Highland Spring — Still)",
               "id": "highland-spring"
+            }
+          ]
+        },
+        {
+          "medium": "Ice Mountain (BlueTriton Brands — 현 Primo Brands)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "아이스 마운틴 내추럴 스프링 워터 (Ice Mountain Natural Spring Water)",
+              "id": "ice-mountain"
             }
           ]
         },
@@ -239,6 +279,16 @@
             {
               "minor": "볼빅 (Volvic)",
               "id": "volvic"
+            }
+          ]
+        },
+        {
+          "medium": "Waiākea (미국 하와이 힐로)",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "와이아케아 하와이안 볼캐닉 워터 (Waiākea Hawaiian Volcanic Water)",
+              "id": "waiakea"
             }
           ]
         },
@@ -1627,6 +1677,187 @@
       },
       "notes": "buxtonwater.co.uk 공식 분석표(2026-12-28): Ca 55·Mg 19·K 1·Na 24·HCO3 248·Cl 37·SO4 13·NO3 <0.1·건조잔류 180℃ 280 mg/L · pH at source 7.4(공식 페이지 단위를 'mg'로 오기 표기). Sparkling 동일 성분·pH 5.2(공식 FAQ). GH·KH는 공식 Ca·Mg·HCO3로 계산. 2024 유통사 한 곳의 SO4 23 mg/L 표기와 공식 13 mg/L 상충(공식 채택).",
       "search_text": "시판 생수 buxton (nestlé waters uk, 영국) 벅스턴 (buxton — still) 영국 피크 디스트릭트(peak district) — 석회암층 약 1마일(1.6km)을 통과해 용출(샘물, '5,000년의 이야기') 55 19 24 1 248 215.6 203.3 280 (건조잔류 180℃) 7.4 (원수 기준; sparkling 5.2) 단일 수원지(영국 피크 디스트릭트 석회암) true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average target_ratio buxtonwater.co.uk 공식 분석표(2026-12-28): ca 55·mg 19·k 1·na 24·hco3 248·cl 37·so4 13·no3 <0.1·건조잔류 180℃ 280 mg/l · ph at source 7.4(공식 페이지 단위를 'mg'로 오기 표기). sparkling 동일 성분·ph 5.2(공식 faq). gh·kh는 공식 ca·mg·hco3로 계산. 2024 유통사 한 곳의 so4 23 mg/l 표기와 공식 13 mg/l 상충(공식 채택)."
+    },
+    {
+      "id": "arrowhead",
+      "major": "시판 생수",
+      "medium": "Arrowhead (BlueTriton Brands — 현 Primo Brands)",
+      "minor": "애로우헤드 마운틴 스프링 워터 (Arrowhead Mountain Spring Water)",
+      "name": "애로우헤드 마운틴 스프링 워터 (Arrowhead Mountain Spring Water)",
+      "brand": "Arrowhead (BlueTriton Brands — 현 Primo Brands)",
+      "origin": "미국 다중 샘 — 캘리포니아(Arrowhead Spring·Southern Pacific Springs 등)·콜로라도·오리건·애리조나 + 캐나다 BC Hope Springs (2025 WQR 20여 개 샘)",
+      "minerals": {
+        "ca_mg_l": "3.4–52",
+        "mg_mg_l": "1.2–20",
+        "na_mg_l": "2.3–15",
+        "k_mg_l": "0.54–3",
+        "hco3_mg_l": "미확인 (공식은 총알칼리도만 18–200 as CaCO3)"
+      },
+      "hardness": {
+        "gh_ppm": "14–210 (공식 Total Hardness as CaCO3)",
+        "kh_ppm": "18–200 (공식 Total Alkalinity as CaCO3 — HCO3 환산 아님)",
+        "tds_ppm": "31–240",
+        "ph": "6.9–8.1"
+      },
+      "source_type": "다중 샘천(스프링) — 마이크로필터·UV/오존 처리",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average"
+        ],
+        "presets": []
+      },
+      "notes": "Arrowhead 2025 Water Analysis Report (BlueTriton Brands) Mountain Spring Water 컬럼: Ca 3.4–52·Mg 1.2–20·Na 2.3–15·K 0.54–3·Cl 0.54–6.7·SO4 0.58–27·NO3(as N) ND–0.8·F ND–1.1·전도도 39–440µS/cm·TDS 31–240·경도 14–210·알칼리도 18–200·pH 6.9–8.1. HCO3 미보고 → 미확인. 스파클링: Ca 27·Mg 4·Na 6.3·K 1.5·TDS 140·pH 5·알칼리도 96·경도 83. 샘별 편차 매우 큼(경도 14~210). 18종 PFAS ND. 출처: arrowheadwater.com Water Quality Report (2025 WQR).",
+      "search_text": "시판 생수 arrowhead (bluetriton brands — 현 primo brands) 애로우헤드 마운틴 스프링 워터 (arrowhead mountain spring water) 미국 다중 샘 — 캘리포니아(arrowhead spring·southern pacific springs 등)·콜로라도·오리건·애리조나 + 캐나다 bc hope springs (2025 wqr 20여 개 샘) 3.4–52 1.2–20 2.3–15 0.54–3 미확인 (공식은 총알칼리도만 18–200 as caco3) 14–210 (공식 total hardness as caco3) 18–200 (공식 total alkalinity as caco3 — hco3 환산 아님) 31–240 6.9–8.1 다중 샘천(스프링) — 마이크로필터·uv/오존 처리 true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average arrowhead 2025 water analysis report (bluetriton brands) mountain spring water 컬럼: ca 3.4–52·mg 1.2–20·na 2.3–15·k 0.54–3·cl 0.54–6.7·so4 0.58–27·no3(as n) nd–0.8·f nd–1.1·전도도 39–440µs/cm·tds 31–240·경도 14–210·알칼리도 18–200·ph 6.9–8.1. hco3 미보고 → 미확인. 스파클링: ca 27·mg 4·na 6.3·k 1.5·tds 140·ph 5·알칼리도 96·경도 83. 샘별 편차 매우 큼(경도 14~210). 18종 pfas nd. 출처: arrowheadwater.com water quality report (2025 wqr)."
+    },
+    {
+      "id": "deer-park",
+      "major": "시판 생수",
+      "medium": "Deer Park (BlueTriton Brands — 현 Primo Brands)",
+      "minor": "디어 파크 내추럴 스프링 워터 (Deer Park Natural Spring Water)",
+      "name": "디어 파크 내추럴 스프링 워터 (Deer Park Natural Spring Water)",
+      "brand": "Deer Park (BlueTriton Brands — 현 Primo Brands)",
+      "origin": "미국 동부 다중 샘 15곳 — 펜실베이니아 7·메릴랜드·플로리다 3·메인·사우스캐롤라이나·테네시·(위치 미상 1)",
+      "minerals": {
+        "ca_mg_l": "ND–68",
+        "mg_mg_l": "0.19–9.8",
+        "na_mg_l": "0.86–8.8",
+        "k_mg_l": "ND–1.1",
+        "hco3_mg_l": "미확인 (공식은 총알칼리도 ND–160 as CaCO3)"
+      },
+      "hardness": {
+        "gh_ppm": "ND–190 (공식 Total Hardness as CaCO3)",
+        "kh_ppm": "ND–160 (공식 Total Alkalinity as CaCO3)",
+        "tds_ppm": "ND–240",
+        "ph": "4.8–8.3"
+      },
+      "source_type": "다중 샘천(스프링) — 마이크로필터·UV/오존 처리",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average"
+        ],
+        "presets": []
+      },
+      "notes": "Deer Park 2025 Water Analysis Report: Ca ND–68·Mg 0.19–9.8·Na 0.86–8.8·K ND–1.1·Cl 1.2–17·SO4 ND–86·NO3 ND–2.1·F ND–0.16·전도도 13–330µS/cm·TDS ND–240·경도 ND–190·알칼리도 ND–160·pH 4.8–8.3(샘 중 가장 산성인 곳 포함). 스파클링: Ca 16·Mg 7.7·Na 4.4·TDS 96·pH 4.8·경도 71. 2차 HCO3 12(2017 NSF 랩 · 단일 병)는 참고만. 출처: deerparkwater.com Water Quality Report (2025 WQR).",
+      "search_text": "시판 생수 deer park (bluetriton brands — 현 primo brands) 디어 파크 내추럴 스프링 워터 (deer park natural spring water) 미국 동부 다중 샘 15곳 — 펜실베이니아 7·메릴랜드·플로리다 3·메인·사우스캐롤라이나·테네시·(위치 미상 1) nd–68 0.19–9.8 0.86–8.8 nd–1.1 미확인 (공식은 총알칼리도 nd–160 as caco3) nd–190 (공식 total hardness as caco3) nd–160 (공식 total alkalinity as caco3) nd–240 4.8–8.3 다중 샘천(스프링) — 마이크로필터·uv/오존 처리 true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average deer park 2025 water analysis report: ca nd–68·mg 0.19–9.8·na 0.86–8.8·k nd–1.1·cl 1.2–17·so4 nd–86·no3 nd–2.1·f nd–0.16·전도도 13–330µs/cm·tds nd–240·경도 nd–190·알칼리도 nd–160·ph 4.8–8.3(샘 중 가장 산성인 곳 포함). 스파클링: ca 16·mg 7.7·na 4.4·tds 96·ph 4.8·경도 71. 2차 hco3 12(2017 nsf 랩 · 단일 병)는 참고만. 출처: deerparkwater.com water quality report (2025 wqr)."
+    },
+    {
+      "id": "ice-mountain",
+      "major": "시판 생수",
+      "medium": "Ice Mountain (BlueTriton Brands — 현 Primo Brands)",
+      "minor": "아이스 마운틴 내추럴 스프링 워터 (Ice Mountain Natural Spring Water)",
+      "name": "아이스 마운틴 내추럴 스프링 워터 (Ice Mountain Natural Spring Water)",
+      "brand": "Ice Mountain (BlueTriton Brands — 현 Primo Brands)",
+      "origin": "미국 미시간주 3개 주 샘(Sanctuary Springs·Evart Springs·White Pine Springs) 외 펜실베이니아 8·인디애나 3·메릴랜드·콜로라도·오하이오·뉴저지 = 18곳(7개주)",
+      "minerals": {
+        "ca_mg_l": "6.4–84",
+        "mg_mg_l": "1.3–26",
+        "na_mg_l": "2.2–13",
+        "k_mg_l": "0.38–1.9",
+        "hco3_mg_l": "미확인 (공식은 총알칼리도 8.7–290 as CaCO3)"
+      },
+      "hardness": {
+        "gh_ppm": "21–310 (공식 Total Hardness as CaCO3)",
+        "kh_ppm": "8.7–290 (공식 Total Alkalinity as CaCO3)",
+        "tds_ppm": "53–330",
+        "ph": "6–8.4"
+      },
+      "source_type": "다중 샘천(스프링) — 마이크로필터·UV/오존 처리",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average"
+        ],
+        "presets": []
+      },
+      "notes": "Ice Mountain 2025 Water Analysis Report: Ca 6.4–84·Mg 1.3–26·Na 2.2–13·K 0.38–1.9·Cl 2.6–16·SO4 3.4–34·NO3 ND–3.7·F ND–0.58·전도도 77–570µS/cm·TDS 53–330·경도 21–310·알칼리도 8.7–290·pH 6–8.4. 정제수(Drinking Water) 버전: pH 6.2·TDS ND·Ca 0.13·Na 0.44 — 라벨 구분 주의. 출처: icemountainwater.com Water Quality Report (2025 WQR).",
+      "search_text": "시판 생수 ice mountain (bluetriton brands — 현 primo brands) 아이스 마운틴 내추럴 스프링 워터 (ice mountain natural spring water) 미국 미시간주 3개 주 샘(sanctuary springs·evart springs·white pine springs) 외 펜실베이니아 8·인디애나 3·메릴랜드·콜로라도·오하이오·뉴저지 = 18곳(7개주) 6.4–84 1.3–26 2.2–13 0.38–1.9 미확인 (공식은 총알칼리도 8.7–290 as caco3) 21–310 (공식 total hardness as caco3) 8.7–290 (공식 total alkalinity as caco3) 53–330 6–8.4 다중 샘천(스프링) — 마이크로필터·uv/오존 처리 true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average ice mountain 2025 water analysis report: ca 6.4–84·mg 1.3–26·na 2.2–13·k 0.38–1.9·cl 2.6–16·so4 3.4–34·no3 nd–3.7·f nd–0.58·전도도 77–570µs/cm·tds 53–330·경도 21–310·알칼리도 8.7–290·ph 6–8.4. 정제수(drinking water) 버전: ph 6.2·tds nd·ca 0.13·na 0.44 — 라벨 구분 주의. 출처: icemountainwater.com water quality report (2025 wqr)."
+    },
+    {
+      "id": "essentia",
+      "major": "시판 생수",
+      "medium": "Essentia Water (미국)",
+      "minor": "에센시아 이온수 (Essentia Water — 9.5 pH Ionized Alkaline Water)",
+      "name": "에센시아 이온수 (Essentia Water — 9.5 pH Ionized Alkaline Water)",
+      "brand": "Essentia Water (미국)",
+      "origin": "미국 다지역 수돗물 — 역삼투·마이크로여과 후 전해질 첨가·이온화(pH 9.5 이상)",
+      "minerals": {
+        "ca_mg_l": "ND (미검출)",
+        "mg_mg_l": 1.42,
+        "na_mg_l": 15,
+        "k_mg_l": 7.3,
+        "hco3_mg_l": 33.55
+      },
+      "hardness": {
+        "gh_ppm": "5.88 (공식 Total Hardness as CaCO3)",
+        "kh_ppm": "42.83 (공식 Alkalinity as CaCO3 · 별도 HCO3 33.55 mg/L)",
+        "tds_ppm": 61.33,
+        "ph": 9.92
+      },
+      "source_type": "정제수(RO·이온화 · 천연 샘물 아님)",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average",
+          "tds_mix"
+        ],
+        "presets": []
+      },
+      "notes": "Essentia Water Analysis Report 2025 (2026-04-28 개정본) 'Level Found' 평균: Alkalinity 42.83·HCO3 33.55·TDS 61.33·pH 9.92·전도도 106.50µS/cm·Total Hardness 5.88·Ca ND·Mg 1.42·K 7.30·Na 15.0·SO4 3.17·Cl ND·Nitrate as N 0.009. 2025-05 판본: pH 9.68·TDS 67.33·HCO3 28·Mg 1.36·K 7.23·Na 15.16 → 판본 차이(conflicts). 마케팅 'pH 9.5 이상'은 최저치. 출처: essentiawater.com/water-quality-report/ · /wp-content/uploads/2026/08/Essentia-EN-2025-April-28-2026-update.pdf.",
+      "search_text": "시판 생수 essentia water (미국) 에센시아 이온수 (essentia water — 9.5 ph ionized alkaline water) 미국 다지역 수돗물 — 역삼투·마이크로여과 후 전해질 첨가·이온화(ph 9.5 이상) nd (미검출) 1.42 15.0 7.30 33.55 5.88 (공식 total hardness as caco3) 42.83 (공식 alkalinity as caco3 · 별도 hco3 33.55 mg/l) 61.33 9.92 정제수(ro·이온화 · 천연 샘물 아님) true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average tds_mix essentia water analysis report 2025 (2026-04-28 개정본) 'level found' 평균: alkalinity 42.83·hco3 33.55·tds 61.33·ph 9.92·전도도 106.50µs/cm·total hardness 5.88·ca nd·mg 1.42·k 7.30·na 15.0·so4 3.17·cl nd·nitrate as n 0.009. 2025-05 판본: ph 9.68·tds 67.33·hco3 28·mg 1.36·k 7.23·na 15.16 → 판본 차이(conflicts). 마케팅 'ph 9.5 이상'은 최저치. 출처: essentiawater.com/water-quality-report/ · /wp-content/uploads/2026/08/essentia-en-2025-april-28-2026-update.pdf."
+    },
+    {
+      "id": "waiakea",
+      "major": "시판 생수",
+      "medium": "Waiākea (미국 하와이 힐로)",
+      "minor": "와이아케아 하와이안 볼캐닉 워터 (Waiākea Hawaiian Volcanic Water)",
+      "name": "와이아케아 하와이안 볼캐닉 워터 (Waiākea Hawaiian Volcanic Water)",
+      "brand": "Waiākea (미국 하와이 힐로)",
+      "origin": "미국 하와이 빅아일랜드 마우나로아 동쪽 기슭 Kea'au 대수층(JC Well 3701-01) · 탄소 필터·UV 처리",
+      "minerals": {
+        "ca_mg_l": "6.6 (제품 분석; 일반 미네랄 분석 16 — 자체 상충)",
+        "mg_mg_l": 3.3,
+        "na_mg_l": 6.9,
+        "k_mg_l": 1.9,
+        "hco3_mg_l": 33
+      },
+      "hardness": {
+        "gh_ppm": "30.1 (2025-05 Oasis 랩 Total Hardness · 공식 2024 보고서 경도 미표기)",
+        "kh_ppm": "33 (공식 Total Alkalinity as CaCO3)",
+        "tds_ppm": "90 (공식 2024; 2025-05 랩 58)",
+        "ph": 7.8
+      },
+      "source_type": "단일 대수층 우물(하와이 Kea'au) — 천연 알칼리성",
+      "korea_sale": true,
+      "blend": {
+        "formulas_file": "water_blending_formulas.json",
+        "formula_keys": [
+          "gh_from_ca_mg",
+          "kh_from_hco3",
+          "alkalinity_from_kh",
+          "mixing_weighted_average"
+        ],
+        "presets": []
+      },
+      "notes": "Waiākea 2024-07 공식 Bottled Water Quality Report(샘플 2024-06): Bicarbonate 33·Ca 16(일반 분석)/6.6(제품 분석)·Cl 2.9·F 0.069·Mg 3.3·Na 6.9·K 1.9·Silica 38·SO4 4.8·TDS 90·Alkalinity 33·전도도 98µS/cm·pH 7.8. Ca 16↔6.6 자체 상충(경도 30.1은 Ca 6.6·Mg 3.3 계산과 일치 → 6.6 권장). 2025-05 Oasis 랩(알루미늄병): Ca 6.62·Mg 3.29·Na 7.31·K 2.26·HCO3 41.17·TDS 58·pH 7.8·경도 30.1·알칼리도 34·Silica 37. 공식 FAQ pH 7.6–8.2. 출처: waiakea.com/pages/water-quality-report · Waiakea 2024 보고서 PDF.",
+      "search_text": "시판 생수 waiākea (미국 하와이 힐로) 와이아케아 하와이안 볼캐닉 워터 (waiākea hawaiian volcanic water) 미국 하와이 빅아일랜드 마우나로아 동쪽 기슭 kea'au 대수층(jc well 3701-01) · 탄소 필터·uv 처리 6.6 (제품 분석; 일반 미네랄 분석 16 — 자체 상충) 3.3 6.9 1.9 33 30.1 (2025-05 oasis 랩 total hardness · 공식 2024 보고서 경도 미표기) 33 (공식 total alkalinity as caco3) 90 (공식 2024; 2025-05 랩 58) 7.8 단일 대수층 우물(하와이 kea'au) — 천연 알칼리성 true water_blending_formulas.json gh_from_ca_mg kh_from_hco3 alkalinity_from_kh mixing_weighted_average waiākea 2024-07 공식 bottled water quality report(샘플 2024-06): bicarbonate 33·ca 16(일반 분석)/6.6(제품 분석)·cl 2.9·f 0.069·mg 3.3·na 6.9·k 1.9·silica 38·so4 4.8·tds 90·alkalinity 33·전도도 98µs/cm·ph 7.8. ca 16↔6.6 자체 상충(경도 30.1은 ca 6.6·mg 3.3 계산과 일치 → 6.6 권장). 2025-05 oasis 랩(알루미늄병): ca 6.62·mg 3.29·na 7.31·k 2.26·hco3 41.17·tds 58·ph 7.8·경도 30.1·알칼리도 34·silica 37. 공식 faq ph 7.6–8.2. 출처: waiakea.com/pages/water-quality-report · waiakea 2024 보고서 pdf."
     },
     {
       "id": "home-purifier",

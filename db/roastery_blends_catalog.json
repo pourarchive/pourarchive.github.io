@@ -13,10 +13,12 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 76,
+      "total": 96,
       "by_major": {
         "커피리브레 (Coffee Libre)": 6,
         "나무사이로 (Namusairo)": 5,
+        "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)": 4,
+        "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)": 4,
         "모모스커피 (Momos Coffee)": 4,
         "빈브라더스 (Bean Brothers)": 4,
         "앤트러사이트 (Anthracite Coffee)": 4,
@@ -24,20 +26,25 @@
         "프릳츠 (Fritz Coffee Company)": 4,
         "180커피로스터스 (180 Coffee Roasters)": 3,
         "502커피로스터스 (502 Coffee Roasters)": 3,
+        "Black & White Coffee Roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트)": 3,
+        "Blue Bottle Coffee (블루 보틀 · 미국 오클랜드)": 3,
         "ONA Coffee (오나 커피 · 캔버라)": 3,
         "Proud Mary Coffee (프라우드 메리 · 멜버른)": 3,
         "ST. ALi (에스티.알라이 · 멜버른)": 3,
+        "Verve Coffee Roasters (버브 · 미국 산타크루즈)": 3,
         "나무사이로 (Namusairo) × 홈바리스타클럽 (HBC 전용)": 3,
         "블랙업커피 (BLACKUP COFFEE)": 3,
         "센터커피 (Center Coffee)": 3,
         "커피몽타주 (Coffee Montage)": 3,
         "테라로사 (TERAROSA)": 3,
         "La Cabra Coffee Roasters (라 카브라 · 덴마크 오르후스)": 2,
+        "Stumptown Coffee Roasters (스텀프타운 · 미국 포틀랜드)": 2,
         "로우키 (Lowkey Coffee)": 2,
         "아노말리 커피 (Anomali Coffee · 인도네시아)": 2,
         "펠트커피 (FELT Coffee)": 2,
         "Friedhats Coffee Roasters (프리드햇츠 · 네덜란드 암스테르담)": 1,
         "Gardelli Specialty Coffees (가르델리 · 이탈리아 포를리)": 1,
+        "Intelligentsia Coffee (인텔리젠시아 · 미국 시카고)": 1,
         "Kurasu Kyoto (쿠라스 교토)": 1,
         "Market Lane Coffee (마켓 레인 · 멜버른)": 1,
         "Maruyama Coffee (마루야마 커피 · 나가노 가루이자와)": 1,
@@ -45,19 +52,19 @@
         "다운트커피 (DAUNT Coffee · 부산 광안동)": 1
       },
       "by_roast_group": {
-        "라이트": 2,
+        "라이트": 4,
         "미디엄라이트": 6,
-        "미디엄": 15,
-        "미디엄다크": 15,
-        "다크": 11,
-        "미확인": 27
+        "미디엄": 21,
+        "미디엄다크": 18,
+        "다크": 17,
+        "미확인": 30
       },
-      "composition_disclosed": 62,
+      "composition_disclosed": 82,
       "by_disclosure_level": {
-        "full_ratio": 39,
+        "full_ratio": 40,
         "undisclosed": 14,
         "partial_other": 3,
-        "components_only": 20
+        "components_only": 39
       }
     },
     "fields": {
@@ -169,6 +176,86 @@
             {
               "minor": "봄의 제전 (Rite of Spring)",
               "id": "namusairo-rite-of-spring"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)",
+      "count": 4,
+      "mediums": [
+        {
+          "medium": "미디엄",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Hologram",
+              "id": "counter-culture-hologram"
+            },
+            {
+              "minor": "Apollo",
+              "id": "counter-culture-apollo"
+            }
+          ]
+        },
+        {
+          "medium": "다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Forty-Six",
+              "id": "counter-culture-forty-six"
+            }
+          ]
+        },
+        {
+          "medium": "미디엄다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Big Trouble",
+              "id": "counter-culture-big-trouble"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)",
+      "count": 4,
+      "mediums": [
+        {
+          "medium": "라이트",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Geometry",
+              "id": "onyx-geometry"
+            },
+            {
+              "minor": "Tropical Weather",
+              "id": "onyx-tropical-weather"
+            }
+          ]
+        },
+        {
+          "medium": "다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Monarch",
+              "id": "onyx-monarch"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Southern Weather",
+              "id": "onyx-southern-weather"
             }
           ]
         }
@@ -447,6 +534,60 @@
       ]
     },
     {
+      "major": "Black & White Coffee Roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트)",
+      "count": 3,
+      "mediums": [
+        {
+          "medium": "미디엄다크",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "The Natural",
+              "id": "black-white-the-natural"
+            },
+            {
+              "minor": "The Classic",
+              "id": "black-white-the-classic"
+            }
+          ]
+        },
+        {
+          "medium": "다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "The Traditional",
+              "id": "black-white-the-traditional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Blue Bottle Coffee (블루 보틀 · 미국 오클랜드)",
+      "count": 3,
+      "mediums": [
+        {
+          "medium": "다크",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Hayes Valley Espresso",
+              "id": "blue-bottle-hayes-valley-espresso"
+            },
+            {
+              "minor": "Bella Donovan",
+              "id": "blue-bottle-bella-donovan"
+            },
+            {
+              "minor": "Giant Steps",
+              "id": "blue-bottle-giant-steps"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "ONA Coffee (오나 커피 · 캔버라)",
       "count": 3,
       "mediums": [
@@ -519,6 +660,30 @@
             {
               "minor": "Orthodox (정통 하우스 에스프레소 블렌드)",
               "id": "st-ali-orthodox"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Verve Coffee Roasters (버브 · 미국 산타크루즈)",
+      "count": 3,
+      "mediums": [
+        {
+          "medium": "미디엄",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Streetlevel",
+              "id": "verve-streetlevel"
+            },
+            {
+              "minor": "Sermon",
+              "id": "verve-sermon"
+            },
+            {
+              "minor": "Seabright House Blend",
+              "id": "verve-seabright"
             }
           ]
         }
@@ -695,6 +860,32 @@
       ]
     },
     {
+      "major": "Stumptown Coffee Roasters (스텀프타운 · 미국 포틀랜드)",
+      "count": 2,
+      "mediums": [
+        {
+          "medium": "미디엄",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Holler Mountain",
+              "id": "stumptown-holler-mountain"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Hair Bender",
+              "id": "stumptown-hair-bender"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "로우키 (Lowkey Coffee)",
       "count": 2,
       "mediums": [
@@ -787,6 +978,22 @@
             {
               "minor": "Cignobianco® signature espresso blend",
               "id": "gardelli-cignobianco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "Intelligentsia Coffee (인텔리젠시아 · 미국 시카고)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Black Cat Classic Espresso",
+              "id": "intelligentsia-black-cat-classic"
             }
           ]
         }
@@ -3864,6 +4071,775 @@
       "official_url": "https://www.coffeelibre.kr/product/%EB%82%98%EC%9D%B4%ED%8A%B8%ED%98%B8%ED%81%AC/3176/category/1/display/4/",
       "notes": "18,000원 · 1kg 50,000원? (메인 '대용량' 목록에 나이트호크 1kg 있음) · 공식: 디카페인은 평소보다 약간 굵게 분쇄 권장 · 패키지 아테네 동전(영국박물관 라이선스). 출처: coffeelibre.kr (2026-12-28 확인).",
       "search_text": "커피리브레 (coffee libre) 미디엄다크 나이트호크 (nighthawks) — 디카페인 블렌드 중강배전 콜롬비아 43% · 과테말라 30% · 코스타리카 27% · 마운틴 워터 디카페인 (공식) true 조청 · 메이플시럽 · 밀크초콜릿 · 크리미 바디 (공식) 디카페인 (에드워드 호퍼 '나이트호크'에서 이름) 산미 ●◐○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식) 18,000원 · 1kg 50,000원? (메인 '대용량' 목록에 나이트호크 1kg 있음) · 공식: 디카페인은 평소보다 약간 굵게 분쇄 권장 · 패키지 아테네 동전(영국박물관 라이선스). 출처: coffeelibre.kr (2026-12-28 확인)."
+    },
+    {
+      "id": "onyx-geometry",
+      "major": "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)",
+      "medium": "라이트",
+      "minor": "Geometry",
+      "roastery": "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)",
+      "blend_name": "Geometry",
+      "roast_level": "라이트 (Light)",
+      "composition": "워시드 에티오피아 + 워시드 콜롬비아 (공식 · 회전 마이크로랏)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "베리 · 스톤프루트 · 얼그레이 · 인동꽃 · 라운드 (공식)",
+      "recommended_use": "필터·에스프레소 겸용 (공식)",
+      "body_acidity_balance": "미확인 (공식: 라운드·레이어드 — 꽃향·티 라이크 클래리티)",
+      "official_url": "https://onyxcoffeelab.com/products/geometry",
+      "notes": "10oz $22.50 (2oz $6 · 2lb $59.50 · 5lb $124). 공식 블렌드 디스커버리 설명: '가장 현대적인 프로필 · 라이트 · 꽃향·레이어드 과일·티 같은 클래리티'. 출처: onyxcoffeelab.com (2026-12-29 확인).",
+      "search_text": "onyx coffee lab (온닉스 커피랩 · 미국 아칸소 로저스) 라이트 geometry 라이트 (light) 워시드 에티오피아 + 워시드 콜롬비아 (공식 · 회전 마이크로랏) true 베리 · 스톤프루트 · 얼그레이 · 인동꽃 · 라운드 (공식) 필터·에스프레소 겸용 (공식) 미확인 (공식: 라운드·레이어드 — 꽃향·티 라이크 클래리티) 10oz $22.50 (2oz $6 · 2lb $59.50 · 5lb $124). 공식 블렌드 디스커버리 설명: '가장 현대적인 프로필 · 라이트 · 꽃향·레이어드 과일·티 같은 클래리티'. 출처: onyxcoffeelab.com (2026-12-29 확인)."
+    },
+    {
+      "id": "onyx-monarch",
+      "major": "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)",
+      "medium": "다크",
+      "minor": "Monarch",
+      "roastery": "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)",
+      "blend_name": "Monarch",
+      "roast_level": "익스프레시브 다크 (Expressive Dark)",
+      "composition": "내추럴 프로세스 (원산지·비율 공식 미표기 — 'sugar-dense natural coffee')",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "내추럴 프로세스",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "다크 초콜릿 · 몰라세스 · 레드 와인 · 드라이 베리 · 씩 & 시러피 (공식)",
+      "recommended_use": "드립·에스프레소 · 우유·식물성 우유용 (공식)",
+      "body_acidity_balance": "미확인 (공식: 우유와 잘 어울리도록 설계된 가장 개발된 로스트)",
+      "official_url": "https://onyxcoffeelab.com/products/monarch",
+      "notes": "10oz $21.50. 공식: '가장 개발된 로스트 · 밀크·식물성 우유와 결합이 쉽도록 설계'. 출처: onyxcoffeelab.com/collections/core-blends (2026-12-29 확인).",
+      "search_text": "onyx coffee lab (온닉스 커피랩 · 미국 아칸소 로저스) 다크 monarch 익스프레시브 다크 (expressive dark) 내추럴 프로세스 (원산지·비율 공식 미표기 — 'sugar-dense natural coffee') true 다크 초콜릿 · 몰라세스 · 레드 와인 · 드라이 베리 · 씩 & 시러피 (공식) 드립·에스프레소 · 우유·식물성 우유용 (공식) 미확인 (공식: 우유와 잘 어울리도록 설계된 가장 개발된 로스트) 10oz $21.50. 공식: '가장 개발된 로스트 · 밀크·식물성 우유와 결합이 쉽도록 설계'. 출처: onyxcoffeelab.com/collections/core-blends (2026-12-29 확인)."
+    },
+    {
+      "id": "onyx-southern-weather",
+      "major": "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)",
+      "medium": "미확인",
+      "minor": "Southern Weather",
+      "roastery": "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)",
+      "blend_name": "Southern Weather",
+      "roast_level": "모더레이트 (Moderate · Ground Agtron #123)",
+      "composition": "온두라스 · 콜롬비아 · 에티오피아 (회전 마이크로랏 · 워시드)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "온두라스",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "밀크 초콜릿 · 플럼 · 캔디드 월넛 · 쥬시 & 시트러스 피니시 (공식)",
+      "recommended_use": "필터(카페 하우스)·에스프레소 겸용 (공식)",
+      "body_acidity_balance": "미확인 (공식: 중~높은 산미 인지 · 밸런스 잡힌 질감·단맛)",
+      "official_url": "https://onyxcoffeelab.com/products/southern-weather",
+      "notes": "10oz $21.50. 2000년대 초 첫 블렌드 · 2~3개월마다 구성 갱신(공식) · Loring S70 Peregrine · Agtron #123 · 카페인 244mg(공식). 출처: onyxcoffeelab.com (2026-12-29 확인).",
+      "search_text": "onyx coffee lab (온닉스 커피랩 · 미국 아칸소 로저스) 미확인 southern weather 모더레이트 (moderate · ground agtron #123) 온두라스 · 콜롬비아 · 에티오피아 (회전 마이크로랏 · 워시드) true 밀크 초콜릿 · 플럼 · 캔디드 월넛 · 쥬시 & 시트러스 피니시 (공식) 필터(카페 하우스)·에스프레소 겸용 (공식) 미확인 (공식: 중~높은 산미 인지 · 밸런스 잡힌 질감·단맛) 10oz $21.50. 2000년대 초 첫 블렌드 · 2~3개월마다 구성 갱신(공식) · loring s70 peregrine · agtron #123 · 카페인 244mg(공식). 출처: onyxcoffeelab.com (2026-12-29 확인)."
+    },
+    {
+      "id": "onyx-tropical-weather",
+      "major": "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)",
+      "medium": "라이트",
+      "minor": "Tropical Weather",
+      "roastery": "Onyx Coffee Lab (온닉스 커피랩 · 미국 아칸소 로저스)",
+      "blend_name": "Tropical Weather",
+      "roast_level": "라이트 (Expressive Light · Agtron #126.8)",
+      "composition": "에티오피아 워시드 + 내추럴 (회전 마이크로랏 · 혼합 품종)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "내추럴",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "믹스 베리 · 스위트 티 · 로우 허니 · 플럼 (공식)",
+      "recommended_use": "필터·에스프레소 (공식)",
+      "body_acidity_balance": "미확인 (공식: 꽃향·과일·티 탄닌·단맛)",
+      "official_url": "https://onyxcoffeelab.com/products/tropical-weather",
+      "notes": "10oz $24.50 · 시즈널 블렌드 · Agtron #126.8·카페인 약 215mg은 2차(Coffi). 출처: onyxcoffeelab.com (2026-12-29 확인).",
+      "search_text": "onyx coffee lab (온닉스 커피랩 · 미국 아칸소 로저스) 라이트 tropical weather 라이트 (expressive light · agtron #126.8) 에티오피아 워시드 + 내추럴 (회전 마이크로랏 · 혼합 품종) true 믹스 베리 · 스위트 티 · 로우 허니 · 플럼 (공식) 필터·에스프레소 (공식) 미확인 (공식: 꽃향·과일·티 탄닌·단맛) 10oz $24.50 · 시즈널 블렌드 · agtron #126.8·카페인 약 215mg은 2차(coffi). 출처: onyxcoffeelab.com (2026-12-29 확인)."
+    },
+    {
+      "id": "intelligentsia-black-cat-classic",
+      "major": "Intelligentsia Coffee (인텔리젠시아 · 미국 시카고)",
+      "medium": "미확인",
+      "minor": "Black Cat Classic Espresso",
+      "roastery": "Intelligentsia Coffee (인텔리젠시아 · 미국 시카고)",
+      "blend_name": "Black Cat Classic Espresso",
+      "roast_level": "Comforting (공식 로스트 레벨 · 브랜드 최경배 에스프레소)",
+      "composition": "브라질 Carmo de Minas 세미워시드 + 콜롬비아 Cauca 워시드(소농 · 1,600–1,900m)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "Carmo de Minas 세미",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "Cauca",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "체리 · 콜라 · 오렌지 (공식)",
+      "recommended_use": "에스프레소 (공식)",
+      "body_acidity_balance": "미확인 (공식: 시러피 스위트 · 비비드한 과일 산미)",
+      "official_url": "https://www.intelligentsia.com/products/black-cat-classic-espresso",
+      "notes": "12oz $17.50 (5lb도 판매). 1995년부터 이어온 대표 에스프레소 · Direct Trade · 콜롬비아 수확 2026-03~04 · 품종 Catuai·Caturra(2차). 출처: intelligentsia.com (2026-12-29 확인).",
+      "search_text": "intelligentsia coffee (인텔리젠시아 · 미국 시카고) 미확인 black cat classic espresso comforting (공식 로스트 레벨 · 브랜드 최경배 에스프레소) 브라질 carmo de minas 세미워시드 + 콜롬비아 cauca 워시드(소농 · 1,600–1,900m) true 체리 · 콜라 · 오렌지 (공식) 에스프레소 (공식) 미확인 (공식: 시러피 스위트 · 비비드한 과일 산미) 12oz $17.50 (5lb도 판매). 1995년부터 이어온 대표 에스프레소 · direct trade · 콜롬비아 수확 2026-03~04 · 품종 catuai·caturra(2차). 출처: intelligentsia.com (2026-12-29 확인)."
+    },
+    {
+      "id": "counter-culture-hologram",
+      "major": "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)",
+      "medium": "미디엄",
+      "minor": "Hologram",
+      "roastery": "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)",
+      "blend_name": "Hologram",
+      "roast_level": "미디엄 (Medium roast)",
+      "composition": "내추럴 선드라이드 + 워시드 (아프리카·라틴아메리카 · 회전 배합; 공식 배합 이력 예: 콜롬비아 Borderlands/Toldopamba 80% + 에티오피아 Jigesa Natural 20%)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "내추럴 선드라이드",
+          "matchLevel": "other"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "워시드",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "프루티 · 밀크 초콜릿 · 시러피 (공식)",
+      "recommended_use": "모든 추출 · 에스프레소 추천 (공식)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://counterculturecoffee.com/collections/year-round-blends",
+      "notes": "12oz $20 · 공식 권장 비율 1g:17g · 공식 배합은 수시로 교체(페이지에 배합 이력 다수) · Kosher. 출처: counterculturecoffee.com (2026-12-29 확인).",
+      "search_text": "counter culture coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼) 미디엄 hologram 미디엄 (medium roast) 내추럴 선드라이드 + 워시드 (아프리카·라틴아메리카 · 회전 배합; 공식 배합 이력 예: 콜롬비아 borderlands/toldopamba 80% + 에티오피아 jigesa natural 20%) true 프루티 · 밀크 초콜릿 · 시러피 (공식) 모든 추출 · 에스프레소 추천 (공식) 미확인 12oz $20 · 공식 권장 비율 1g:17g · 공식 배합은 수시로 교체(페이지에 배합 이력 다수) · kosher. 출처: counterculturecoffee.com (2026-12-29 확인)."
+    },
+    {
+      "id": "counter-culture-big-trouble",
+      "major": "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)",
+      "medium": "미디엄다크",
+      "minor": "Big Trouble",
+      "roastery": "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)",
+      "blend_name": "Big Trouble",
+      "roast_level": "미디엄 다크 (medium dark roast)",
+      "composition": "중남미 소농 워시드 중심 · 회전 배합 (공식 페이지 현행 배합 확인 필요)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "중남미 소농 워시드 중심",
+          "matchLevel": "other"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "회전 배합",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "캐러멜 · 너티 · 라운드 (공식)",
+      "recommended_use": "에스프레소 추천 (공식)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://counterculturecoffee.com/collections/year-round-blends",
+      "notes": "12oz $19.50 · 옛 이름 Espresso Toscano(노던 이탈리안 스타일) · '클린·로우애시디티 소농 커피' 소싱. 출처: counterculturecoffee.com (2026-12-29 확인).",
+      "search_text": "counter culture coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼) 미디엄다크 big trouble 미디엄 다크 (medium dark roast) 중남미 소농 워시드 중심 · 회전 배합 (공식 페이지 현행 배합 확인 필요) true 캐러멜 · 너티 · 라운드 (공식) 에스프레소 추천 (공식) 미확인 12oz $19.50 · 옛 이름 espresso toscano(노던 이탈리안 스타일) · '클린·로우애시디티 소농 커피' 소싱. 출처: counterculturecoffee.com (2026-12-29 확인)."
+    },
+    {
+      "id": "counter-culture-forty-six",
+      "major": "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)",
+      "medium": "다크",
+      "minor": "Forty-Six",
+      "roastery": "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)",
+      "blend_name": "Forty-Six",
+      "roast_level": "다크 (dark roast · 브랜드 최강 배전)",
+      "composition": "워시드 + 내추럴 (유기농 · 원산지 공식 미표기)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "워시드",
+          "matchLevel": "other"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "내추럴",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "다크 초콜릿 · 스위트 · 풀바디 (공식)",
+      "recommended_use": "에스프레소 추천 · 블랙·우유 모두 (공식)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://counterculturecoffee.com/collections/year-round-blends",
+      "notes": "12oz $20 · Organic · 블렌드 번호 46에서 명칭 · '스모키하면서 클린·스위트'. 출처: counterculturecoffee.com (2026-12-29 확인).",
+      "search_text": "counter culture coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼) 다크 forty-six 다크 (dark roast · 브랜드 최강 배전) 워시드 + 내추럴 (유기농 · 원산지 공식 미표기) true 다크 초콜릿 · 스위트 · 풀바디 (공식) 에스프레소 추천 · 블랙·우유 모두 (공식) 미확인 12oz $20 · organic · 블렌드 번호 46에서 명칭 · '스모키하면서 클린·스위트'. 출처: counterculturecoffee.com (2026-12-29 확인)."
+    },
+    {
+      "id": "counter-culture-apollo",
+      "major": "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)",
+      "medium": "미디엄",
+      "minor": "Apollo",
+      "roastery": "Counter Culture Coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼)",
+      "blend_name": "Apollo",
+      "roast_level": "미디엄 (medium roast)",
+      "composition": "유기농 워시드 에티오피아 이르가체페 (2023 공식 블로그) ↔ 2026 2차(Full Coffee Roast): 에티오피아 내추럴 30% + 콜롬비아 60% + 케냐 10% — 상충",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "유기농 워시드  이르가체페 ↔ 2026 2차: 에티오피아",
+          "process": "내추럴",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 60.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "케냐",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 10.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "시트러스 · 플로럴 · 실키 (공식)",
+      "recommended_use": "에스프레소·드립 (공식)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://counterculturecoffee.com/collections/year-round-blends",
+      "notes": "12oz $20 · Organic · 2010년 출시 · 구성 출처 상충 → conflicts. 출처: counterculturecoffee.com (2026-12-29 확인).",
+      "search_text": "counter culture coffee (카운터 컬처 · 미국 노스캐롤라이나 더럼) 미디엄 apollo 미디엄 (medium roast) 유기농 워시드 에티오피아 이르가체페 (2023 공식 블로그) ↔ 2026 2차(full coffee roast): 에티오피아 내추럴 30% + 콜롬비아 60% + 케냐 10% — 상충 true 시트러스 · 플로럴 · 실키 (공식) 에스프레소·드립 (공식) 미확인 12oz $20 · organic · 2010년 출시 · 구성 출처 상충 → conflicts. 출처: counterculturecoffee.com (2026-12-29 확인)."
+    },
+    {
+      "id": "black-white-the-natural",
+      "major": "Black & White Coffee Roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트)",
+      "medium": "미디엄다크",
+      "minor": "The Natural",
+      "roastery": "Black & White Coffee Roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트)",
+      "blend_name": "The Natural",
+      "roast_level": "미디엄 다크 (MEDIUM DARK)",
+      "composition": "중국 Black Sheep 내추럴 + 에티오피아 Aricha 워시드 (1,650–2,000m · 공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "중국",
+          "region": "",
+          "farm": "Black Sheep",
+          "process": "내추럴",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "Aricha",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "레드 프루트 · 초콜릿 · 밸런스드 산미 (공식)",
+      "recommended_use": "에스프레소·필터 (공식: 레드 라벨 — 내추럴·프루티)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.blackwhiteroasters.com/products/the-natural",
+      "notes": "12oz $22 · 첫 연중 블렌드 · 구성은 계절에 따라 교체(공식). 출처: blackwhiteroasters.com (2026-12-29 확인).",
+      "search_text": "black & white coffee roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트) 미디엄다크 the natural 미디엄 다크 (medium dark) 중국 black sheep 내추럴 + 에티오피아 aricha 워시드 (1,650–2,000m · 공식) true 레드 프루트 · 초콜릿 · 밸런스드 산미 (공식) 에스프레소·필터 (공식: 레드 라벨 — 내추럴·프루티) 미확인 12oz $22 · 첫 연중 블렌드 · 구성은 계절에 따라 교체(공식). 출처: blackwhiteroasters.com (2026-12-29 확인)."
+    },
+    {
+      "id": "black-white-the-classic",
+      "major": "Black & White Coffee Roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트)",
+      "medium": "미디엄다크",
+      "minor": "The Classic",
+      "roastery": "Black & White Coffee Roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트)",
+      "blend_name": "The Classic",
+      "roast_level": "미디엄 다크 (MEDIUM DARK)",
+      "composition": "콜롬비아 Las Nubes 워시드 + 에티오피아 Aricha 워시드 (1,600–2,000m · 공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "Las Nubes",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "Aricha",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "캐러멜 · 블랙 체리 · 밀크 초콜릿 (공식)",
+      "recommended_use": "에스프레소·필터 · 크림·설탕과 (공식)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.blackwhiteroasters.com/products/the-classic",
+      "notes": "12oz $21 (2lb $50 · 5lb $112) · 두 번째 연중 블렌드. 출처: blackwhiteroasters.com (2026-12-29 확인).",
+      "search_text": "black & white coffee roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트) 미디엄다크 the classic 미디엄 다크 (medium dark) 콜롬비아 las nubes 워시드 + 에티오피아 aricha 워시드 (1,600–2,000m · 공식) true 캐러멜 · 블랙 체리 · 밀크 초콜릿 (공식) 에스프레소·필터 · 크림·설탕과 (공식) 미확인 12oz $21 (2lb $50 · 5lb $112) · 두 번째 연중 블렌드. 출처: blackwhiteroasters.com (2026-12-29 확인)."
+    },
+    {
+      "id": "black-white-the-traditional",
+      "major": "Black & White Coffee Roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트)",
+      "medium": "다크",
+      "minor": "The Traditional",
+      "roastery": "Black & White Coffee Roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트)",
+      "blend_name": "The Traditional",
+      "roast_level": "다크 (DARK · B&W 최강 배전)",
+      "composition": "콜롬비아 Las Nubes 워시드 (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "Las Nubes",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "다크 초콜릿 · 체리 · 마지판 (공식)",
+      "recommended_use": "드립·에스프레소 (2차 Seattle Coffee Gear)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.blackwhiteroasters.com/products/the-traditional-1",
+      "notes": "12oz $21 · '가장 어두운 로스트 — 다크 로스트도 편하게 마시도록'. 출처: blackwhiteroasters.com (2026-12-29 확인).",
+      "search_text": "black & white coffee roasters (블랙 앤 화이트 · 미국 노스캐롤라이나 웨이크 포레스트) 다크 the traditional 다크 (dark · b&w 최강 배전) 콜롬비아 las nubes 워시드 (공식) true 다크 초콜릿 · 체리 · 마지판 (공식) 드립·에스프레소 (2차 seattle coffee gear) 미확인 12oz $21 · '가장 어두운 로스트 — 다크 로스트도 편하게 마시도록'. 출처: blackwhiteroasters.com (2026-12-29 확인)."
+    },
+    {
+      "id": "blue-bottle-hayes-valley-espresso",
+      "major": "Blue Bottle Coffee (블루 보틀 · 미국 오클랜드)",
+      "medium": "다크",
+      "minor": "Hayes Valley Espresso",
+      "roastery": "Blue Bottle Coffee (블루 보틀 · 미국 오클랜드)",
+      "blend_name": "Hayes Valley Espresso",
+      "roast_level": "다크 (Dark Roast)",
+      "composition": "아메리카 대륙 유기농 커피 (공식 · 2종 블렌드)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "아메리카 대륙 유기농 커피",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "베이킹 초콜릿 · 오렌지 제스트 · 브라운 슈거 (공식)",
+      "recommended_use": "에스프레소·라테·카페 전 메뉴 베이스 (공식: 이탈리안 스타일 리스트레토 1:1)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://bluebottlecoffee.com/us/eng/product/hayes-valley-espresso",
+      "notes": "12oz $22 · 글로벌 하우스 에스프레소 · Certified Organic · 2000년대 초 헤이즈밸리 1호점 기념. 출처: bluebottlecoffee.com (2026-12-29 확인).",
+      "search_text": "blue bottle coffee (블루 보틀 · 미국 오클랜드) 다크 hayes valley espresso 다크 (dark roast) 아메리카 대륙 유기농 커피 (공식 · 2종 블렌드) true 베이킹 초콜릿 · 오렌지 제스트 · 브라운 슈거 (공식) 에스프레소·라테·카페 전 메뉴 베이스 (공식: 이탈리안 스타일 리스트레토 1:1) 미확인 12oz $22 · 글로벌 하우스 에스프레소 · certified organic · 2000년대 초 헤이즈밸리 1호점 기념. 출처: bluebottlecoffee.com (2026-12-29 확인)."
+    },
+    {
+      "id": "blue-bottle-bella-donovan",
+      "major": "Blue Bottle Coffee (블루 보틀 · 미국 오클랜드)",
+      "medium": "다크",
+      "minor": "Bella Donovan",
+      "roastery": "Blue Bottle Coffee (블루 보틀 · 미국 오클랜드)",
+      "blend_name": "Bella Donovan",
+      "roast_level": "다크 (Dark Roast)",
+      "composition": "아프리카·아메리카 커피 4종(각기 다른 배전도) 블렌드 (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "아프리카",
+          "matchLevel": "other"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "아메리카 커피 4종 블렌드",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "라즈베리 · 초콜릿 · 몰라세스 (공식)",
+      "recommended_use": "드립·에스프레소 (공식: '추운 날 따뜻한 스웨터')",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://bluebottlecoffee.com/us/eng/collection/blends",
+      "notes": "12oz $23 · Blue Bottle 최초의 블렌드. 출처: bluebottlecoffee.com (2026-12-29 확인).",
+      "search_text": "blue bottle coffee (블루 보틀 · 미국 오클랜드) 다크 bella donovan 다크 (dark roast) 아프리카·아메리카 커피 4종(각기 다른 배전도) 블렌드 (공식) true 라즈베리 · 초콜릿 · 몰라세스 (공식) 드립·에스프레소 (공식: '추운 날 따뜻한 스웨터') 미확인 12oz $23 · blue bottle 최초의 블렌드. 출처: bluebottlecoffee.com (2026-12-29 확인)."
+    },
+    {
+      "id": "blue-bottle-giant-steps",
+      "major": "Blue Bottle Coffee (블루 보틀 · 미국 오클랜드)",
+      "medium": "다크",
+      "minor": "Giant Steps",
+      "roastery": "Blue Bottle Coffee (블루 보틀 · 미국 오클랜드)",
+      "blend_name": "Giant Steps",
+      "roast_level": "다크 (Dark Roast)",
+      "composition": "중남미 커피 2종(각기 다른 배전도) 블렌드 (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "중남미 커피 2종 블렌드",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "코코아 · 토스트 마시멜로 · 그레이엄 크래커 (공식)",
+      "recommended_use": "드립·에스프레소 · 우유와 (공식)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://bluebottlecoffee.com/us/eng/collection/blends",
+      "notes": "12oz $22 · 존 콜트레인 앨범 이름에서 · 창립자 제임스 프리먼(클라리넷 연주자). 출처: bluebottlecoffee.com (2026-12-29 확인).",
+      "search_text": "blue bottle coffee (블루 보틀 · 미국 오클랜드) 다크 giant steps 다크 (dark roast) 중남미 커피 2종(각기 다른 배전도) 블렌드 (공식) true 코코아 · 토스트 마시멜로 · 그레이엄 크래커 (공식) 드립·에스프레소 · 우유와 (공식) 미확인 12oz $22 · 존 콜트레인 앨범 이름에서 · 창립자 제임스 프리먼(클라리넷 연주자). 출처: bluebottlecoffee.com (2026-12-29 확인)."
+    },
+    {
+      "id": "verve-streetlevel",
+      "major": "Verve Coffee Roasters (버브 · 미국 산타크루즈)",
+      "medium": "미디엄",
+      "minor": "Streetlevel",
+      "roastery": "Verve Coffee Roasters (버브 · 미국 산타크루즈)",
+      "blend_name": "Streetlevel",
+      "roast_level": "미디엄 (Medium roast)",
+      "composition": "온두라스 · 과테말라 · 콜롬비아 (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "온두라스",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "클레멘타인 · 레드 애플 · 허니콤 (공식)",
+      "recommended_use": "모든 추출 · 에스프레소 (공식)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.vervecoffee.com/products/streetlevel",
+      "notes": "12oz $22 · 플래그십 블렌드. 출처: vervecoffee.com/products/streetlevel (2026-12-29 확인).",
+      "search_text": "verve coffee roasters (버브 · 미국 산타크루즈) 미디엄 streetlevel 미디엄 (medium roast) 온두라스 · 과테말라 · 콜롬비아 (공식) true 클레멘타인 · 레드 애플 · 허니콤 (공식) 모든 추출 · 에스프레소 (공식) 미확인 12oz $22 · 플래그십 블렌드. 출처: vervecoffee.com/products/streetlevel (2026-12-29 확인)."
+    },
+    {
+      "id": "verve-sermon",
+      "major": "Verve Coffee Roasters (버브 · 미국 산타크루즈)",
+      "medium": "미디엄",
+      "minor": "Sermon",
+      "roastery": "Verve Coffee Roasters (버브 · 미국 산타크루즈)",
+      "blend_name": "Sermon",
+      "roast_level": "미디엄 (Verve 자체 로스트 스케일 medium — 2차 Drip Druid 2026-10)",
+      "composition": "콜롬비아 워시드 + 우간다·에티오피아 내추럴 (공식 2021 블로그; 현행 공식 페이지 'Colombia and East Africa')",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "우간다",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "",
+          "process": "내추럴",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "블루베리 파이 · 코코아 · 캔디드 피칸 (공식 2026)",
+      "recommended_use": "에스프레소 (공식: 'body and earthy sweetness best brewed as an espresso')",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.vervecoffee.com/products/sermon",
+      "notes": "12oz 가격 미확인 · 공식 에스프레소 레시피 19.7–20g → 28–32g · 23–26초 · 공식 필터(Dwell) 20g/300g 1:15 2:21 · 프렌치프레스 35g/500g 1:14 5:00. 출처: vervecoffee.com/products/sermon (2026-12-29 확인).",
+      "search_text": "verve coffee roasters (버브 · 미국 산타크루즈) 미디엄 sermon 미디엄 (verve 자체 로스트 스케일 medium — 2차 drip druid 2026-10) 콜롬비아 워시드 + 우간다·에티오피아 내추럴 (공식 2021 블로그; 현행 공식 페이지 'colombia and east africa') true 블루베리 파이 · 코코아 · 캔디드 피칸 (공식 2026) 에스프레소 (공식: 'body and earthy sweetness best brewed as an espresso') 미확인 12oz 가격 미확인 · 공식 에스프레소 레시피 19.7–20g → 28–32g · 23–26초 · 공식 필터(dwell) 20g/300g 1:15 2:21 · 프렌치프레스 35g/500g 1:14 5:00. 출처: vervecoffee.com/products/sermon (2026-12-29 확인)."
+    },
+    {
+      "id": "verve-seabright",
+      "major": "Verve Coffee Roasters (버브 · 미국 산타크루즈)",
+      "medium": "미디엄",
+      "minor": "Seabright House Blend",
+      "roastery": "Verve Coffee Roasters (버브 · 미국 산타크루즈)",
+      "blend_name": "Seabright House Blend",
+      "roast_level": "미디엄 (2차 Drip Druid 2026-10)",
+      "composition": "엘살바도르 + 과테말라 (공식)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "엘살바도르",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "살구 · 허니듀 멜론 · 토스트 헤이즐넛 (공식)",
+      "recommended_use": "필터·드립 중심 (2차)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.vervecoffee.com/collections/coffee",
+      "notes": "2차 Drip Druid(2026-10-21) 인용 · 공식 제품 페이지·가격 미확인 → 등재 전 재확인 권장. 출처: vervecoffee.com/collections/coffee (2026-12-29 확인).",
+      "search_text": "verve coffee roasters (버브 · 미국 산타크루즈) 미디엄 seabright house blend 미디엄 (2차 drip druid 2026-10) 엘살바도르 + 과테말라 (공식) true 살구 · 허니듀 멜론 · 토스트 헤이즐넛 (공식) 필터·드립 중심 (2차) 미확인 2차 drip druid(2026-10-21) 인용 · 공식 제품 페이지·가격 미확인 → 등재 전 재확인 권장. 출처: vervecoffee.com/collections/coffee (2026-12-29 확인)."
+    },
+    {
+      "id": "stumptown-hair-bender",
+      "major": "Stumptown Coffee Roasters (스텀프타운 · 미국 포틀랜드)",
+      "medium": "미확인",
+      "minor": "Hair Bender",
+      "roastery": "Stumptown Coffee Roasters (스텀프타운 · 미국 포틀랜드)",
+      "blend_name": "Hair Bender",
+      "roast_level": "미확인 (공식 로스트 레벨 표기 없음 — 2차 Percasso Medium)",
+      "composition": "라틴아메리카 워시드 + 인도네시아 세미워시드 + 동아프리카 (공식 · 계절별 4~5종)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "라틴아메리카 워시드",
+          "matchLevel": "other"
+        },
+        {
+          "country": "인도네시아",
+          "region": "",
+          "farm": "세미",
+          "process": "워시드",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "동아프리카",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "시트러스 · 다크 초콜릿 · 레이즌 (공식)",
+      "recommended_use": "시그니처 에스프레소 · 드립·푸어오버·프렌치프레스 (공식)",
+      "body_acidity_balance": "미확인 (공식: 스위트·밸런스드)",
+      "official_url": "https://www.stumptowncoffee.com/products/hair-bender",
+      "notes": "12oz 가격 미확인 · 1999년부터의 시그니처. 출처: stumptowncoffee.com/products/hair-bender (2026-12-29 확인).",
+      "search_text": "stumptown coffee roasters (스텀프타운 · 미국 포틀랜드) 미확인 hair bender 미확인 (공식 로스트 레벨 표기 없음 — 2차 percasso medium) 라틴아메리카 워시드 + 인도네시아 세미워시드 + 동아프리카 (공식 · 계절별 4~5종) true 시트러스 · 다크 초콜릿 · 레이즌 (공식) 시그니처 에스프레소 · 드립·푸어오버·프렌치프레스 (공식) 미확인 (공식: 스위트·밸런스드) 12oz 가격 미확인 · 1999년부터의 시그니처. 출처: stumptowncoffee.com/products/hair-bender (2026-12-29 확인)."
+    },
+    {
+      "id": "stumptown-holler-mountain",
+      "major": "Stumptown Coffee Roasters (스텀프타운 · 미국 포틀랜드)",
+      "medium": "미디엄",
+      "minor": "Holler Mountain",
+      "roastery": "Stumptown Coffee Roasters (스텀프타운 · 미국 포틀랜드)",
+      "blend_name": "Holler Mountain",
+      "roast_level": "미디엄 (2차 Featured: medium roasted)",
+      "composition": "라틴아메리카 + 인도네시아 (유기농 · 2차 Percasso)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "라틴아메리카",
+          "matchLevel": "other"
+        },
+        {
+          "country": "인도네시아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "components_only",
+      "tasting_notes": "시트러스 · 캐러멜 · 베리 잼 (공식)",
+      "recommended_use": "에스프레소·드립·프렌치프레스 (공식)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://www.stumptowncoffee.com/products/holler-mountain",
+      "notes": "유기농 · 12oz/5lb · '홈타운 즐겨찾기'. 출처: stumptowncoffee.com (2026-12-29 확인).",
+      "search_text": "stumptown coffee roasters (스텀프타운 · 미국 포틀랜드) 미디엄 holler mountain 미디엄 (2차 featured: medium roasted) 라틴아메리카 + 인도네시아 (유기농 · 2차 percasso) true 시트러스 · 캐러멜 · 베리 잼 (공식) 에스프레소·드립·프렌치프레스 (공식) 미확인 유기농 · 12oz/5lb · '홈타운 즐겨찾기'. 출처: stumptowncoffee.com (2026-12-29 확인)."
     }
   ]
 }

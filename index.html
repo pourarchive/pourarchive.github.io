@@ -7149,6 +7149,36 @@ html[data-theme="red-sheep-2027"] .logo .lo-pour{color:#A61C1C!important;text-sh
 }
 .acct-card-sheet .sheet-foot{margin-top:12px}
 
+/* =====================================================================
+   v85 (2026-12-29) — 평가 노트 화면 가로 밀림(가로 스크롤) 방지
+   · html·body: overflow-x hidden + max-width 100% (지원 브라우저는 clip — sticky 헤더 유지)
+   · 평가 노트(추출 정보 meta-grid · 추출 분석 ana-* · 향미 칩/강도 · 점수 슬라이더 · 메모)가
+     좁은 모바일 뷰포트(390px) 폭을 넘겨 페이지가 옆으로 밀리지 않도록 내부 요소를 줄바꿈·수축 가능하게 보정
+   ===================================================================== */
+html,body{overflow-x:hidden;max-width:100%}
+@supports (overflow-x:clip){html,body{overflow-x:clip}}
+.app,.legacy-wrap,.view{max-width:100%;min-width:0}
+#view-note .card,#view-logs .log,#view-logs .log-body{min-width:0;max-width:100%}
+.meta-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.meta-cell{min-width:0;max-width:100%;overflow:hidden}
+.meta-cell .v{max-width:100%}
+.ana-sec,#noteAnalysis,.ana-sub,.ana-line,.ana-row,.ana-note{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.ana-row .k{min-width:0;flex:0 1 auto}
+.ana-row b{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:break-word}
+.ana-line,.ana-note{white-space:normal;overflow-wrap:anywhere}
+.bean-flavors,.sel-flavors,#flavorGroups,#scoreRows,.fgroup,.fgroup .chips,.tagrow{min-width:0;max-width:100%}
+.bean-flavors .chips,.fgroup .chips,.tagrow{flex-wrap:wrap}
+.sel-flavors .sf{min-width:0;max-width:100%}
+.sf .nm{min-width:0;max-width:100%}
+.sf .grp{flex:0 1 auto;min-width:0;max-width:40%;overflow:hidden;text-overflow:ellipsis}
+#view-note .chip,#view-note .tag,.log-body .tag{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.scorerow{grid-template-columns:minmax(0,74px) minmax(0,1fr) minmax(26px,auto)}
+.scorerow .sl{min-width:0;overflow-wrap:anywhere}
+.scorerow input[type=range]{min-width:0;width:100%;max-width:100%}
+#noteChart,.log-chart{max-width:100%}
+.bf-head,.bf-src,.memo{max-width:100%;overflow-wrap:anywhere}
+.log-body .row{flex-wrap:wrap;min-width:0;max-width:100%}
+
 </style>
 
     <!-- ================= BREWING EXTRACTION ================= -->
@@ -12115,7 +12145,8 @@ const scaleWatch = {
   flowSince: 0, flowBaseDisp: 0,
   stallReason: '', stallSince: 0, stallDisp: 0, lastLoggedReason: '',
   lastRecoverAt: 0, recovering: false, reconnectTries: 0,
-  lastSampleLogAt: 0, lastParseLogAt: 0
+  lastSampleLogAt: 0, lastParseLogAt: 0,
+  resumedPointIdx: -1   /* v85 — stall 해소(resume) 시점의 brew.points 길이 — 종료 시 정상 복구 판정용 */
 };
 const SCALE_STALL_MS = 2000;          /* 무게 샘플이 이만큼 안 오면 '무게 수신 중단' */
 const SCALE_FLOW_STALL_MS = 1500;     /* 유량은 흐르는데 표시 무게가 안 늘면 정지로 본다 */
@@ -12341,6 +12372,7 @@ function tripScaleStall(reason, now, detail){
     scaleWatch.stallDisp = dispWeight();
     scaleWatch.lastRecoverAt = 0;
     scaleWatch.reconnectTries = 0;
+    scaleWatch.resumedPointIdx = -1;   /* v85 — 새 stall 발생: 복구 전까지 -1 */
     scaleDiag.stallCount++;
   }
   if (scaleWatch.stallReason !== reason) scaleWatch.stallReason = reason;
@@ -12366,6 +12398,8 @@ function clearScaleStall(reason){
   const was = scaleWatch.stallReason;
   scaleWatch.stallReason = ''; scaleWatch.stallSince = 0; scaleWatch.lastLoggedReason = '';
   scaleWatch.flowSince = 0;
+  /* v85 — 복구(resume) 시점의 점 개수 기억 — 종료 시 '복구 뒤 유효 무게 점이 쌓였는지' 판정 */
+  scaleWatch.resumedPointIdx = (brew && Array.isArray(brew.points)) ? brew.points.length : -1;
   scaleDiagLog('resume', { reason: reason || was, raw: round(num(brew.rawWeight,0),1), disp: round(dispWeight(),1), offset: round(num(brew.tareOffset,0),1) });
   updateScaleStallUI();
 }
@@ -12388,9 +12422,14 @@ function scaleWatchdogTick(now){
   if (!scaleWatch.stallReason && lastWAt && sampleAge >= SCALE_STALL_MS){
     return tripScaleStall('nosample', now, { sampleAgeMs: Math.round(sampleAge), notifyCount: scaleDiag.notifyCount, lastNotifyAgeMs: scaleDiag.lastNotifyAt ? Math.round(now - scaleDiag.lastNotifyAt) : null, raw: round(num(brew.rawWeight,0),1), disp: round(disp,1), offset: round(num(brew.tareOffset,0),1), running: !!brew.running });
   }
-  /* 2) 추출 중 유량은 들어오는데 표시 무게가 안 늘어남 */
+  /* 2) 추출 중 유량은 들어오는데 표시 무게가 안 늘어남
+     v85 — 에스프레소 초반 프리인퓨전(첫 방울 전 disp < 0.5g · 시작 15초 안)은 저울에 아직 무게가 실리지 않는 구간이라
+     flowfrozen 먹통으로 판정하지 않는다(예외). 첫 방울이 떨어지거나 15초가 지나면 기존대로 감시한다. */
   const flowing = !!(brew.running && num(brew.flow, 0) > 0.3);
-  if (flowing && (!scaleWatch.stallReason || scaleWatch.stallReason === 'flowfrozen')){
+  const espPreinfusionEarly = !!(brewMode === 'espresso' && num(brew.elapsed, 0) < 15 && disp < 0.5);
+  if (flowing && espPreinfusionEarly){
+    scaleWatch.flowSince = 0;
+  } else if (flowing && (!scaleWatch.stallReason || scaleWatch.stallReason === 'flowfrozen')){
     if (!scaleWatch.flowSince || disp >= scaleWatch.flowBaseDisp + 0.5 || disp < scaleWatch.flowBaseDisp - 1.0){
       scaleWatch.flowSince = now;
       scaleWatch.flowBaseDisp = disp;
@@ -12410,6 +12449,22 @@ function scaleWatchdogTick(now){
     }
   }
   return !!scaleWatch.stallReason;
+}
+/* v85 — 추출 종료·저장 시점의 '무게 수신 중단' 최종 판정.
+   추출 초반에 잠깐 끊겼더라도 실제 무게가 정상 복구되어 끝까지 추출됐으면(복구 뒤 유효 무게 점이 쌓이고 최종 무게 > 0,
+   종료 시점에 stallReason 없음) 정상 샷/브루잉으로 평가한다. 끝까지 수신이 끊긴 채 멈춘 세션은 기존대로 측정 데이터 부족. */
+function weightStallForLog(finalW, points){
+  if (!brew.weightStall) return false;
+  if (scaleWatch.stallReason) return true;                 /* 종료 시점에도 수신 중단이 남아 있음 */
+  if (!(num(finalW, 0) > 0)) return true;
+  const pts = Array.isArray(points) ? points : [];
+  if (pts.length < 5) return true;
+  const ri = (scaleWatch.resumedPointIdx != null) ? scaleWatch.resumedPointIdx : -1;
+  const after = (ri >= 0) ? (pts.length - ri) : pts.length;
+  if (after < 3) return true;                              /* 복구 직후 바로 끝난 경우 */
+  const last = pts[pts.length - 1] || {};
+  if (!(num(last.w, 0) > 0) || !(num(last.t, 0) > 0)) return true;
+  return false;
 }
 function recoverScaleStallManual(){
   const reason = scaleWatch.stallReason || 'manual';
@@ -16231,6 +16286,7 @@ function finishPourCut(reason){
     return;
   }
   const finalW = round(chartFinalWeight(), 1);
+  const wStall = weightStallForLog(finalW, brew.points);   /* v85 — 복구되어 끝까지 추출된 세션은 해제 */
   const cpIdx = pourState.phases.length ? ((pourState.activeIdx >= 0) ? pourState.activeIdx : (pourState.phases.length - 1)) : -1;
   saveStepCheckpoint(cpIdx, 'cut');
   stopBrew();
@@ -16264,10 +16320,12 @@ function finishPourCut(reason){
     flavors: [],
     scores: defaultScores(),
     memo: '',
-    /* v37 — 워치독이 '무게 수신 중단'을 감지한 세션은 측정 데이터 부족으로 표시한다 */
-    weightStalled: !!brew.weightStall,
-    weightStallAt: brew.weightStall ? (brew.weightStallAt || null) : null,
-    weightStallCount: brew.weightStallCount || 0,
+    /* v37 — 워치독이 '무게 수신 중단'을 감지한 세션은 측정 데이터 부족으로 표시한다.
+       v85 — 수신이 정상 복구되어 끝까지 추출됐으면 해제(weightStallForLog) · 끝까지 끊긴 세션만 유지 */
+    weightStalled: wStall,
+    weightStallAt: wStall ? (brew.weightStallAt || null) : null,
+    weightStallCount: wStall ? (brew.weightStallCount || 0) : 0,
+    weightStallRecovered: (!!brew.weightStall && !wStall),
     /* v45 — 개인 보정 전제 스냅숏 필드 */
     targetTimeSec: (r && r.targetTimeSec != null && isFinite(Number(r.targetTimeSec))) ? Number(r.targetTimeSec) : null,
     grindUm: null, centerUm: null, personalDeltaUm: null, grindSource: '', grindBand: '',
@@ -16960,6 +17018,7 @@ function finishEspresso(){
   const pts = downsample(brew.points, 360);
   /* 실제 추출량 — 저울이 잰 값(멈춘 순간 고정). 0g 이면 기록하지 않는다 */
   const shotYield = round(num(espShotYield(), 0), 1);
+  const wStall = weightStallForLog(shotYield, brew.points);   /* v85 — 복구되어 끝까지 추출된 샷은 해제 */
   draft = {
     id: null,
     kind: 'espresso',
@@ -16995,10 +17054,12 @@ function finishEspresso(){
     flavors: [],
     scores: defaultScores(),
     memo: '',
-    /* v37 — 워치독이 '무게 수신 중단'을 감지한 샷은 측정 데이터 부족으로 표시한다 */
-    weightStalled: !!brew.weightStall,
-    weightStallAt: brew.weightStall ? (brew.weightStallAt || null) : null,
-    weightStallCount: brew.weightStallCount || 0
+    /* v37 — 워치독이 '무게 수신 중단'을 감지한 샷은 측정 데이터 부족으로 표시한다.
+       v85 — 수신이 정상 복구되어 끝까지 추출됐으면 해제(weightStallForLog) · 끝까지 끊긴 샷만 유지 */
+    weightStalled: wStall,
+    weightStallAt: wStall ? (brew.weightStallAt || null) : null,
+    weightStallCount: wStall ? (brew.weightStallCount || 0) : 0,
+    weightStallRecovered: (!!brew.weightStall && !wStall)
   };
   /* 통합 지시서 1장-4 — 기록에 판정 기준을 스냅숏으로 남긴다 (나중에 레시피를 바꿔도 판정이 흔들리지 않게) */
   const piSnap = espPiInfo(draft);
