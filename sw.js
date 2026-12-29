@@ -1,4 +1,11 @@
-/* POUR ARCHIVE 서비스워커 v90 (2026-12-29)
+/* POUR ARCHIVE 서비스워커 v91 (2026-12-29)
+ *  v91 — 2026-12-29 아카(ARCA) 49종 투명 PNG 시메지 엔진 · 설정 이중 토글 · 모션 변경 간격 5/10/15초 · 설정 맨 하단 앱 버전 표기 —
+ *        v86/v87 임시 벡터 리그(아틀라스·rig-data) 제거 → assets/arca/P01~P49 128×128 투명 PNG 196장(4단계 키포즈) 인라인 메타(window.ARCA_SHIMEJI_META) +
+ *        이중 레이어 크로스페이드(img a/b opacity .12s) 시메지 엔진: P01·P05 걷기 · P22 레시피북 전용 · P23 원두·물 전용(03↔04) · P02 뛰기 · P03 카드 틈 점프 ·
+ *        P04 8방향 날기(종이비행기 파동 궤적) · P42 수평 고속 비행→P38~P41 착지 연계 · P46→P47 요정 문 워프(틈 빼꼼 변주) · P48 드래그 달랑달랑→낙하 착지 · P49 졸다 터치 깜짝(!!) ·
+ *        카드별 행동 P06~P45 · 레이어 pointer-events:none / 스프라이트 영역만 auto(추출 안전 구역은 none) ·
+ *        설정: 1차 아카 요정 모드(DB.prefs.arcaMode 기본 ON) + 2차 추출 화면에서도 표시(arcaExtract 기본 OFF · 메인 OFF 시 disabled/dimmed) + 모션 변경 간격 5/10/15초(arcaInterval 기본 10000) ·
+ *        OFF 시 rAF 루프 즉시 정지 · 설정 맨 하단 `POUR ARCHIVE · v91`(4개 국어) · i18n 1,721 → 1,735키 · 옛 벡터 리그 프리캐시 제거 → assets/arca 196장 프리캐시 · 캐시 v91-2026-12-29
  *  v90 — 2026-12-29 토탈DB 반영 + 원두 L1 후보 뱃지 — 원두 470종(417 + L1 후보 53 · 중복 4건 제외 · L1 250 · L2 144 · L3 76 · 35개국: 말라위 🇲🇼 · 네팔 🇳🇵 · 라오스 🇱🇦 추가) ·
  *        장비 709종(675 + 34: 그라인더 7 · 드리퍼·침출 8 · 에스프레소 6 · 저울 6 · 도구 7) · L2 4건(et-abaya · et-anferara · et-koke · br-pantano-de-santa-cruz) conflict_flag 부여 ·
  *        앱: verification_status·conflict_flag 로 'L1 후보' 뱃지 · '⚠ 출처 충돌' 칩 · 산지 카운트 분리(검증 220 · 후보 250) · L1 자동 채움 시 미검증 안내 · 새 국가 국기·영문·ISO 매핑 · i18n 1,717 → 1,721키 · 캐시 버전 갱신(v90-2026-12-29)
@@ -103,8 +110,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v90-2026-12-29';
-var CACHE_NAME = CACHE_PREFIX + 'v90-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v91-2026-12-29';
+var CACHE_NAME = CACHE_PREFIX + 'v91-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
@@ -134,8 +141,56 @@ var STATIC_ASSETS = [
   './assets/skins/sheep-lamb.webp', './assets/skins/sheep-cluster.webp', './assets/skins/sheep-brew.webp', './assets/skins/sheep-splash.webp', './assets/skins/sheep-meihua.webp', './assets/skins/sheep-cloud-gold.webp', './assets/skins/sheep-cloud-red.webp', './assets/skins/sheep-flower.webp',
   /* v59 — 항공뷰 신규 3종(칼리타 웨이브 · 하리오 V60 알파 · UFO 세라믹). 나머지 항공뷰는 cacheFirst 런타임 캐시 */
   './assets/gear-top/kalita-wave.png', './assets/gear-top/hario-alpha.png', './assets/gear-top/ufo-ceramic.png',
-  /* v86 — 아카(ARCA) SD 홈 루프 v2 아틀라스 · 리그 데이터(오프라인 캐시) */
-  './assets/arca-rig/arca-rig-atlas.webp', './assets/arca-rig/rig-data.json'
+  /* v91 — 아카(ARCA) 시메지 49종 PNG 196장(128×128 · P01~P49 × 4단계) · 오프라인 캐시 */
+  './assets/arca/P01/P01_01_ready.png', './assets/arca/P01/P01_02_prep.png', './assets/arca/P01/P01_03_move.png', './assets/arca/P01/P01_04_target.png',
+  './assets/arca/P02/P02_01_ready.png', './assets/arca/P02/P02_02_prep.png', './assets/arca/P02/P02_03_move.png', './assets/arca/P02/P02_04_target.png',
+  './assets/arca/P03/P03_01_ready.png', './assets/arca/P03/P03_02_prep.png', './assets/arca/P03/P03_03_move.png', './assets/arca/P03/P03_04_target.png',
+  './assets/arca/P04/P04_01_ready.png', './assets/arca/P04/P04_02_prep.png', './assets/arca/P04/P04_03_move.png', './assets/arca/P04/P04_04_target.png',
+  './assets/arca/P05/P05_01_ready.png', './assets/arca/P05/P05_02_prep.png', './assets/arca/P05/P05_03_move.png', './assets/arca/P05/P05_04_target.png',
+  './assets/arca/P06/P06_01_ready.png', './assets/arca/P06/P06_02_prep.png', './assets/arca/P06/P06_03_move.png', './assets/arca/P06/P06_04_target.png',
+  './assets/arca/P07/P07_01_ready.png', './assets/arca/P07/P07_02_prep.png', './assets/arca/P07/P07_03_move.png', './assets/arca/P07/P07_04_target.png',
+  './assets/arca/P08/P08_01_ready.png', './assets/arca/P08/P08_02_prep.png', './assets/arca/P08/P08_03_move.png', './assets/arca/P08/P08_04_target.png',
+  './assets/arca/P09/P09_01_ready.png', './assets/arca/P09/P09_02_prep.png', './assets/arca/P09/P09_03_move.png', './assets/arca/P09/P09_04_target.png',
+  './assets/arca/P10/P10_01_ready.png', './assets/arca/P10/P10_02_prep.png', './assets/arca/P10/P10_03_move.png', './assets/arca/P10/P10_04_target.png',
+  './assets/arca/P11/P11_01_ready.png', './assets/arca/P11/P11_02_prep.png', './assets/arca/P11/P11_03_move.png', './assets/arca/P11/P11_04_target.png',
+  './assets/arca/P12/P12_01_ready.png', './assets/arca/P12/P12_02_prep.png', './assets/arca/P12/P12_03_move.png', './assets/arca/P12/P12_04_target.png',
+  './assets/arca/P13/P13_01_ready.png', './assets/arca/P13/P13_02_prep.png', './assets/arca/P13/P13_03_move.png', './assets/arca/P13/P13_04_target.png',
+  './assets/arca/P14/P14_01_ready.png', './assets/arca/P14/P14_02_prep.png', './assets/arca/P14/P14_03_move.png', './assets/arca/P14/P14_04_target.png',
+  './assets/arca/P15/P15_01_ready.png', './assets/arca/P15/P15_02_prep.png', './assets/arca/P15/P15_03_move.png', './assets/arca/P15/P15_04_target.png',
+  './assets/arca/P16/P16_01_ready.png', './assets/arca/P16/P16_02_prep.png', './assets/arca/P16/P16_03_move.png', './assets/arca/P16/P16_04_target.png',
+  './assets/arca/P17/P17_01_ready.png', './assets/arca/P17/P17_02_prep.png', './assets/arca/P17/P17_03_move.png', './assets/arca/P17/P17_04_target.png',
+  './assets/arca/P18/P18_01_ready.png', './assets/arca/P18/P18_02_prep.png', './assets/arca/P18/P18_03_move.png', './assets/arca/P18/P18_04_target.png',
+  './assets/arca/P19/P19_01_ready.png', './assets/arca/P19/P19_02_prep.png', './assets/arca/P19/P19_03_move.png', './assets/arca/P19/P19_04_target.png',
+  './assets/arca/P20/P20_01_ready.png', './assets/arca/P20/P20_02_prep.png', './assets/arca/P20/P20_03_move.png', './assets/arca/P20/P20_04_target.png',
+  './assets/arca/P21/P21_01_ready.png', './assets/arca/P21/P21_02_prep.png', './assets/arca/P21/P21_03_move.png', './assets/arca/P21/P21_04_target.png',
+  './assets/arca/P22/P22_01_ready.png', './assets/arca/P22/P22_02_prep.png', './assets/arca/P22/P22_03_move.png', './assets/arca/P22/P22_04_target.png',
+  './assets/arca/P23/P23_01_ready.png', './assets/arca/P23/P23_02_prep.png', './assets/arca/P23/P23_03_move.png', './assets/arca/P23/P23_04_target.png',
+  './assets/arca/P24/P24_01_ready.png', './assets/arca/P24/P24_02_prep.png', './assets/arca/P24/P24_03_move.png', './assets/arca/P24/P24_04_target.png',
+  './assets/arca/P25/P25_01_ready.png', './assets/arca/P25/P25_02_prep.png', './assets/arca/P25/P25_03_move.png', './assets/arca/P25/P25_04_target.png',
+  './assets/arca/P26/P26_01_ready.png', './assets/arca/P26/P26_02_prep.png', './assets/arca/P26/P26_03_move.png', './assets/arca/P26/P26_04_target.png',
+  './assets/arca/P27/P27_01_ready.png', './assets/arca/P27/P27_02_prep.png', './assets/arca/P27/P27_03_move.png', './assets/arca/P27/P27_04_target.png',
+  './assets/arca/P28/P28_01_ready.png', './assets/arca/P28/P28_02_prep.png', './assets/arca/P28/P28_03_move.png', './assets/arca/P28/P28_04_target.png',
+  './assets/arca/P29/P29_01_ready.png', './assets/arca/P29/P29_02_prep.png', './assets/arca/P29/P29_03_move.png', './assets/arca/P29/P29_04_target.png',
+  './assets/arca/P30/P30_01_ready.png', './assets/arca/P30/P30_02_prep.png', './assets/arca/P30/P30_03_move.png', './assets/arca/P30/P30_04_target.png',
+  './assets/arca/P31/P31_01_ready.png', './assets/arca/P31/P31_02_prep.png', './assets/arca/P31/P31_03_move.png', './assets/arca/P31/P31_04_target.png',
+  './assets/arca/P32/P32_01_ready.png', './assets/arca/P32/P32_02_prep.png', './assets/arca/P32/P32_03_move.png', './assets/arca/P32/P32_04_target.png',
+  './assets/arca/P33/P33_01_ready.png', './assets/arca/P33/P33_02_prep.png', './assets/arca/P33/P33_03_move.png', './assets/arca/P33/P33_04_target.png',
+  './assets/arca/P34/P34_01_ready.png', './assets/arca/P34/P34_02_prep.png', './assets/arca/P34/P34_03_move.png', './assets/arca/P34/P34_04_target.png',
+  './assets/arca/P35/P35_01_ready.png', './assets/arca/P35/P35_02_prep.png', './assets/arca/P35/P35_03_move.png', './assets/arca/P35/P35_04_target.png',
+  './assets/arca/P36/P36_01_ready.png', './assets/arca/P36/P36_02_prep.png', './assets/arca/P36/P36_03_move.png', './assets/arca/P36/P36_04_target.png',
+  './assets/arca/P37/P37_01_ready.png', './assets/arca/P37/P37_02_prep.png', './assets/arca/P37/P37_03_move.png', './assets/arca/P37/P37_04_target.png',
+  './assets/arca/P38/P38_01_ready.png', './assets/arca/P38/P38_02_prep.png', './assets/arca/P38/P38_03_move.png', './assets/arca/P38/P38_04_target.png',
+  './assets/arca/P39/P39_01_ready.png', './assets/arca/P39/P39_02_prep.png', './assets/arca/P39/P39_03_move.png', './assets/arca/P39/P39_04_target.png',
+  './assets/arca/P40/P40_01_ready.png', './assets/arca/P40/P40_02_prep.png', './assets/arca/P40/P40_03_move.png', './assets/arca/P40/P40_04_target.png',
+  './assets/arca/P41/P41_01_ready.png', './assets/arca/P41/P41_02_prep.png', './assets/arca/P41/P41_03_move.png', './assets/arca/P41/P41_04_target.png',
+  './assets/arca/P42/P42_01_ready.png', './assets/arca/P42/P42_02_prep.png', './assets/arca/P42/P42_03_move.png', './assets/arca/P42/P42_04_target.png',
+  './assets/arca/P43/P43_01_ready.png', './assets/arca/P43/P43_02_prep.png', './assets/arca/P43/P43_03_move.png', './assets/arca/P43/P43_04_target.png',
+  './assets/arca/P44/P44_01_ready.png', './assets/arca/P44/P44_02_prep.png', './assets/arca/P44/P44_03_move.png', './assets/arca/P44/P44_04_target.png',
+  './assets/arca/P45/P45_01_ready.png', './assets/arca/P45/P45_02_prep.png', './assets/arca/P45/P45_03_move.png', './assets/arca/P45/P45_04_target.png',
+  './assets/arca/P46/P46_01_ready.png', './assets/arca/P46/P46_02_prep.png', './assets/arca/P46/P46_03_move.png', './assets/arca/P46/P46_04_target.png',
+  './assets/arca/P47/P47_01_ready.png', './assets/arca/P47/P47_02_prep.png', './assets/arca/P47/P47_03_move.png', './assets/arca/P47/P47_04_target.png',
+  './assets/arca/P48/P48_01_ready.png', './assets/arca/P48/P48_02_prep.png', './assets/arca/P48/P48_03_move.png', './assets/arca/P48/P48_04_target.png',
+  './assets/arca/P49/P49_01_ready.png', './assets/arca/P49/P49_02_prep.png', './assets/arca/P49/P49_03_move.png', './assets/arca/P49/P49_04_target.png',
 ];
 var CORE_ASSETS = APP_ASSETS.concat(DB_ASSETS).concat(STATIC_ASSETS);
 
