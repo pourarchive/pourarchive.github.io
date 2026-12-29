@@ -1,4 +1,9 @@
-/* POUR ARCHIVE 서비스워커 v85 (2026-12-29)
+/* POUR ARCHIVE 서비스워커 v86 (2026-12-29)
+ *  v86 — 2026-12-29 아카(ARCA) SD 홈 루프 v2 배포 — 홈 화면 카드 위에 아카 요정 가이드(2D 파츠 관절 캔버스 · 4단계 루프: 걸터앉기→빗자루질→빼꼼→노트 기록) ·
+ *        아틀라스 assets/arca-rig/arca-rig-atlas.webp(512×512) + rig-data.json(v2): 크기 40%(U0 0.076) · 입 4종 정중앙 보정 · 빼꼼 = 카드 하단 모서리 숨기/빼꼼 ·
+ *        빗자루질 팔·손 앞쪽 z-order · 걸터앉기 팔 앞쪽 배치 · 빗자루 손잡이 오른손목 앵커 · rig-data·아틀라스 오프라인 프리캐시 포함
+ *        설정 › '아카 요정 가이드' 토글(DB.prefs.arcaGuide 기본 ON · 홈에서만 표시 · 장비/원두 등록창·설정·추출 중 숨김 · prefers-reduced-motion 시 숨김) ·
+ *        i18n 사전 아카 키 5개 추가(1,712 → 1,717키 · 4개 국어) · 실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v86-2026-12-29)
  *  v85 — 2026-12-29 핫픽스 3종 + DB 취합 — ① 평가 노트 화면 가로 밀림 수정: html·body overflow-x hidden(지원 시 clip)·max-width 100% +
  *        .meta-grid·.meta-cell·.ana-*(.ana-row·.ana-row b·.ana-line 등)·향미 칩/강도(.sf)·점수 슬라이더(.scorerow·range)·메모 min-width:0·max-width:100%·overflow-wrap:anywhere 보정
  *        ② 가로모드 전체화면 몰입(Android MainActivity — ORIENTATION_LANDSCAPE 에서 상태바·내비게이션 바 숨김, 세로 복귀 시 표시 · BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE)
@@ -84,8 +89,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v85-2026-12-29';
-var CACHE_NAME = CACHE_PREFIX + 'v85-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v86-2026-12-29';
+var CACHE_NAME = CACHE_PREFIX + 'v86-2026-12-29';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
@@ -114,7 +119,9 @@ var STATIC_ASSETS = [
   './assets/skins/sheep-corner-tl.webp', './assets/skins/sheep-corner-tr.webp', './assets/skins/sheep-corner-bl.webp', './assets/skins/sheep-corner-br.webp',
   './assets/skins/sheep-lamb.webp', './assets/skins/sheep-cluster.webp', './assets/skins/sheep-brew.webp', './assets/skins/sheep-splash.webp', './assets/skins/sheep-meihua.webp', './assets/skins/sheep-cloud-gold.webp', './assets/skins/sheep-cloud-red.webp', './assets/skins/sheep-flower.webp',
   /* v59 — 항공뷰 신규 3종(칼리타 웨이브 · 하리오 V60 알파 · UFO 세라믹). 나머지 항공뷰는 cacheFirst 런타임 캐시 */
-  './assets/gear-top/kalita-wave.png', './assets/gear-top/hario-alpha.png', './assets/gear-top/ufo-ceramic.png'
+  './assets/gear-top/kalita-wave.png', './assets/gear-top/hario-alpha.png', './assets/gear-top/ufo-ceramic.png',
+  /* v86 — 아카(ARCA) SD 홈 루프 v2 아틀라스 · 리그 데이터(오프라인 캐시) */
+  './assets/arca-rig/arca-rig-atlas.webp', './assets/arca-rig/rig-data.json'
 ];
 var CORE_ASSETS = APP_ASSETS.concat(DB_ASSETS).concat(STATIC_ASSETS);
 
