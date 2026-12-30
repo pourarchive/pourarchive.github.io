@@ -3496,7 +3496,14 @@
       "content_hash": "116fc99b560d916a",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "구지 지역 대표"
+      "alias": "구지 지역 대표",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-yirgacheffe",
@@ -3533,7 +3540,14 @@
       "content_hash": "4bbc27c0bfd557c4",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "예가체프 지역 대표"
+      "alias": "예가체프 지역 대표",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "co-antioquia",
@@ -3570,7 +3584,18 @@
       "content_hash": "afd158a4a99e201e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "안티오키아 지역 대표"
+      "alias": "안티오키아 지역 대표",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-huila",
@@ -3607,7 +3632,18 @@
       "content_hash": "81d4d7effdb74984",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "후일라 지역 대표"
+      "alias": "후일라 지역 대표",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "br-mogiana",
@@ -3644,7 +3680,15 @@
       "content_hash": "eeeb974ef47b8a8f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "모지아나 지역 대표"
+      "alias": "모지아나 지역 대표",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-cerrado",
@@ -3681,7 +3725,15 @@
       "content_hash": "27873086aee98262",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "세하도 지역 대표"
+      "alias": "세하도 지역 대표",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "cr-tarrazu",
@@ -3718,7 +3770,15 @@
       "content_hash": "41056078019285b5",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "따라주 지역 대표"
+      "alias": "따라주 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-central-valley",
@@ -3755,7 +3815,15 @@
       "content_hash": "a66bd4ea972e0ee7",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "센트럴 밸리 지역 대표"
+      "alias": "센트럴 밸리 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "pa-boquete",
@@ -3792,7 +3860,15 @@
       "content_hash": "affcaa6c93dd3a33",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "보케테 지역 대표"
+      "alias": "보케테 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ke-nyeri",
@@ -3829,7 +3905,17 @@
       "content_hash": "8c186bc8a7079e04",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "니에리 지역 대표"
+      "alias": "니에리 지역 대표",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "gt-antigua",
@@ -3866,7 +3952,16 @@
       "content_hash": "533e2758fa9e176e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "안티구아 지역 대표"
+      "alias": "안티구아 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-huehuetenango",
@@ -3903,7 +3998,16 @@
       "content_hash": "6c17f218490d5377",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "우에우에테낭고 지역 대표"
+      "alias": "우에우에테낭고 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "hn-santa-rosa-de-copan",
@@ -3940,7 +4044,15 @@
       "content_hash": "ebcd07c5e28ccd52",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "산타 로사 데 코판 지역 대표"
+      "alias": "산타 로사 데 코판 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "rw",
@@ -3977,7 +4089,14 @@
       "content_hash": "756f34b71338e63f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "르완다 전역"
+      "alias": "르완다 전역",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "id-sumatra-mandheling",
@@ -4014,7 +4133,18 @@
       "content_hash": "7081b2052befd1e1",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "수마트라 만델링 지역 대표"
+      "alias": "수마트라 만델링 지역 대표",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "pa-esmeralda",
@@ -4051,7 +4181,15 @@
       "content_hash": "e631ea4d88f3c1b4",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Hacienda La Esmeralda"
+      "alias": "Hacienda La Esmeralda",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-elida",
@@ -4088,7 +4226,15 @@
       "content_hash": "30c5e1f9ccffb106",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Elida Estate"
+      "alias": "Elida Estate",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-el-burro",
@@ -4125,7 +4271,15 @@
       "content_hash": "247e317466a97660",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "El Burro Estate"
+      "alias": "El Burro Estate",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-hartmann",
@@ -4162,7 +4316,15 @@
       "content_hash": "baea982373fe7667",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Hartmann"
+      "alias": "Finca Hartmann",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-janson",
@@ -4199,7 +4361,15 @@
       "content_hash": "c21f74a1f30af04a",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Janson Family Coffee"
+      "alias": "Janson Family Coffee",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-kotowa",
@@ -4236,7 +4406,15 @@
       "content_hash": "b66e526556a08d0d",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Café Kotowa"
+      "alias": "Café Kotowa",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-sophia",
@@ -4273,7 +4451,15 @@
       "content_hash": "14a81157f3ddcf2e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Sophia"
+      "alias": "Finca Sophia",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-deborah",
@@ -4310,7 +4496,15 @@
       "content_hash": "db516f111deb48b6",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Deborah"
+      "alias": "Finca Deborah",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-ninety-plus",
@@ -4347,7 +4541,15 @@
       "content_hash": "5031950699d8ad94",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Ninety Plus Coffee Estates"
+      "alias": "Ninety Plus Coffee Estates",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "co-el-paraiso",
@@ -4384,7 +4586,18 @@
       "content_hash": "04bc5b707264a78e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca El Paraíso"
+      "alias": "Finca El Paraíso",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-gle-potosi",
@@ -4421,7 +4634,18 @@
       "content_hash": "1577ade82eeede87",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Potosí"
+      "alias": "Finca Potosí",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-gle-cerro-azul",
@@ -4458,7 +4682,18 @@
       "content_hash": "2c2dfbda7fc561bb",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Cerro Azul"
+      "alias": "Finca Cerro Azul",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-gle-las-margaritas",
@@ -4495,7 +4730,18 @@
       "content_hash": "b28e04765eea5bec",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Las Margaritas"
+      "alias": "Finca Las Margaritas",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-la-palma-y-el-tucan",
@@ -4532,7 +4778,18 @@
       "content_hash": "58aada0f55f42dd2",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "La Palma y El Tucán"
+      "alias": "La Palma y El Tucán",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-el-diviso",
@@ -4569,7 +4826,18 @@
       "content_hash": "a33fe19562fe1fd3",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca El Diviso"
+      "alias": "Finca El Diviso",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-mikava-santuario",
@@ -4606,7 +4874,18 @@
       "content_hash": "4fe8acc8ba04d39c",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Santuario"
+      "alias": "Finca Santuario",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-mikava-marsella",
@@ -4643,7 +4922,18 @@
       "content_hash": "865736479930be18",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Marsella"
+      "alias": "Finca Marsella",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-finca-milan",
@@ -4680,7 +4970,18 @@
       "content_hash": "6d2969d9afac21f5",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Milan"
+      "alias": "Finca Milan",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "et-worka-sakaro",
@@ -4717,7 +5018,14 @@
       "content_hash": "74cbc0f23d47bb18",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Worka Sakaro Washing Station"
+      "alias": "Worka Sakaro Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-halo-hartume",
@@ -4754,7 +5062,14 @@
       "content_hash": "68d222397e474e53",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Halo Hartume Washing Station"
+      "alias": "Halo Hartume Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-chelbessa",
@@ -4791,7 +5106,14 @@
       "content_hash": "3aa05eb2bb45f4ab",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Chelbesa Washing Station"
+      "alias": "Chelbesa Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-banko-gotiti",
@@ -4828,7 +5150,14 @@
       "content_hash": "b7be3a086db8e8bf",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Banko Gotiti Cooperative/Washing Station"
+      "alias": "Banko Gotiti Cooperative/Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-hambela-wamena",
@@ -4865,7 +5194,14 @@
       "content_hash": "6c64b129c21ca53f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Hambela Wamena Washing Station"
+      "alias": "Hambela Wamena Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-uraga",
@@ -4902,7 +5238,14 @@
       "content_hash": "d066743fd9480504",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Uraga Washing Stations"
+      "alias": "Uraga Washing Stations",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-anasora",
@@ -4939,7 +5282,14 @@
       "content_hash": "72b2f52f9e6b2fae",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Ana Sora Washing Station"
+      "alias": "Ana Sora Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-mormora",
@@ -4976,7 +5326,14 @@
       "content_hash": "4f1b00cc98c29c21",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Mormora Washing Station"
+      "alias": "Mormora Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-shakiso",
@@ -5013,7 +5370,14 @@
       "content_hash": "a396e497c5a45ddf",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Shakiso Washing Station"
+      "alias": "Shakiso Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "cr-la-minita",
@@ -5050,7 +5414,15 @@
       "content_hash": "c17f82df4f86867b",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Hacienda La Minita"
+      "alias": "Hacienda La Minita",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-las-lajas",
@@ -5087,7 +5459,15 @@
       "content_hash": "405217f9fcff797e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Las Lajas"
+      "alias": "Las Lajas",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-don-eli",
@@ -5124,7 +5504,15 @@
       "content_hash": "867e245118c428cd",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Don Eli Micro Mill"
+      "alias": "Don Eli Micro Mill",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-la-lia",
@@ -5161,7 +5549,15 @@
       "content_hash": "bbdda65d36877c54",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "La Lia Micro Mill"
+      "alias": "La Lia Micro Mill",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-sumava",
@@ -5198,7 +5594,15 @@
       "content_hash": "e58c1160f32d9896",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Sumava de Lourdes"
+      "alias": "Sumava de Lourdes",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-el-vapor",
@@ -5235,7 +5639,15 @@
       "content_hash": "a3a1b2e0be0ccc39",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Alto El Vapor"
+      "alias": "Alto El Vapor",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "gt-el-injerto",
@@ -5272,7 +5684,16 @@
       "content_hash": "9bdb8b6edcf9281f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca El Injerto"
+      "alias": "Finca El Injerto",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-santa-clara",
@@ -5309,7 +5730,16 @@
       "content_hash": "1443548463440a67",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Santa Clara"
+      "alias": "Finca Santa Clara",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-la-soledad",
@@ -5346,7 +5776,16 @@
       "content_hash": "a8c4cca3367387dc",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca La Soledad"
+      "alias": "Finca La Soledad",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-santa-felisa",
@@ -5383,7 +5822,16 @@
       "content_hash": "e1ef7d722611885d",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Santa Felisa"
+      "alias": "Finca Santa Felisa",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-la-folie",
@@ -5420,7 +5868,16 @@
       "content_hash": "701bd850c7946ad0",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca La Folie"
+      "alias": "Finca La Folie",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "br-daterra",
@@ -5457,7 +5914,15 @@
       "content_hash": "d5e3f425e32ad06b",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Daterra"
+      "alias": "Daterra",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-faf",
@@ -5494,7 +5959,15 @@
       "content_hash": "f42146531304080c",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Fazenda Ambiental Fortaleza"
+      "alias": "Fazenda Ambiental Fortaleza",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-passeio",
@@ -5531,7 +6004,15 @@
       "content_hash": "6890c2fa75e9cd0c",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Fazenda Passeio"
+      "alias": "Fazenda Passeio",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-sao-silvestre",
@@ -5568,7 +6049,15 @@
       "content_hash": "f3c21101d207a19a",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Fazenda São Silvestre"
+      "alias": "Fazenda São Silvestre",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-santa-ines",
@@ -5605,7 +6094,15 @@
       "content_hash": "1f5b296a10d05f33",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Fazenda Santa Inês"
+      "alias": "Fazenda Santa Inês",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-carmo-estate",
@@ -5642,7 +6139,15 @@
       "content_hash": "aafba1a533553eab",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Carmo Estate"
+      "alias": "Carmo Estate",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "ke-karimikui",
@@ -5679,7 +6184,17 @@
       "content_hash": "82ce4c2ba8ef4d11",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Karimikui Factory"
+      "alias": "Karimikui Factory",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "ke-kamwangi",
@@ -5716,7 +6231,17 @@
       "content_hash": "ca7dd518c1d41230",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Kamwangi Factory"
+      "alias": "Kamwangi Factory",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "ke-gatomboya",
@@ -5753,7 +6278,17 @@
       "content_hash": "01648780d7cb09ac",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Gatomboya Factory"
+      "alias": "Gatomboya Factory",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "ke-ndaroini",
@@ -5790,7 +6325,17 @@
       "content_hash": "9a53042604c57757",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Ndaro-ini Factory"
+      "alias": "Ndaro-ini Factory",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "ke-kii",
@@ -5827,7 +6372,17 @@
       "content_hash": "4f2aca2af6e08c6b",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Kii Factory"
+      "alias": "Kii Factory",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "ke-kabare",
@@ -5864,7 +6419,17 @@
       "content_hash": "c5d330b64892a93f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Kabare Farmers Cooperative Society"
+      "alias": "Kabare Farmers Cooperative Society",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "sv-santa-rosa",
@@ -5901,7 +6466,15 @@
       "content_hash": "dbb45e18fad9a0f7",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Santa Rosa"
+      "alias": "Finca Santa Rosa",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "bo-takesi",
@@ -5938,7 +6511,15 @@
       "content_hash": "ca847519751cbc4c",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Takesi"
+      "alias": "Takesi",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월"
     },
     {
       "id": "bo-alasitas",
@@ -5975,7 +6556,15 @@
       "content_hash": "e1c90ccbdcdb25ed",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Las Alasitas"
+      "alias": "Las Alasitas",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월"
     },
     {
       "id": "rw-gitesi",
@@ -6012,7 +6601,14 @@
       "content_hash": "b3383683253c92fc",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Gitesi Washing Station"
+      "alias": "Gitesi Washing Station",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-dukunde-kawa",
@@ -6049,7 +6645,14 @@
       "content_hash": "f324091bf4905ed2",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Dukunde Kawa Cooperative"
+      "alias": "Dukunde Kawa Cooperative",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "bi-heza",
@@ -6086,7 +6689,15 @@
       "content_hash": "3c79e94f563d5236",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Heza Washing Station"
+      "alias": "Heza Washing Station",
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-nemba",
@@ -6123,7 +6734,15 @@
       "content_hash": "bfb21bfaf1797abc",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Nemba Washing Station"
+      "alias": "Nemba Washing Station",
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "ye-haraz",
@@ -6160,7 +6779,13 @@
       "content_hash": "14d3491f51a8a864",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Haraz"
+      "alias": "Haraz",
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "id-wahana",
@@ -6197,7 +6822,18 @@
       "content_hash": "d1fd1e5df430a770",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Wahana Estate"
+      "alias": "Wahana Estate",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "et-sidama-bensa",
@@ -6234,7 +6870,14 @@
       "content_hash": "4508e62e132df437",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "시다마 벤사 지역 대표"
+      "alias": "시다마 벤사 지역 대표",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-yirgacheffe-kochere",
@@ -6271,7 +6914,14 @@
       "content_hash": "1151bee4e301787e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "예가체프 코체레 지역 대표"
+      "alias": "예가체프 코체레 지역 대표",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "co-cauca",
@@ -6308,7 +6958,18 @@
       "content_hash": "d5dd04c978e2b9a7",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "카우카 지역 대표"
+      "alias": "카우카 지역 대표",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-tolima",
@@ -6345,7 +7006,18 @@
       "content_hash": "2145f696da2f58a7",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "톨리마 지역 대표"
+      "alias": "톨리마 지역 대표",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-narino",
@@ -6382,7 +7054,18 @@
       "content_hash": "857439768a8e38cc",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "나리뇨 지역 대표"
+      "alias": "나리뇨 지역 대표",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-quindio",
@@ -6419,7 +7102,18 @@
       "content_hash": "78294e4d46f2d05e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "킨디오 지역 대표"
+      "alias": "킨디오 지역 대표",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-huila-acevedo",
@@ -6456,7 +7150,18 @@
       "content_hash": "db8189c7331dbc9e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "우일라 피탈리토·아세베도 지역 대표"
+      "alias": "우일라 피탈리토·아세베도 지역 대표",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "cr-west-valley",
@@ -6493,7 +7198,15 @@
       "content_hash": "b2b4409ad3cfb0d9",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "웨스트밸리 지역 대표"
+      "alias": "웨스트밸리 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-tres-rios",
@@ -6530,7 +7243,15 @@
       "content_hash": "f704545115906ae9",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "트레스 리오스 지역 대표"
+      "alias": "트레스 리오스 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "sv-santa-ana",
@@ -6567,7 +7288,15 @@
       "content_hash": "ab8c4d7946c65cff",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "산타 아나 지역 대표"
+      "alias": "산타 아나 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-jinotega",
@@ -6604,7 +7333,15 @@
       "content_hash": "130359794318d91b",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "히노테가 지역 대표"
+      "alias": "히노테가 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pe-cajamarca",
@@ -6641,7 +7378,16 @@
       "content_hash": "79d70d584382dfbd",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "카하마르카 지역 대표"
+      "alias": "카하마르카 지역 대표",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "bo-caranavi",
@@ -6678,7 +7424,15 @@
       "content_hash": "ae23a2428ace3242",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "카라나비 지역 대표"
+      "alias": "카라나비 지역 대표",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월"
     },
     {
       "id": "mx-chiapas",
@@ -6715,7 +7469,15 @@
       "content_hash": "a30263e9094f8724",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "치아파스 지역 대표"
+      "alias": "치아파스 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "tz-mbeya",
@@ -6752,7 +7514,16 @@
       "content_hash": "ea295ddef348d544",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "음베야·킬리만자로 지역 대표"
+      "alias": "음베야·킬리만자로 지역 대표",
+      "harvest_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "7~12월 (서부 5~10월)"
     },
     {
       "id": "in-chikmagalur",
@@ -6789,7 +7560,14 @@
       "content_hash": "43415de9f2def467",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "카르나타카 치크마갈루르 지역 대표"
+      "alias": "카르나타카 치크마갈루르 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
     },
     {
       "id": "in-monsooned-malabar",
@@ -6826,7 +7604,14 @@
       "content_hash": "2d23a066ba339867",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "말라바 해안 지역 대표"
+      "alias": "말라바 해안 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
     },
     {
       "id": "cn-yunnan-puer",
@@ -6863,7 +7648,15 @@
       "content_hash": "37a5e7ac7df3f382",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "윈난 푸얼 지역 대표"
+      "alias": "윈난 푸얼 지역 대표",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "us-hawaii-kona",
@@ -6900,7 +7693,15 @@
       "content_hash": "f2f4fc5da5e59e76",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "하와이 코나 지역 대표"
+      "alias": "하와이 코나 지역 대표",
+      "harvest_months": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "8~12월 (늦8월~12월)"
     },
     {
       "id": "jm-blue-mountain",
@@ -6974,7 +7775,15 @@
       "content_hash": "a2dbcdf3519e4425",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Altieri Coffee Farms"
+      "alias": "Altieri Coffee Farms",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-auromar",
@@ -7011,7 +7820,15 @@
       "content_hash": "47b01459c078b601",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Auromar / Finca La Aurora"
+      "alias": "Auromar / Finca La Aurora",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-carmen",
@@ -7048,7 +7865,15 @@
       "content_hash": "5fac564670e1864f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Carmen Estate"
+      "alias": "Carmen Estate",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-lerida",
@@ -7085,7 +7910,15 @@
       "content_hash": "187c479c4bb6f7a7",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Lérida"
+      "alias": "Finca Lérida",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-los-lajones",
@@ -7122,7 +7955,15 @@
       "content_hash": "c9a5a02b5c5c5ca7",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Los Lajones"
+      "alias": "Los Lajones",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "co-el-placer",
@@ -7159,7 +8000,18 @@
       "content_hash": "8db4a533cb48cdf9",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca El Placer"
+      "alias": "Finca El Placer",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-inmaculada",
@@ -7196,7 +8048,18 @@
       "content_hash": "7d2581abc4b0b362",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Inmaculada Coffee Farms"
+      "alias": "Inmaculada Coffee Farms",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-villa-betulia",
@@ -7233,7 +8096,18 @@
       "content_hash": "90fbafedb24f539e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Villa Betulia"
+      "alias": "Finca Villa Betulia",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-monteblanco",
@@ -7270,7 +8144,18 @@
       "content_hash": "3e63dc9a63fe6572",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Monteblanco"
+      "alias": "Finca Monteblanco",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-el-obraje",
@@ -7307,7 +8192,18 @@
       "content_hash": "4e92a83783ac0e6c",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Hacienda El Obraje"
+      "alias": "Hacienda El Obraje",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "et-danche",
@@ -7344,7 +8240,14 @@
       "content_hash": "4090db25e05e3dd3",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Danche Washing Station"
+      "alias": "Danche Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-shantawene",
@@ -7381,7 +8284,14 @@
       "content_hash": "f6fc3d3e7d09233a",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Shantawene Washing Station"
+      "alias": "Shantawene Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-konga",
@@ -7418,7 +8328,14 @@
       "content_hash": "d183e7588eea77a4",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Konga Washing Station"
+      "alias": "Konga Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-biftu-gudina",
@@ -7455,7 +8372,14 @@
       "content_hash": "3b905d5ada15ad1c",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Biftu Gudina Cooperative"
+      "alias": "Biftu Gudina Cooperative",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-buku-abel",
@@ -7492,7 +8416,14 @@
       "content_hash": "63cf459a7ba70f30",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Buku Abel Washing Station"
+      "alias": "Buku Abel Washing Station",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-raro-boda",
@@ -7529,7 +8460,14 @@
       "content_hash": "fa04f7a1c987d30f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Raro Boda Wet Mill"
+      "alias": "Raro Boda Wet Mill",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "ke-othaya",
@@ -7566,7 +8504,17 @@
       "content_hash": "eea20cc8aed36d23",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Othaya Farmers Cooperative Society"
+      "alias": "Othaya Farmers Cooperative Society",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "ke-kainamui",
@@ -7603,7 +8551,17 @@
       "content_hash": "67d2d64e7d611650",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Kainamui Factory"
+      "alias": "Kainamui Factory",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "ke-gathaithi",
@@ -7640,7 +8598,17 @@
       "content_hash": "a71c45c6fb724629",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Gathaithi Factory"
+      "alias": "Gathaithi Factory",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "ke-kagumoini",
@@ -7677,7 +8645,17 @@
       "content_hash": "4c0d51959b90a83f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Kagumoini Factory"
+      "alias": "Kagumoini Factory",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "br-fazenda-sertao",
@@ -7714,7 +8692,15 @@
       "content_hash": "ca7d5a1feaf0017e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Fazenda Sertão"
+      "alias": "Fazenda Sertão",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-ninho-da-aguia",
@@ -7751,7 +8737,15 @@
       "content_hash": "1bbd5c182d99dc87",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Fazenda Ninho da Águia"
+      "alias": "Fazenda Ninho da Águia",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-samambaia",
@@ -7788,7 +8782,15 @@
       "content_hash": "ba63d0c71ce4cb2f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Fazenda Samambaia"
+      "alias": "Fazenda Samambaia",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-capim-branco",
@@ -7825,7 +8827,15 @@
       "content_hash": "704f4752c0238ab0",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Fazenda Capim Branco"
+      "alias": "Fazenda Capim Branco",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "cr-finca-genesis",
@@ -7862,7 +8872,15 @@
       "content_hash": "c97afc839788a3e7",
       "conflict_flag": "CONFLICT",
       "image_source": "fallback",
-      "alias": "Finca Génesis / Génesis Micromill"
+      "alias": "Finca Génesis / Génesis Micromill",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-volcan-azul",
@@ -7899,7 +8917,15 @@
       "content_hash": "2616d3b559f14493",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Volcán Azul"
+      "alias": "Volcán Azul",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-hacienda-sonora",
@@ -7936,7 +8962,15 @@
       "content_hash": "3cf62eb081e3710d",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Hacienda Sonora"
+      "alias": "Hacienda Sonora",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "gt-la-bolsa",
@@ -7973,7 +9007,16 @@
       "content_hash": "ee0a055acd109e5c",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca La Bolsa"
+      "alias": "Finca La Bolsa",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "hn-finca-el-puente",
@@ -8010,7 +9053,15 @@
       "content_hash": "1d6d5686fec46d10",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca El Puente"
+      "alias": "Finca El Puente",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ec-hacienda-la-papaya",
@@ -8047,7 +9098,15 @@
       "content_hash": "652eedbbc83b60d1",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Hacienda La Papaya"
+      "alias": "Hacienda La Papaya",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "id-pantan-musara",
@@ -8084,7 +9143,18 @@
       "content_hash": "395597ba9bb298e9",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Ribang Gayo Musara Cooperative"
+      "alias": "Ribang Gayo Musara Cooperative",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "ye-al-hayma",
@@ -8121,7 +9191,13 @@
       "content_hash": "4e1bcd503d6cddd9",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Qima Coffee — Hayma 소농 파트너"
+      "alias": "Qima Coffee — Hayma 소농 파트너",
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "tw-zou-zhou-yuan",
@@ -8161,7 +9237,14 @@
       "alias": "鄒築園 Zou Zhou Yuan",
       "grade_score": "2026 알리산 엘리트 대회 워시드·허니 특등상(索恩娜 So'ngna) · 2026 Taiwan Coffee Auction 26 2위 91.55(Geisha 내추럴, US$371/kg) [후보 조사·공식 발표 재확인 필요]",
       "verify_note": "2026 대회 실적(알리산 엘리트 대회 특등상·Auction 26 2위 91.55)은 후보 조사 수집 기준 — 공식 발표 재확인 필요.",
-      "candidate_note": " · 2026 실적 병기(후보 조사 2026-12-23 수집 — 공식 발표 재확인 필요): 2026 알리산 엘리트 대회 워시드·허니 특등상(索恩娜 So'ngna 배치, 워시드 26만·허니 42만 NT$ 낙찰) · 2026 Taiwan Coffee Auction 26 2위 91.55(Geisha 내추럴, US$371/kg) · 2026 대만국제커피전 참가(진행)."
+      "candidate_note": " · 2026 실적 병기(후보 조사 2026-12-23 수집 — 공식 발표 재확인 필요): 2026 알리산 엘리트 대회 워시드·허니 특등상(索恩娜 So'ngna 배치, 워시드 26만·허니 42만 NT$ 낙찰) · 2026 Taiwan Coffee Auction 26 2위 91.55(Geisha 내추럴, US$371/kg) · 2026 대만국제커피전 참가(진행).",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-zhuo-wu-shan",
@@ -8201,7 +9284,14 @@
       "alias": "卓武山咖啡農場 Zhuo Wu Mountain",
       "grade_score": "2026 알리산 엘리트 대회 藝伎水洗 특등상(15kg 55만 NT$ 낙찰) · 워시드/허니 금질상 [후보 조사·공식 발표 재확인 필요]",
       "verify_note": "2026 알리산 엘리트 대회 실적(藝伎水洗 특등상·워시드/허니 금질상)은 후보 조사 수집 기준 — 공식 발표 재확인 필요.",
-      "candidate_note": " · 2026 실적 병기(후보 조사 2026-12-23 수집 — 공식 발표 재확인 필요): 2026 알리산 엘리트 대회 藝伎水洗 특등상(15kg 55만 NT$ 낙찰) · 워시드/허니 금질상."
+      "candidate_note": " · 2026 실적 병기(후보 조사 2026-12-23 수집 — 공식 발표 재확인 필요): 2026 알리산 엘리트 대회 藝伎水洗 특등상(15kg 55만 NT$ 낙찰) · 워시드/허니 금질상.",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "pg-sigri",
@@ -8275,7 +9365,14 @@
       "content_hash": "cbbab755d346c6fd",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Riverdale Estate"
+      "alias": "Riverdale Estate",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
     },
     {
       "id": "mx-finca-irlanda",
@@ -8312,7 +9409,15 @@
       "content_hash": "aabc978339cbe70e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Irlanda"
+      "alias": "Finca Irlanda",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "id-lintong-nihuta",
@@ -8349,7 +9454,18 @@
       "content_hash": "7329b62638d237ed",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Lintong Nihuta 소농 집산"
+      "alias": "Lintong Nihuta 소농 집산",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-dolok-sanggul",
@@ -8386,7 +9502,18 @@
       "content_hash": "0175065e124ff697",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Dolok Sanggul 주간시장 집산"
+      "alias": "Dolok Sanggul 주간시장 집산",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-sidikalang",
@@ -8423,7 +9550,18 @@
       "content_hash": "6f2bb1b536e2293b",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Sidikalang 소농"
+      "alias": "Sidikalang 소농",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-takengon",
@@ -8460,7 +9598,18 @@
       "content_hash": "f4615f47c5905846",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Takengon 소농"
+      "alias": "Takengon 소농",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-aceh-gayo-kopsen",
@@ -8497,7 +9646,18 @@
       "content_hash": "04cc211c31b05205",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Koperasi Produsen Petani Kopi Gayo"
+      "alias": "Koperasi Produsen Petani Kopi Gayo",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-kerinci-kayo-aro",
@@ -8534,7 +9694,18 @@
       "content_hash": "5a6fdbc45fe61549",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Kayo Aro·Gunung Tujuh 소농"
+      "alias": "Kayo Aro·Gunung Tujuh 소농",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-koerintji-barokah",
@@ -8571,7 +9742,18 @@
       "content_hash": "b0824a6ca50af766",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Koperasi Koerintji Barokah Bersama"
+      "alias": "Koperasi Koerintji Barokah Bersama",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-frinsa-estate",
@@ -8608,7 +9790,18 @@
       "content_hash": "6c3b19d21653c27e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Java Frinsa Estate"
+      "alias": "Java Frinsa Estate",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-frinsa-edun",
@@ -8645,7 +9838,18 @@
       "content_hash": "78bd8c1a1cad5f48",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Frinsa Edun"
+      "alias": "Frinsa Edun",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-sunda-hejo",
@@ -8682,7 +9886,18 @@
       "content_hash": "d196a0513bcf1575",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Sunda Hejo 소농 100여 명"
+      "alias": "Sunda Hejo 소농 100여 명",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-gunung-halu",
@@ -8719,7 +9934,18 @@
       "content_hash": "42cce5174282601b",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Gunung Halu 소농"
+      "alias": "Gunung Halu 소농",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-blawan-ijen",
@@ -8756,7 +9982,18 @@
       "content_hash": "18c6f6f08aedf2c8",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Blawan Estate"
+      "alias": "Blawan Estate",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-toraja-sapan",
@@ -8793,7 +10030,18 @@
       "content_hash": "43c64d9a135edfd9",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Toraja Coffee Growers Cooperative"
+      "alias": "Toraja Coffee Growers Cooperative",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-kintamani",
@@ -8830,7 +10078,18 @@
       "content_hash": "085605acf95c7267",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Kintamani Subak Abian 소농"
+      "alias": "Kintamani Subak Abian 소농",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-flores-bajawa",
@@ -8867,7 +10126,18 @@
       "content_hash": "557060b861a2181f",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Bajawa 소농 7개 농가그룹"
+      "alias": "Bajawa 소농 7개 농가그룹",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "id-papua-wamena",
@@ -8904,7 +10174,18 @@
       "content_hash": "6e23fc5cfad70868",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Wamena Baliem Valley 소농"
+      "alias": "Wamena Baliem Valley 소농",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
     },
     {
       "id": "sv-finca-kilimanjaro",
@@ -8941,7 +10222,15 @@
       "content_hash": "aa91697ccf70e58b",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Kilimanjaro"
+      "alias": "Finca Kilimanjaro",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "sv-santa-leticia",
@@ -8978,7 +10267,15 @@
       "content_hash": "4a9e0c2599956c64",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Santa Leticia"
+      "alias": "Finca Santa Leticia",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "sv-el-manzano",
@@ -9015,7 +10312,15 @@
       "content_hash": "936932c81d43c262",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca El Manzano / Beneficio El Manzano"
+      "alias": "Finca El Manzano / Beneficio El Manzano",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "sv-finca-himalaya",
@@ -9052,7 +10357,15 @@
       "content_hash": "e269b50fe50b2f28",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Himalaya"
+      "alias": "Finca Himalaya",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "sv-las-mercedes",
@@ -9089,7 +10402,15 @@
       "content_hash": "e3aae0c292c62044",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Las Mercedes"
+      "alias": "Finca Las Mercedes",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-finca-santa-elena",
@@ -9126,7 +10447,15 @@
       "content_hash": "f4a629ea11588e98",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Santa Elena"
+      "alias": "Finca Santa Elena",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-el-laurel",
@@ -9163,7 +10492,15 @@
       "content_hash": "c2e68afc55d00225",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca El Laurel"
+      "alias": "Finca El Laurel",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-finca-jerusalen",
@@ -9200,7 +10537,15 @@
       "content_hash": "2403bae6b5f7504d",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Jerusalén"
+      "alias": "Finca Jerusalén",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-las-flores",
@@ -9237,7 +10582,15 @@
       "content_hash": "afaaa0f581eeb86d",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Las Flores"
+      "alias": "Finca Las Flores",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-comsa-marcala",
@@ -9274,7 +10627,15 @@
       "content_hash": "a743a1e9a48763e7",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "COMSA"
+      "alias": "COMSA",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-el-limoncillo",
@@ -9311,7 +10672,15 @@
       "content_hash": "194e60b94356db46",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca El Limoncillo"
+      "alias": "Finca El Limoncillo",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-un-regalo-de-dios",
@@ -9348,7 +10717,15 @@
       "content_hash": "247798904214b59e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Un Regalo de Dios"
+      "alias": "Finca Un Regalo de Dios",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-la-bastilla",
@@ -9385,7 +10762,15 @@
       "content_hash": "1b3f471571e11595",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "La Bastilla Coffee Estates"
+      "alias": "La Bastilla Coffee Estates",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-los-congos",
@@ -9422,7 +10807,15 @@
       "content_hash": "996a0558c8cc56dc",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Los Congos"
+      "alias": "Finca Los Congos",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pe-chirinos",
@@ -9459,7 +10852,16 @@
       "content_hash": "79df7ba9eb118d99",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Cooperativa La Prosperidad de Chirinos"
+      "alias": "Cooperativa La Prosperidad de Chirinos",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-churupampa",
@@ -9496,7 +10898,16 @@
       "content_hash": "03bd0a45573b62d1",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Churupampa"
+      "alias": "Finca Churupampa",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-valle-del-inca",
@@ -9533,7 +10944,16 @@
       "content_hash": "1f046cb5fc7f4e9a",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Asociación Valle del Inca"
+      "alias": "Asociación Valle del Inca",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-finca-tasta",
@@ -9570,7 +10990,16 @@
       "content_hash": "7b7035b07d4d62fc",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Tasta"
+      "alias": "Finca Tasta",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "ec-finca-soledad",
@@ -9607,7 +11036,15 @@
       "content_hash": "4582b1bc4ebc2846",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Soledad"
+      "alias": "Finca Soledad",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-cruz-loma",
@@ -9644,7 +11081,15 @@
       "content_hash": "bcdf237370ce0d4e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Cruz Loma"
+      "alias": "Finca Cruz Loma",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-finca-maputo",
@@ -9681,7 +11126,15 @@
       "content_hash": "473ee872d284d791",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Maputo"
+      "alias": "Finca Maputo",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-finca-lugmapata",
@@ -9718,7 +11171,15 @@
       "content_hash": "e6b08edccf2508d9",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Lugmapata"
+      "alias": "Finca Lugmapata",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "bo-buena-vista",
@@ -9755,7 +11216,15 @@
       "content_hash": "467837d7d491be19",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Buena Vista"
+      "alias": "Finca Buena Vista",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월"
     },
     {
       "id": "bo-los-rodriguez",
@@ -9792,7 +11261,15 @@
       "content_hash": "0e4be151002a5850",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Fincas Los Rodriguez"
+      "alias": "Fincas Los Rodriguez",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월"
     },
     {
       "id": "bo-machacamarca",
@@ -9829,7 +11306,15 @@
       "content_hash": "65465715a2a348a9",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Machacamarca BV"
+      "alias": "Finca Machacamarca BV",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월"
     },
     {
       "id": "rw-kanzu",
@@ -9866,7 +11351,14 @@
       "content_hash": "8cde93c67e256596",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Kanzu 워싱스테이션"
+      "alias": "Kanzu 워싱스테이션",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-huye-mountain",
@@ -9903,7 +11395,14 @@
       "content_hash": "2e655b73076e8963",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Huye Mountain Coffee"
+      "alias": "Huye Mountain Coffee",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-mushonyi",
@@ -9940,7 +11439,14 @@
       "content_hash": "550a348f2384caaa",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Mushonyi 워싱스테이션"
+      "alias": "Mushonyi 워싱스테이션",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-nyampinga",
@@ -9977,7 +11483,14 @@
       "content_hash": "106bf92f1d4cb562",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Nyampinga Women's Cooperative"
+      "alias": "Nyampinga Women's Cooperative",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "bi-masha",
@@ -10014,7 +11527,15 @@
       "content_hash": "26a015c415d6a68b",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Masha 워싱스테이션"
+      "alias": "Masha 워싱스테이션",
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-gahahe",
@@ -10051,7 +11572,15 @@
       "content_hash": "9869e12765d86059",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Gahahe 워싱스테이션"
+      "alias": "Gahahe 워싱스테이션",
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-nyagishiru-buhinyuza",
@@ -10088,7 +11617,15 @@
       "content_hash": "1f4a707d927b3835",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Nyagishiru 워싱스테이션"
+      "alias": "Nyagishiru 워싱스테이션",
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-gitwe",
@@ -10125,7 +11662,15 @@
       "content_hash": "62b07001a571ec91",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Gitwe 언덕"
+      "alias": "Gitwe 언덕",
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "tz-blackburn",
@@ -10162,7 +11707,16 @@
       "content_hash": "276007d0d07d1397",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Blackburn Estate"
+      "alias": "Blackburn Estate",
+      "harvest_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "7~12월 (서부 5~10월)"
     },
     {
       "id": "tz-edelweiss",
@@ -10199,7 +11753,16 @@
       "content_hash": "188eb3e48bd8dda7",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Edelweiss Estate"
+      "alias": "Edelweiss Estate",
+      "harvest_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "7~12월 (서부 5~10월)"
     },
     {
       "id": "tz-acacia-hills",
@@ -10236,7 +11799,16 @@
       "content_hash": "2f728e017ced3fe8",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Acacia Hills Estate"
+      "alias": "Acacia Hills Estate",
+      "harvest_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "7~12월 (서부 5~10월)"
     },
     {
       "id": "tz-iyula",
@@ -10273,7 +11845,16 @@
       "content_hash": "149a57d5f655de24",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Iyula AMCOS"
+      "alias": "Iyula AMCOS",
+      "harvest_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "7~12월 (서부 5~10월)"
     },
     {
       "id": "ye-mocha-matari",
@@ -10310,7 +11891,13 @@
       "content_hash": "bde27a8586e6b5a3",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Bani Matar 테라스 소농"
+      "alias": "Bani Matar 테라스 소농",
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-ismaili",
@@ -10347,7 +11934,13 @@
       "content_hash": "69ab1eebb6e782cd",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Bani Ismail 소농"
+      "alias": "Bani Ismail 소농",
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-al-jabal",
@@ -10384,7 +11977,13 @@
       "content_hash": "d3eda984cabc0130",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Al Jabal Village 세군도"
+      "alias": "Al Jabal Village 세군도",
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "in-ratnagiri",
@@ -10421,7 +12020,14 @@
       "content_hash": "05074c5cfe921b2a",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Ratnagiri Estate"
+      "alias": "Ratnagiri Estate",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
     },
     {
       "id": "in-balmaadi",
@@ -10458,7 +12064,14 @@
       "content_hash": "693e38a382c4451a",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Balmaadi Estate"
+      "alias": "Balmaadi Estate",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
     },
     {
       "id": "in-harley",
@@ -10495,7 +12108,14 @@
       "content_hash": "45af5f4c825bed19",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Harley Estate"
+      "alias": "Harley Estate",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
     },
     {
       "id": "tw-dabang-tafpang",
@@ -10532,7 +12152,14 @@
       "content_hash": "138c1c84b1310f67",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "達邦 特富野 농장군"
+      "alias": "達邦 特富野 농장군",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-gukeng",
@@ -10569,7 +12196,14 @@
       "content_hash": "587311c50638be6e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "古坑 33개 농장"
+      "alias": "古坑 33개 농장",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-taiwu",
@@ -10606,7 +12240,14 @@
       "content_hash": "18dab7e2fa9fa3ba",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "泰武 커피생산협동조합"
+      "alias": "泰武 커피생산협동조합",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "mx-finca-chelin",
@@ -10643,7 +12284,15 @@
       "content_hash": "a062efba410f0fdf",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Chelín"
+      "alias": "Finca Chelín",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "mx-finca-kassandra",
@@ -10680,7 +12329,15 @@
       "content_hash": "160b61b4506c9849",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Kassandra"
+      "alias": "Finca Kassandra",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "mx-finca-santa-cruz",
@@ -10717,7 +12374,15 @@
       "content_hash": "da2ed71f15a9007b",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Finca Santa Cruz"
+      "alias": "Finca Santa Cruz",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "cn-baoshan",
@@ -10754,7 +12419,15 @@
       "content_hash": "9b3d092411ebba4e",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "保山 소농"
+      "alias": "保山 소농",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "cn-menglian",
@@ -10791,7 +12464,15 @@
       "content_hash": "1159ce2dbed2cb3a",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "孟連 소농·협동조합"
+      "alias": "孟連 소농·협동조합",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "cn-dehong",
@@ -10828,7 +12509,15 @@
       "content_hash": "9e27990973dc2503",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Yuan Yi Yuan 커피농장"
+      "alias": "Yuan Yi Yuan 커피농장",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "cn-torch-simao",
@@ -10865,7 +12554,15 @@
       "content_hash": "ca2f4542119b6ad2",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Torch Coffee / Mountain Man Project"
+      "alias": "Torch Coffee / Mountain Man Project",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "br-fazenda-rio-verde",
@@ -10916,7 +12613,15 @@
         "rank": "1위",
         "score": "91.68",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-rancho-grande",
@@ -10967,7 +12672,15 @@
         "rank": "2위",
         "score": "91.11",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-sitio-sao-sebastiao",
@@ -11018,7 +12731,15 @@
         "rank": "3위",
         "score": "90.29",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-aracacu",
@@ -11069,7 +12790,15 @@
         "rank": "1위",
         "score": "90.79",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-sucuri",
@@ -11120,7 +12849,15 @@
         "rank": "2위",
         "score": "90.32",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-chapadao",
@@ -11171,7 +12908,15 @@
         "rank": "3위",
         "score": "90.11",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "sv-la-pacaya",
@@ -11222,7 +12967,15 @@
         "rank": "1위",
         "score": "90.3",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "sv-las-duanas",
@@ -11273,7 +13026,15 @@
         "rank": "1·2위",
         "score": "90.18",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-finca-elite",
@@ -11324,7 +13085,15 @@
         "rank": "1위",
         "score": "91.77",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-los-alpes",
@@ -11375,7 +13144,15 @@
         "rank": "",
         "score": "90.14",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "gt-la-gran-manzana",
@@ -11426,7 +13203,16 @@
         "rank": "",
         "score": "91.15",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "pa-nuguo",
@@ -11477,7 +13263,15 @@
         "rank": "3위",
         "score": "95.27",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-los-cenizos",
@@ -11528,7 +13322,15 @@
         "rank": "2위",
         "score": "96.25",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-black-moon",
@@ -11579,7 +13381,15 @@
         "rank": "2위",
         "score": "92.63",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-cantera",
@@ -11630,7 +13440,15 @@
         "rank": "3위",
         "score": "92.25",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pe-el-mirador",
@@ -11681,7 +13499,16 @@
         "rank": "1위",
         "score": "90.54",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-campo-verde",
@@ -11732,7 +13559,16 @@
         "rank": "2위",
         "score": "90.21",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-montana",
@@ -11783,7 +13619,16 @@
         "rank": "4위",
         "score": "89.64",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-paqchaq-pata",
@@ -11834,7 +13679,16 @@
         "rank": "5위",
         "score": "89.54",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-san-sebastian-inkawasi",
@@ -11885,7 +13739,16 @@
         "rank": "7위",
         "score": "89.29",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "mx-el-ocote",
@@ -11936,7 +13799,15 @@
         "rank": "2위",
         "score": "90.75",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "mx-don-gustavo",
@@ -11987,7 +13858,15 @@
         "rank": "2위",
         "score": "90.58",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "mx-los-manantiales",
@@ -12038,7 +13917,15 @@
         "rank": "3위",
         "score": "89.36",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "mx-la-luz",
@@ -12089,7 +13976,15 @@
         "rank": "3위",
         "score": "89.00",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "mx-el-rio",
@@ -12140,7 +14035,15 @@
         "rank": "2위",
         "score": "89.39",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "hn-finca-dariela",
@@ -12191,7 +14094,15 @@
         "rank": "1위",
         "score": "90.50",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-la-pena",
@@ -12242,7 +14153,15 @@
         "rank": "2위",
         "score": "89.41",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-karmel",
@@ -12293,7 +14212,15 @@
         "rank": "3위",
         "score": "89.06",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-la-salvaje",
@@ -12344,7 +14271,15 @@
         "rank": "1위",
         "score": "91.59",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-la-salsa",
@@ -12395,7 +14330,15 @@
         "rank": "3위",
         "score": "90.32",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-feryen-estate",
@@ -12446,7 +14389,15 @@
         "rank": "3위",
         "score": "91.75",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "cr-don-cayito",
@@ -12497,7 +14448,15 @@
         "rank": "1위",
         "score": "93.62",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-santa-teresa-tarrazu",
@@ -12548,7 +14507,15 @@
         "rank": "1위",
         "score": "92.04",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-finca-voo",
@@ -12599,7 +14566,15 @@
         "rank": "1위",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-quebrada-grande",
@@ -12650,7 +14625,15 @@
         "rank": "3위",
         "score": "90.46",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "gt-el-morito",
@@ -12701,7 +14684,16 @@
         "rank": "2위",
         "score": "90.9",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-las-macadamias",
@@ -12752,7 +14744,16 @@
         "rank": "1위",
         "score": "91.04",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-el-nazareno",
@@ -12803,7 +14804,16 @@
         "rank": "1위",
         "score": "89.26",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-granito-de-oro",
@@ -12854,7 +14864,16 @@
         "rank": "3위",
         "score": "89.06",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "sv-la-bendicion",
@@ -12905,7 +14924,15 @@
         "rank": "1위",
         "score": "92.00",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "sv-los-naranjos",
@@ -12956,7 +14983,15 @@
         "rank": "2위",
         "score": "91.02",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "sv-las-brumas",
@@ -13007,7 +15042,15 @@
         "rank": "1위",
         "score": "91.09",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "sv-noruega",
@@ -13058,7 +15101,15 @@
         "rank": "4위",
         "score": "90.23",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-la-esperanza-zavala",
@@ -13109,7 +15160,15 @@
         "rank": "1위",
         "score": "90.73",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-solidaridad",
@@ -13160,7 +15219,15 @@
         "rank": "2위",
         "score": "90.50",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-el-porvenir",
@@ -13211,7 +15278,15 @@
         "rank": "3위",
         "score": "90.45",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "br-sitio-santa-luzia",
@@ -13262,7 +15337,15 @@
         "rank": "1위",
         "score": "92.32",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-mf-coffee-bioma",
@@ -13313,7 +15396,15 @@
         "rank": "1위",
         "score": "93.14",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-sobro-de-cima",
@@ -13364,7 +15455,15 @@
         "rank": "1위",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-rainha",
@@ -13415,7 +15514,15 @@
         "rank": "2위",
         "score": "91.89",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "bi-munkaze",
@@ -13466,7 +15573,15 @@
         "rank": "2위",
         "score": "91.14",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "rw-twumba",
@@ -13517,7 +15632,14 @@
         "rank": "1위",
         "score": "90.53",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-nyagatare-mahembe",
@@ -13561,7 +15683,14 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/rwanda-2018/",
       "verify_note": "Nyagatare-Mahembe·Nyamasheke·Bourbon Washed·4위89.56 일치",
       "candidate_note": "고도 1,700-2,100m, 협회 대조 필요",
-      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인"
+      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "tw-sunlit",
@@ -13612,7 +15741,14 @@
         "rank": "2위",
         "score": "91.31",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-royal-bean-geisha",
@@ -13663,7 +15799,14 @@
         "rank": "4위",
         "score": "90.59",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-yangui",
@@ -13714,7 +15857,14 @@
         "rank": "5위",
         "score": "89.72",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-melastoma",
@@ -13765,7 +15915,14 @@
         "rank": "10위",
         "score": "88.75",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "ke-guama",
@@ -13809,7 +15966,17 @@
       "verify_url": "https://kiricop.co.ke/society/baragwi/",
       "verify_note": "Baragwi FCS·Kirinyaga·Guama 팩토리 목록 확인",
       "candidate_note": "품종·가공 승격 전 공식 확인 필요",
-      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인"
+      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "in-bettadakhan",
@@ -13853,7 +16020,14 @@
       "verify_url": "https://coffeeboard.gov.in/Kaapi%20Shastra/FLAVOUR%20OF%20INDIA2013%20WinnersList.pdf",
       "verify_note": "BADRA BETTADAKHAN ESTATE·Arabica 수상 명단 일치",
       "candidate_note": "고도 4,700ft 공식 표기",
-      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인"
+      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
     },
     {
       "id": "cr-aquiares",
@@ -13897,7 +16071,15 @@
       "verify_url": "https://farmdirectory.cupofexcellence.org/listing/nw-aquiares-estate-costa-rica-2024-dry/",
       "verify_note": "Aquiares·Turrialba·2024 National Winner 87.42 Natural 일치",
       "candidate_note": "고도 820-1,400m",
-      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인"
+      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "us-greenwell-farms",
@@ -13941,7 +16123,15 @@
       "verify_url": "https://dab.hawaii.gov/add/seals-of-quality/companies/",
       "verify_note": "Greenwell Farms·Coffee 부문 명단 일치",
       "candidate_note": "1850년 시작 공식 표기",
-      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인"
+      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
+      "harvest_months": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "8~12월 (늦8월~12월)"
     },
     {
       "id": "pa-finca-santa-teresa",
@@ -13985,7 +16175,15 @@
       "verify_url": "https://scap-panama.com/finca-santa-teresa/",
       "verify_note": "농장·Chiriquí·Geisha·도메인 fst.com.pa 일치",
       "candidate_note": "약 20개 랏",
-      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인"
+      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-damarli-estate",
@@ -14029,7 +16227,15 @@
       "verify_url": "https://scap-panama.com/damarli-estate-panama/",
       "verify_note": "농장·Boquete·고도·도메인 일치",
       "candidate_note": "고도 1,450-1,500m",
-      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인"
+      "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "et-sidama-bura-haisia",
@@ -14067,7 +16273,14 @@
       "conflict_flag": "",
       "image_source": "fallback",
       "alias": "Haisia Village 74158",
-      "candidate_note": "커넥츠커피 카드 (로스팅 2026-12-16, 품목보고번호 202204424577)"
+      "candidate_note": "커넥츠커피 카드 (로스팅 2026-12-16, 품목보고번호 202204424577)",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "cr-vista-al-valle",
@@ -14105,7 +16318,15 @@
       "conflict_flag": "",
       "image_source": "fallback",
       "alias": "Vista al Valle SL48",
-      "candidate_note": "커넥츠커피 카드"
+      "candidate_note": "커넥츠커피 카드",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-tarrazu-san-rafael",
@@ -14143,7 +16364,15 @@
       "conflict_flag": "",
       "image_source": "fallback",
       "alias": "San Rafael R.Z SHB",
-      "candidate_note": "커넥츠커피 카드"
+      "candidate_note": "커넥츠커피 카드",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "th-doi-chaang",
@@ -14347,7 +16576,14 @@
         "rank": "",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "로부스타 10~1월 (중부 고원)"
     },
     {
       "id": "cn-yct-banka",
@@ -14398,7 +16634,15 @@
         "rank": "",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "cn-yct-guiben",
@@ -14449,7 +16693,15 @@
         "rank": "",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "cn-yirong-washing-station",
@@ -14500,7 +16752,15 @@
         "rank": "",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "cn-dakaihe-washing-station",
@@ -14551,7 +16811,15 @@
         "rank": "",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "cn-autumn-amber-farm",
@@ -14602,7 +16870,15 @@
         "rank": "",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "cn-tianyu-menglian",
@@ -14653,7 +16929,15 @@
         "rank": "",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "cn-zuoyuan-farm",
@@ -14704,7 +16988,15 @@
         "rank": "",
         "score": "",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (피크 12~2월)"
     },
     {
       "id": "tw-ching-ye-coffee-estate",
@@ -14755,7 +17047,14 @@
         "rank": "5",
         "score": "89.63",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-songyue-coffee-manor",
@@ -14806,7 +17105,14 @@
         "rank": "7",
         "score": "89.34",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-homestead-coffee",
@@ -14857,7 +17163,14 @@
         "rank": "8",
         "score": "89.11",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-hunter-story-studio",
@@ -14908,7 +17221,14 @@
         "rank": "9",
         "score": "88.95",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-alluring-scent-coffee-estate",
@@ -14959,7 +17279,14 @@
         "rank": "10",
         "score": "88.71",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-donghong-coffee-farm",
@@ -15010,7 +17337,14 @@
         "rank": "14",
         "score": "88.53",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tw-royal-geisha-estate",
@@ -15061,7 +17395,14 @@
         "rank": "15",
         "score": "88.39",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
     },
     {
       "id": "tz-machare",
@@ -15105,7 +17446,16 @@
       "verify_url": "https://www.teaboard.go.tz/news/a-tea-expert-from-the-board-visits-a-tea-plantation-in-moshi-kilimanjaro",
       "verify_note": "동일성은 강하나 커피 협회·기관 원본이 아니라 엄격 기준 L1 유지. 마스터 판단 시 재검토",
       "candidate_note": "140ha, 고도 최대 1,550m",
-      "next_step": "마스터 판단으로 HELD_L1에서 L3_AUTHORITATIVE 승격(2026-12-23). 독립 공식 원본 확보 후 재검증"
+      "next_step": "마스터 판단으로 HELD_L1에서 L3_AUTHORITATIVE 승격(2026-12-23). 독립 공식 원본 확보 후 재검증",
+      "harvest_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "7~12월 (서부 5~10월)"
     },
     {
       "id": "et-gesha-village",
@@ -15149,7 +17499,14 @@
       "verify_url": "https://sca.coffee/sca-news/podcast/78/east-african-quality-innovation-expo-lectures-2019-a3b78",
       "verify_note": "동일성은 확인되나 협회 원본으로 약해 엄격 기준 L1 유지. 마스터 판단 시 재검토",
       "candidate_note": "471ha, 커피 341ha 공식 표기",
-      "next_step": "마스터 판단으로 HELD_L1에서 L3_AUTHORITATIVE 승격(2026-12-23). 독립 공식 원본 확보 후 재검증"
+      "next_step": "마스터 판단으로 HELD_L1에서 L3_AUTHORITATIVE 승격(2026-12-23). 독립 공식 원본 확보 후 재검증",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-alo-coffee",
@@ -15193,7 +17550,14 @@
       "verify_url": "https://alo-coffee.com/our-coffee/",
       "verify_note": "농장 공식: 주력 74158, Sidama Bensa·Bona·Burra + West Arsi Nensebo 스테이션망, controlled fermentation. 고도 수치 없음",
       "candidate_note": "고도 공식 미확인. CoE 2021 우승 랏은 별도 랏 행으로 분리(2026-12-24 마스터 확정). ACE 표 원본 미확보라 L1 유지",
-      "next_step": "L1 유지: ACE 표 원본/제2 독립 출처 확보 시 재검증"
+      "next_step": "L1 유지: ACE 표 원본/제2 독립 출처 확보 시 재검증",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-legesse-botasa-dikale",
@@ -15244,7 +17608,14 @@
         "rank": "1위",
         "score": "90.69",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "rw-mayogi",
@@ -15295,7 +17666,14 @@
         "rank": "2위",
         "score": "90.06",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-murundo",
@@ -15346,7 +17724,14 @@
         "rank": "3위",
         "score": "90.03",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "bi-gitwenge",
@@ -15397,7 +17782,15 @@
         "rank": "2위",
         "score": "89.92",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-kiririma",
@@ -15448,7 +17841,15 @@
         "rank": "4위",
         "score": "89.27",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "br-sitio-vargem-alegre",
@@ -15499,7 +17900,15 @@
         "rank": "1",
         "score": "91.31",
         "lot_code": "1A·1B·1C"
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-sitio-taruma",
@@ -15550,7 +17959,15 @@
         "rank": "2",
         "score": "90.58",
         "lot_code": "2A·2B·2C"
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-lagoa-dos-estulanos",
@@ -15601,7 +18018,15 @@
         "rank": "3",
         "score": "89.92",
         "lot_code": "3A·3B·3C"
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-sitio-nossa-senhora-das-candeias",
@@ -15652,7 +18077,15 @@
         "rank": "1",
         "score": "91.29",
         "lot_code": "1A·1B·1C"
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-olhos-dagua",
@@ -15703,7 +18136,15 @@
         "rank": "2",
         "score": "90.88",
         "lot_code": "2A·2B·2C"
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-sitio-bela-vista",
@@ -15754,7 +18195,15 @@
         "rank": "3",
         "score": "90.48",
         "lot_code": "3A·3B·3C"
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-sitio-sao-pedro",
@@ -15805,7 +18254,15 @@
         "rank": "2",
         "score": "90.13",
         "lot_code": "2A·2B·2C"
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-campo-alegre",
@@ -15856,7 +18313,15 @@
         "rank": "3",
         "score": "90.10",
         "lot_code": "3A·3B·3C"
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "pe-finca-la-esperanza",
@@ -15907,7 +18372,16 @@
         "rank": "1",
         "score": "91.71",
         "lot_code": "1A·1B·1C"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-palma-pampa",
@@ -15958,7 +18432,16 @@
         "rank": "2",
         "score": "91.45",
         "lot_code": "2A·2B"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-finca-la-ponderosa",
@@ -16009,7 +18492,16 @@
         "rank": "3",
         "score": "90.93",
         "lot_code": "3A·3B"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-caminos-del-inka",
@@ -16060,7 +18552,16 @@
         "rank": "4",
         "score": "90.23",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-campo-verde-wilfredo-arias",
@@ -16111,7 +18612,16 @@
         "rank": "5",
         "score": "90.22",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-la-florentina",
@@ -16162,7 +18672,16 @@
         "rank": "6",
         "score": "89.85",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-el-romerillo-2",
@@ -16213,7 +18732,16 @@
         "rank": "7",
         "score": "89.71",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-finca-los-pinos",
@@ -16264,7 +18792,16 @@
         "rank": "8",
         "score": "89.57",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-la-palmera",
@@ -16315,7 +18852,16 @@
         "rank": "9",
         "score": "89.52",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-yuzu",
@@ -16366,7 +18912,16 @@
         "rank": "10",
         "score": "89.35",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "ec-papa-cafe-angelino-abad",
@@ -16417,7 +18972,15 @@
         "rank": "1",
         "score": "91.00",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-luis-carpio-karina-iniguez",
@@ -16468,7 +19031,15 @@
         "rank": "2",
         "score": "89.42",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-carlos-jaramillo-saraguro",
@@ -16519,7 +19090,15 @@
         "rank": "3",
         "score": "89.25",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-andres-yepez",
@@ -16570,7 +19149,15 @@
         "rank": "1",
         "score": "90.13",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-augosto-soto",
@@ -16621,7 +19208,15 @@
         "rank": "2",
         "score": "90.00",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-cafe-johann-jumbo",
@@ -16672,7 +19267,15 @@
         "rank": "3",
         "score": "89.04",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-galo-paul-villalta",
@@ -16723,7 +19326,15 @@
         "rank": "4",
         "score": "88.78",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "co-juan-ocampo-la-reserva",
@@ -16774,7 +19385,18 @@
         "rank": "1",
         "score": "91.01",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-gabriel-vasquez-la-colombia",
@@ -16825,7 +19447,18 @@
         "rank": "2",
         "score": "90.13",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-jose-posada-espejo",
@@ -16876,7 +19509,18 @@
         "rank": "3",
         "score": "90.12",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-carlos-belalcazar-la-escuela",
@@ -16927,7 +19571,18 @@
         "rank": "4",
         "score": "89.21",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "co-anibal-sanchez-la-siria",
@@ -16978,7 +19633,18 @@
         "rank": "5",
         "score": "88.77",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "bo-oscar-crespo-samaipata",
@@ -17029,7 +19695,15 @@
         "rank": "1",
         "score": "91.78",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월"
     },
     {
       "id": "bo-rudy-mamani-java",
@@ -17080,7 +19754,15 @@
         "rank": "2",
         "score": "90.87",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월"
     },
     {
       "id": "bo-nancy-quispe-mairana",
@@ -17131,7 +19813,15 @@
         "rank": "3",
         "score": "90.67",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월"
     },
     {
       "id": "et-alo-coffee-coe2021",
@@ -17183,7 +19873,14 @@
         "score": "90.60",
         "lot_code": ""
       },
-      "farm_id": "et-alo-coffee"
+      "farm_id": "et-alo-coffee",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "th-coffee-de-hmong-bio",
@@ -17315,7 +20012,14 @@
       "verify_url": "https://www.khocoffee.com/new-page ; https://www.khocoffee.com/",
       "verify_note": "클로드 curl 실접속으로 품종·가공 확인, 쪼잉 텍스트 추출에서는 품종 목록 미노출(onsite wet milling·Langbiang·가족 협동조합은 확인). 고도 수치 미확인. catura는 원문 그대로, Caturra로 정정 안 함",
       "candidate_note": "클로드 curl 실접속으로 품종·가공 확인, 쪼잉 텍스트 추출에서는 품종 목록 미노출(onsite wet milling·Langbiang·가족 협동조합은 확인). 고도 수치 미확인. catura는 원문 그대로, Caturra로 정정 안 함",
-      "next_step": "L1 유지: 고도 공식 수치 확인"
+      "next_step": "L1 유지: 고도 공식 수치 확인",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "로부스타 10~1월 (중부 고원)"
     },
     {
       "id": "ph-bacofa-balutakay",
@@ -17491,7 +20195,15 @@
       "verify_url": "https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/ ; https://farmdirectory.cupofexcellence.org/listing/5-fazenda-baoba-brazil-2026-wet/ ; https://www.baobacafe.com.br/baoba",
       "verify_note": "농장 공식은 정체성·위치·지역 대회 수상 이력 근거로만 사용(브랜드·로스팅 일체형). 고도·품종은 ACE 2026 랏 값, 농장 소개 up to 1,400m는 농장 범위라 랏 1,350과 구분. BSCA·ACE는 동일 대회 공동 주관이라 독립 1곳",
       "candidate_note": "농장 공식은 정체성·위치·지역 대회 수상 이력 근거로만 사용(브랜드·로스팅 일체형). 고도·품종은 ACE 2026 랏 값, 농장 소개 up to 1,400m는 농장 범위라 랏 1,350과 구분. BSCA·ACE는 동일 대회 공동 주관이라 독립 1곳",
-      "next_step": "L1 유지: 농장 공식 스펙 대조 시 재검증"
+      "next_step": "L1 유지: 농장 공식 스펙 대조 시 재검증",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-tijuco",
@@ -17535,7 +20247,15 @@
       "verify_url": "https://www.bsca.com.br/resultado-fase-internacional-cup-of-excellence-brazil-2026/ ; https://farmdirectory.cupofexcellence.org/listing/6-fazenda-tijuco-brazil-2026-wet/",
       "verify_note": "BSCA 표와 ACE 일치(쪼잉 실접속 확인). BSCA·ACE 동일 대회 공동 주관이라 독립 1곳",
       "candidate_note": "BSCA 표와 ACE 일치(쪼잉 실접속 확인). BSCA·ACE 동일 대회 공동 주관이라 독립 1곳",
-      "next_step": "L1 유지: 농장 공식 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식 출처 확보 시 재검증",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-recreio",
@@ -17579,7 +20299,15 @@
       "verify_url": "https://farmdirectory.cupofexcellence.org/listing/9-fazenda-recreio-brazil-2024-dry/",
       "verify_note": "농장 공식 도메인 cafefazendarecreio.com.br은 HTTP 200이나 본문 스펙 미노출(JS 렌더링). 소개문 고도 1,000–1,350m는 농장 범위, 랏 1,300과 구분. 소개문 과거 순위 나열은 농장 진술이라 기관 기록으로 쓰지 않음",
       "candidate_note": "농장 공식 도메인 cafefazendarecreio.com.br은 HTTP 200이나 본문 스펙 미노출(JS 렌더링). 소개문 고도 1,000–1,350m는 농장 범위, 랏 1,300과 구분. 소개문 과거 순위 나열은 농장 진술이라 기관 기록으로 쓰지 않음",
-      "next_step": "L1 유지: 농장 공식 스펙 페이지 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식 스펙 페이지 확보 시 재검증",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "co-finca-montreal",
@@ -17623,7 +20351,18 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/colombia-2023/ ; https://farmdirectory.cupofexcellence.org/listing/1-montreal-colombia-2023/",
       "verify_note": "공식명은 Montreal(Finca는 ID에만). 생산자 다른 농장 La España와 분리. 생산자 철자 Duberney/Duverney 병기 차이. 고도 미기재",
       "candidate_note": "공식명은 Montreal(Finca는 ID에만). 생산자 다른 농장 La España와 분리. 생산자 철자 Duberney/Duverney 병기 차이. 고도 미기재",
-      "next_step": "L1 유지: 농장 공식 출처·고도 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식 출처·고도 확보 시 재검증",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "ec-finca-nostrum",
@@ -17667,7 +20406,15 @@
       "verify_url": "https://anecafe-ecuador.com/taza-dorada",
       "verify_note": "쪼잉 실접속으로 우승·점수·품종·가공 확인. 고도 미기재. 경매가 USD 105/lb는 등급 근거 아니라 비고 기록만",
       "candidate_note": "쪼잉 실접속으로 우승·점수·품종·가공 확인. 고도 미기재. 경매가 USD 105/lb는 등급 근거 아니라 비고 기록만",
-      "next_step": "L1 유지: 농장 공식 출처·고도 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식 출처·고도 확보 시 재검증",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "ec-la-noria",
@@ -17711,7 +20458,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/ecuador-2023/ ; https://farmdirectory.cupofexcellence.org/listing/1-la-noria-ecuador-2023/",
       "verify_note": "ACE Farmer는 Maria Del Pilar Burneo Samaniego, 소개문 소유주 Tim Leahy(2017 매입)·운영 CVM(Bernard Uhe) 병기, 어느 쪽도 삭제 안 함",
       "candidate_note": "ACE Farmer는 Maria Del Pilar Burneo Samaniego, 소개문 소유주 Tim Leahy(2017 매입)·운영 CVM(Bernard Uhe) 병기, 어느 쪽도 삭제 안 함",
-      "next_step": "L1 유지: 농장 공식 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식 출처 확보 시 재검증",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (메인 4~10월)"
     },
     {
       "id": "pe-la-catarata",
@@ -17755,7 +20510,16 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/peru-2025/ ; https://farmdirectory.cupofexcellence.org/listing/1-la-catarata-peru-2025/",
       "verify_note": "고도 충돌: ACE Farm Information 1600 vs 소개문 1,943m. 확정하지 않고 병기, 마스터 판단 대기. 2020 임차 시작·2023 매입·1.75ha 신생 농장. La Cascarilla 소속 구와 기존 pe-chirinos 중첩 가능성은 비정본 단서뿐이라 미검증, 병합 금지",
       "candidate_note": "고도 충돌: ACE Farm Information 1600 vs 소개문 1,943m. 확정하지 않고 병기, 마스터 확정: 충돌 병기·conflict_flag 유지(2026-12-25). 2020 임차 시작·2023 매입·1.75ha 신생 농장. La Cascarilla 소속 구와 기존 pe-chirinos 중첩 가능성은 비정본 단서뿐이라 미검증, 병합 금지",
-      "next_step": "L1 유지: 고도·지역 충돌(ACE 1600 vs 소개문 1943) 병기 — 농장 공식 출처 확보·고도 판단 시 재검증"
+      "next_step": "L1 유지: 고도·지역 충돌(ACE 1600 vs 소개문 1943) 병기 — 농장 공식 출처 확보·고도 판단 시 재검증",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-cenfrocafe",
@@ -17799,7 +20563,16 @@
       "verify_url": "https://www.cenfrocafe.com.pe/ ; https://www.cenfrocafe.com.pe/nosotros",
       "verify_note": "단위유형: 광역 협동조합(2차 조직, 124개 기초 조합·11개 네트워크·2,800가구 연합) — 개별 농장 아님. 2026-12-24 허용 범위(마을 공동체·소농 협회)를 넘는 규모인지 마스터 판단 필요. 가구 수 홈 2,794 vs Nosotros 2,800 표기 차이. 고도·품종·가공 없음",
       "candidate_note": "단위유형: 광역 협동조합(2차 조직) — 124개 기초 조합·11개 네트워크·2,794가구(홈 표기; Nosotros 2,800가구) 연합, 개별 농장 아님(마스터 확정 반영 2026-12-25). 고도·품종·가공·점수 미확인. 2007 Comercio Justo 인증은 공식 연혁의 자기 서술로 인증기관 원본 아님. 가구 수 홈 2,794 vs Nosotros 2,800 표기 차이.",
-      "next_step": "L1 유지: 고도·품종·가공·점수·농장 공식 출처 확보 시 재검증"
+      "next_step": "L1 유지: 고도·품종·가공·점수·농장 공식 출처 확보 시 재검증",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "rw-k-organics",
@@ -17850,7 +20623,14 @@
         "rank": "1",
         "score": "90.74",
         "lot_code": "2026-GES-GATO A/B · 2026-RAB-KABU-KARA"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-cyeza-cws",
@@ -17901,7 +20681,14 @@
         "rank": "1",
         "score": "89.74",
         "lot_code": "Lot 2A / 2B"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-kibingo-cws",
@@ -17952,7 +20739,14 @@
         "rank": "2",
         "score": "89.48",
         "lot_code": "3-5A1/Lot No.1 · 1-4A1/Lot No.2"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-rwacof-mugonero",
@@ -18003,7 +20797,14 @@
         "rank": "3",
         "score": "89.36",
         "lot_code": "4-r1"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-ubuntu-ngororero-cws",
@@ -18054,7 +20855,14 @@
         "rank": "2",
         "score": "90.02",
         "lot_code": "Lot 64 - A/B"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-sholi-cws",
@@ -18105,7 +20913,14 @@
         "rank": "3",
         "score": "89.79",
         "lot_code": "003"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-busanze-cws",
@@ -18156,7 +20971,14 @@
         "rank": "4",
         "score": "89.60",
         "lot_code": "15/05/2026"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-ngoma-cws",
@@ -18207,7 +21029,14 @@
         "rank": "5",
         "score": "89.43",
         "lot_code": "01"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-kalisimbi-kiwieds",
@@ -18258,7 +21087,14 @@
         "rank": "6",
         "score": "89.21",
         "lot_code": "Lot 4"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-kigeme-cws",
@@ -18309,7 +21145,14 @@
         "rank": "4",
         "score": "89.12",
         "lot_code": "CAF004/1504/2026/FW"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-kayumbu-cws",
@@ -18360,7 +21203,14 @@
         "rank": "5",
         "score": "89.07",
         "lot_code": "29"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-ishema-cws",
@@ -18411,7 +21261,14 @@
         "rank": "7",
         "score": "88.83",
         "lot_code": "07/05/2026"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-buliza-cws",
@@ -18462,7 +21319,14 @@
         "rank": "6",
         "score": "88.90",
         "lot_code": "CAF005/1004/2026/FW"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-juru-coffee-rulindo",
@@ -18513,7 +21377,14 @@
         "rank": "1",
         "score": "",
         "lot_code": "Mib02"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-rubona-mibirizi",
@@ -18564,7 +21435,14 @@
         "rank": "2",
         "score": "",
         "lot_code": "Mib04 · Mib01"
-      }
+      },
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "ye-aljidan",
@@ -18615,7 +21493,13 @@
         "rank": "1",
         "score": "90.22",
         "lot_code": "1 · 29"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-bait-yaseen",
@@ -18666,7 +21550,13 @@
         "rank": "2",
         "score": "90.09",
         "lot_code": "2 · 4"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-maram-al-yazji",
@@ -18717,7 +21607,13 @@
         "rank": "3",
         "score": "90.01",
         "lot_code": "3"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-yusuf-rumaim",
@@ -18768,7 +21664,13 @@
         "rank": "5",
         "score": "89.00",
         "lot_code": "5"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-bait-alal",
@@ -18819,7 +21721,13 @@
         "rank": "6",
         "score": "89.00",
         "lot_code": "6 · 30"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-bani-ofair",
@@ -18870,7 +21778,13 @@
         "rank": "7",
         "score": "88.83",
         "lot_code": "7"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-bait-al-ofairi",
@@ -18921,7 +21835,13 @@
         "rank": "8",
         "score": "88.65",
         "lot_code": "8"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-yahya-al-lahaba",
@@ -18972,7 +21892,13 @@
         "rank": "9",
         "score": "88.40",
         "lot_code": "9"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "ye-mohammed-zidan",
@@ -19023,7 +21949,13 @@
         "rank": "10",
         "score": "88.26",
         "lot_code": "10"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "10~12월 (일부 1월)"
     },
     {
       "id": "et-basha-bekele",
@@ -19074,7 +22006,14 @@
         "rank": "1",
         "score": "90.50",
         "lot_code": "1A · 1B"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-mate-matiwos",
@@ -19125,7 +22064,14 @@
         "rank": "2",
         "score": "90.13",
         "lot_code": "2A · 2B"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-bukto-dure",
@@ -19176,7 +22122,14 @@
         "rank": "3",
         "score": "89.70",
         "lot_code": "3"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-bekele-yutute",
@@ -19227,7 +22180,14 @@
         "rank": "4",
         "score": "89.61",
         "lot_code": "4"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-bekele-butusha-udumu",
@@ -19278,7 +22238,14 @@
         "rank": "5",
         "score": "89.41",
         "lot_code": "5"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-mitiku-kawiso",
@@ -19329,7 +22296,14 @@
         "rank": "6",
         "score": "89.33",
         "lot_code": "6"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-sintayehu-mesele",
@@ -19380,7 +22354,14 @@
         "rank": "7",
         "score": "89.02",
         "lot_code": "7"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-samuel-zarihun",
@@ -19431,7 +22412,14 @@
         "rank": "8",
         "score": "89.00",
         "lot_code": "8"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-etenesh-gudura",
@@ -19482,7 +22470,14 @@
         "rank": "9",
         "score": "88.96",
         "lot_code": "9"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-mustefa-kediro",
@@ -19533,7 +22528,14 @@
         "rank": "10",
         "score": "88.72",
         "lot_code": "10"
-      }
+      },
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "ug-darley-coffee",
@@ -19584,7 +22586,16 @@
         "rank": "",
         "score": "",
         "lot_code": "Anaerobic Natural"
-      }
+      },
+      "harvest_months": [
+        8,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "10~2월 · 플라이 8월"
     },
     {
       "id": "ug-mountain-harvest",
@@ -19635,7 +22646,16 @@
         "rank": "",
         "score": "",
         "lot_code": "Mh.W.43 · Mh.N.174"
-      }
+      },
+      "harvest_months": [
+        8,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "10~2월 · 플라이 8월"
     },
     {
       "id": "ug-ugacof",
@@ -19686,7 +22706,16 @@
         "rank": "",
         "score": "",
         "lot_code": "UGECOF Ltd Bunyangabu Pklb · (Lb)"
-      }
+      },
+      "harvest_months": [
+        8,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "10~2월 · 플라이 8월"
     },
     {
       "id": "ug-kenneth-barigye",
@@ -19737,7 +22766,16 @@
         "rank": "",
         "score": "",
         "lot_code": "Mh.N.35 · Mh.N.20"
-      }
+      },
+      "harvest_months": [
+        8,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "10~2월 · 플라이 8월"
     },
     {
       "id": "tz-amkeni",
@@ -19788,7 +22826,16 @@
         "rank": "",
         "score": "",
         "lot_code": "Amkeni Gourmet Coffee Group (Washed)"
-      }
+      },
+      "harvest_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "7~12월 (서부 5~10월)"
     },
     {
       "id": "tz-lyamungo-estate",
@@ -19839,7 +22886,16 @@
         "rank": "",
         "score": "",
         "lot_code": "Lyamungo Estate Lot"
-      }
+      },
+      "harvest_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "7~12월 (서부 5~10월)"
     },
     {
       "id": "tz-finagro",
@@ -19890,7 +22946,16 @@
         "rank": "",
         "score": "",
         "lot_code": "Finagro/1166 · Finagro/1155"
-      }
+      },
+      "harvest_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "7~12월 (서부 5~10월)"
     },
     {
       "id": "ke-maguta-estate",
@@ -19941,7 +23006,17 @@
         "rank": "1",
         "score": "89.68",
         "lot_code": ""
-      }
+      },
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "bi-horezo",
@@ -19992,7 +23067,15 @@
         "rank": "",
         "score": "",
         "lot_code": "Horezo 02"
-      }
+      },
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-rugori",
@@ -20043,7 +23126,15 @@
         "rank": "",
         "score": "",
         "lot_code": "Rugori Lot 01-Loh"
-      }
+      },
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-kiryama",
@@ -20094,7 +23185,15 @@
         "rank": "",
         "score": "",
         "lot_code": "Kiryama Lot 01 · Lot 02"
-      }
+      },
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-munyinya",
@@ -20145,7 +23244,15 @@
         "rank": "",
         "score": "",
         "lot_code": "Munyinya Lot 03"
-      }
+      },
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-kalico",
@@ -20196,7 +23303,15 @@
         "rank": "",
         "score": "",
         "lot_code": "Kalico Lot 5 · Lot 6"
-      }
+      },
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-bugenyuzi",
@@ -20247,7 +23362,15 @@
         "rank": "",
         "score": "",
         "lot_code": "Bugenyuzi 01"
-      }
+      },
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "cd-cafe-izuba",
@@ -20699,7 +23822,16 @@
       "verify_url": "https://www.fincamedina.com/ ; https://www.fincamedina.com/coffee-varieties/ ; https://www.fincamedina.com/preparatory/ ; https://www.fincamedina.com/certifications/",
       "verify_note": "단일 농장, 1842년 설립 100에이커. 고도 본문 미기재",
       "candidate_note": "단일 농장, 1842년 설립 100에이커. 고도 본문 미기재",
-      "next_step": "L1 유지: 기관 출처 대조 시 재검증"
+      "next_step": "L1 유지: 기관 출처 대조 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-finca-rosma",
@@ -20743,7 +23875,16 @@
       "verify_url": "https://www.fincarosma.com/copia-de-los-aguacatones-3 ; https://www.fincarosma.com/quienes-somos",
       "verify_note": "단일 농장이나 도메인은 수출 프로젝트 Rosma Coffee Land(타 중소 농장 커피도 수출). 고도 미기재",
       "candidate_note": "단일 농장이나 도메인은 수출 프로젝트 Rosma Coffee Land(타 중소 농장 커피도 수출). 고도 미기재",
-      "next_step": "L1 유지: ACE 과테말라 공식 기록 대조 시 재검증(일요일 범위)"
+      "next_step": "L1 유지: ACE 과테말라 공식 기록 대조 시 재검증(일요일 범위)",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "gt-cascada-encantada",
@@ -20787,7 +23928,16 @@
       "verify_url": "https://www.fincarosma.com/copia-de-los-aguacatones",
       "verify_note": "단일 농장 3ha. Rosma Coffee Land 도메인에 있으나 소유 관계 페이지 미명시 — 소속 추정 금지, 소유 관계 미확인. Finca Rosma와 가족 관계 가능성도 공식 미명시",
       "candidate_note": "단일 농장 3ha. Rosma Coffee Land 도메인에 있으나 소유 관계 페이지 미명시 — 소속 추정 금지, 소유 관계 미확인. Finca Rosma와 가족 관계 가능성도 공식 미명시",
-      "next_step": "L1 유지: 소유 관계·가공 확인 시 재검증"
+      "next_step": "L1 유지: 소유 관계·가공 확인 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "pa-mount-totumas",
@@ -20831,7 +23981,15 @@
       "verify_url": "https://www.totumascoffee.com/about ; https://scap-panama.com/members/",
       "verify_note": "단일 농장, 140ha 보전림 내 커피 6ha. SCAP 회원 소개는 농장 문구 복제라 독립 대조 아님",
       "candidate_note": "단일 농장, 140ha 보전림 내 커피 6ha. SCAP 회원 소개는 농장 문구 복제라 독립 대조 아님",
-      "next_step": "L1 유지: SCAP BoP 공식 결과표 대조 시 재검증"
+      "next_step": "L1 유지: SCAP BoP 공식 결과표 대조 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-finca-nuevo-colorado",
@@ -20875,7 +24033,15 @@
       "verify_url": "https://fincanuevocolorado.com/ ; https://scap-panama.com/members/",
       "verify_note": "소규모 유기농 단일 농장, 2010년 생산 개시. SCAP 목록은 자기소개 인용이라 독립 대조 아님",
       "candidate_note": "소규모 유기농 단일 농장, 2010년 생산 개시. SCAP 목록은 자기소개 인용이라 독립 대조 아님",
-      "next_step": "L1 유지: SCAP BoP 공식 결과표 대조 시 재검증"
+      "next_step": "L1 유지: SCAP BoP 공식 결과표 대조 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "cr-don-mayo-la-loma",
@@ -20919,7 +24085,15 @@
       "verify_url": "https://www.cafedonmayocr.com/fincas.php ; https://www.cafedonmayocr.com/procesoBeneficio.php ; https://www.cafedonmayocr.com/premios.php ; https://allianceforcoffeeexcellence.org/costa-rica-2020/ ; https://farmdirectory.cupofexcellence.org/listing/2020-costa-rica-90-27-2/",
       "verify_note": "단위는 Finca La Loma 단일(Café Don Mayo는 약 14개 finca 운영, 비고 명시). 농장 premios와 ACE 표에서 농장명·연도·1위 일치, 점수는 ACE에만, 고도·품종은 농장 단독. ACE 상세 페이지 봇 차단으로 L3 보류, L2. 쪼잉 실접속: 농장 fincas.php에서 La Loma 1900msnm·품종 확인, ACE 코스타리카 표 본문 미노출",
       "candidate_note": "단위는 Finca La Loma 단일(Café Don Mayo는 약 14개 finca 운영, 비고 명시). 농장 premios와 ACE 표에서 농장명·연도·1위 일치, 점수는 ACE에만, 고도·품종은 농장 단독. ACE 상세 페이지 봇 차단으로 L3 보류, L2. 쪼잉 실접속: 농장 fincas.php에서 La Loma 1900msnm·품종 확인, ACE 코스타리카 표 본문 미노출",
-      "next_step": "L2 유지: ACE 상세 열람 시 L3 재검토"
+      "next_step": "L2 유지: ACE 상세 열람 시 L3 재검토",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-finca-rosa-blanca",
@@ -20963,7 +24137,15 @@
       "verify_url": "https://www.caferosablanca.com/conocer/ ; https://www.caferosablanca.com/en/ ; https://www.caferosablanca.com/sabor/ ; https://fincarosablanca.com/en/costa-rican-coffee/",
       "verify_note": "단일 농장 유기농 그늘재배. 면적 11ha(스페인어)/12ha(영어) 경미 차이, 핵심 스펙 충돌 아님이라 conflict_flag 없이 병기. 자매 도메인 2곳은 동일 주체라 단일 출처",
       "candidate_note": "단일 농장 유기농 그늘재배. 면적 11ha(스페인어)/12ha(영어) 경미 차이, 핵심 스펙 충돌 아님이라 conflict_flag 없이 병기. 자매 도메인 2곳은 동일 주체라 단일 출처",
-      "next_step": "L1 유지: 기관 출처 대조 시 재검증"
+      "next_step": "L1 유지: 기관 출처 대조 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "co-finca-la-violeta",
@@ -21007,7 +24189,18 @@
       "verify_url": "https://fincalavioleta.com/ ; https://fincalavioleta.com/our-farm/ ; https://fincalavioleta.com/coffee/ ; https://fincalavioleta.com/our-process/",
       "verify_note": "단위는 La Violeta 단일, 단 인접 La Ceiba·La Argelia와 하나의 생산·생태 단위로 협력 운영함을 공식 명시(3농장 협력 단위의 일부). 쪼잉 DB 점검: La Ceiba·La Argelia 기존 행 없음",
       "candidate_note": "단위는 La Violeta 단일, 단 인접 La Ceiba·La Argelia와 하나의 생산·생태 단위로 협력 운영함을 공식 명시(3농장 협력 단위의 일부). 쪼잉 DB 점검: La Ceiba·La Argelia 기존 행 없음",
-      "next_step": "L1 유지: 기관 출처 대조 시 재검증"
+      "next_step": "L1 유지: 기관 출처 대조 시 재검증",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "pe-finca-rosenheim",
@@ -21051,7 +24244,16 @@
       "verify_url": "https://en.fincarosenheim.com/ ; https://en.fincarosenheim.com/finca ; https://en.fincarosenheim.com/microlotes",
       "verify_note": "40ha 가족 단일 농장, 자체 가공 시설. 숙박·관광 중심 페이지라 품종은 마이크로랏 기준만",
       "candidate_note": "40ha 가족 단일 농장, 자체 가공 시설. 숙박·관광 중심 페이지라 품종은 마이크로랏 기준만",
-      "next_step": "L1 유지: 기관 출처 대조 시 재검증"
+      "next_step": "L1 유지: 기관 출처 대조 시 재검증",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-camocim",
@@ -21095,7 +24297,15 @@
       "verify_url": "https://www.camocimorganic.com/en/ ; https://www.camocimorganic.com/sobre-a-fazenda/ ; https://cupofexcellence.org/brazil-2019/ ; https://allianceforcoffeeexcellence.org/brazil-2019/",
       "verify_note": "단일 농장 유기농·바이오다이내믹. 농장+ACE에서 지역·품종·가공·생산자(Henrique Sloper Araújo) 대조 일치로 L3. 쪼잉 실접속: ACE 브라질 2019 표에서 21위 87.68 확인",
       "candidate_note": "단일 농장 유기농·바이오다이내믹. 농장+ACE에서 지역·품종·가공·생산자(Henrique Sloper Araújo) 대조 일치로 L3. 쪼잉 실접속: ACE 브라질 2019 표에서 21위 87.68 확인",
-      "next_step": "L3 유지: next_check_at 재확인"
+      "next_step": "L3 유지: next_check_at 재확인",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-mantissa",
@@ -21139,7 +24349,15 @@
       "verify_url": "https://www.agrofontealta.com.br/fazenda-mantissa-estate-coffee ; https://www.agrofontealta.com.br/institucional ; https://www.agrofontealta.com.br/premiacoes ; https://cupofexcellence.org/brazil-2019/ ; https://allianceforcoffeeexcellence.org/brazil-2019/",
       "verify_note": "Grupo Agro Fonte Alta 3개 농장 중 1곳, 별도 행 분리. 이름·지역·품종·2019 결선 일치하나 농장주 Mauro Billi가 농장 공식 페이지에 없어 연결 증거가 이름 일치뿐이라 L3 보류, L2. 쪼잉 실접속: ACE 표 15위 88.14 확인",
       "candidate_note": "Grupo Agro Fonte Alta 3개 농장 중 1곳, 별도 행 분리. 이름·지역·품종·2019 결선 일치하나 농장주 Mauro Billi가 농장 공식 페이지에 없어 연결 증거가 이름 일치뿐이라 L3 보류, L2. 쪼잉 실접속: ACE 표 15위 88.14 확인",
-      "next_step": "L2 유지: 농장주 연결 확인 시 L3 재검토"
+      "next_step": "L2 유지: 농장주 연결 확인 시 L3 재검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "us-monarch-coffee",
@@ -21183,7 +24401,15 @@
       "verify_url": "https://www.monarchcoffee.com/our-story-best-kona-coffee-hawaii ; https://www.monarchcoffee.com/gesha-geisha-coffee-growers-coffee-roasters-hawaii",
       "verify_note": "단위는 Holualoa Monarch Estate 농장만. 로스팅 사업은 오리건 Salem으로 이전·Monarch Coffee Collective로 개명, 농장은 농업 전문가·인력이 관리(법인 변동 비고). Maui Piliani Kope 시험 재배와 혼합 금지. 기존 us-greenwell-farms와 별개. 고도 미기재",
       "candidate_note": "단위는 Holualoa Monarch Estate 농장만. 로스팅 사업은 오리건 Salem으로 이전·Monarch Coffee Collective로 개명, 농장은 농업 전문가·인력이 관리(법인 변동 비고). Maui Piliani Kope 시험 재배와 혼합 금지. 기존 us-greenwell-farms와 별개. 고도 미기재",
-      "next_step": "L1 유지: 기관 출처·고도 확인 시 재검증"
+      "next_step": "L1 유지: 기관 출처·고도 확인 시 재검증",
+      "harvest_months": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "8~12월 (늦8월~12월)"
     },
     {
       "id": "br-fazenda-agua-limpa-campos-altos",
@@ -21227,7 +24453,15 @@
       "verify_url": "https://www.bsca.com.br/brasil-melhores-cafes-especiais-2025/ ; https://www.biomacafe.com.br/index-en.html",
       "verify_note": "L2 승격(2026-12-27 마스터 결정: Bioma 연결 수용). CoE 기록+Bioma 농장 공식 핵심 스펙 일치, BSCA·ACE·ApexBrasil은 같은 CoE 기록이라 독립 1곳으로 계상",
       "candidate_note": "생산자 Marcelo Assis Nogueira. 동명 농장과 분리. BSCA·ACE·ApexBrasil은 같은 CoE 기록이라 독립 3곳 아님(클로드 지적·쪼잉 확인). Bioma 농장 공식에 Campos Altos·1200m·Marcelo Assis·Arara·CoE 2025 1위 91.37 일치하나 Fazenda Água Limpa 명칭 미기재, 페이지에 편집 메모 잔존. 2026-12-27 마스터 결정(최선)으로 Bioma 연결 수용, L2_CROSS_CHECKED 승격",
-      "next_step": "L2 유지: 농장 공식 명칭 직접 확인 시 L3 검토"
+      "next_step": "L2 유지: 농장 공식 명칭 직접 확인 시 L3 검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "gt-el-socorro",
@@ -21271,7 +24505,16 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/guatemala-2025/ ; https://allianceforcoffeeexcellence.org/guatemala-2026/ ; https://dlccoffee.com/ ; https://elsocorrocoffee.com/varieties/",
       "verify_note": "개별 농장·자체 습식 밀. ACE+농장 공식에서 지역·농장·품종·가공 일치로 L3(클로드 조건부 인정). 고도 1850m는 ACE Legends 단독, 면적은 농장 커피 150ha+보호림 350ha vs ACE 700ha 병기, conflict_flag 없음",
       "candidate_note": "개별 농장·자체 습식 밀. ACE+농장 공식에서 지역·농장·품종·가공 일치로 L3(클로드 조건부 인정). 고도 1850m는 ACE Legends 단독, 면적은 농장 커피 150ha+보호림 350ha vs ACE 700ha 병기, conflict_flag 없음",
-      "next_step": "L3 유지: next_check_at 재확인"
+      "next_step": "L3 유지: next_check_at 재확인",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "sv-el-conacaste",
@@ -21315,7 +24558,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/el-salvador-2025/ ; https://allianceforcoffeeexcellence.org/el-salvador-2026/ ; https://www.fincaelconacaste.com/about-us ; https://www.fincaelconacaste.com/lots",
       "verify_note": "개별 농장 150ha+(/about-us 약 210ha 매입 병기), 1996-97 조림·2014 첫 식재. ACE+농장 공식 법인명·품종·가공·수상·고도 일치로 L3. 지역 일치는 농장 공식에 Alotepec-Metapán 문구 없어 간접 일치",
       "candidate_note": "개별 농장 150ha+(/about-us 약 210ha 매입 병기), 1996-97 조림·2014 첫 식재. ACE+농장 공식 법인명·품종·가공·수상·고도 일치로 L3. 지역 일치는 농장 공식에 Alotepec-Metapán 문구 없어 간접 일치",
-      "next_step": "L3 유지: next_check_at 재확인"
+      "next_step": "L3 유지: next_check_at 재확인",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "cr-rio-blanco",
@@ -21359,7 +24610,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/costa-rica-2026/ ; https://sagazcoffee.com/finca-rio-blanco/",
       "verify_note": "개별 농장, 규모 미확인, 2022년 Solís Cordero 가문 인수. cr-finca-voo 자매 농장 별도 행. ACE+농장 공식 농장명·산지·품종·가공·1위 일치, 고도 농장 공식으로 L3. 개인 생산자명은 ACE 단독",
       "candidate_note": "개별 농장, 규모 미확인, 2022년 Solís Cordero 가문 인수. cr-finca-voo 자매 농장 별도 행. ACE+농장 공식 농장명·산지·품종·가공·1위 일치, 고도 농장 공식으로 L3. 개인 생산자명은 ACE 단독",
-      "next_step": "L3 유지: next_check_at 재확인"
+      "next_step": "L3 유지: next_check_at 재확인",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "pa-finca-el-pergamino",
@@ -21403,7 +24662,15 @@
       "verify_url": "https://www.elpergamino.com.pa/ ; https://scap-panama.com/lamastus-lerida-y-altieri-lideran-el-best-of-panama-hacienda-la-esmeralda-conquista-la-copa-panama/ ; https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "가족 농장, 규모 미확인, 2023 브랜드 론칭. 농장 공식에 GW-02 2위 Washed·GN-08 8위 Natural·생산자·지역·품종·가공이 SCAP과 일치해 L3(클로드 L1 제안은 쪼잉 실접속으로 상향). Bambito Estate와 별개 농장, 병합 금지",
       "candidate_note": "가족 농장, 규모 미확인, 2023 브랜드 론칭. 농장 공식에 GW-02 2위 Washed·GN-08 8위 Natural·생산자·지역·품종·가공이 SCAP과 일치해 L3(클로드 L1 제안은 쪼잉 실접속으로 상향). Bambito Estate와 별개 농장, 병합 금지",
-      "next_step": "L3 유지: next_check_at 재확인"
+      "next_step": "L3 유지: next_check_at 재확인",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "et-abaya",
@@ -21447,7 +24714,14 @@
       "verify_url": "https://www.wnmbeans.com/goods/goods_view.php?goodsNo=1000000065 ; https://funt.coffee/en/product/253 ; https://beatrice-coffee.com/beans/ethiopia-abaya-geisha-g1/ ; https://hulili.co.kr/product/EthiopiaAbayaN-616-826 ; https://madheadscoffee.com/en/p/fVCPzPJwNqw-6545ed97",
       "verify_note": "유통명 Abaya Gesha(실제 품종 Heirloom) — 에센티아 팩토리 공지: 관세청 통관 수입신고필증 명칭이 ABAYA GESHA·ABAYA GEISHA 이나 실제 식물학적 품종은 에티오피아 고유 \"에어룸(Heirloom, 토착종)\"임. 교차: WNM Beans(Gelana Abaya · 1,800~2,100m · Heirloom · Natural · G1) · 후일리(1,900~2,100m · Ethiopia Heirloom · Natural · G1) · 베아트리체(1,900~2,150m · Natural) · Funt/Madheads(겔란 아바야 워싱스테이션 2,095~2,122m · Washed) · Gobez(Abaya·Gelana 워레다 · Washed/Natural) · Roast to Cup(Abaya·Gelana 는 현재 West Guji Zone, GELENA ABAYA 계약).\n2026-12-30 마스터 확정 집행: 공식 출처(농장·협력체 연합·직영 운영 주체·공공/공인 기관) 미확인, 기존 L2 근거 전부 생두상·로스터리라 L1_UNVERIFIED 강등+conflict_flag. 실체는 Abaya·Gelana 워레다 지역·수출 계약명 아래 Bukissa/Shara/Wachu Lalicha/Abay Germi 등 복수 워싱스테이션 혼재. 품종 충돌: Abaya Geisha/Gesha(유통명) vs Heirloom/Indigenous cultivars(Royal 등 카탈로그) vs 74112(ACE CoE 2021 Gelana Abay Germi 랏, 별도 랏 기록). 품종 미확인으로 본다. 개별 스테이션은 분리 등록(et-gelana-abaya-bukissa 발굴 층 신규).",
       "candidate_note": "마스터 구매 원두 — 에센티아 팩토리 #01 에티오피아 아바야 게이샤 G1(내추럴 · 시티 · HEIRLOOM · 산미 4/7 · 바디감 4/7 · \"딸기를 베어문 듯한 상큼함과 뒤에서 오는 달콤함\"). 유통명 Abaya Gesha(실제 품종 Heirloom). 출처별 고도: WNM 1,800~2,100m · 후일리 1,900~2,100m · 베아트리체 1,900~2,150m · 겔란 아바야 워싱스테이션 2,095~2,122m. 구지/서구지 표기 혼용(West Guji Zone) — 에센티아 원두 표기는 \"에티오피아 아바야 게이샤 G1\".",
-      "next_step": "공식 출처 확보 시 실체 분리·등급 재검토"
+      "next_step": "공식 출처 확보 시 실체 분리·등급 재검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-anferara",
@@ -21491,7 +24765,14 @@
       "verify_url": "https://royalcoffee.com/products/37746 ; https://interamericancoffee.com/ethiopia-guji-ocfcu-g3-natural-organic-2/ ; https://typica.coffee/en/lots/et-2025-008-guji-mb-coffee-g1-natural ; https://www.proudmarycoffee.com.au/products/ethiopia-anferara-heirloom-natural ; https://cheerbeans.com/manorcategory.php?farm=301 ; https://www.coffeelist.co/b/five-senses/guji-anferara-natural",
       "verify_note": "Anferara(안페라라)는 구지(Guji) 아도라(Adola) 워레다의 안페라라 워싱스테이션·지역 — 교차: Royal Coffee(Adola district, Guji zone · 1,750~2,300m · Indigenous landraces and heirloom cultivars · Fully washed · Mada Buna Anfarara 협동조합) · InterAmerican(1,950~2,300m · Indigenous heirloom · Natural) · TYPICA(MB Coffee · Anferara · 2,000m · Heirloom · Natural · 72ha) · Proud Mary(Adola, Guji · 1,850~2,000m · Heirloom · Natural) · 群果貿易(Adola · Anferara station · Heirloom · G1 · 1,900~2,000m · 水洗/日曬/厭氧) · Genuine Origin(Adola Washing Station near Anferara · 1,850~1,900m · Heirloom · Natural/Washed) · Five Senses/Coffee List(1,800~2,200m · 74110 표기).\n2026-12-30 마스터 확정 집행: 공식 출처 미확인으로 L1_UNVERIFIED 강등+conflict_flag. Wete Ambela 공식 사이트에 Guji Anferara(mesina) 농장 1줄 언급만 있고 스펙 없음, MB Coffee 공식에 Anferara 미기재, OCFCU Mada Buna 개별 프로필 미확인. 실체 혼재: Wete Ambela/MB Coffee 사유 농장, Mada Buna Anfarara 협동조합, Adola Washing Station. 품종 Heirloom vs 74110 충돌, 미확인.",
       "candidate_note": "마스터 구매 원두 — 에센티아 팩토리 #02 에티오피아 구지 안페라라 G1(내추럴 · 시티 · HEIRLOOM · 산미 4/7 · 고소함 4/7 · 바디감 3/7 · \"잘 익은 베리류의 다채로운 플레이버, 밀크초콜릿과 같은 풍부한 단맛\"). Anferara 는 구지 아도라(Adola) 워레다 — 생산자 표기가 Mada Buna Anfarara 협동조합(OCFCU) · MB Coffee Anferara 농장(72ha) · Anferara 워싱스테이션 등으로 갈림. 출처별 고도: Royal 1,750~2,300m · InterAmerican 1,950~2,300m · 群果貿易 1,900~2,000m · Proud Mary 1,850~2,000m · Five Senses 1,800~2,200m · TYPICA 2,000m · Genuine Origin 1,850~1,900m.",
-      "next_step": "실체 분리(Wete Ambela 농장/Mada Buna 협동조합)와 공식 출처 확보 시 재검토"
+      "next_step": "실체 분리(Wete Ambela 농장/Mada Buna 협동조합)와 공식 출처 확보 시 재검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-koke",
@@ -21535,7 +24816,14 @@
       "verify_url": "https://www.allycoffee.com/coffees/yirgacheffee-koke-honey/ ; https://www.malkinsgreencoffee.com/portfolio/ethiopia-yirgacheffee-koke-honey-g1/ ; https://prestacoffee.com/products/ethiopia-koke-honey-process ; https://foglinecoffee.com/products/koke-station-grade-1-ethiopia ; https://burmancoffee.com/product/green-coffee-beans/ethiopian-koke-honey/ ; https://235coffeeroastery.com/products/ethiopia-yirgacheffe-koke-g1-honey ; https://www.almacielo.com/shop/detail.php?pno=E0EC453E28E061CC58AC43F91DC2F3F0 ; https://beatrice-coffee.com/beans/ethiopia-yirgacheffe-koke-honey-g1/ ; https://www.wbeans.com/goods/goods_view.php?goodsNo=1000010846",
       "verify_note": "코케(Koke · Koké)는 예가체프 워레다(게데오 존) 코케 케벨레의 워싱스테이션·지역 — 교차: Ally Coffee(Yirgacheffe · Gedeo Zone · Yirgacheffe Woreda · Koke Kebele · 1,800m · Kurume·Dega·Wolisho · Honey · Koke 워싱스테이션 2011년 설립 · 2022년 Birbes Kela 워싱스테이션 추가 · 5개 케벨레 약 1,200 소농) · Malkin's(Yirgacheffe · Heirloom · 1,800m · Honey · G1 · 88점) · Presta/Fogline/Burman/Golden Fleece(1,800m · Kurume·Dega·Wolisho · Honey) · 235(1,900~2,100m · Heirloom · Honey · G1) · 알마씨엘로(1,900m · HEIRLOOM · HONEY · 2026 CROP) · 베아트리체(1,900~2,100m · G1 · 라이트 미디엄) · 더블유빈(Gedeo · Yirgacheffe · 1,900~1,950m · Heirloom · Natural 표기). 가공 표기 혼용: 국제 거래(Ally·Presta·Malkin's·235) Honey(체리 2일 발효 후 펄핑·건조) vs 국내 유통 다수 \"코케 허니 내추럴\" Natural 표기(블랙와인·GSC·더블유빈·로밍블랙) — \"허니 프로세싱\"을 Natural 로 옮긴 국내 표기로 보이며 원산지 스펙은 Honey. 생산 주체 표기 혼용: Koke 협동조합(YCFCU 가입 2002 · 1,153 농가, Burman) vs Koke 워싱스테이션(Semira Negash · 2020, Fogline — Ally 기준 Birbes Kela 워싱스테이션 설명과 일치).\n2026-12-30 마스터 확정 집행: 공식 출처 미확인으로 L1_UNVERIFIED 강등+conflict_flag. YCFCU 공식 사이트에 Koke 개별 프로필 없음. 실체 혼재: Koke Primary Cooperative(YCFCU), 민간 Koke Washing Station, Birbes Kela(Semira Negash). 품종 Kurume/Dega/Wolisho vs Indigenous heirloom vs 74112(ACE 2021 Semira Negash 랏) 충돌, 가공 Honey vs Natural 표기 충돌. 품종 미확인.",
       "candidate_note": "2026-12-29 마스터 첨부 \"원두DB 네이버 원두 수집 추가본\"의 코케허니 G1 3건 — 뉴웨스트커피(아바야 게이샤+코케허니 500g+500g 묶음) · 바라던커피(500g · Heirloom · 허니 프로세싱 · 약배전) · 원두반점(1kg · 약배전)이 가리키는 원두. 네이버 스마트스토어는 정본 출처가 아니라 DB 스키마(원본 출처만)에 따라 source_urls 에 넣지 않고 수출·생두사·로스터리 교차로만 등록. 판매처 표기 배전도: 약배전(바라던커피·그로스팅)~라이트 미디엄(베아트리체).",
-      "next_step": "실체 분리·공식 출처 확보 시 재검토"
+      "next_step": "실체 분리·공식 출처 확보 시 재검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "br-pantano-de-santa-cruz",
@@ -21579,7 +24867,15 @@
       "verify_url": "https://www.cw.coffee/ ; http://eng.cafeshow.com/eng/cafeshow/exhibitor_view.asp?idx=6125 ; https://www.anothermines.com/49/?idx=433 ; https://www.coffeebyme.com/kr/coffee/3365 ; https://www.coffeebyme.com/kr/coffee/3501 ; https://biz.koke.kr/products/6013 ; https://kimsungmin.co.kr/coffee_samerica_brazil/?idx=75",
       "verify_note": "판타노 데 산타크루즈(Pântano de Santa Cruz)는 미나스제라이스주 코로만델 시의 지구(distrito) 이름으로 세하도 미네이루 산지 — 단일 농장명이 아님(같은 지구에 Fazenda Sucuri·Fazenda Rio Brilhante·Fazenda Pântano 등이 있음). 코웍커피(Expocacer 한국 지사)가 \"브라질 세하도 NY2 FC SC 17/18 판타노 데 산타크루즈\"를 대표 수입 상품으로 판매(서울카페쇼 소개: Expocacer 최대 협동조합 · 판타노 데 산타크루즈 스테디셀러) · 어나더미네스(Coromandel 시 판타노 데 산타크루즈 지역 · 약 1,000m · 재배고도 800~1,300m · Natural · Catuai·Bourbon·Paraiso etc · 견과·브라운 슈가·구운 아몬드·밀크초콜릿) · 오지메이커(내추럴 · 미디엄 다크 · 구운 아몬드·밀크초콜릿·카라멜) · 비컴 로스터리(내추럴 · 미디엄 · 밀크초콜릿·브라운 슈가·카라멜·볶은 아몬드 — \"농장\" 표기) · 볼라드커피 블렌드 구성(판타노 데 산타크루즈 17/18 NY2 Fine Cup) · 김성민커피(NY2 FC SC 17/18).",
       "candidate_note": "2026-12-29 마스터 첨부 \"원두DB 네이버 원두 수집 추가본\" 6건 중 1건 — 더써드로스터스 \"브라질 세하도 싱글오리진 고소한 산미없는 커피원두 홀빈 500g\"(상품 11316056453 · 판매자 표기 농장명 PANTANO DE SANTA CRUZ · 내추럴 · FULL CITY)이 가리키는 산지. 판매자 표기 \"농장명\"은 실제로는 지구명이라 region_rep(지역 대표)로 등록. 네이버 스마트스토어는 정본 출처가 아니라 source_urls 에 넣지 않음. 배전도 FULL CITY 는 판매자 표기로 기본 배전도 \"중강배전 (풀시티)\"에 대응.",
-      "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인"
+      "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "br-fazenda-agua-limpa-sao-joao-do-manhuacu",
@@ -21623,7 +24919,15 @@
       "verify_url": "https://www.bsca.com.br/brasil-melhores-cafes-especiais-2025/",
       "verify_note": "L1 유지: 독립 두 번째 공식 출처 미확보 · 동명 다른 농장: 기존 br-fazenda-agua-limpa-campos-altos(캄푸스 알투스·세하도 미네이루·Arara·1,200m·L2)와 지역·품종·고도·canonical_key가 달라 별개 농장 — 병합 금지.",
       "candidate_note": "생산자 Osvaldina Alves Dutra. 동명 농장과 분리. BSCA·ACE·ApexBrasil은 같은 CoE 기록이라 독립 아님. Fazendas Dutra 농장 공식은 Matas de Minas·Osvaldina Dutra and family·약 1400m만 확인, Água Limpa 개별명·Kent·수상 미기재라 고도는 랏 값으로 확정하지 않음. ACE 표에 같은 농장 Geisha Experimental 88.37(8위) 별도 랏 있음(클로드 확인)",
-      "next_step": "L1 유지: 농장 공식 개별 기록 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식 개별 기록 확보 시 재검증",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "5~9월 (피크 6~7월)"
     },
     {
       "id": "sv-los-morales",
@@ -21667,7 +24971,15 @@
       "verify_url": "https://farmdirectory.cupofexcellence.org/listing/2-los-morales-el-salvador-2025-wet/",
       "verify_note": "L1 유지: 독립 두 번째 공식 출처 미확보",
       "candidate_note": "생산자 Henri Milton Morales Umaña. 45 manzanas(약 31.5ha), Geisha 5·Pacamara 6 manzanas 재배(ACE Farm Directory). ISC·cafedeelsalvador 403, 농장 공식 미확인이라 독립 출처 없음",
-      "next_step": "L1 유지: ISC/농장 공식 확보 시 재검증"
+      "next_step": "L1 유지: ISC/농장 공식 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "hn-piedras-amarillas",
@@ -21711,7 +25023,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/honduras-2025/",
       "verify_note": "L1 유지: 독립 두 번째 공식 출처 미확보",
       "candidate_note": "생산자 Mario Alexis Moreno Leiva(ACE 표). IHCAFE·AHPROCAFE에 2025 기록 없음, 농장 공식 미확인. 같은 지역 동명 농장(Maura Pineda 등 유통사 단서)이 있어 이름만으로 연결 금지",
-      "next_step": "L1 유지: IHCAFE/농장 공식 확보 시 재검증"
+      "next_step": "L1 유지: IHCAFE/농장 공식 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-finca-lorayne",
@@ -21755,7 +25075,15 @@
       "verify_url": "https://scap-panama.com/geishas-y-varietales-estuvieron-a-la-par-en-el-bop/",
       "verify_note": "L1 유지: 독립 두 번째 공식 출처 미확보",
       "candidate_note": "생산자 Marcus Durán Rosas. SCAP 초기 발표 Kaisen Finca Larayne, 경매 발표 Kaizen Finca Lorayne 혼용. 농장 공식 사이트 미존재, 파나마 관광청 ATP WAF 차단, MIDA·PROPANAMA 기록 없음",
-      "next_step": "L1 유지: ATP/농장 공식 확보 시 재검증"
+      "next_step": "L1 유지: ATP/농장 공식 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-mil-cumbres",
@@ -21799,7 +25127,15 @@
       "verify_url": "https://scap-panama.com/geishas-y-varietales-estuvieron-a-la-par-en-el-bop/",
       "verify_note": "L1 유지: 독립 두 번째 공식 출처 미확보",
       "candidate_note": "생산자 Mario Fonseca Imendia, Jilgueros Holding Inc. SCAP에 품종·가공·지역 미기재. panamavarietals.coffee는 소싱·유통사라 정본 제외. MIDA·PROPANAMA 기록 없음, 농장 공식 미확인",
-      "next_step": "L1 유지: 농장 공식 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "bi-rubagabaga",
@@ -21843,7 +25179,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/burundi-2018/",
       "verify_note": "L1 유지: 독립 두 번째 공식 출처 미확보",
       "candidate_note": "워싱스테이션 단위(GREENCO 운영, 대표 Barinzigo Honoré), 1992년 설립, Gatara Commune, 주변 28개 콜린 약 4000농가 체리 수집(ACE Farm Directory). ODECA·ARFIC·Intercafé 연결 불가, GREENCO 공식 미확인",
-      "next_step": "L1 유지: ODECA/GREENCO 공식 확보 시 재검증"
+      "next_step": "L1 유지: ODECA/GREENCO 공식 확보 시 재검증",
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "bi-gatukuza",
@@ -21887,7 +25231,15 @@
       "verify_url": "",
       "verify_note": "농장·기관 원본 미확인",
       "candidate_note": "부룬디 CoE 최초 내추럴 우승 ACE 명시",
-      "next_step": "독립 공식 원본 확보 후 재검증, 승격 금지"
+      "next_step": "독립 공식 원본 확보 후 재검증, 승격 금지",
+      "harvest_months": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "3~7월"
     },
     {
       "id": "pg-baroida",
@@ -21975,7 +25327,18 @@
       "verify_url": "https://coffeegreenbeans.com/pages/about-forest-coffee",
       "verify_note": "Forest Coffee=Bayter 가문 공식 채널 인정. ACE 2017 El Vergel(Planadas)은 다른 농장, 사용 금지",
       "candidate_note": "고도 1,460m. 공식 채널 여부 승격 전 재확인",
-      "next_step": "독립 공식 원본 확보 후 재검증, 승격 금지"
+      "next_step": "독립 공식 원본 확보 후 재검증, 승격 금지",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
     },
     {
       "id": "cr-hacienda-doka",
@@ -22019,7 +25382,15 @@
       "verify_url": "",
       "verify_note": "ICAFE 등 공식 원본 미확인, 관광·언론 제외",
       "candidate_note": "품종·가공 랏 승격 전 재확인",
-      "next_step": "독립 공식 원본 확보 후 재검증, 승격 금지"
+      "next_step": "독립 공식 원본 확보 후 재검증, 승격 금지",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "ke-fairview-estate",
@@ -22063,7 +25434,17 @@
       "verify_url": "https://www.fairviewestate.co.ke/",
       "verify_note": "공식 홈 실접속: 1,750m·SL28·Ruiru 11 기재. 가공 상세 미기재(내추럴 제품 언급만)",
       "candidate_note": "공식 홈 실접속: 1,750m·SL28·Ruiru 11 기재. 가공 상세 미기재(내추럴 제품 언급만)",
-      "next_step": "보류: 가공 방식 공식 확인 필요"
+      "next_step": "보류: 가공 방식 공식 확인 필요",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "rw-kinini",
@@ -22107,7 +25488,14 @@
       "verify_url": "https://kininicoffee.com/",
       "verify_note": "공식 홈 실접속: Rulindo 1800~2500masl·washed 기재. 품종 미기재, 고도 폭 넓음",
       "candidate_note": "공식 홈 실접속: Rulindo 1800~2500masl·washed 기재. 품종 미기재, 고도 폭 넓음",
-      "next_step": "보류: 품종 공식 확인 + 고도 범위 성격(농가 범위인지) 확인"
+      "next_step": "보류: 품종 공식 확인 + 고도 범위 성격(농가 범위인지) 확인",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "ug-mt-elgon-meacce",
@@ -22151,7 +25539,16 @@
       "verify_url": "https://mtelgoncoffee.com/",
       "verify_note": "공식 홈 실접속: 14개 1차 조합 연합·Washed/Natural 확인. 제미나이 고도 1300~2100·Nyasaland/SL14는 공식 홈에서 미확인이라 미채택",
       "candidate_note": "공식 홈 실접속: 14개 1차 조합 연합·Washed/Natural 확인. 제미나이 고도 1300~2100·Nyasaland/SL14는 공식 홈에서 미확인이라 미채택",
-      "next_step": "보류: 연합 단위라 산하 1차 조합/워싱스테이션 단위로 분리 후 재제안"
+      "next_step": "보류: 연합 단위라 산하 1차 조합/워싱스테이션 단위로 분리 후 재제안",
+      "harvest_months": [
+        8,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "10~2월 · 플라이 8월"
     },
     {
       "id": "mw-mzuzu-misuku",
@@ -22371,7 +25768,14 @@
       "verify_url": "https://zanyacoffee.com/ ; https://zanyacoffee.com/processing",
       "verify_note": "쪼잉 실접속: 메인 상품 목록에서 가공·Yellow catuai 확인, /processing은 텍스트 스펙 없음. 판매 페이지 근거 약하고 자체 농장 여부 불명(클로드 보류)",
       "candidate_note": "쪼잉 실접속: 메인 상품 목록에서 가공·Yellow catuai 확인, /processing은 텍스트 스펙 없음. 판매 페이지 근거 약하고 자체 농장 여부 불명(클로드 보류)",
-      "next_step": "보류: 농장 소개 공식 페이지 확보 후 재검토"
+      "next_step": "보류: 농장 소개 공식 페이지 확보 후 재검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "로부스타 10~1월 (중부 고원)"
     },
     {
       "id": "ph-finca-de-garces",
@@ -22591,7 +25995,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/costa-rica-2025/",
       "verify_note": "개별 농장, 규모 미확인. Alvarado 가문 Corazón de Jesús 계열 농장 중 하나(로스터리 단서, 정본 아님). ACE 단독이라 L1",
       "candidate_note": "개별 농장, 규모 미확인. Alvarado 가문 Corazón de Jesús 계열 농장 중 하나(로스터리 단서, 정본 아님). ACE 단독이라 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "cr-vista-paraiso",
@@ -22635,7 +26047,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/costa-rica-2025/",
       "verify_note": "개별 농장, 규모 미확인. cr-la-cusuka와 같은 가문 별도 농장, 병합 금지. ACE 단독이라 L1",
       "candidate_note": "개별 농장, 규모 미확인. cr-la-cusuka와 같은 가문 별도 농장, 병합 금지. ACE 단독이라 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "gt-morelia-monterroso",
@@ -22679,7 +26099,16 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/guatemala-2025/",
       "verify_note": "개별 농장, 규모 미확인. gt-el-morito와 동일 생산자 별도 농장. 2026 동명 Morelia(Rocafe S.A., Santa Rosa)와 타 생산자라 ID·canonical_key에 생산자 포함. ACE 단독 L1",
       "candidate_note": "개별 농장, 규모 미확인. gt-el-morito와 동일 생산자 별도 농장. 2026 동명 Morelia(Rocafe S.A., Santa Rosa)와 타 생산자라 ID·canonical_key에 생산자 포함. ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
     },
     {
       "id": "pe-llaqta-pata",
@@ -22723,7 +26152,16 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/peru-2025/ ; https://allianceforcoffeeexcellence.org/peru-2026/",
       "verify_note": "개별 농장, 규모 미확인. pe-paqchaq-pata와 별개. ACE 단독 L1",
       "candidate_note": "개별 농장, 규모 미확인. pe-paqchaq-pata와 별개. ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "pe-nueva-alianza",
@@ -22767,7 +26205,16 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/peru-2025/",
       "verify_note": "개별 농장, 규모 미확인. 생산자 공식 사이트(tdwightspecialcoffee.com)에 농장명·가공 미명시라 승격 근거 제외, L1 유지",
       "candidate_note": "개별 농장, 규모 미확인. 생산자 공식 사이트(tdwightspecialcoffee.com)에 농장명·가공 미명시라 승격 근거 제외, L1 유지",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "harvest_label": "4~9월 (피크 6~7월)"
     },
     {
       "id": "ni-buenos-aires",
@@ -22811,7 +26258,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/nicaragua-2025/ ; https://allianceforcoffeeexcellence.org/nicaragua-2026/",
       "verify_note": "개별 농장, 규모 미확인. ni-los-alpes와 동일 법인 별도 농장, 병합 금지. ACE 단독 L1",
       "candidate_note": "개별 농장, 규모 미확인. ni-los-alpes와 동일 법인 별도 농장, 병합 금지. ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-finca-paraiso",
@@ -22855,7 +26310,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/nicaragua-2025/",
       "verify_note": "개별 농장, 규모 미확인. co-el-paraiso와 타국 별개. 2026 동명 Finca Paraiso(Hipolito Acuña Morales, 88.00)는 생산자 달라 병합 금지. ACE 단독 L1",
       "candidate_note": "개별 농장, 규모 미확인. co-el-paraiso와 타국 별개. 2026 동명 Finca Paraiso(Hipolito Acuña Morales, 88.00)는 생산자 달라 병합 금지. ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "mx-la-palma",
@@ -22899,7 +26362,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/mexico-2025/",
       "verify_note": "개별 농장, 규모 미확인. ACE 단독 L1",
       "candidate_note": "개별 농장, 규모 미확인. ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "hn-el-rubi",
@@ -22943,7 +26414,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/honduras-2025/",
       "verify_note": "개별 농장, 규모 미확인. ACE 단독 L1",
       "candidate_note": "개별 농장, 규모 미확인. ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-el-porvenir-ortez",
@@ -22987,7 +26466,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/nicaragua-2025/ ; https://allianceforcoffeeexcellence.org/nicaragua-2026/",
       "verify_note": "개별 농장, 규모 미확인. 기존 ni-el-porvenir(Martha Margarita Marín Rodríguez, Washed/Maragogype)와 동명 타 생산자라 분리. ACE 단독 L1 · 동명 다른 농장: 기존 ni-el-porvenir(생산자 Martha Margarita Marín Rodríguez·Maragogype·Washed·L2)와 생산자·품종·가공이 달라 별개 — 병합 금지.",
       "candidate_note": "개별 농장, 규모 미확인. 기존 ni-el-porvenir(Martha Margarita Marín Rodríguez, Washed/Maragogype)와 동명 타 생산자라 분리. ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "cr-la-corona",
@@ -23031,7 +26518,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/costa-rica-2025/",
       "verify_note": "개별 농장, 규모 미확인. 가공 Pending은 Experimental 부문 전체 표기라 추정 없이 미확인 병기. 생산자는 El Cedro와 겹침. ACE 단독 L1",
       "candidate_note": "개별 농장, 규모 미확인. 가공 Pending은 Experimental 부문 전체 표기라 추정 없이 미확인 병기. 생산자는 El Cedro와 겹침. ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (집중 11~2월)"
     },
     {
       "id": "sv-la-esperanza-santonano",
@@ -23075,7 +26570,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/el-salvador-2025/ ; https://allianceforcoffeeexcellence.org/el-salvador-2026/",
       "verify_note": "개별 농장, 규모 미확인. ni-la-esperanza-zavala·pe-finca-la-esperanza-huancas와 동명 별개, canonical_key에 법인 포함. ACE 단독 L1",
       "candidate_note": "개별 농장, 규모 미확인. ni-la-esperanza-zavala·pe-finca-la-esperanza-huancas와 동명 별개, canonical_key에 법인 포함. ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "ni-el-cambalache",
@@ -23119,7 +26622,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/nicaragua-2026/ ; https://farmdirectory.cupofexcellence.org/listing/1-el-cambalache-nicaragua-2026-wet/",
       "verify_note": "개별 농장, 규모 미확인, 2016년 승계. ni-la-esperanza-zavala와 동일 생산자·지역 별도 농장, 병합 금지. ACE 동일 기관 복수 페이지라 독립 1곳, L1. ACE 페이지 상단 2025 날짜는 오기(제미나이 확인)",
       "candidate_note": "개별 농장, 규모 미확인, 2016년 승계. ni-la-esperanza-zavala와 동일 생산자·지역 별도 농장, 병합 금지. ACE 동일 기관 복수 페이지라 독립 1곳, L1. ACE 페이지 상단 2025 날짜는 오기(제미나이 확인)",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "mx-huehuetepan",
@@ -23163,7 +26674,15 @@
       "verify_url": "https://allianceforcoffeeexcellence.org/mexico-2026/",
       "verify_note": "개별 농장, 규모 미확인. 농장 공식 미확보 ACE 단독 L1",
       "candidate_note": "개별 농장, 규모 미확인. 농장 공식 미확보 ACE 단독 L1",
-      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·국가협회 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월 (USDA 11~4월)"
     },
     {
       "id": "pa-bambito-estate-coffee",
@@ -23207,7 +26726,15 @@
       "verify_url": "https://scap-panama.com/bambito-estate-coffee/ ; https://scap-panama.com/subasta-mundial-de-los-mejores-cafes-de-panama/ ; https://bambitoestatecoffee.com ; https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "가족 농장, 규모 미확인. 점수 충돌: SCAP 94.88 vs 농장 공식 95.11, 기관 1순위로 94.88 본 필드 병기, conflict_flag, 승격 보류 L1(제미나이 L3 제안 기각). El Pergamino와 별개",
       "candidate_note": "가족 농장, 규모 미확인. 점수 충돌: SCAP 94.88 vs 농장 공식 95.11, 기관 1순위로 94.88 본 필드 병기, conflict_flag, 승격 보류 L1(제미나이 L3 제안 기각). El Pergamino와 별개",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-aventura-coffee-estates",
@@ -23251,7 +26778,15 @@
       "verify_url": "https://scap-panama.com/aventura-coffee-estates/ ; https://www.aventura.coffee/la-hacienda/ ; https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "단일 농장, 커피 재배 약 5ha. SCAP 회원 프로필 본문이 농장 공식 소개문과 사실상 동일해 독립 교차검증으로 세지 않음, 제미나이 L3 제안 강등 L1. 고도는 농장 공식 단독 표기라 본 필드 미확정",
       "candidate_note": "단일 농장, 커피 재배 약 5ha. SCAP 회원 프로필 본문이 농장 공식 소개문과 사실상 동일해 독립 교차검증으로 세지 않음, 제미나이 L3 제안 강등 L1. 고도는 농장 공식 단독 표기라 본 필드 미확정",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-flying-pumas",
@@ -23295,7 +26830,15 @@
       "verify_url": "https://scap-panama.com/flying-pumas/ ; https://www.flyingpumas.com/about-us ; https://www.flyingpumas.com/our-coffee ; https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "농장 프로젝트, 커피 재배 60ha. 고도 충돌 SCAP 1650-2200 vs 농장 공식 1750-1900, 전체면적 178ha vs 180ha 병기, conflict_flag, 승격 보류 L1",
       "candidate_note": "농장 프로젝트, 커피 재배 60ha. 고도 충돌 SCAP 1650-2200 vs 농장 공식 1750-1900, 전체면적 178ha vs 180ha 병기, conflict_flag, 승격 보류 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-santamaria-estate-coffee",
@@ -23339,7 +26882,15 @@
       "verify_url": "https://scap-panama.com/santamaria-estate-coffee/ ; https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "가족 농장, 총 120ha·커피 60ha. SCAP 단일 기관(프로필+옥션 같은 기관)이라 L1",
       "candidate_note": "가족 농장, 총 120ha·커피 60ha. SCAP 단일 기관(프로필+옥션 같은 기관)이라 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-maya-coffee-estate",
@@ -23383,7 +26934,15 @@
       "verify_url": "https://scap-panama.com/maya-coffee/ ; https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "가족 농장, 규모 미확인. SCAP 단일 기관이라 L1",
       "candidate_note": "가족 농장, 규모 미확인. SCAP 단일 기관이라 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-agricola-geisha",
@@ -23427,7 +26986,15 @@
       "verify_url": "https://scap-panama.com/agricola-geisha/ ; https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "가족 경영 농장군(3개 구획), 규모 미확인, 단일 농장 여부 확인 필요. 농장 도메인 404, SCAP 단일 L1",
       "candidate_note": "가족 경영 농장군(3개 구획), 규모 미확인, 단일 농장 여부 확인 필요. 농장 도메인 404, SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-mama-cata",
@@ -23471,7 +27038,15 @@
       "verify_url": "https://scap-panama.com/garridos-coffee-estates/ ; https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "가족 농장, 규모 미확인. 기존 pa-cantera와 동일 Garrido 가족 별개 농장으로 분리, 병합 금지. 농장 도메인은 랜딩뿐이라 SCAP 단일 L1",
       "candidate_note": "가족 농장, 규모 미확인. 기존 pa-cantera와 동일 Garrido 가족 별개 농장으로 분리, 병합 금지. 농장 도메인은 랜딩뿐이라 SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-amor-brujo",
@@ -23515,7 +27090,15 @@
       "verify_url": "https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "단일 농장/에스테이트, 규모·생산자 미확인. 농장 홈페이지 403 차단, SCAP 단일 L1",
       "candidate_note": "단일 농장/에스테이트, 규모·생산자 미확인. 농장 홈페이지 403 차단, SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-finca-el-destino",
@@ -23559,7 +27142,15 @@
       "verify_url": "https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "단일 농장, 규모·생산자 미확인. 독립 농장 홈페이지 미보유, SCAP 단일 L1",
       "candidate_note": "단일 농장, 규모·생산자 미확인. 독립 농장 홈페이지 미보유, SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-finca-candela",
@@ -23603,7 +27194,15 @@
       "verify_url": "https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "단일 농장, 규모·생산자 미확인. 기존 pa-auromar(Finca La Aurora·Alma)와 별개 확인. SCAP 단일 L1",
       "candidate_note": "단일 농장, 규모·생산자 미확인. 기존 pa-auromar(Finca La Aurora·Alma)와 별개 확인. SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-abu-coffee",
@@ -23647,7 +27246,15 @@
       "verify_url": "https://scap-panama.com/abucoffee/",
       "verify_note": "가족 부티크 농장 15ha. pa-esmeralda 동명 구역과 생산자·농장 별개. 농장 홈페이지 503, SCAP 단일 L1",
       "candidate_note": "가족 부티크 농장 15ha. pa-esmeralda 동명 구역과 생산자·농장 별개. 농장 홈페이지 503, SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-umbra-farm",
@@ -23691,7 +27298,15 @@
       "verify_url": "https://scap-panama.com/subasta-mundial-de-los-mejores-cafes-de-panama/ ; https://app.bestofpanama.auction/auction/timeless-resonance",
       "verify_note": "단위 유형·규모·생산자 미확인. 제미나이는 pa-black-moon 동일 생산자 2차 단서로 보류, 클로드는 별도 후보 채택. SCAP 공식 농장명 명시로 L1 채택하되 pa-black-moon 병합 금지, 동일성 공식 확인 전 승격 금지",
       "candidate_note": "단위 유형·규모·생산자 미확인. 제미나이는 pa-black-moon 동일 생산자 2차 단서로 보류, 클로드는 별도 후보 채택. SCAP 공식 농장명 명시로 L1 채택하되 pa-black-moon 병합 금지, 동일성 공식 확인 전 승격 금지",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-finca-aguilar-peralta",
@@ -23735,7 +27350,15 @@
       "verify_url": "https://scap-panama.com/finca-aguilar-peralta/",
       "verify_note": "가족 농장 총 12ha(6ha 자연림). SCAP 회원 프로필 단일 L1",
       "candidate_note": "가족 농장 총 12ha(6ha 자연림). SCAP 회원 프로필 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-finca-bernardina",
@@ -23779,7 +27402,15 @@
       "verify_url": "https://scap-panama.com/finca-bernardina/",
       "verify_note": "가족 농장, 규모 미확인. pa-finca-aguilar-peralta와 성이 같으나 별개 농장 분리. SCAP 단일 L1",
       "candidate_note": "가족 농장, 규모 미확인. pa-finca-aguilar-peralta와 성이 같으나 별개 농장 분리. SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-panama-woodlands-estate",
@@ -23823,7 +27454,15 @@
       "verify_url": "https://scap-panama.com/panama-woodlands-estate-coffee/",
       "verify_note": "기업 농장, 사설 산림 보호 370에이커. SCAP 단일 L1",
       "candidate_note": "기업 농장, 사설 산림 보호 370에이커. SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-cafelino",
@@ -23867,7 +27506,15 @@
       "verify_url": "https://scap-panama.com/cafelino/",
       "verify_note": "농장 44ha. 농장 공식 도메인 406 본문 미확인. SCAP 단일 L1",
       "candidate_note": "농장 44ha. 농장 공식 도메인 406 본문 미확인. SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "pa-santos-cafe-panama",
@@ -23911,7 +27558,15 @@
       "verify_url": "https://scap-panama.com/santos-cafe-panama/",
       "verify_note": "가족 농장 총 55ha. La Mimada는 하위 랏이라 별도 행 금지. SCAP 단일 L1",
       "candidate_note": "가족 농장 총 55ha. La Mimada는 하위 랏이라 별도 행 금지. SCAP 단일 L1",
-      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+      "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "harvest_label": "11~3월"
     },
     {
       "id": "et-niguse-gemeda-mude",
@@ -23955,7 +27610,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "개인 농장/출품 생산자(CoE 2020 1위). 공인 기관 단일 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-rumudamo-plc",
@@ -23999,7 +27661,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "현지 생산·수출 법인/스테이션 운영사. 공인 기관 단일 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-dawencho-arbegona",
@@ -24043,7 +27712,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "생산자/워싱스테이션. 쪼잉 검색 교차확인(Dawencho 90.50·74110·Natural). 단일 공식 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-tade-gg-highland-forest",
@@ -24087,7 +27763,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "사유 농장/생산 법인. 쪼잉 검색 교차확인. 단일 공식 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-benti-nenka-wete-ambela",
@@ -24131,7 +27814,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "직영 워싱스테이션, 소농 700명 이상. 쪼잉이 공식 페이지 검색으로 고도 1850-2100·fully washed and natural 확인(제미나이 가공 미확인 정정). 단일 1차 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-terera-damo-wete-ambela",
@@ -24175,7 +27865,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "직영 워싱스테이션, 소농 500명. 단일 1차 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-sidama-cfcu",
@@ -24219,7 +27916,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "광역 협동조합 연합회, 53개 1차 협동조합·소농 80,000명 이상. 단일 공식 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "ke-karunguru-estate",
@@ -24263,7 +27967,17 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "단일 사유 농장 1928 설립 300에이커. 단일 공식 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "ke-sasini-estates",
@@ -24307,7 +28021,17 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "복수 직영 에스테이트 법인 6개·710ha. 단일 공식 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "메인 10~1월 · 플라이 5~7월"
     },
     {
       "id": "rw-coopac",
@@ -24351,7 +28075,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "협동조합/생산자 조직, 자체 워싱스테이션. 단일 공식 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "ug-bukonzo-organics",
@@ -24395,7 +28126,16 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
       "candidate_note": "광역 협동조합 연합회 2009 설립, 마이크로 워싱스테이션 36개. 단일 공식 출처 L1.",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        8,
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "10~2월 · 플라이 8월"
     },
     {
       "id": "zm-munali-mubuyu-farm",
@@ -24527,7 +28267,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
       "candidate_note": "워싱스테이션(약 1,200 소농) | 발굴: Royal Coffee(https://royalcoffee.com/products/25802, 2026-12-30, 연도 미기재) | Bukissa · Gelana Abaya Bukissa | 카탈로그 주장: Ethiopia Yirgacheffe 2 Washed Bukissa / Grower: 1200 farmers organized around the Gelana Abaya washing station / Indigenous cultivars / Fully washed / 1800–2200 masl",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-aricha-cherab-na-betesebu",
@@ -24571,7 +28318,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
       "candidate_note": "민간 워싱스테이션(약 650 소농) | 발굴: Royal Coffee(https://royalcoffee.com/products/33818, 2026-12-30, 연도 미기재) | Aricha · Aricha Mill | 카탈로그 주장: Grower: 650 producers organized around Cherab na Betesebu / Aricha Mill / Indigenous cultivars / Fully washed / 1900–2100 masl",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-halo-beriti-ws",
@@ -24615,7 +28369,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
       "candidate_note": "워싱스테이션(운영 단서: Boledu Coffee) | 발굴: Trabocca(https://www.trabocca.com/our-coffees/ethiopia/yirgacheffe/halo-beriti-washing-station/, 2026-12-30, 연도 미기재) | Halo Beriti · Gedeb Halo Beriti | 카탈로그 주장: Ethiopia Halo Beriti washing station / Gedeb district of Yirgacheffe / Managed by Boledu Coffee",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "et-guji-aladdo-ws",
@@ -24659,7 +28420,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
       "candidate_note": "워싱스테이션 | 발굴: Sucafina NA(https://sucafina.com/na/offerings/guji-aladdo-gr-1-fully-washed, 2026-12-30, 연도 미기재) | Guji Aladdo | 카탈로그 주장: Ethiopia Guji Aladdo Gr. 1 Fully Washed / Farm/Coop/Station: Aladdo Washing Station / Fully washed",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     },
     {
       "id": "rw-gaseke-ws",
@@ -24703,7 +28471,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
       "candidate_note": "워싱스테이션(390+ 소농 · RWACOF 연계 단서) | 발굴: Sucafina NA(https://sucafina.com/na/offerings/gaseke-fully-washed, 2026-12-30, 연도 미기재) | Gaseke | 카탈로그 주장: Rwanda Gaseke Fully Washed / Bourbon / Altitude: 1,486m / 390+ growers working with RWACOF",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-karambi-ws",
@@ -24747,7 +28522,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
       "candidate_note": "워싱스테이션(755+ 소농 · RWACOF 연계 단서) | 발굴: Sucafina NA(https://sucafina.com/na/offerings/karambi-fw, 2026-12-30, 연도 미기재) | Karambi | 카탈로그 주장: Rwanda Karambi FW / Bourbon / Fully washed / Station 1,893m, Farms 1,700–2,000m / 755+ smallholders working with RWACOF",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     },
     {
       "id": "rw-nyakarenzo-ws",
@@ -24791,7 +28573,14 @@
       "verify_url": "",
       "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
       "candidate_note": "워싱스테이션 | 발굴: Sucafina NA(https://sucafina.com/na/offerings/nyakarenzo-fully-washed-beyond-flagship, 2026-12-30, 연도 미기재) | Nyakarenzo | 카탈로그 주장: Rwanda Nyakarenzo Fully Washed Beyond Flagship / Nyakarenzo washing station",
-      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "harvest_label": "4~7월 (AFCA 3~6월)"
     }
   ]
 }

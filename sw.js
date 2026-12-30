@@ -1,4 +1,8 @@
-/* POUR ARCHIVE 서비스워커 v94 (2026-12-30)
+/* POUR ARCHIVE 서비스워커 v95 (2026-12-30)
+ *  v95 — 2026-12-30 산지별 수확기(원산지) 캘린더 — db/seasonality_calendar.json 신규(25개국: 주요 19 + 참고 6 · PDF v2.3 p.18~22, USDA FAS · AFCA · Mercanta · Cafe Imports · Sucafina 교차 확인) ·
+ *        원두 490종 중 25개국 매칭 461종에 harvest_months · harvest_label 2필드 추가(기존 필드·검증상태·conflict_flag 그대로) ·
+ *        원두 DB '🌱 수확 중' 배지(현재 월이 원산지 수확기) · '🌱 수확 중' 이번 달 수확 산지 필터 · 원두 상세 '수확 시기 · …' 한 줄(+참고 산지 참고·소량) ·
+ *        ORIGIN_SEASONALITY 인라인 내장 + seasonality_calendar.json fetch 폴백 · 설정 맨 하단 `POUR ARCHIVE · v95`(4개 국어) · 앱 셸·DB 변경 → 캐시 v95-2026-12-30
  *  v94 — 2026-12-30 세로 브루잉 — 저울 프리즈 알약(#btnScaleFreeze)을 .brew-cancel-row 에서 .dial-stage 좌하단(유량 바로 위)로 이동 ·
  *        #scaleFreezeBadge 도 .dial-stage 안 absolute 배치(흐름 밖) · .brew-cancel-row margin 0 + .brew-cancel margin-top 8px(#btnBrewCancel.hidden 이면 세로 공간 0) ·
  *        짧은 세로 화면(≤880px) 위 여백·그래프 높이 소폭 압축(프로파일 그래프가 한 화면에) · 설정 맨 하단 `POUR ARCHIVE · v94`(4개 국어) · 앱 셸 변경 → 캐시 v94-2026-12-30
@@ -114,7 +118,7 @@
  *  v60 — 가로 계기판: 푸어 중 침출(🔒)·밸브 열기(🔓)는 중앙 오버레이 대신 g 아래 1줄 배너(#edValveBanner)
  *        다음 푸어 대기(rest)·드로다운은 중앙 오버레이 유지 (밸브 연 채 대기면 오버레이 + 배너 함께)
  *  - 앱 셸(HTML·매니페스트): 버전별 APP_CACHE · Network-First + 타임아웃(느리면 캐시 폴백)
- *  - 정적 자산(아이콘·스킨)과 DB JSON 7종: 버전과 분리된 ASSET_CACHE(고정 이름) — 새 버전 설치 때
+ *  - 정적 자산(아이콘·스킨)과 DB JSON 8종: 버전과 분리된 ASSET_CACHE(고정 이름) — 새 버전 설치 때
  *    이미 있는 자산은 다시 받지 않아 약 11.3MB 전체 재다운로드를 없앤다.
  *  - DB JSON 은 Network-First(성공 시 ASSET_CACHE 갱신) — 오프라인일 때만 캐시.
  *  - precache 실패는 삼키지 않고 console.warn 으로 남긴다.
@@ -124,9 +128,9 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v94-2026-12-30';
-var CACHE_NAME = CACHE_PREFIX + 'v94-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
-var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
+var APP_VERSION = 'v95-2026-12-30';
+var CACHE_NAME = CACHE_PREFIX + 'v95-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 8종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
 
@@ -138,7 +142,8 @@ var DB_ASSETS = [
   './db/water_blending_formulas.json',
   './db/gear_catalog.json',
   './db/immersion_recipes.json',
-  './db/recommended_profiles.json'
+  './db/recommended_profiles.json',
+  './db/seasonality_calendar.json'
 ];
 var STATIC_ASSETS = [
   './assets/brand/icon-192.png', './assets/brand/icon-512.png', './assets/brand/symbol-mask.png', './assets/brand/pour-mask.png', './assets/brand/archive-mask.png', './assets/home/brewing-icon.png',
