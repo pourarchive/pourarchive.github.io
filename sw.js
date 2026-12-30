@@ -1,4 +1,7 @@
-/* POUR ARCHIVE 서비스워커 v93 (2026-12-30)
+/* POUR ARCHIVE 서비스워커 v94 (2026-12-30)
+ *  v94 — 2026-12-30 세로 브루잉 — 저울 프리즈 알약(#btnScaleFreeze)을 .brew-cancel-row 에서 .dial-stage 좌하단(유량 바로 위)로 이동 ·
+ *        #scaleFreezeBadge 도 .dial-stage 안 absolute 배치(흐름 밖) · .brew-cancel-row margin 0 + .brew-cancel margin-top 8px(#btnBrewCancel.hidden 이면 세로 공간 0) ·
+ *        짧은 세로 화면(≤880px) 위 여백·그래프 높이 소폭 압축(프로파일 그래프가 한 화면에) · 설정 맨 하단 `POUR ARCHIVE · v94`(4개 국어) · 앱 셸 변경 → 캐시 v94-2026-12-30
  *  v93 — 2026-12-30 토탈DB 갱신본 반영 + v93 로컬 수정 — 원두 490종(470 + 신규 L1 20: 아프리카 순환 13 + 발굴 단서 7 · 새 국가 잠비아 🇿🇲·남아프리카공화국 🇿🇦 · L1 273 · L2 141 · L3 76) ·
  *        et-abaya·et-anferara·et-koke L2→L1_UNVERIFIED 강등+conflict_flag CONFLICT(마스터 확정 집행 · br-pantano 보류 유지) · alias 보존 2(et-mate-matiwos·et-mitiku-kawiso) ·
  *        장비 724종(709 + 15: 그라인더 4 Zerno Z2·Varia EVO Hybrid Gen2·DF64 CF64V·Wilfa Uniform Evo Solo · 드리퍼·침출 3 Etkin 2-Cup·Pure Over Signature Brew Kit·Wacaco Pipamoka ·
@@ -121,8 +124,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v93-2026-12-30';
-var CACHE_NAME = CACHE_PREFIX + 'v93-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v94-2026-12-30';
+var CACHE_NAME = CACHE_PREFIX + 'v94-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
