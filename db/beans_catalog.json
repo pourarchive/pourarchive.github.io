@@ -13,15 +13,15 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 470,
-      "farm_rows": 433,
+      "total": 490,
+      "farm_rows": 453,
       "region_rows": 37,
       "by_major": {
+        "에티오피아": 48,
         "파나마": 44,
         "브라질": 38,
-        "에티오피아": 37,
+        "르완다": 31,
         "콜롬비아": 29,
-        "르완다": 27,
         "코스타리카": 27,
         "페루": 25,
         "인도네시아": 19,
@@ -29,34 +29,36 @@
         "부룬디": 17,
         "대만": 16,
         "엘살바도르": 16,
+        "케냐": 16,
         "니카라과": 14,
         "에콰도르": 14,
         "예멘": 14,
         "온두라스": 14,
-        "케냐": 14,
         "멕시코": 12,
         "중국": 12,
         "볼리비아": 9,
         "콩고민주공화국": 9,
         "탄자니아": 9,
         "인도": 7,
+        "우간다": 6,
         "태국": 6,
-        "우간다": 5,
         "미국": 3,
         "베트남": 3,
         "파푸아뉴기니": 3,
         "말라위": 2,
         "필리핀": 2,
+        "남아프리카공화국": 1,
         "네팔": 1,
         "동티모르": 1,
         "라오스": 1,
         "자메이카": 1,
+        "잠비아": 1,
         "호주": 1
       },
       "by_verification": {
         "L3_AUTHORITATIVE": 76,
-        "L2_CROSS_CHECKED": 144,
-        "L1_UNVERIFIED": 250
+        "L2_CROSS_CHECKED": 141,
+        "L1_UNVERIFIED": 273
       }
     },
     "verification": {
@@ -161,6 +163,22 @@
         "et-koke",
         "br-pantano-de-santa-cruz"
       ],
+      "source_workbook_2026_12_30_total": "attachments/2026-12-30/토탈DB 갱신본-7e87dc3cbaf44f4eb78f7a90fec6e571.xlsx",
+      "added_rows_2026_12_30_total": 20,
+      "added_rows_2026_12_30_total_note": "2026-12-30 토탈DB 갱신본 승인분 — 원두 신규 L1 20종(아프리카 순환: ACE CoE Ethiopia 2020/2021 · Wete Ambela · SCFCU · Karunguru · Sasini · COOPAC · BOCU · Munali · Beaver Creek + 발굴 단서 층 7: Royal Coffee·Trabocca·Sucafina) 추가(470 → 490종 · L1 273 · L2 141 · L3 76). et-abaya·et-anferara·et-koke L2→L1_UNVERIFIED 강등+conflict_flag 'CONFLICT'(마스터 확정 집행). br-pantano는 보류(기존 L2+flag 유지). alias 보존 2(et-mate-matiwos·et-mitiku-kawiso). xlsx 잔존 중복 2행(pe-finca-la-ponderoza·pe-finca-la-esperanza-huancas) 미추가",
+      "downgraded_to_l1_2026_12_30_total": [
+        "et-abaya",
+        "et-anferara",
+        "et-koke"
+      ],
+      "alias_preserved_2026_12_30_total": [
+        "et-mate-matiwos",
+        "et-mitiku-kawiso"
+      ],
+      "excluded_duplicates_2026_12_30_total": [
+        "pe-finca-la-ponderoza",
+        "pe-finca-la-esperanza-huancas"
+      ],
       "policy": "L1 단일/미기록 → L2 독립 출처 2곳 일치 → L3 농장(사실)+기관(등급) 대조 완료. L1 은 승격 금지, 충돌 시 CONFLICT_FLAG.",
       "levels": {
         "L3_AUTHORITATIVE": "농장(사실)+기관(등급) 대조 완료",
@@ -207,6 +225,248 @@
     }
   },
   "taxonomy": [
+    {
+      "major": "🇪🇹 에티오피아",
+      "count": 48,
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "mediums": [
+        {
+          "medium": "시다마",
+          "count": 19,
+          "minors": [
+            {
+              "minor": "시다마 벤사 지역 대표",
+              "id": "et-sidama-bensa"
+            },
+            {
+              "minor": "Shantawene Washing Station",
+              "id": "et-shantawene"
+            },
+            {
+              "minor": "부라 카라모 · 하이시아 빌리지 (Haisia Village 74158)",
+              "id": "et-sidama-bura-haisia"
+            },
+            {
+              "minor": "Alo Coffee",
+              "id": "et-alo-coffee"
+            },
+            {
+              "minor": "Legesse Botasa Dikale",
+              "id": "et-legesse-botasa-dikale"
+            },
+            {
+              "minor": "Alo Coffee — CoE Ethiopia 2021 랏",
+              "id": "et-alo-coffee-coe2021"
+            },
+            {
+              "minor": "Basha",
+              "id": "et-basha-bekele"
+            },
+            {
+              "minor": "Mate",
+              "id": "et-mate-matiwos"
+            },
+            {
+              "minor": "Bukto",
+              "id": "et-bukto-dure"
+            },
+            {
+              "minor": "Bekele Yutute Gosoma",
+              "id": "et-bekele-yutute"
+            },
+            {
+              "minor": "Bekele Butusha Udumu",
+              "id": "et-bekele-butusha-udumu"
+            },
+            {
+              "minor": "Mitiku",
+              "id": "et-mitiku-kawiso"
+            },
+            {
+              "minor": "Sintayehu",
+              "id": "et-sintayehu-mesele"
+            },
+            {
+              "minor": "Samuel",
+              "id": "et-samuel-zarihun"
+            },
+            {
+              "minor": "Etenesh",
+              "id": "et-etenesh-gudura"
+            },
+            {
+              "minor": "Niguse Gemeda Mude",
+              "id": "et-niguse-gemeda-mude"
+            },
+            {
+              "minor": "Rumudamo Coffee Industry Trade PLC",
+              "id": "et-rumudamo-plc"
+            },
+            {
+              "minor": "Dawencho G/H/D Bunna Amrach",
+              "id": "et-dawencho-arbegona"
+            },
+            {
+              "minor": "Sidama Coffee Farmers Cooperatives Union",
+              "id": "et-sidama-cfcu"
+            }
+          ]
+        },
+        {
+          "medium": "구지",
+          "count": 15,
+          "minors": [
+            {
+              "minor": "구지 지역 대표",
+              "id": "et-guji"
+            },
+            {
+              "minor": "Hambela Wamena Washing Station",
+              "id": "et-hambela-wamena"
+            },
+            {
+              "minor": "Uraga Washing Stations",
+              "id": "et-uraga"
+            },
+            {
+              "minor": "Ana Sora Washing Station",
+              "id": "et-anasora"
+            },
+            {
+              "minor": "Mormora Washing Station",
+              "id": "et-mormora"
+            },
+            {
+              "minor": "Shakiso Washing Station",
+              "id": "et-shakiso"
+            },
+            {
+              "minor": "Buku Abel Washing Station",
+              "id": "et-buku-abel"
+            },
+            {
+              "minor": "Raro Boda Wet Mill",
+              "id": "et-raro-boda"
+            },
+            {
+              "minor": "아바야 (Abaya · Gelana Abaya)",
+              "id": "et-abaya"
+            },
+            {
+              "minor": "안페라라 (Anferara · Adola)",
+              "id": "et-anferara"
+            },
+            {
+              "minor": "Tade GG Highland Forest Coffee Producer PLC",
+              "id": "et-tade-gg-highland-forest"
+            },
+            {
+              "minor": "Benti Nenka Washing Station",
+              "id": "et-benti-nenka-wete-ambela"
+            },
+            {
+              "minor": "Terera Damo Washing Station",
+              "id": "et-terera-damo-wete-ambela"
+            },
+            {
+              "minor": "Gelana Abaya Washing Station",
+              "id": "et-gelana-abaya-bukissa"
+            },
+            {
+              "minor": "Aladdo Washing Station",
+              "id": "et-guji-aladdo-ws"
+            }
+          ]
+        },
+        {
+          "medium": "게데브",
+          "count": 6,
+          "minors": [
+            {
+              "minor": "Worka Sakaro Washing Station",
+              "id": "et-worka-sakaro"
+            },
+            {
+              "minor": "Halo Hartume Washing Station",
+              "id": "et-halo-hartume"
+            },
+            {
+              "minor": "Chelbesa Washing Station",
+              "id": "et-chelbessa"
+            },
+            {
+              "minor": "Banko Gotiti Cooperative/Washing Station",
+              "id": "et-banko-gotiti"
+            },
+            {
+              "minor": "Danche Washing Station",
+              "id": "et-danche"
+            },
+            {
+              "minor": "Halo Beriti Washing Station",
+              "id": "et-halo-beriti-ws"
+            }
+          ]
+        },
+        {
+          "medium": "예가체프",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "예가체프 지역 대표",
+              "id": "et-yirgacheffe"
+            },
+            {
+              "minor": "예가체프 코체레 지역 대표",
+              "id": "et-yirgacheffe-kochere"
+            },
+            {
+              "minor": "Konga Washing Station",
+              "id": "et-konga"
+            },
+            {
+              "minor": "코케 (Koke · Koké Washing Station)",
+              "id": "et-koke"
+            },
+            {
+              "minor": "Aricha Mill",
+              "id": "et-aricha-cherab-na-betesebu"
+            }
+          ]
+        },
+        {
+          "medium": "리무",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Biftu Gudina Cooperative",
+              "id": "et-biftu-gudina"
+            }
+          ]
+        },
+        {
+          "medium": "오로미야",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Mustefa",
+              "id": "et-mustefa-kediro"
+            }
+          ]
+        },
+        {
+          "medium": "웨스트 오모",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Gesha Village Coffee Estate",
+              "id": "et-gesha-village"
+            }
+          ]
+        }
+      ]
+    },
     {
       "major": "🇵🇦 파나마",
       "count": 44,
@@ -666,198 +926,228 @@
       ]
     },
     {
-      "major": "🇪🇹 에티오피아",
-      "count": 37,
-      "country": "에티오피아",
-      "flag": "🇪🇹",
+      "major": "🇷🇼 르완다",
+      "count": 31,
+      "country": "르완다",
+      "flag": "🇷🇼",
       "mediums": [
         {
-          "medium": "시다마",
-          "count": 15,
+          "medium": "서부 니야마셰케",
+          "count": 6,
           "minors": [
             {
-              "minor": "시다마 벤사 지역 대표",
-              "id": "et-sidama-bensa"
+              "minor": "Kanzu 워싱스테이션",
+              "id": "rw-kanzu"
             },
             {
-              "minor": "Shantawene Washing Station",
-              "id": "et-shantawene"
+              "minor": "Nyagatare Washing Station",
+              "id": "rw-nyagatare-mahembe"
             },
             {
-              "minor": "부라 카라모 · 하이시아 빌리지 (Haisia Village 74158)",
-              "id": "et-sidama-bura-haisia"
+              "minor": "Murundo Coffee Washing Station",
+              "id": "rw-murundo"
             },
             {
-              "minor": "Alo Coffee",
-              "id": "et-alo-coffee"
+              "minor": "Rwacof Mugonero",
+              "id": "rw-rwacof-mugonero"
             },
             {
-              "minor": "Legesse Botasa Dikale",
-              "id": "et-legesse-botasa-dikale"
+              "minor": "Ngoma CWS",
+              "id": "rw-ngoma-cws"
             },
             {
-              "minor": "Alo Coffee — CoE Ethiopia 2021 랏",
-              "id": "et-alo-coffee-coe2021"
-            },
-            {
-              "minor": "Basha",
-              "id": "et-basha-bekele"
-            },
-            {
-              "minor": "Mate",
-              "id": "et-mate-matiwos"
-            },
-            {
-              "minor": "Bukto",
-              "id": "et-bukto-dure"
-            },
-            {
-              "minor": "Bekele Yutute Gosoma",
-              "id": "et-bekele-yutute"
-            },
-            {
-              "minor": "Bekele Butusha Udumu",
-              "id": "et-bekele-butusha-udumu"
-            },
-            {
-              "minor": "Mitiku",
-              "id": "et-mitiku-kawiso"
-            },
-            {
-              "minor": "Sintayehu",
-              "id": "et-sintayehu-mesele"
-            },
-            {
-              "minor": "Samuel",
-              "id": "et-samuel-zarihun"
-            },
-            {
-              "minor": "Etenesh",
-              "id": "et-etenesh-gudura"
+              "minor": "Karambi Washing Station",
+              "id": "rw-karambi-ws"
             }
           ]
         },
         {
-          "medium": "구지",
-          "count": 10,
-          "minors": [
-            {
-              "minor": "구지 지역 대표",
-              "id": "et-guji"
-            },
-            {
-              "minor": "Hambela Wamena Washing Station",
-              "id": "et-hambela-wamena"
-            },
-            {
-              "minor": "Uraga Washing Stations",
-              "id": "et-uraga"
-            },
-            {
-              "minor": "Ana Sora Washing Station",
-              "id": "et-anasora"
-            },
-            {
-              "minor": "Mormora Washing Station",
-              "id": "et-mormora"
-            },
-            {
-              "minor": "Shakiso Washing Station",
-              "id": "et-shakiso"
-            },
-            {
-              "minor": "Buku Abel Washing Station",
-              "id": "et-buku-abel"
-            },
-            {
-              "minor": "Raro Boda Wet Mill",
-              "id": "et-raro-boda"
-            },
-            {
-              "minor": "아바야 (Abaya · Gelana Abaya)",
-              "id": "et-abaya"
-            },
-            {
-              "minor": "안페라라 (Anferara · Adola)",
-              "id": "et-anferara"
-            }
-          ]
-        },
-        {
-          "medium": "게데브",
-          "count": 5,
-          "minors": [
-            {
-              "minor": "Worka Sakaro Washing Station",
-              "id": "et-worka-sakaro"
-            },
-            {
-              "minor": "Halo Hartume Washing Station",
-              "id": "et-halo-hartume"
-            },
-            {
-              "minor": "Chelbesa Washing Station",
-              "id": "et-chelbessa"
-            },
-            {
-              "minor": "Banko Gotiti Cooperative/Washing Station",
-              "id": "et-banko-gotiti"
-            },
-            {
-              "minor": "Danche Washing Station",
-              "id": "et-danche"
-            }
-          ]
-        },
-        {
-          "medium": "예가체프",
+          "medium": "남부 후예",
           "count": 4,
           "minors": [
             {
-              "minor": "예가체프 지역 대표",
-              "id": "et-yirgacheffe"
+              "minor": "Huye Mountain Coffee",
+              "id": "rw-huye-mountain"
             },
             {
-              "minor": "예가체프 코체레 지역 대표",
-              "id": "et-yirgacheffe-kochere"
+              "minor": "K-Organics",
+              "id": "rw-k-organics"
             },
             {
-              "minor": "Konga Washing Station",
-              "id": "et-konga"
+              "minor": "Kibingo CWS",
+              "id": "rw-kibingo-cws"
             },
             {
-              "minor": "코케 (Koke · Koké Washing Station)",
-              "id": "et-koke"
+              "minor": "Rubona",
+              "id": "rw-rubona-mibirizi"
             }
           ]
         },
         {
-          "medium": "리무",
-          "count": 1,
+          "medium": "북부 룰린도",
+          "count": 3,
           "minors": [
             {
-              "minor": "Biftu Gudina Cooperative",
-              "id": "et-biftu-gudina"
+              "minor": "Buliza CWS",
+              "id": "rw-buliza-cws"
+            },
+            {
+              "minor": "Juru Coffee Rulindo",
+              "id": "rw-juru-coffee-rulindo"
+            },
+            {
+              "minor": "Kinini Coffee Washing Station",
+              "id": "rw-kinini"
             }
           ]
         },
         {
-          "medium": "오로미야",
-          "count": 1,
+          "medium": "남부 냐루구루",
+          "count": 2,
           "minors": [
             {
-              "minor": "Mustefa",
-              "id": "et-mustefa-kediro"
+              "minor": "Nyampinga Women's Cooperative",
+              "id": "rw-nyampinga"
+            },
+            {
+              "minor": "Busanze CWS",
+              "id": "rw-busanze-cws"
             }
           ]
         },
         {
-          "medium": "웨스트 오모",
+          "medium": "남부 무항가",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Cyeza Coffee Washing Station",
+              "id": "rw-cyeza-cws"
+            },
+            {
+              "minor": "Sholi CWS",
+              "id": "rw-sholi-cws"
+            }
+          ]
+        },
+        {
+          "medium": "북부 기쿰비",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Cooperative Mayogi",
+              "id": "rw-mayogi"
+            },
+            {
+              "minor": "Kalisimbi Kiwieds Coffee 2",
+              "id": "rw-kalisimbi-kiwieds"
+            }
+          ]
+        },
+        {
+          "medium": "서부",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "COOPAC",
+              "id": "rw-coopac"
+            },
+            {
+              "minor": "Nyakarenzo Washing Station",
+              "id": "rw-nyakarenzo-ws"
+            }
+          ]
+        },
+        {
+          "medium": "서부 카롱기",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Gitesi Washing Station",
+              "id": "rw-gitesi"
+            },
+            {
+              "minor": "Twumba Coffee",
+              "id": "rw-twumba"
+            }
+          ]
+        },
+        {
+          "medium": "남부 냐마가베",
           "count": 1,
           "minors": [
             {
-              "minor": "Gesha Village Coffee Estate",
-              "id": "et-gesha-village"
+              "minor": "Kigeme CWS",
+              "id": "rw-kigeme-cws"
+            }
+          ]
+        },
+        {
+          "medium": "남부 카모니",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Kayumbu CWS",
+              "id": "rw-kayumbu-cws"
+            }
+          ]
+        },
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Ishema CWS",
+              "id": "rw-ishema-cws"
+            }
+          ]
+        },
+        {
+          "medium": "북부 가켄케",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Dukunde Kawa Cooperative",
+              "id": "rw-dukunde-kawa"
+            }
+          ]
+        },
+        {
+          "medium": "서부 루시지",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Gaseke Washing Station",
+              "id": "rw-gaseke-ws"
+            }
+          ]
+        },
+        {
+          "medium": "서부 루치로",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Mushonyi 워싱스테이션",
+              "id": "rw-mushonyi"
+            }
+          ]
+        },
+        {
+          "medium": "서부 응고로레로",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Ubuntu Ngororero CWS",
+              "id": "rw-ubuntu-ngororero-cws"
+            }
+          ]
+        },
+        {
+          "medium": "전역",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "르완다 전역",
+              "id": "rw"
             }
           ]
         }
@@ -1042,206 +1332,6 @@
             {
               "minor": "La Palma y El Tucán",
               "id": "co-la-palma-y-el-tucan"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇷🇼 르완다",
-      "count": 27,
-      "country": "르완다",
-      "flag": "🇷🇼",
-      "mediums": [
-        {
-          "medium": "서부 니야마셰케",
-          "count": 5,
-          "minors": [
-            {
-              "minor": "Kanzu 워싱스테이션",
-              "id": "rw-kanzu"
-            },
-            {
-              "minor": "Nyagatare Washing Station",
-              "id": "rw-nyagatare-mahembe"
-            },
-            {
-              "minor": "Murundo Coffee Washing Station",
-              "id": "rw-murundo"
-            },
-            {
-              "minor": "Rwacof Mugonero",
-              "id": "rw-rwacof-mugonero"
-            },
-            {
-              "minor": "Ngoma CWS",
-              "id": "rw-ngoma-cws"
-            }
-          ]
-        },
-        {
-          "medium": "남부 후예",
-          "count": 4,
-          "minors": [
-            {
-              "minor": "Huye Mountain Coffee",
-              "id": "rw-huye-mountain"
-            },
-            {
-              "minor": "K-Organics",
-              "id": "rw-k-organics"
-            },
-            {
-              "minor": "Kibingo CWS",
-              "id": "rw-kibingo-cws"
-            },
-            {
-              "minor": "Rubona",
-              "id": "rw-rubona-mibirizi"
-            }
-          ]
-        },
-        {
-          "medium": "북부 룰린도",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "Buliza CWS",
-              "id": "rw-buliza-cws"
-            },
-            {
-              "minor": "Juru Coffee Rulindo",
-              "id": "rw-juru-coffee-rulindo"
-            },
-            {
-              "minor": "Kinini Coffee Washing Station",
-              "id": "rw-kinini"
-            }
-          ]
-        },
-        {
-          "medium": "남부 냐루구루",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Nyampinga Women's Cooperative",
-              "id": "rw-nyampinga"
-            },
-            {
-              "minor": "Busanze CWS",
-              "id": "rw-busanze-cws"
-            }
-          ]
-        },
-        {
-          "medium": "남부 무항가",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Cyeza Coffee Washing Station",
-              "id": "rw-cyeza-cws"
-            },
-            {
-              "minor": "Sholi CWS",
-              "id": "rw-sholi-cws"
-            }
-          ]
-        },
-        {
-          "medium": "북부 기쿰비",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Cooperative Mayogi",
-              "id": "rw-mayogi"
-            },
-            {
-              "minor": "Kalisimbi Kiwieds Coffee 2",
-              "id": "rw-kalisimbi-kiwieds"
-            }
-          ]
-        },
-        {
-          "medium": "서부 카롱기",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Gitesi Washing Station",
-              "id": "rw-gitesi"
-            },
-            {
-              "minor": "Twumba Coffee",
-              "id": "rw-twumba"
-            }
-          ]
-        },
-        {
-          "medium": "남부 냐마가베",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Kigeme CWS",
-              "id": "rw-kigeme-cws"
-            }
-          ]
-        },
-        {
-          "medium": "남부 카모니",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Kayumbu CWS",
-              "id": "rw-kayumbu-cws"
-            }
-          ]
-        },
-        {
-          "medium": "미확인",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Ishema CWS",
-              "id": "rw-ishema-cws"
-            }
-          ]
-        },
-        {
-          "medium": "북부 가켄케",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Dukunde Kawa Cooperative",
-              "id": "rw-dukunde-kawa"
-            }
-          ]
-        },
-        {
-          "medium": "서부 루치로",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Mushonyi 워싱스테이션",
-              "id": "rw-mushonyi"
-            }
-          ]
-        },
-        {
-          "medium": "서부 응고로레로",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Ubuntu Ngororero CWS",
-              "id": "rw-ubuntu-ngororero-cws"
-            }
-          ]
-        },
-        {
-          "medium": "전역",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "르완다 전역",
-              "id": "rw"
             }
           ]
         }
@@ -2126,6 +2216,96 @@
       ]
     },
     {
+      "major": "🇰🇪 케냐",
+      "count": 16,
+      "country": "케냐",
+      "flag": "🇰🇪",
+      "mediums": [
+        {
+          "medium": "니에리",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "니에리 지역 대표",
+              "id": "ke-nyeri"
+            },
+            {
+              "minor": "Gatomboya Factory",
+              "id": "ke-gatomboya"
+            },
+            {
+              "minor": "Ndaro-ini Factory",
+              "id": "ke-ndaroini"
+            },
+            {
+              "minor": "Othaya Farmers Cooperative Society",
+              "id": "ke-othaya"
+            },
+            {
+              "minor": "Gathaithi Factory",
+              "id": "ke-gathaithi"
+            },
+            {
+              "minor": "Kagumoini Factory",
+              "id": "ke-kagumoini"
+            },
+            {
+              "minor": "Maguta Estate · Maguta Estate Mill",
+              "id": "ke-maguta-estate"
+            }
+          ]
+        },
+        {
+          "medium": "키린야가",
+          "count": 6,
+          "minors": [
+            {
+              "minor": "Karimikui Factory",
+              "id": "ke-karimikui"
+            },
+            {
+              "minor": "Kamwangi Factory",
+              "id": "ke-kamwangi"
+            },
+            {
+              "minor": "Kii Factory",
+              "id": "ke-kii"
+            },
+            {
+              "minor": "Kabare Farmers Cooperative Society",
+              "id": "ke-kabare"
+            },
+            {
+              "minor": "Kainamui Factory",
+              "id": "ke-kainamui"
+            },
+            {
+              "minor": "Guama Factory",
+              "id": "ke-guama"
+            }
+          ]
+        },
+        {
+          "medium": "키암부",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Fairview Coffee Estate",
+              "id": "ke-fairview-estate"
+            },
+            {
+              "minor": "Karunguru Coffee Estate",
+              "id": "ke-karunguru-estate"
+            },
+            {
+              "minor": "Sasini PLC Coffee Operations",
+              "id": "ke-sasini-estates"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇳🇮 니카라과",
       "count": 14,
       "country": "니카라과",
@@ -2496,88 +2676,6 @@
             {
               "minor": "Finca Santa Elena",
               "id": "hn-finca-santa-elena"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇰🇪 케냐",
-      "count": 14,
-      "country": "케냐",
-      "flag": "🇰🇪",
-      "mediums": [
-        {
-          "medium": "니에리",
-          "count": 7,
-          "minors": [
-            {
-              "minor": "니에리 지역 대표",
-              "id": "ke-nyeri"
-            },
-            {
-              "minor": "Gatomboya Factory",
-              "id": "ke-gatomboya"
-            },
-            {
-              "minor": "Ndaro-ini Factory",
-              "id": "ke-ndaroini"
-            },
-            {
-              "minor": "Othaya Farmers Cooperative Society",
-              "id": "ke-othaya"
-            },
-            {
-              "minor": "Gathaithi Factory",
-              "id": "ke-gathaithi"
-            },
-            {
-              "minor": "Kagumoini Factory",
-              "id": "ke-kagumoini"
-            },
-            {
-              "minor": "Maguta Estate · Maguta Estate Mill",
-              "id": "ke-maguta-estate"
-            }
-          ]
-        },
-        {
-          "medium": "키린야가",
-          "count": 6,
-          "minors": [
-            {
-              "minor": "Karimikui Factory",
-              "id": "ke-karimikui"
-            },
-            {
-              "minor": "Kamwangi Factory",
-              "id": "ke-kamwangi"
-            },
-            {
-              "minor": "Kii Factory",
-              "id": "ke-kii"
-            },
-            {
-              "minor": "Kabare Farmers Cooperative Society",
-              "id": "ke-kabare"
-            },
-            {
-              "minor": "Kainamui Factory",
-              "id": "ke-kainamui"
-            },
-            {
-              "minor": "Guama Factory",
-              "id": "ke-guama"
-            }
-          ]
-        },
-        {
-          "medium": "키암부",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Fairview Coffee Estate",
-              "id": "ke-fairview-estate"
             }
           ]
         }
@@ -2978,61 +3076,21 @@
       ]
     },
     {
-      "major": "🇹🇭 태국",
-      "count": 6,
-      "country": "태국",
-      "flag": "🇹🇭",
-      "mediums": [
-        {
-          "medium": "치앙라이",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "Doi Chaang Coffee Original Co., Ltd. / Doi Chaang farming group",
-              "id": "th-doi-chaang"
-            },
-            {
-              "minor": "Mae Fah Luang Foundation under Royal Patronage — Doi Tung Development Project",
-              "id": "th-doi-tung"
-            },
-            {
-              "minor": "Akha Mae Chan Tai Coffee",
-              "id": "th-akha-mae-chan-tai"
-            }
-          ]
-        },
-        {
-          "medium": "난",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Coffee De Hmong Bio Farm",
-              "id": "th-coffee-de-hmong-bio"
-            },
-            {
-              "minor": "Discovery Coffee Farm",
-              "id": "th-discovery-coffee-farm"
-            }
-          ]
-        },
-        {
-          "medium": "치앙마이",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Khun Chang Khian 고지농업연구훈련소",
-              "id": "th-khun-chang-kian"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "major": "🇺🇬 우간다",
-      "count": 5,
+      "count": 6,
       "country": "우간다",
       "flag": "🇺🇬",
       "mediums": [
+        {
+          "medium": "르웬조리",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Bukonzo Organic Farmers Cooperative Union",
+              "id": "ug-bukonzo-organics"
+            }
+          ]
+        },
         {
           "medium": "분양가부",
           "count": 1,
@@ -3080,6 +3138,56 @@
             {
               "minor": "Darley Coffee",
               "id": "ug-darley-coffee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇹🇭 태국",
+      "count": 6,
+      "country": "태국",
+      "flag": "🇹🇭",
+      "mediums": [
+        {
+          "medium": "치앙라이",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Doi Chaang Coffee Original Co., Ltd. / Doi Chaang farming group",
+              "id": "th-doi-chaang"
+            },
+            {
+              "minor": "Mae Fah Luang Foundation under Royal Patronage — Doi Tung Development Project",
+              "id": "th-doi-tung"
+            },
+            {
+              "minor": "Akha Mae Chan Tai Coffee",
+              "id": "th-akha-mae-chan-tai"
+            }
+          ]
+        },
+        {
+          "medium": "난",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Coffee De Hmong Bio Farm",
+              "id": "th-coffee-de-hmong-bio"
+            },
+            {
+              "minor": "Discovery Coffee Farm",
+              "id": "th-discovery-coffee-farm"
+            }
+          ]
+        },
+        {
+          "medium": "치앙마이",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Khun Chang Khian 고지농업연구훈련소",
+              "id": "th-khun-chang-kian"
             }
           ]
         }
@@ -3226,6 +3334,24 @@
       ]
     },
     {
+      "major": "🇿🇦 남아프리카공화국",
+      "count": 1,
+      "country": "남아프리카공화국",
+      "flag": "🇿🇦",
+      "mediums": [
+        {
+          "medium": "콰줄루나탈",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Beaver Creek Coffee Estate",
+              "id": "za-beaver-creek-estate"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇳🇵 네팔",
       "count": 1,
       "country": "네팔",
@@ -3292,6 +3418,24 @@
             {
               "minor": "블루마운틴 지역 대표",
               "id": "jm-blue-mountain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇿🇲 잠비아",
+      "count": 1,
+      "country": "잠비아",
+      "flag": "🇿🇲",
+      "mediums": [
+        {
+          "medium": "무날리 패스",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Mubuyu Farm",
+              "id": "zm-munali-mubuyu-farm"
             }
           ]
         }
@@ -18967,7 +19111,7 @@
       "content_hash": "329f917197bf3380",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Mate",
+      "alias": "Mate; et-mate",
       "grade_score": "CoE Ethiopia 2024 2위 90.13 (Natural · 74158)",
       "source_grade": "기관 공식(ACE/CoE)",
       "verify_source": "제미나이 서치 + 클로드 검토(ACE 표 확인)",
@@ -19171,7 +19315,7 @@
       "content_hash": "49e9353a07c21a95",
       "conflict_flag": "",
       "image_source": "fallback",
-      "alias": "Mitiku",
+      "alias": "Mitiku; et-mitiku",
       "grade_score": "CoE Ethiopia 2024 6위 89.33 (Natural · 74112)",
       "source_grade": "기관 공식(ACE/CoE)",
       "verify_source": "제미나이 서치 + 클로드 검토(ACE 표 확인)",
@@ -21287,23 +21431,23 @@
       "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 구지 아바야 (abaya · gelana abaya) farm 서구지 · 아바야 (west guji · abaya / gelana abaya) abaya (gelana abaya) 1,800~2,150 heirloom natural (내추럴), washed (워시드) 중약배전 (시티) 딸기, 복숭아, 자스민, 베르가못 딸기, 붉은 과일, 달콤함, 부드러운 목넘김 · 유통명 abaya gesha(실제 품종 heirloom) 미확인 미확인 7~10 roast_date 브루잉",
       "entity_type": "farm",
       "canonical_key": "et|west-guji|abaya",
-      "verification_status": "L2_CROSS_CHECKED",
+      "verification_status": "L1_UNVERIFIED",
       "source_tier": "생두상+로스터리",
       "source_urls": "[1차|구매처(에센티아 팩토리) 상품정보·공지] https://essentiafactory.com/product/%EC%97%90%ED%8B%B0%EC%98%A4%ED%94%BC%EC%95%84-%EC%95%84%EB%B0%94%EC%95%BC-%EA%B2%8C%EC%9D%B4%EC%83%A4-g1-%EC%9B%90%EB%91%90-%EC%BB%A4%ED%94%BC/61/category/63/display/1/\n[1차|생두 수입·유통(WNM Beans) 상품정보] https://www.wnmbeans.com/goods/goods_view.php?goodsNo=1000000065\n[2차|생두·수입(Funt Coffee · Gelan Abaya)] https://funt.coffee/en/product/253\n[2차|로스터리(Madheads · Gelan Abaya)] https://madheadscoffee.com/en/p/fVCPzPJwNqw-6545ed97\n[2차|로스터리(베아트리체 커피)] https://beatrice-coffee.com/beans/ethiopia-abaya-geisha-g1/\n[2차|로스터리(후일리커피)] https://hulili.co.kr/product/EthiopiaAbayaN-616-826\n[2차|지역·계약 분류(Roast to Cup)] https://roasttocup.coffee/dictionary/ethiopia-guji-region/\n[2차|수출·현장(Gobez Coffee · Abaya Gelana)] https://www.gobezcoffee.com/",
       "field_sources": "사실(국가·지역·고도·품종·가공·배전도·향미)=구매처 에센티아 팩토리 상품정보 + 생두 수입·유통(WNM Beans)·로스터리(베아트리체·후일리·Madheads)·Funt Coffee 교차 / 등급=G1(에센티아·WNM 표기). 유통명 Abaya Gesha(실제 품종 Heirloom) — 에센티아 팩토리 공지.",
-      "last_checked_at": "2026-12-29",
-      "next_check_at": "2027-01-28",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
       "content_hash": "3fc1f15d56bb13b2",
-      "conflict_flag": "CONFLICT_FLAG: L2 근거가 생두상+로스터리뿐(발굴 단서 층 위반) — 2026-12-30 아바야 검증 케이스 결과 대기",
+      "conflict_flag": "CONFLICT",
       "image_source": "fallback",
-      "alias": "Abaya Gesha · Abaya Geisha · 아바야 게이샤 (유통명 Abaya Gesha · 실제 품종 Heirloom)",
+      "alias": "아바야 게이샤 · Abaya Geisha · Abaya Gesha · Gelana Abaya · Gelena Abaya",
       "grade_score": "G1 (에센티아 팩토리·WNM Beans 표기)",
       "source_grade": "구매처(에센티아 팩토리) 상품정보 + 생두·로스터리 공개 정보",
       "verify_source": "생두 수입·유통(WNM Beans·Funt Coffee) + 로스터리(베아트리체·후일리·Madheads) 교차",
       "verify_url": "https://www.wnmbeans.com/goods/goods_view.php?goodsNo=1000000065 ; https://funt.coffee/en/product/253 ; https://beatrice-coffee.com/beans/ethiopia-abaya-geisha-g1/ ; https://hulili.co.kr/product/EthiopiaAbayaN-616-826 ; https://madheadscoffee.com/en/p/fVCPzPJwNqw-6545ed97",
-      "verify_note": "유통명 Abaya Gesha(실제 품종 Heirloom) — 에센티아 팩토리 공지: 관세청 통관 수입신고필증 명칭이 ABAYA GESHA·ABAYA GEISHA 이나 실제 식물학적 품종은 에티오피아 고유 \"에어룸(Heirloom, 토착종)\"임. 교차: WNM Beans(Gelana Abaya · 1,800~2,100m · Heirloom · Natural · G1) · 후일리(1,900~2,100m · Ethiopia Heirloom · Natural · G1) · 베아트리체(1,900~2,150m · Natural) · Funt/Madheads(겔란 아바야 워싱스테이션 2,095~2,122m · Washed) · Gobez(Abaya·Gelana 워레다 · Washed/Natural) · Roast to Cup(Abaya·Gelana 는 현재 West Guji Zone, GELENA ABAYA 계약).",
+      "verify_note": "유통명 Abaya Gesha(실제 품종 Heirloom) — 에센티아 팩토리 공지: 관세청 통관 수입신고필증 명칭이 ABAYA GESHA·ABAYA GEISHA 이나 실제 식물학적 품종은 에티오피아 고유 \"에어룸(Heirloom, 토착종)\"임. 교차: WNM Beans(Gelana Abaya · 1,800~2,100m · Heirloom · Natural · G1) · 후일리(1,900~2,100m · Ethiopia Heirloom · Natural · G1) · 베아트리체(1,900~2,150m · Natural) · Funt/Madheads(겔란 아바야 워싱스테이션 2,095~2,122m · Washed) · Gobez(Abaya·Gelana 워레다 · Washed/Natural) · Roast to Cup(Abaya·Gelana 는 현재 West Guji Zone, GELENA ABAYA 계약).\n2026-12-30 마스터 확정 집행: 공식 출처(농장·협력체 연합·직영 운영 주체·공공/공인 기관) 미확인, 기존 L2 근거 전부 생두상·로스터리라 L1_UNVERIFIED 강등+conflict_flag. 실체는 Abaya·Gelana 워레다 지역·수출 계약명 아래 Bukissa/Shara/Wachu Lalicha/Abay Germi 등 복수 워싱스테이션 혼재. 품종 충돌: Abaya Geisha/Gesha(유통명) vs Heirloom/Indigenous cultivars(Royal 등 카탈로그) vs 74112(ACE CoE 2021 Gelana Abay Germi 랏, 별도 랏 기록). 품종 미확인으로 본다. 개별 스테이션은 분리 등록(et-gelana-abaya-bukissa 발굴 층 신규).",
       "candidate_note": "마스터 구매 원두 — 에센티아 팩토리 #01 에티오피아 아바야 게이샤 G1(내추럴 · 시티 · HEIRLOOM · 산미 4/7 · 바디감 4/7 · \"딸기를 베어문 듯한 상큼함과 뒤에서 오는 달콤함\"). 유통명 Abaya Gesha(실제 품종 Heirloom). 출처별 고도: WNM 1,800~2,100m · 후일리 1,900~2,100m · 베아트리체 1,900~2,150m · 겔란 아바야 워싱스테이션 2,095~2,122m. 구지/서구지 표기 혼용(West Guji Zone) — 에센티아 원두 표기는 \"에티오피아 아바야 게이샤 G1\".",
-      "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인"
+      "next_step": "공식 출처 확보 시 실체 분리·등급 재검토"
     },
     {
       "id": "et-anferara",
@@ -21331,23 +21475,23 @@
       "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 구지 안페라라 (anferara · adola) farm 구지 · 아도라 안페라라 (guji · adola · anferara) anferara (adola) 1,800~2,300 heirloom natural (내추럴), washed (워시드) 중약배전 (시티) 베리, 열대과일, 레몬그라스, 캐러멜 잘 익은 베리, 밀크초콜릿, 부드러운 질감, 긴 여운 미확인 미확인 7~10 roast_date 브루잉",
       "entity_type": "farm",
       "canonical_key": "et|guji-adola|anferara",
-      "verification_status": "L2_CROSS_CHECKED",
+      "verification_status": "L1_UNVERIFIED",
       "source_tier": "생두상+로스터리",
       "source_urls": "[1차|구매처(에센티아 팩토리) 상품정보] https://essentiafactory.com/product/%EC%97%90%ED%8B%B0%EC%98%A4%ED%94%BC%EC%95%84-%EA%B5%AC%EC%A7%80-%EC%95%88%ED%8E%98%EB%9D%BC%EB%9D%BC-g1-%EB%93%9C%EB%A6%BD%EB%B0%B1-5%EA%B0%9C%EC%9E%85-1box/295/\n[1차|수출·생두(Royal Coffee · Mada Buna Anfarara)] https://royalcoffee.com/products/37746\n[2차|수입(InterAmerican Coffee · Mada Buna Anfarara)] https://interamericancoffee.com/ethiopia-guji-ocfcu-g3-natural-organic-2/\n[2차|거래 플랫폼(TYPICA · MB Coffee Anferara)] https://typica.coffee/en/lots/et-2025-008-guji-mb-coffee-g1-natural\n[2차|로스터리(Proud Mary · Anferara)] https://www.proudmarycoffee.com.au/products/ethiopia-anferara-heirloom-natural\n[2차|수출상(群果貿易 CHEER BEANS · 안페라라 처리장)] https://cheerbeans.com/manorcategory.php?farm=301\n[2차|수입(Genuine Origin · Adola Washing Station)] https://www.genuineorigin.com/site/images/factsheets/factsheet-GEN21ETQ.pdf\n[2차|로스터리(Five Senses · Guji Anferara · Coffee List)] https://www.coffeelist.co/b/five-senses/guji-anferara-natural",
       "field_sources": "사실(국가·지역·고도·품종·가공·배전도·향미)=구매처 에센티아 팩토리 상품정보 + 수출·생두(Royal Coffee·InterAmerican·Genuine Origin)·로스터리(Proud Mary·Five Senses)·群果貿易 교차 / 등급=G1(에센티아·群果貿易 표기).",
-      "last_checked_at": "2026-12-29",
-      "next_check_at": "2027-01-28",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
       "content_hash": "2b42387a898f7a3f",
-      "conflict_flag": "CONFLICT_FLAG: L2 근거가 생두상+로스터리뿐(발굴 단서 층 위반) — 2026-12-30 아바야 검증 케이스 결과 대기",
+      "conflict_flag": "CONFLICT",
       "image_source": "fallback",
-      "alias": "Guji Anferara · Anfarara · 안페라라 (Adola, Guji)",
+      "alias": "Guji Anferara · Anfarara · 안페라라 · Adola Anferara · Mada Buna Anfarara · MB Coffee Anferara",
       "grade_score": "G1 (에센티아 팩토리·群果貿易 표기)",
       "source_grade": "구매처(에센티아 팩토리) 상품정보 + 수출·생두·로스터리 공개 정보",
       "verify_source": "수출·생두(Royal Coffee·InterAmerican·Genuine Origin) + 거래·로스터리(TYPICA·Proud Mary·群果貿易·Five Senses) 교차",
       "verify_url": "https://royalcoffee.com/products/37746 ; https://interamericancoffee.com/ethiopia-guji-ocfcu-g3-natural-organic-2/ ; https://typica.coffee/en/lots/et-2025-008-guji-mb-coffee-g1-natural ; https://www.proudmarycoffee.com.au/products/ethiopia-anferara-heirloom-natural ; https://cheerbeans.com/manorcategory.php?farm=301 ; https://www.coffeelist.co/b/five-senses/guji-anferara-natural",
-      "verify_note": "Anferara(안페라라)는 구지(Guji) 아도라(Adola) 워레다의 안페라라 워싱스테이션·지역 — 교차: Royal Coffee(Adola district, Guji zone · 1,750~2,300m · Indigenous landraces and heirloom cultivars · Fully washed · Mada Buna Anfarara 협동조합) · InterAmerican(1,950~2,300m · Indigenous heirloom · Natural) · TYPICA(MB Coffee · Anferara · 2,000m · Heirloom · Natural · 72ha) · Proud Mary(Adola, Guji · 1,850~2,000m · Heirloom · Natural) · 群果貿易(Adola · Anferara station · Heirloom · G1 · 1,900~2,000m · 水洗/日曬/厭氧) · Genuine Origin(Adola Washing Station near Anferara · 1,850~1,900m · Heirloom · Natural/Washed) · Five Senses/Coffee List(1,800~2,200m · 74110 표기).",
+      "verify_note": "Anferara(안페라라)는 구지(Guji) 아도라(Adola) 워레다의 안페라라 워싱스테이션·지역 — 교차: Royal Coffee(Adola district, Guji zone · 1,750~2,300m · Indigenous landraces and heirloom cultivars · Fully washed · Mada Buna Anfarara 협동조합) · InterAmerican(1,950~2,300m · Indigenous heirloom · Natural) · TYPICA(MB Coffee · Anferara · 2,000m · Heirloom · Natural · 72ha) · Proud Mary(Adola, Guji · 1,850~2,000m · Heirloom · Natural) · 群果貿易(Adola · Anferara station · Heirloom · G1 · 1,900~2,000m · 水洗/日曬/厭氧) · Genuine Origin(Adola Washing Station near Anferara · 1,850~1,900m · Heirloom · Natural/Washed) · Five Senses/Coffee List(1,800~2,200m · 74110 표기).\n2026-12-30 마스터 확정 집행: 공식 출처 미확인으로 L1_UNVERIFIED 강등+conflict_flag. Wete Ambela 공식 사이트에 Guji Anferara(mesina) 농장 1줄 언급만 있고 스펙 없음, MB Coffee 공식에 Anferara 미기재, OCFCU Mada Buna 개별 프로필 미확인. 실체 혼재: Wete Ambela/MB Coffee 사유 농장, Mada Buna Anfarara 협동조합, Adola Washing Station. 품종 Heirloom vs 74110 충돌, 미확인.",
       "candidate_note": "마스터 구매 원두 — 에센티아 팩토리 #02 에티오피아 구지 안페라라 G1(내추럴 · 시티 · HEIRLOOM · 산미 4/7 · 고소함 4/7 · 바디감 3/7 · \"잘 익은 베리류의 다채로운 플레이버, 밀크초콜릿과 같은 풍부한 단맛\"). Anferara 는 구지 아도라(Adola) 워레다 — 생산자 표기가 Mada Buna Anfarara 협동조합(OCFCU) · MB Coffee Anferara 농장(72ha) · Anferara 워싱스테이션 등으로 갈림. 출처별 고도: Royal 1,750~2,300m · InterAmerican 1,950~2,300m · 群果貿易 1,900~2,000m · Proud Mary 1,850~2,000m · Five Senses 1,800~2,200m · TYPICA 2,000m · Genuine Origin 1,850~1,900m.",
-      "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인"
+      "next_step": "실체 분리(Wete Ambela 농장/Mada Buna 협동조합)와 공식 출처 확보 시 재검토"
     },
     {
       "id": "et-koke",
@@ -21375,23 +21519,23 @@
       "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 예가체프 코케 (koke · koké washing station) farm 예가체프 · 코케허니 (yirgacheffe · koke honey · gedeo · koke) koke washing station (koké · yirgacheffe · gedeo) 1,800~2,100 heirloom (쿠루메·데가·월리쇼) honey (허니 프로세싱), natural (내추럴 — 국내 유통 표기) 약배전~중약배전 (라이트~시티) 베르가못, 자스민, 오렌지, 복숭아 잘 익은 베리, 꿀, 바닐라, 홍차 미확인 미확인 7~10 roast_date 브루잉",
       "entity_type": "farm",
       "canonical_key": "et|yirgacheffe|koke",
-      "verification_status": "L2_CROSS_CHECKED",
+      "verification_status": "L1_UNVERIFIED",
       "source_tier": "생두상+로스터리",
       "source_urls": "[1차|수출·생두(Ally Coffee · Yirgacheffe Koke Honey GR1)] https://www.allycoffee.com/coffees/yirgacheffee-koke-honey/\n[2차|생두 수입(Malkin's Green Coffee · Koke Honey G1)] https://www.malkinsgreencoffee.com/portfolio/ethiopia-yirgacheffee-koke-honey-g1/\n[2차|로스터리(Presta Coffee · Koke Honey)] https://prestacoffee.com/products/ethiopia-koke-honey-process\n[2차|로스터리(Fogline Coffee · Koké Station Grade 1)] https://foglinecoffee.com/products/koke-station-grade-1-ethiopia\n[2차|로스터리(Burman Coffee · Koke Coop Honey G1)] https://burmancoffee.com/product/green-coffee-beans/ethiopian-koke-honey/\n[2차|로스터리(Golden Fleece Coffee · Koke Honey)] https://goldenfleececoffee.com/products/ethiopia-koke-honey\n[2차|로스터리(235 Coffee Roastery · Koke G1)] https://235coffeeroastery.com/products/ethiopia-yirgacheffe-koke-g1-honey\n[2차|생두사(알마씨엘로 · 코케 허니 예가체프 G1 2026 CROP)] https://www.almacielo.com/shop/detail.php?pno=E0EC453E28E061CC58AC43F91DC2F3F0\n[2차|로스터리(베아트리체 커피 · 코케허니 G1)] https://beatrice-coffee.com/beans/ethiopia-yirgacheffe-koke-honey-g1/\n[2차|로스터리(더블유빈 · 코케허니 G1 내추럴)] https://www.wbeans.com/goods/goods_view.php?goodsNo=1000010846",
       "field_sources": "사실(국가·지역·고도·품종·가공·배전도·향미)=수출·생두(Ally Coffee) + 생두 수입(Malkin's)·로스터리(Presta·Fogline·Burman·Golden Fleece·235)·국내 생두사(알마씨엘로)·로스터리(베아트리체·더블유빈) 교차 / 등급=G1(Ally Coffee·Malkin's·235 표기).",
-      "last_checked_at": "2026-12-29",
-      "next_check_at": "2027-01-28",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
       "content_hash": "c666128b403f48a0",
-      "conflict_flag": "CONFLICT_FLAG: L2 근거가 생두상+로스터리뿐(발굴 단서 층 위반) — 2026-12-30 아바야 검증 케이스 결과 대기",
+      "conflict_flag": "CONFLICT",
       "image_source": "fallback",
-      "alias": "Koke Honey · Koké · 코케 허니 · 코케허니 G1 (Ethiopia Yirgacheffe Koke G1)",
+      "alias": "Koke Honey · Koké · 코케 허니 · 코케허니 G1 · Koke Cooperative · Birbes Kela(혼재 유통)",
       "grade_score": "G1 (Ally Coffee·Malkin's·235 표기)",
       "source_grade": "수출·생두(Ally Coffee) 상품정보 + 생두 수입·로스터리 공개 정보",
       "verify_source": "생두 수입(Malkin's) + 로스터리(Presta·Fogline·Burman·Golden Fleece·235) + 생두사(알마씨엘로)·로스터리(베아트리체·더블유빈) 교차",
       "verify_url": "https://www.allycoffee.com/coffees/yirgacheffee-koke-honey/ ; https://www.malkinsgreencoffee.com/portfolio/ethiopia-yirgacheffee-koke-honey-g1/ ; https://prestacoffee.com/products/ethiopia-koke-honey-process ; https://foglinecoffee.com/products/koke-station-grade-1-ethiopia ; https://burmancoffee.com/product/green-coffee-beans/ethiopian-koke-honey/ ; https://235coffeeroastery.com/products/ethiopia-yirgacheffe-koke-g1-honey ; https://www.almacielo.com/shop/detail.php?pno=E0EC453E28E061CC58AC43F91DC2F3F0 ; https://beatrice-coffee.com/beans/ethiopia-yirgacheffe-koke-honey-g1/ ; https://www.wbeans.com/goods/goods_view.php?goodsNo=1000010846",
-      "verify_note": "코케(Koke · Koké)는 예가체프 워레다(게데오 존) 코케 케벨레의 워싱스테이션·지역 — 교차: Ally Coffee(Yirgacheffe · Gedeo Zone · Yirgacheffe Woreda · Koke Kebele · 1,800m · Kurume·Dega·Wolisho · Honey · Koke 워싱스테이션 2011년 설립 · 2022년 Birbes Kela 워싱스테이션 추가 · 5개 케벨레 약 1,200 소농) · Malkin's(Yirgacheffe · Heirloom · 1,800m · Honey · G1 · 88점) · Presta/Fogline/Burman/Golden Fleece(1,800m · Kurume·Dega·Wolisho · Honey) · 235(1,900~2,100m · Heirloom · Honey · G1) · 알마씨엘로(1,900m · HEIRLOOM · HONEY · 2026 CROP) · 베아트리체(1,900~2,100m · G1 · 라이트 미디엄) · 더블유빈(Gedeo · Yirgacheffe · 1,900~1,950m · Heirloom · Natural 표기). 가공 표기 혼용: 국제 거래(Ally·Presta·Malkin's·235) Honey(체리 2일 발효 후 펄핑·건조) vs 국내 유통 다수 \"코케 허니 내추럴\" Natural 표기(블랙와인·GSC·더블유빈·로밍블랙) — \"허니 프로세싱\"을 Natural 로 옮긴 국내 표기로 보이며 원산지 스펙은 Honey. 생산 주체 표기 혼용: Koke 협동조합(YCFCU 가입 2002 · 1,153 농가, Burman) vs Koke 워싱스테이션(Semira Negash · 2020, Fogline — Ally 기준 Birbes Kela 워싱스테이션 설명과 일치).",
+      "verify_note": "코케(Koke · Koké)는 예가체프 워레다(게데오 존) 코케 케벨레의 워싱스테이션·지역 — 교차: Ally Coffee(Yirgacheffe · Gedeo Zone · Yirgacheffe Woreda · Koke Kebele · 1,800m · Kurume·Dega·Wolisho · Honey · Koke 워싱스테이션 2011년 설립 · 2022년 Birbes Kela 워싱스테이션 추가 · 5개 케벨레 약 1,200 소농) · Malkin's(Yirgacheffe · Heirloom · 1,800m · Honey · G1 · 88점) · Presta/Fogline/Burman/Golden Fleece(1,800m · Kurume·Dega·Wolisho · Honey) · 235(1,900~2,100m · Heirloom · Honey · G1) · 알마씨엘로(1,900m · HEIRLOOM · HONEY · 2026 CROP) · 베아트리체(1,900~2,100m · G1 · 라이트 미디엄) · 더블유빈(Gedeo · Yirgacheffe · 1,900~1,950m · Heirloom · Natural 표기). 가공 표기 혼용: 국제 거래(Ally·Presta·Malkin's·235) Honey(체리 2일 발효 후 펄핑·건조) vs 국내 유통 다수 \"코케 허니 내추럴\" Natural 표기(블랙와인·GSC·더블유빈·로밍블랙) — \"허니 프로세싱\"을 Natural 로 옮긴 국내 표기로 보이며 원산지 스펙은 Honey. 생산 주체 표기 혼용: Koke 협동조합(YCFCU 가입 2002 · 1,153 농가, Burman) vs Koke 워싱스테이션(Semira Negash · 2020, Fogline — Ally 기준 Birbes Kela 워싱스테이션 설명과 일치).\n2026-12-30 마스터 확정 집행: 공식 출처 미확인으로 L1_UNVERIFIED 강등+conflict_flag. YCFCU 공식 사이트에 Koke 개별 프로필 없음. 실체 혼재: Koke Primary Cooperative(YCFCU), 민간 Koke Washing Station, Birbes Kela(Semira Negash). 품종 Kurume/Dega/Wolisho vs Indigenous heirloom vs 74112(ACE 2021 Semira Negash 랏) 충돌, 가공 Honey vs Natural 표기 충돌. 품종 미확인.",
       "candidate_note": "2026-12-29 마스터 첨부 \"원두DB 네이버 원두 수집 추가본\"의 코케허니 G1 3건 — 뉴웨스트커피(아바야 게이샤+코케허니 500g+500g 묶음) · 바라던커피(500g · Heirloom · 허니 프로세싱 · 약배전) · 원두반점(1kg · 약배전)이 가리키는 원두. 네이버 스마트스토어는 정본 출처가 아니라 DB 스키마(원본 출처만)에 따라 source_urls 에 넣지 않고 수출·생두사·로스터리 교차로만 등록. 판매처 표기 배전도: 약배전(바라던커피·그로스팅)~라이트 미디엄(베아트리체).",
-      "next_step": "L2 유지 — 30일 뒤 next_check_at 재확인"
+      "next_step": "실체 분리·공식 출처 확보 시 재검토"
     },
     {
       "id": "br-pantano-de-santa-cruz",
@@ -23768,6 +23912,886 @@
       "verify_note": "가족 농장 총 55ha. La Mimada는 하위 랏이라 별도 행 금지. SCAP 단일 L1",
       "candidate_note": "가족 농장 총 55ha. La Mimada는 하위 랏이라 별도 행 금지. SCAP 단일 L1",
       "next_step": "L1 유지: 농장 공식·기관 두 번째 출처 확보 시 재검증"
+    },
+    {
+      "id": "et-niguse-gemeda-mude",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Niguse Gemeda Mude",
+      "minor_kind": "farm",
+      "region_farm": "Sidama",
+      "farm_station": "Niguse Gemeda Mude",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 niguse gemeda mude farm sidama 미확인 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama|niguse-gemeda-mude",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Ethiopia 2020] https://allianceforcoffeeexcellence.org/ethiopia-2020/",
+      "field_sources": "가공·수상=ACE CoE 2020 1위 랏",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "f2859922633dd03c",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "개인 농장/출품 생산자(CoE 2020 1위). 공인 기관 단일 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-rumudamo-plc",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Rumudamo Coffee Industry Trade PLC",
+      "minor_kind": "farm",
+      "region_farm": "Sidama",
+      "farm_station": "Rumudamo Coffee Industry Trade PLC",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 rumudamo coffee industry trade plc farm sidama 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "station_operator",
+      "canonical_key": "et|sidama|rumudamo-plc",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Ethiopia 2020] https://allianceforcoffeeexcellence.org/ethiopia-2020/",
+      "field_sources": "수상=ACE CoE 2020 2·3·8위",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "1daa353d5e12514e",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "RumuDamo PLC",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "현지 생산·수출 법인/스테이션 운영사. 공인 기관 단일 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-dawencho-arbegona",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Dawencho G/H/D Bunna Amrach",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Arbegona",
+      "farm_station": "Dawencho G/H/D Bunna Amrach",
+      "altitude_m": "미확인",
+      "varieties": "74110",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 dawencho g/h/d bunna amrach farm sidama · arbegona 미확인 74110 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|sidama-arbegona|dawencho",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Ethiopia 2021] https://allianceforcoffeeexcellence.org/ethiopia-2021/",
+      "field_sources": "품종·가공·점수=ACE CoE 2021 2a/2b 90.50",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "e582488fff487d83",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "생산자/워싱스테이션. 쪼잉 검색 교차확인(Dawencho 90.50·74110·Natural). 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-tade-gg-highland-forest",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "구지",
+      "minor": "Tade GG Highland Forest Coffee Producer PLC",
+      "minor_kind": "farm",
+      "region_farm": "Oromia · East Guji · Odo Shakiso",
+      "farm_station": "Tade GG Highland Forest Coffee Producer PLC",
+      "altitude_m": "미확인",
+      "varieties": "Typica",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 구지 tade gg highland forest coffee producer plc farm oromia · east guji · odo shakiso 미확인 typica natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "et|east-guji-odo-shakiso|tade-gg",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Ethiopia 2021] https://allianceforcoffeeexcellence.org/ethiopia-2021/",
+      "field_sources": "품종·가공·점수=ACE CoE 2021 3a/3b 90.37",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "a4ff75ee31102b77",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Tade GG",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "사유 농장/생산 법인. 쪼잉 검색 교차확인. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-benti-nenka-wete-ambela",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "구지",
+      "minor": "Benti Nenka Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Oromia · Guji · Hambela Wamena · Benti Nenka",
+      "farm_station": "Benti Nenka Washing Station (Wete Ambela)",
+      "altitude_m": "1,850~2,100",
+      "varieties": "미확인",
+      "processes": "Fully Washed, Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 구지 benti nenka washing station farm oromia · guji · hambela wamena · benti nenka benti nenka washing station (wete ambela) 1,850~2,100 미확인 fully washed, natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "et|guji-hambela-wamena|benti-nenka",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "운영주체",
+      "source_urls": "[1차|운영주체 Wete Ambela Coffee Export PLC] https://weteambelacoffee.com/benti-nenka-washing-station-hambela-wamena-area/",
+      "field_sources": "고도·가공·소농 규모=운영 주체 공식 페이지",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "38c800390d818bd9",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Benti Neka",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "직영 워싱스테이션, 소농 700명 이상. 쪼잉이 공식 페이지 검색으로 고도 1850-2100·fully washed and natural 확인(제미나이 가공 미확인 정정). 단일 1차 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-terera-damo-wete-ambela",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "구지",
+      "minor": "Terera Damo Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Oromia · Guji · Hambela Wamena · Terera Damo",
+      "farm_station": "Terera Damo Washing Station (Wete Ambela)",
+      "altitude_m": "1,850~2,000",
+      "varieties": "미확인",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 구지 terera damo washing station farm oromia · guji · hambela wamena · terera damo terera damo washing station (wete ambela) 1,850~2,000 미확인 natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "et|guji-hambela-wamena|terera-damo",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "운영주체",
+      "source_urls": "[1차|운영주체 Wete Ambela Coffee Export PLC] https://weteambelacoffee.com/terera-damo-washing-station/",
+      "field_sources": "고도·가공=운영 주체 공식 페이지",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "546009e805697318",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Tertera Damo",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "직영 워싱스테이션, 소농 500명. 단일 1차 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-sidama-cfcu",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Sidama Coffee Farmers Cooperatives Union",
+      "minor_kind": "farm",
+      "region_farm": "Sidama",
+      "farm_station": "Sidama Coffee Farmers Cooperatives Union (SCFCU)",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 sidama coffee farmers cooperatives union farm sidama sidama coffee farmers cooperatives union (scfcu) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "cooperative_union",
+      "canonical_key": "et|sidama|scfcu",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "협동조합 연합회",
+      "source_urls": "[1차|협동조합 연합회 공식 SCFCU] https://sidamacoffee.com/",
+      "field_sources": "단위 규모=연합회 공식 사이트",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "6e2fa7e3b2dd1c80",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "SCFCU",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "광역 협동조합 연합회, 53개 1차 협동조합·소농 80,000명 이상. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "ke-karunguru-estate",
+      "major": "🇰🇪 케냐",
+      "country": "케냐",
+      "flag": "🇰🇪",
+      "medium": "키암부",
+      "minor": "Karunguru Coffee Estate",
+      "minor_kind": "farm",
+      "region_farm": "Kiambu County",
+      "farm_station": "Karunguru Coffee Estate",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇰🇪 케냐 케냐 🇰🇪 키암부 karunguru coffee estate farm kiambu county 미확인 washed 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "ke|kiambu|karunguru-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장 공식",
+      "source_urls": "[1차|농장 공식 Karunguru Coffee Estate] https://karunguruestate.com/our-coffee/",
+      "field_sources": "가공·규모=농장 공식 사이트",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "67f5588c913e6ff5",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "단일 사유 농장 1928 설립 300에이커. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "ke-sasini-estates",
+      "major": "🇰🇪 케냐",
+      "country": "케냐",
+      "flag": "🇰🇪",
+      "medium": "키암부",
+      "minor": "Sasini PLC Coffee Operations",
+      "minor_kind": "farm",
+      "region_farm": "Kiambu County · Central Highlands",
+      "farm_station": "Sasini PLC Coffee Operations",
+      "altitude_m": "미확인",
+      "varieties": "SL28, French Mission, K7, Blue Mountain",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇰🇪 케냐 케냐 🇰🇪 키암부 sasini plc coffee operations farm kiambu county · central highlands 미확인 sl28, french mission, k7, blue mountain 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm_group",
+      "canonical_key": "ke|kiambu-central-highlands|sasini",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장 공식",
+      "source_urls": "[1차|농장 그룹 공식 Sasini PLC] https://sasini.co.ke/coffee-operations/",
+      "field_sources": "품종·규모=공식 사이트",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "976d7875c2e89d77",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Sasini",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "복수 직영 에스테이트 법인 6개·710ha. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "rw-coopac",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "서부",
+      "minor": "COOPAC",
+      "minor_kind": "farm",
+      "region_farm": "Western Province",
+      "farm_station": "COOPAC",
+      "altitude_m": "1,500~1,900",
+      "varieties": "Bourbon",
+      "processes": "Fully Washed, Natural, Anaerobic",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 서부 coopac farm western province 1,500~1,900 bourbon fully washed, natural, anaerobic 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "cooperative",
+      "canonical_key": "rw|western-province|coopac",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "협동조합 공식",
+      "source_urls": "[1차|협동조합 공식 COOPAC] https://coopac.com/green-coffee/",
+      "field_sources": "고도·품종·가공=협동조합 공식 사이트",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "fe57848e1b965afa",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "협동조합/생산자 조직, 자체 워싱스테이션. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "ug-bukonzo-organics",
+      "major": "🇺🇬 우간다",
+      "country": "우간다",
+      "flag": "🇺🇬",
+      "medium": "르웬조리",
+      "minor": "Bukonzo Organic Farmers Cooperative Union",
+      "minor_kind": "farm",
+      "region_farm": "Western Region · Rwenzori (Bukonzo)",
+      "farm_station": "Bukonzo Organic Farmers Cooperative Union (BOCU)",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "Fully Washed, Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇺🇬 우간다 우간다 🇺🇬 르웬조리 bukonzo organic farmers cooperative union farm western region · rwenzori (bukonzo) bukonzo organic farmers cooperative union (bocu) 미확인 fully washed, natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "cooperative_union",
+      "canonical_key": "ug|rwenzori-bukonzo|bocu",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "협동조합 연합회",
+      "source_urls": "[1차|협동조합 연합회 공식 BOCU] https://bukonzoorganics.com/about-us/",
+      "field_sources": "가공·규모=연합회 공식 사이트",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "1b68744d6e04e085",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "BOCU",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "광역 협동조합 연합회 2009 설립, 마이크로 워싱스테이션 36개. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "zm-munali-mubuyu-farm",
+      "major": "🇿🇲 잠비아",
+      "country": "잠비아",
+      "flag": "🇿🇲",
+      "medium": "무날리 패스",
+      "minor": "Mubuyu Farm",
+      "minor_kind": "farm",
+      "region_farm": "Southern Province · Munali Pass",
+      "farm_station": "Mubuyu Farm (Munali Coffee)",
+      "altitude_m": "1,108",
+      "varieties": "Arabica(세부 미확인)",
+      "processes": "Hand Washed (Sun Dried)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇿🇲 잠비아 잠비아 🇿🇲 무날리 패스 mubuyu farm farm southern province · munali pass mubuyu farm (munali coffee) 1,108 arabica(세부 미확인) hand washed (sun dried) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "zm|southern-munali|mubuyu-farm",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장 공식",
+      "source_urls": "[1차|농장 공식 Munali Coffee] https://www.munalicoffee.com/mubuyu-farm/",
+      "field_sources": "고도·가공=농장 공식 사이트",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "ba5bf01272daf48a",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Munali Coffee",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "가족 소유 단일 농장 30ha. 잠비아 최초 후보. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "za-beaver-creek-estate",
+      "major": "🇿🇦 남아프리카공화국",
+      "country": "남아프리카공화국",
+      "flag": "🇿🇦",
+      "medium": "콰줄루나탈",
+      "minor": "Beaver Creek Coffee Estate",
+      "minor_kind": "farm",
+      "region_farm": "KwaZulu-Natal · Port Edward",
+      "farm_station": "Beaver Creek Coffee Estate",
+      "altitude_m": "미확인",
+      "varieties": "Arabica(세부 미확인)",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇿🇦 남아프리카공화국 남아프리카공화국 🇿🇦 콰줄루나탈 beaver creek coffee estate farm kwazulu-natal · port edward 미확인 arabica(세부 미확인) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "za|kwazulu-natal-port-edward|beaver-creek",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장 공식",
+      "source_urls": "[1차|농장 공식 Beaver Creek] https://www.beavercreek.co.za/coffee-estate/",
+      "field_sources": "단위=농장 공식 사이트",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "9539d75b68fd0f99",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "가족 소유 단일 농장 1984 설립. 남아공 최초 후보. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-gelana-abaya-bukissa",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "구지",
+      "minor": "Gelana Abaya Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Oromia · West Guji · Abaya · Bukissa",
+      "farm_station": "Gelana Abaya Washing Station (Bukissa)",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 구지 gelana abaya washing station farm oromia · west guji · abaya · bukissa gelana abaya washing station (bukissa) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "et|west-guji-abaya|gelana-abaya-bukissa",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Royal Coffee] https://royalcoffee.com/products/25802",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "d57f68b2fe3d2a74",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bukissa · Gelana Abaya Bukissa",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
+      "candidate_note": "워싱스테이션(약 1,200 소농) | 발굴: Royal Coffee(https://royalcoffee.com/products/25802, 2026-12-30, 연도 미기재) | Bukissa · Gelana Abaya Bukissa | 카탈로그 주장: Ethiopia Yirgacheffe 2 Washed Bukissa / Grower: 1200 farmers organized around the Gelana Abaya washing station / Indigenous cultivars / Fully washed / 1800–2200 masl",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-aricha-cherab-na-betesebu",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "예가체프",
+      "minor": "Aricha Mill",
+      "minor_kind": "farm",
+      "region_farm": "Gedeo Zone · Yirgacheffe · Aricha",
+      "farm_station": "Aricha Mill (Cherab na Betesebu)",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 예가체프 aricha mill farm gedeo zone · yirgacheffe · aricha aricha mill (cherab na betesebu) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "et|gedeo-yirgacheffe-aricha|cherab-na-betesebu",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Royal Coffee] https://royalcoffee.com/products/33818",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "659f8ceb2efed3a2",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Aricha · Aricha Mill",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
+      "candidate_note": "민간 워싱스테이션(약 650 소농) | 발굴: Royal Coffee(https://royalcoffee.com/products/33818, 2026-12-30, 연도 미기재) | Aricha · Aricha Mill | 카탈로그 주장: Grower: 650 producers organized around Cherab na Betesebu / Aricha Mill / Indigenous cultivars / Fully washed / 1900–2100 masl",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-halo-beriti-ws",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "게데브",
+      "minor": "Halo Beriti Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Gedeo Zone · Gedeb",
+      "farm_station": "Halo Beriti Washing Station",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 게데브 halo beriti washing station farm gedeo zone · gedeb 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "et|gedeo-gedeb|halo-beriti",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Trabocca] https://www.trabocca.com/our-coffees/ethiopia/yirgacheffe/halo-beriti-washing-station/",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "ad4033f8dbd0dc66",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Halo Beriti · Gedeb Halo Beriti",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
+      "candidate_note": "워싱스테이션(운영 단서: Boledu Coffee) | 발굴: Trabocca(https://www.trabocca.com/our-coffees/ethiopia/yirgacheffe/halo-beriti-washing-station/, 2026-12-30, 연도 미기재) | Halo Beriti · Gedeb Halo Beriti | 카탈로그 주장: Ethiopia Halo Beriti washing station / Gedeb district of Yirgacheffe / Managed by Boledu Coffee",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "et-guji-aladdo-ws",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "구지",
+      "minor": "Aladdo Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Oromia · Guji Zone",
+      "farm_station": "Aladdo Washing Station",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 구지 aladdo washing station farm oromia · guji zone 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "et|guji|aladdo",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Sucafina NA] https://sucafina.com/na/offerings/guji-aladdo-gr-1-fully-washed",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "9bc0f75d3ae29fed",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Guji Aladdo",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
+      "candidate_note": "워싱스테이션 | 발굴: Sucafina NA(https://sucafina.com/na/offerings/guji-aladdo-gr-1-fully-washed, 2026-12-30, 연도 미기재) | Guji Aladdo | 카탈로그 주장: Ethiopia Guji Aladdo Gr. 1 Fully Washed / Farm/Coop/Station: Aladdo Washing Station / Fully washed",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "rw-gaseke-ws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "서부 루시지",
+      "minor": "Gaseke Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Western Province · Rusizi",
+      "farm_station": "Gaseke Washing Station",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 서부 루시지 gaseke washing station farm western province · rusizi 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "rw|western-rusizi|gaseke",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Sucafina NA] https://sucafina.com/na/offerings/gaseke-fully-washed",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "1736867b16104fee",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Gaseke",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
+      "candidate_note": "워싱스테이션(390+ 소농 · RWACOF 연계 단서) | 발굴: Sucafina NA(https://sucafina.com/na/offerings/gaseke-fully-washed, 2026-12-30, 연도 미기재) | Gaseke | 카탈로그 주장: Rwanda Gaseke Fully Washed / Bourbon / Altitude: 1,486m / 390+ growers working with RWACOF",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "rw-karambi-ws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "서부 니야마셰케",
+      "minor": "Karambi Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Western Province · Nyamasheke · Karambi",
+      "farm_station": "Karambi Washing Station",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 서부 니야마셰케 karambi washing station farm western province · nyamasheke · karambi 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "rw|western-nyamasheke|karambi",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Sucafina NA] https://sucafina.com/na/offerings/karambi-fw",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "7a53ca8adcb74599",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Karambi",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
+      "candidate_note": "워싱스테이션(755+ 소농 · RWACOF 연계 단서) | 발굴: Sucafina NA(https://sucafina.com/na/offerings/karambi-fw, 2026-12-30, 연도 미기재) | Karambi | 카탈로그 주장: Rwanda Karambi FW / Bourbon / Fully washed / Station 1,893m, Farms 1,700–2,000m / 755+ smallholders working with RWACOF",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "rw-nyakarenzo-ws",
+      "major": "🇷🇼 르완다",
+      "country": "르완다",
+      "flag": "🇷🇼",
+      "medium": "서부",
+      "minor": "Nyakarenzo Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Western Province",
+      "farm_station": "Nyakarenzo Washing Station",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇷🇼 르완다 르완다 🇷🇼 서부 nyakarenzo washing station farm western province 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "rw|western|nyakarenzo",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Sucafina NA] https://sucafina.com/na/offerings/nyakarenzo-fully-washed-beyond-flagship",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-30",
+      "next_check_at": "2027-01-29",
+      "content_hash": "3d7318e089b79458",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Nyakarenzo",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 사용량 한도 소진으로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-30 아프리카 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보.",
+      "candidate_note": "워싱스테이션 | 발굴: Sucafina NA(https://sucafina.com/na/offerings/nyakarenzo-fully-washed-beyond-flagship, 2026-12-30, 연도 미기재) | Nyakarenzo | 카탈로그 주장: Rwanda Nyakarenzo Fully Washed Beyond Flagship / Nyakarenzo washing station",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
     }
   ]
 }

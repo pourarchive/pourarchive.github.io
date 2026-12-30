@@ -1,4 +1,10 @@
-/* POUR ARCHIVE 서비스워커 v92 (2026-12-30)
+/* POUR ARCHIVE 서비스워커 v93 (2026-12-30)
+ *  v93 — 2026-12-30 토탈DB 갱신본 반영 + v93 로컬 수정 — 원두 490종(470 + 신규 L1 20: 아프리카 순환 13 + 발굴 단서 7 · 새 국가 잠비아 🇿🇲·남아프리카공화국 🇿🇦 · L1 273 · L2 141 · L3 76) ·
+ *        et-abaya·et-anferara·et-koke L2→L1_UNVERIFIED 강등+conflict_flag CONFLICT(마스터 확정 집행 · br-pantano 보류 유지) · alias 보존 2(et-mate-matiwos·et-mitiku-kawiso) ·
+ *        장비 724종(709 + 15: 그라인더 4 Zerno Z2·Varia EVO Hybrid Gen2·DF64 CF64V·Wilfa Uniform Evo Solo · 드리퍼·침출 3 Etkin 2-Cup·Pure Over Signature Brew Kit·Wacaco Pipamoka ·
+ *        수동머신 3 Superkop·Newton Brua3 Max·Ponte Vecchio Export · 바스켓 1 IMS E&B Lab Superfine B702TH28SF · 저울 1 Atomax Skale II(오픈 SDK 프로토콜공개) · 도구 3 Melodrip·HARIO V60 Drip-Assist·BALMUDA The Kettle) ·
+ *        v93 로컬 수정 — 실추출 `총수량` 줄바꿈 · 음용 중 `✏️ 노트 수정` · 아카모드 #arcaSettingBlock·#arcaShimejiModule 비활성화 · 그라인더 rnn 5종 클릭 재환산 · 설정 맨 하단 `POUR ARCHIVE · v93`(4개 국어) ·
+ *        스모크 v37-5 자동 영점 테스트 상태 복원 · 앱 셸·DB 변경 → 캐시 v93-2026-12-30
  *  v92 — 2026-12-30 계정 보존 핫픽스 — 계정 상태(DB.account)가 시작·저장·업데이트 과정에서 지워지던 버그 수정 —
  *        계정 코어(normalizeAccountState · ACCT_CODE_RE · ACCT_HASH_ITER · accountNickKey · accountRandomHex · accountBytesToHex)를
  *        데이터·상태 스크립트보다 앞선 accountCore 스크립트로 분리(init() 이 accountModule 평가 전에 돌아도 normalizeDB 가 계정을 null 로 덮지 않음) ·
@@ -115,8 +121,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v92-2026-12-30';
-var CACHE_NAME = CACHE_PREFIX + 'v92-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v93-2026-12-30';
+var CACHE_NAME = CACHE_PREFIX + 'v93-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 7종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
