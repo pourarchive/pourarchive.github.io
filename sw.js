@@ -1,4 +1,8 @@
-/* POUR ARCHIVE 서비스워커 v95 (2026-12-30)
+/* POUR ARCHIVE 서비스워커 v96 (2026-12-30)
+ *  v96 — 2026-12-30 저울 진단 로그 날짜(MM-DD) 표기 · 샘플 기종(proto) 기록·표시 · 다른 저울 연결 시 이전 기기 로그 초기화(deviceName/protocol 스냅샷) ·
+ *        에스프레소 채널링 오판 방어(추출 전 1회성 급등 뒤 유량 0 복귀·무게 수평이면 제외 · 실제 추출 중 6 g/s 이상은 그대로 감지) ·
+ *        기록 상세 그래프 우상단 g/s 단위 라벨과 최상단 눈금 숫자 겹침 해소(별도 위쪽 줄) ·
+ *        타임모어 닷 복합 패킷(A5 5A 프레임 2개 이상) 분리 파싱 — 무게 담은 마지막 유효 프레임 반환 · 설정 맨 하단 `POUR ARCHIVE · v96`(4개 국어) · 앱 셸 변경 → 캐시 v96-2026-12-30
  *  v95 — 2026-12-30 산지별 수확기(원산지) 캘린더 — db/seasonality_calendar.json 신규(25개국: 주요 19 + 참고 6 · PDF v2.3 p.18~22, USDA FAS · AFCA · Mercanta · Cafe Imports · Sucafina 교차 확인) ·
  *        원두 490종 중 25개국 매칭 461종에 harvest_months · harvest_label 2필드 추가(기존 필드·검증상태·conflict_flag 그대로) ·
  *        원두 DB '🌱 수확 중' 배지(현재 월이 원산지 수확기) · '🌱 수확 중' 이번 달 수확 산지 필터 · 원두 상세 '수확 시기 · …' 한 줄(+참고 산지 참고·소량) ·
@@ -128,8 +132,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v95-2026-12-30';
-var CACHE_NAME = CACHE_PREFIX + 'v95-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v96-2026-12-30';
+var CACHE_NAME = CACHE_PREFIX + 'v96-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 8종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
