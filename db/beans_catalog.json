@@ -13,21 +13,21 @@
       "minor": "소분류 — farm_station(농장·워싱스테이션) 또는 '지역 대표'(지역 단위 행)"
     },
     "counts": {
-      "total": 490,
-      "farm_rows": 453,
+      "total": 515,
+      "farm_rows": 478,
       "region_rows": 37,
       "by_major": {
-        "에티오피아": 48,
+        "에티오피아": 51,
         "파나마": 44,
         "브라질": 38,
         "르완다": 31,
-        "콜롬비아": 29,
+        "콜롬비아": 30,
         "코스타리카": 27,
+        "인도네시아": 25,
         "페루": 25,
-        "인도네시아": 19,
-        "과테말라": 18,
+        "과테말라": 19,
+        "대만": 17,
         "부룬디": 17,
-        "대만": 16,
         "엘살바도르": 16,
         "케냐": 16,
         "니카라과": 14,
@@ -36,29 +36,30 @@
         "온두라스": 14,
         "멕시코": 12,
         "중국": 12,
+        "인도": 10,
         "볼리비아": 9,
         "콩고민주공화국": 9,
         "탄자니아": 9,
-        "인도": 7,
+        "태국": 9,
+        "파푸아뉴기니": 7,
         "우간다": 6,
-        "태국": 6,
         "미국": 3,
         "베트남": 3,
-        "파푸아뉴기니": 3,
+        "호주": 3,
         "말라위": 2,
         "필리핀": 2,
         "남아프리카공화국": 1,
         "네팔": 1,
         "동티모르": 1,
         "라오스": 1,
+        "미얀마": 1,
         "자메이카": 1,
-        "잠비아": 1,
-        "호주": 1
+        "잠비아": 1
       },
       "by_verification": {
         "L3_AUTHORITATIVE": 76,
-        "L2_CROSS_CHECKED": 141,
-        "L1_UNVERIFIED": 273
+        "L2_CROSS_CHECKED": 142,
+        "L1_UNVERIFIED": 297
       }
     },
     "verification": {
@@ -179,6 +180,22 @@
         "pe-finca-la-ponderoza",
         "pe-finca-la-esperanza-huancas"
       ],
+      "source_workbook_2026_12_31_total": "attachments/2026-12-31/토탈DB 2026-12-31-1f4bbaf68df944ffb0ddbac5502eae55.xlsx",
+      "source_workbook_2026_12_31_total_md5": "a45295f72a8659583e8cd1c2db6bf9d1",
+      "added_rows_2026_12_31_total": 25,
+      "added_rows_2026_12_31_total_note": "2026-12-31 토탈DB 갱신본 승인분 — 원두 신규 L1 25종(아시아·오세아니아 순환 20 = 정본 직접 12 + 발굴 단서 층 8, + 네이버버드 5: co-el-tabor-inza · gt-san-isidro-chacaya · et-chelchele · et-gara-agena · et-aricha) 추가(490 → 515종 · L1 297 · L2 142 · L3 76). th-coffee-de-hmong-bio 마스터 확정(L2 승격 · conflict_flag 해제 · Thung Chang) · et-abaya·ni-los-alpes 네이버버드 연결 · br-pantano 보류 유지 · 구 ID 중복 2행 제외. 새 국가 미얀마 🇲🇲 · 신규 CONFLICT 4.",
+      "added_rows_2026_12_31_naverbird": 5,
+      "promoted_to_l2_2026_12_31": [
+        "th-coffee-de-hmong-bio"
+      ],
+      "naverbird_linked_2026_12_31": [
+        "et-abaya",
+        "ni-los-alpes"
+      ],
+      "excluded_duplicates_2026_12_31_total": [
+        "pe-finca-la-ponderoza",
+        "pe-finca-la-esperanza-huancas"
+      ],
       "policy": "L1 단일/미기록 → L2 독립 출처 2곳 일치 → L3 농장(사실)+기관(등급) 대조 완료. L1 은 승격 금지, 충돌 시 CONFLICT_FLAG.",
       "levels": {
         "L3_AUTHORITATIVE": "농장(사실)+기관(등급) 대조 완료",
@@ -227,13 +244,13 @@
   "taxonomy": [
     {
       "major": "🇪🇹 에티오피아",
-      "count": 48,
+      "count": 51,
       "country": "에티오피아",
       "flag": "🇪🇹",
       "mediums": [
         {
           "medium": "시다마",
-          "count": 19,
+          "count": 20,
           "minors": [
             {
               "minor": "시다마 벤사 지역 대표",
@@ -310,6 +327,10 @@
             {
               "minor": "Sidama Coffee Farmers Cooperatives Union",
               "id": "et-sidama-cfcu"
+            },
+            {
+              "minor": "Gara Agena Washing Station",
+              "id": "et-gara-agena"
             }
           ]
         },
@@ -381,7 +402,7 @@
         },
         {
           "medium": "게데브",
-          "count": 6,
+          "count": 7,
           "minors": [
             {
               "minor": "Worka Sakaro Washing Station",
@@ -406,12 +427,16 @@
             {
               "minor": "Halo Beriti Washing Station",
               "id": "et-halo-beriti-ws"
+            },
+            {
+              "minor": "Chelchele",
+              "id": "et-chelchele"
             }
           ]
         },
         {
           "medium": "예가체프",
-          "count": 5,
+          "count": 6,
           "minors": [
             {
               "minor": "예가체프 지역 대표",
@@ -432,6 +457,10 @@
             {
               "minor": "Aricha Mill",
               "id": "et-aricha-cherab-na-betesebu"
+            },
+            {
+              "minor": "Aricha",
+              "id": "et-aricha"
             }
           ]
         },
@@ -1155,7 +1184,7 @@
     },
     {
       "major": "🇨🇴 콜롬비아",
-      "count": 29,
+      "count": 30,
       "country": "콜롬비아",
       "flag": "🇨🇴",
       "mediums": [
@@ -1266,6 +1295,24 @@
           ]
         },
         {
+          "medium": "카우카",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Finca El Paraíso",
+              "id": "co-el-paraiso"
+            },
+            {
+              "minor": "카우카 지역 대표",
+              "id": "co-cauca"
+            },
+            {
+              "minor": "El Tabor",
+              "id": "co-el-tabor-inza"
+            }
+          ]
+        },
+        {
           "medium": "톨리마",
           "count": 3,
           "minors": [
@@ -1280,20 +1327,6 @@
             {
               "minor": "El Vergel Estate",
               "id": "co-el-vergel"
-            }
-          ]
-        },
-        {
-          "medium": "카우카",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Finca El Paraíso",
-              "id": "co-el-paraiso"
-            },
-            {
-              "minor": "카우카 지역 대표",
-              "id": "co-cauca"
             }
           ]
         },
@@ -1496,6 +1529,168 @@
       ]
     },
     {
+      "major": "🇮🇩 인도네시아",
+      "count": 25,
+      "country": "인도네시아",
+      "flag": "🇮🇩",
+      "mediums": [
+        {
+          "medium": "서자바",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "Java Frinsa Estate",
+              "id": "id-frinsa-estate"
+            },
+            {
+              "minor": "Frinsa Edun",
+              "id": "id-frinsa-edun"
+            },
+            {
+              "minor": "Sunda Hejo 소농 100여 명",
+              "id": "id-sunda-hejo"
+            },
+            {
+              "minor": "Gunung Halu 소농",
+              "id": "id-gunung-halu"
+            },
+            {
+              "minor": "Ating Hermawan",
+              "id": "id-ating-hermawan"
+            },
+            {
+              "minor": "Haditya Pamungkas",
+              "id": "id-haditya-pamungkas"
+            },
+            {
+              "minor": "Diki Wahyudin",
+              "id": "id-diki-wahyudin"
+            }
+          ]
+        },
+        {
+          "medium": "수마트라",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "수마트라 만델링 지역 대표",
+              "id": "id-sumatra-mandheling"
+            },
+            {
+              "minor": "Wahana Estate",
+              "id": "id-wahana"
+            },
+            {
+              "minor": "Lintong Nihuta 소농 집산",
+              "id": "id-lintong-nihuta"
+            },
+            {
+              "minor": "Dolok Sanggul 주간시장 집산",
+              "id": "id-dolok-sanggul"
+            },
+            {
+              "minor": "Sidikalang 소농",
+              "id": "id-sidikalang"
+            }
+          ]
+        },
+        {
+          "medium": "아체",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "Ribang Gayo Musara Cooperative",
+              "id": "id-pantan-musara"
+            },
+            {
+              "minor": "Takengon 소농",
+              "id": "id-takengon"
+            },
+            {
+              "minor": "Koperasi Produsen Petani Kopi Gayo",
+              "id": "id-aceh-gayo-kopsen"
+            },
+            {
+              "minor": "Ara Cahayani Gayo Cooperative",
+              "id": "id-ara-cahayani-gayo"
+            },
+            {
+              "minor": "Ketiara Co-operative",
+              "id": "id-ketiara-coop"
+            }
+          ]
+        },
+        {
+          "medium": "동자바",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Blawan Estate",
+              "id": "id-blawan-ijen"
+            },
+            {
+              "minor": "Jampit Estate",
+              "id": "id-jampit-estate"
+            }
+          ]
+        },
+        {
+          "medium": "케린치",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Kayo Aro·Gunung Tujuh 소농",
+              "id": "id-kerinci-kayo-aro"
+            },
+            {
+              "minor": "Koperasi Koerintji Barokah Bersama",
+              "id": "id-koerintji-barokah"
+            }
+          ]
+        },
+        {
+          "medium": "발리",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Kintamani Subak Abian 소농",
+              "id": "id-kintamani"
+            }
+          ]
+        },
+        {
+          "medium": "술라웨시",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Toraja Coffee Growers Cooperative",
+              "id": "id-toraja-sapan"
+            }
+          ]
+        },
+        {
+          "medium": "파푸아",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Wamena Baliem Valley 소농",
+              "id": "id-papua-wamena"
+            }
+          ]
+        },
+        {
+          "medium": "플로레스",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Bajawa 소농 7개 농가그룹",
+              "id": "id-flores-bajawa"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇵🇪 페루",
       "count": 25,
       "country": "페루",
@@ -1640,146 +1835,8 @@
       ]
     },
     {
-      "major": "🇮🇩 인도네시아",
-      "count": 19,
-      "country": "인도네시아",
-      "flag": "🇮🇩",
-      "mediums": [
-        {
-          "medium": "수마트라",
-          "count": 5,
-          "minors": [
-            {
-              "minor": "수마트라 만델링 지역 대표",
-              "id": "id-sumatra-mandheling"
-            },
-            {
-              "minor": "Wahana Estate",
-              "id": "id-wahana"
-            },
-            {
-              "minor": "Lintong Nihuta 소농 집산",
-              "id": "id-lintong-nihuta"
-            },
-            {
-              "minor": "Dolok Sanggul 주간시장 집산",
-              "id": "id-dolok-sanggul"
-            },
-            {
-              "minor": "Sidikalang 소농",
-              "id": "id-sidikalang"
-            }
-          ]
-        },
-        {
-          "medium": "서자바",
-          "count": 4,
-          "minors": [
-            {
-              "minor": "Java Frinsa Estate",
-              "id": "id-frinsa-estate"
-            },
-            {
-              "minor": "Frinsa Edun",
-              "id": "id-frinsa-edun"
-            },
-            {
-              "minor": "Sunda Hejo 소농 100여 명",
-              "id": "id-sunda-hejo"
-            },
-            {
-              "minor": "Gunung Halu 소농",
-              "id": "id-gunung-halu"
-            }
-          ]
-        },
-        {
-          "medium": "아체",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "Ribang Gayo Musara Cooperative",
-              "id": "id-pantan-musara"
-            },
-            {
-              "minor": "Takengon 소농",
-              "id": "id-takengon"
-            },
-            {
-              "minor": "Koperasi Produsen Petani Kopi Gayo",
-              "id": "id-aceh-gayo-kopsen"
-            }
-          ]
-        },
-        {
-          "medium": "케린치",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Kayo Aro·Gunung Tujuh 소농",
-              "id": "id-kerinci-kayo-aro"
-            },
-            {
-              "minor": "Koperasi Koerintji Barokah Bersama",
-              "id": "id-koerintji-barokah"
-            }
-          ]
-        },
-        {
-          "medium": "동자바",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Blawan Estate",
-              "id": "id-blawan-ijen"
-            }
-          ]
-        },
-        {
-          "medium": "발리",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Kintamani Subak Abian 소농",
-              "id": "id-kintamani"
-            }
-          ]
-        },
-        {
-          "medium": "술라웨시",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Toraja Coffee Growers Cooperative",
-              "id": "id-toraja-sapan"
-            }
-          ]
-        },
-        {
-          "medium": "파푸아",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Wamena Baliem Valley 소농",
-              "id": "id-papua-wamena"
-            }
-          ]
-        },
-        {
-          "medium": "플로레스",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Bajawa 소농 7개 농가그룹",
-              "id": "id-flores-bajawa"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "major": "🇬🇹 과테말라",
-      "count": 18,
+      "count": 19,
       "country": "과테말라",
       "flag": "🇬🇹",
       "mediums": [
@@ -1868,6 +1925,16 @@
           ]
         },
         {
+          "medium": "솔롤라",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Finca San Isidro Chacaya",
+              "id": "gt-san-isidro-chacaya"
+            }
+          ]
+        },
+        {
           "medium": "아카테낭고",
           "count": 1,
           "minors": [
@@ -1894,6 +1961,118 @@
             {
               "minor": "El Morito",
               "id": "gt-el-morito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇹🇼 대만",
+      "count": 17,
+      "country": "대만",
+      "flag": "🇹🇼",
+      "mediums": [
+        {
+          "medium": "알리산",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "鄒築園 Zou Zhou Yuan",
+              "id": "tw-zou-zhou-yuan"
+            },
+            {
+              "minor": "卓武山咖啡農場 Zhuo Wu Mountain",
+              "id": "tw-zhuo-wu-shan"
+            },
+            {
+              "minor": "達邦 特富野 농장군",
+              "id": "tw-dabang-tafpang"
+            },
+            {
+              "minor": "Royal Bean Geisha Estate",
+              "id": "tw-royal-bean-geisha"
+            },
+            {
+              "minor": "Yangui Coffee Farm",
+              "id": "tw-yangui"
+            },
+            {
+              "minor": "Melastoma Coffee Estate",
+              "id": "tw-melastoma"
+            },
+            {
+              "minor": "Chi Tsai Liu Li Mountain Fresh Café",
+              "id": "tw-chi-tsai-liu-li"
+            }
+          ]
+        },
+        {
+          "medium": "자이",
+          "count": 5,
+          "minors": [
+            {
+              "minor": "Ching Ye Coffee Estate",
+              "id": "tw-ching-ye-coffee-estate"
+            },
+            {
+              "minor": "Homestead coffee",
+              "id": "tw-homestead-coffee"
+            },
+            {
+              "minor": "Hunter Story Studio",
+              "id": "tw-hunter-story-studio"
+            },
+            {
+              "minor": "Alluring Scent Coffee Estate",
+              "id": "tw-alluring-scent-coffee-estate"
+            },
+            {
+              "minor": "Royal Geisha Estate",
+              "id": "tw-royal-geisha-estate"
+            }
+          ]
+        },
+        {
+          "medium": "윈린",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "SONGYUE coffee manor",
+              "id": "tw-songyue-coffee-manor"
+            },
+            {
+              "minor": "Donghong Coffee Farm",
+              "id": "tw-donghong-coffee-farm"
+            }
+          ]
+        },
+        {
+          "medium": "구컹",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "古坑 33개 농장",
+              "id": "tw-gukeng"
+            }
+          ]
+        },
+        {
+          "medium": "난터우",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Sunlit Taiwan Coffee Farm",
+              "id": "tw-sunlit"
+            }
+          ]
+        },
+        {
+          "medium": "타이우",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "泰武 커피생산협동조합",
+              "id": "tw-taiwu"
             }
           ]
         }
@@ -1994,114 +2173,6 @@
             {
               "minor": "Gatukuza",
               "id": "bi-gatukuza"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇹🇼 대만",
-      "count": 16,
-      "country": "대만",
-      "flag": "🇹🇼",
-      "mediums": [
-        {
-          "medium": "알리산",
-          "count": 6,
-          "minors": [
-            {
-              "minor": "鄒築園 Zou Zhou Yuan",
-              "id": "tw-zou-zhou-yuan"
-            },
-            {
-              "minor": "卓武山咖啡農場 Zhuo Wu Mountain",
-              "id": "tw-zhuo-wu-shan"
-            },
-            {
-              "minor": "達邦 特富野 농장군",
-              "id": "tw-dabang-tafpang"
-            },
-            {
-              "minor": "Royal Bean Geisha Estate",
-              "id": "tw-royal-bean-geisha"
-            },
-            {
-              "minor": "Yangui Coffee Farm",
-              "id": "tw-yangui"
-            },
-            {
-              "minor": "Melastoma Coffee Estate",
-              "id": "tw-melastoma"
-            }
-          ]
-        },
-        {
-          "medium": "자이",
-          "count": 5,
-          "minors": [
-            {
-              "minor": "Ching Ye Coffee Estate",
-              "id": "tw-ching-ye-coffee-estate"
-            },
-            {
-              "minor": "Homestead coffee",
-              "id": "tw-homestead-coffee"
-            },
-            {
-              "minor": "Hunter Story Studio",
-              "id": "tw-hunter-story-studio"
-            },
-            {
-              "minor": "Alluring Scent Coffee Estate",
-              "id": "tw-alluring-scent-coffee-estate"
-            },
-            {
-              "minor": "Royal Geisha Estate",
-              "id": "tw-royal-geisha-estate"
-            }
-          ]
-        },
-        {
-          "medium": "윈린",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "SONGYUE coffee manor",
-              "id": "tw-songyue-coffee-manor"
-            },
-            {
-              "minor": "Donghong Coffee Farm",
-              "id": "tw-donghong-coffee-farm"
-            }
-          ]
-        },
-        {
-          "medium": "구컹",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "古坑 33개 농장",
-              "id": "tw-gukeng"
-            }
-          ]
-        },
-        {
-          "medium": "난터우",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Sunlit Taiwan Coffee Farm",
-              "id": "tw-sunlit"
-            }
-          ]
-        },
-        {
-          "medium": "타이우",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "泰武 커피생산협동조합",
-              "id": "tw-taiwu"
             }
           ]
         }
@@ -2824,6 +2895,72 @@
       ]
     },
     {
+      "major": "🇮🇳 인도",
+      "count": 10,
+      "country": "인도",
+      "flag": "🇮🇳",
+      "mediums": [
+        {
+          "medium": "카르나타카",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "카르나타카 치크마갈루르 지역 대표",
+              "id": "in-chikmagalur"
+            },
+            {
+              "minor": "Ratnagiri Estate",
+              "id": "in-ratnagiri"
+            },
+            {
+              "minor": "Harley Estate",
+              "id": "in-harley"
+            },
+            {
+              "minor": "Bettadakhan Estate",
+              "id": "in-bettadakhan"
+            },
+            {
+              "minor": "Kerehaklu Estate",
+              "id": "in-kerehaklu-estate"
+            },
+            {
+              "minor": "Baarbara Estate",
+              "id": "in-baarbara-estate"
+            },
+            {
+              "minor": "Bagneheddal Estate",
+              "id": "in-bagneheddal-estate"
+            }
+          ]
+        },
+        {
+          "medium": "타밀나두",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "Riverdale Estate",
+              "id": "in-riverdale"
+            },
+            {
+              "minor": "Balmaadi Estate",
+              "id": "in-balmaadi"
+            }
+          ]
+        },
+        {
+          "medium": "말라바 해안",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "말라바 해안 지역 대표",
+              "id": "in-monsooned-malabar"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇧🇴 볼리비아",
       "count": 9,
       "country": "볼리비아",
@@ -3022,54 +3159,110 @@
       ]
     },
     {
-      "major": "🇮🇳 인도",
-      "count": 7,
-      "country": "인도",
-      "flag": "🇮🇳",
+      "major": "🇹🇭 태국",
+      "count": 9,
+      "country": "태국",
+      "flag": "🇹🇭",
       "mediums": [
         {
-          "medium": "카르나타카",
+          "medium": "치앙라이",
           "count": 4,
           "minors": [
             {
-              "minor": "카르나타카 치크마갈루르 지역 대표",
-              "id": "in-chikmagalur"
+              "minor": "Doi Chaang Coffee Original Co., Ltd. / Doi Chaang farming group",
+              "id": "th-doi-chaang"
             },
             {
-              "minor": "Ratnagiri Estate",
-              "id": "in-ratnagiri"
+              "minor": "Mae Fah Luang Foundation under Royal Patronage — Doi Tung Development Project",
+              "id": "th-doi-tung"
             },
             {
-              "minor": "Harley Estate",
-              "id": "in-harley"
+              "minor": "Akha Mae Chan Tai Coffee",
+              "id": "th-akha-mae-chan-tai"
             },
             {
-              "minor": "Bettadakhan Estate",
-              "id": "in-bettadakhan"
+              "minor": "Natee Coffee Estate",
+              "id": "th-natee-coffee-estate"
             }
           ]
         },
         {
-          "medium": "타밀나두",
+          "medium": "치앙마이",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "Khun Chang Khian 고지농업연구훈련소",
+              "id": "th-khun-chang-kian"
+            },
+            {
+              "minor": "Saenchai Estate",
+              "id": "th-saenchai-estate"
+            },
+            {
+              "minor": "Sopa's Estate",
+              "id": "th-sopa-estate"
+            }
+          ]
+        },
+        {
+          "medium": "난",
           "count": 2,
           "minors": [
             {
-              "minor": "Riverdale Estate",
-              "id": "in-riverdale"
+              "minor": "Coffee De Hmong Bio Farm",
+              "id": "th-coffee-de-hmong-bio"
             },
             {
-              "minor": "Balmaadi Estate",
-              "id": "in-balmaadi"
+              "minor": "Discovery Coffee Farm",
+              "id": "th-discovery-coffee-farm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "🇵🇬 파푸아뉴기니",
+      "count": 7,
+      "country": "파푸아뉴기니",
+      "flag": "🇵🇬",
+      "mediums": [
+        {
+          "medium": "와기 밸리",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "Sigri Coffee Estate",
+              "id": "pg-sigri"
+            },
+            {
+              "minor": "Kindeng Coffee Estate",
+              "id": "pg-kindeng-estate"
+            },
+            {
+              "minor": "Bunum Wo Estate",
+              "id": "pg-bunum-wo-estate"
+            },
+            {
+              "minor": "Kimel Estate",
+              "id": "pg-kimel-estate"
             }
           ]
         },
         {
-          "medium": "말라바 해안",
-          "count": 1,
+          "medium": "이스턴 하일랜드",
+          "count": 3,
           "minors": [
             {
-              "minor": "말라바 해안 지역 대표",
-              "id": "in-monsooned-malabar"
+              "minor": "Baroida Plantation",
+              "id": "pg-baroida"
+            },
+            {
+              "minor": "Timuza Coffee Cooperative",
+              "id": "pg-timuza-coop"
+            },
+            {
+              "minor": "Korofeigu Farmer's Cooperative Society",
+              "id": "pg-korofeigu-coop"
             }
           ]
         }
@@ -3144,56 +3337,6 @@
       ]
     },
     {
-      "major": "🇹🇭 태국",
-      "count": 6,
-      "country": "태국",
-      "flag": "🇹🇭",
-      "mediums": [
-        {
-          "medium": "치앙라이",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "Doi Chaang Coffee Original Co., Ltd. / Doi Chaang farming group",
-              "id": "th-doi-chaang"
-            },
-            {
-              "minor": "Mae Fah Luang Foundation under Royal Patronage — Doi Tung Development Project",
-              "id": "th-doi-tung"
-            },
-            {
-              "minor": "Akha Mae Chan Tai Coffee",
-              "id": "th-akha-mae-chan-tai"
-            }
-          ]
-        },
-        {
-          "medium": "난",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "Coffee De Hmong Bio Farm",
-              "id": "th-coffee-de-hmong-bio"
-            },
-            {
-              "minor": "Discovery Coffee Farm",
-              "id": "th-discovery-coffee-farm"
-            }
-          ]
-        },
-        {
-          "medium": "치앙마이",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Khun Chang Khian 고지농업연구훈련소",
-              "id": "th-khun-chang-kian"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "major": "🇺🇸 미국",
       "count": 3,
       "country": "미국",
@@ -3246,32 +3389,32 @@
       ]
     },
     {
-      "major": "🇵🇬 파푸아뉴기니",
+      "major": "🇦🇺 호주",
       "count": 3,
-      "country": "파푸아뉴기니",
-      "flag": "🇵🇬",
+      "country": "호주",
+      "flag": "🇦🇺",
       "mediums": [
         {
-          "medium": "와기 밸리",
+          "medium": "퀸즐랜드",
           "count": 2,
           "minors": [
             {
-              "minor": "Sigri Coffee Estate",
-              "id": "pg-sigri"
+              "minor": "Jaques Coffee Plantation",
+              "id": "au-jaques-coffee-plantation"
             },
             {
-              "minor": "Kindeng Coffee Estate",
-              "id": "pg-kindeng-estate"
+              "minor": "Skybury Coffee",
+              "id": "au-skybury"
             }
           ]
         },
         {
-          "medium": "이스턴 하일랜드",
+          "medium": "뉴사우스웨일스",
           "count": 1,
           "minors": [
             {
-              "minor": "Baroida Plantation",
-              "id": "pg-baroida"
+              "minor": "Mountain Top Coffee",
+              "id": "au-mountain-top-coffee"
             }
           ]
         }
@@ -3406,6 +3549,24 @@
       ]
     },
     {
+      "major": "🇲🇲 미얀마",
+      "count": 1,
+      "country": "미얀마",
+      "flag": "🇲🇲",
+      "mediums": [
+        {
+          "medium": "샨",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "Moe Htete Estate",
+              "id": "mm-moe-htete-estate"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "major": "🇯🇲 자메이카",
       "count": 1,
       "country": "자메이카",
@@ -3436,24 +3597,6 @@
             {
               "minor": "Mubuyu Farm",
               "id": "zm-munali-mubuyu-farm"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "major": "🇦🇺 호주",
-      "count": 1,
-      "country": "호주",
-      "flag": "🇦🇺",
-      "mediums": [
-        {
-          "medium": "퀸즐랜드",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "Jaques Coffee Plantation",
-              "id": "au-jaques-coffee-plantation"
             }
           ]
         }
@@ -13125,7 +13268,7 @@
       "source_tier": "기관",
       "source_urls": "[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/nicaragua-2025/\n[1차|기관 공식(ACE/CoE)] https://allianceforcoffeeexcellence.org/nicaragua-2026/\n[1차|기관 공식(ACE/CoE)] https://conatradec.net/certamen-taza-de-excelencia-nicaragua-2025/",
       "field_sources": "지역·품종·가공·점수=ACE+CONATRADEC",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-31",
       "next_check_at": "2027-01-27",
       "content_hash": "6d88c3678e9c3660",
       "conflict_flag": "",
@@ -13136,7 +13279,7 @@
       "verify_source": "ACE + 국가기관 CONATRADEC",
       "verify_url": "https://allianceforcoffeeexcellence.org/nicaragua-2025/ ; https://conatradec.net/certamen-taza-de-excelencia-nicaragua-2025/",
       "verify_note": "2026-12-28 보강: 지역·2026 1위 92.00 병기, 출처 정본 교체. L2 유지",
-      "candidate_note": "ni-buenos-aires와 동일 법인 별도 농장. 출처URL의 집계 보도를 ACE 정본으로 교체",
+      "candidate_note": "ni-buenos-aires와 동일 법인 별도 농장. 출처URL의 집계 보도를 ACE 정본으로 교체\n네이버버드 연결 2026-12-31: KGML 로스 알페스 게이샤 내추럴 100g 22,000원 — 기존 L2 유지, 내추럴은 랏 주장 병기.",
       "next_step": "승격 완료. 랏 세부 필드는 단일 출처인 경우 표기 유지, 30일 재확인",
       "lot": {
         "auction": "CoE Nicaragua",
@@ -19890,10 +20033,10 @@
       "medium": "난",
       "minor": "Coffee De Hmong Bio Farm",
       "minor_kind": "farm",
-      "region_farm": "Nan (Mueang / Thung Chang 연도별 표기 상이) · Coffee De Hmong Bio Farm",
+      "region_farm": "Nan, Thung Chang (Ngop, Ban Mani Phruek) · Coffee De Hmong Bio Farm",
       "farm_station": "Coffee De Hmong Bio Farm",
       "altitude_m": "미확인",
-      "varieties": "Gesha (Geisha), Java (랏 기준)",
+      "varieties": "Gesha (Geisha), Java, Yellow Bourbon, Typica (공식 사이트 표기; CoE 랏은 Gesha·Java)",
       "processes": "Honey (랏 기준)",
       "roast_level_default": "미확인",
       "roast_notes": {
@@ -19905,26 +20048,26 @@
       "degassing_days_recommended": "미확인",
       "roast_date_slot": "roast_date",
       "purpose": "미확인",
-      "search_text": "🇹🇭 태국 태국 🇹🇭 난 coffee de hmong bio farm farm nan (mueang / thung chang 연도별 표기 상이) · coffee de hmong bio farm 미확인 gesha (geisha), java (랏 기준) honey (랏 기준) 미확인 미확인 미확인 미확인 roast_date",
+      "search_text": "🇹🇭 태국 태국 🇹🇭 난 coffee de hmong bio farm farm nan, thung chang (ngop, ban mani phruek) · coffee de hmong bio farm 미확인 gesha (geisha), java, yellow bourbon, typica (공식 사이트 표기; coe 랏은 gesha·java) honey (랏 기준) 미확인 미확인 미확인 미확인 roast_date",
       "entity_type": "farm",
       "canonical_key": "th|nan|coffee-de-hmong-bio",
-      "verification_status": "L1_UNVERIFIED",
-      "source_tier": "기관",
-      "source_urls": "[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/thailand-2025/\n[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/thailand-2026/",
-      "field_sources": "등급·점수·품종·가공=ACE 랏 기준 / 고도=미확인",
-      "last_checked_at": "2026-12-24",
-      "next_check_at": "2027-01-23",
+      "verification_status": "L2_CROSS_CHECKED",
+      "source_tier": "농장+협회",
+      "source_urls": "[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/thailand-2025/\n[1차|기관 공식(ACE)] https://allianceforcoffeeexcellence.org/thailand-2026/\n[1차|농장 공식] https://coffeedehmong.com",
+      "field_sources": "지역·품종=농장 공식 사이트(coffeedehmong.com, 주소 265 Moo 11, Tambon Ngop, Amphoe Thung Chang, Nan 55130, Ban Mani Phruek) / 등급·점수·랏 품종·가공=ACE CoE Thailand 2025·2026 / 고도=미확인",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
       "content_hash": "7cd35bb9a0340516",
-      "conflict_flag": "CONFLICT_FLAG 후보: 지역 표기 Mueang vs Thung Chang 연도별 상이",
+      "conflict_flag": "",
       "image_source": "fallback",
       "alias": "Coffee de Hmong Bio Farm",
       "grade_score": "CoE Thailand 2025 5위 89.47 / 2026 1A·1B 90.5, 19위 87.42 (기관)",
       "source_grade": "기관 공식(ACE)",
       "verify_source": "제미나이 서치·분석 + 클로드 검토 + 쪼잉 실접속 교차검증",
-      "verify_url": "https://allianceforcoffeeexcellence.org/thailand-2025/ ; https://allianceforcoffeeexcellence.org/thailand-2026/",
-      "verify_note": "쪼잉 실브라우저로 ACE 결과표 렌더링 확인(2025 5위 Honey Geisha Nan,Mueang / 2026 1A·1B Honey Gesha·19위 Honey Java Nan). 세부 행정구역 연도별 상이, 고도 미확인. 같은 기관 복수 연도는 독립 출처 아님",
-      "candidate_note": "쪼잉 실브라우저로 ACE 결과표 렌더링 확인(2025 5위 Honey Geisha Nan,Mueang / 2026 1A·1B Honey Gesha·19위 Honey Java Nan). 세부 행정구역 연도별 상이, 고도 미확인. 같은 기관 복수 연도는 독립 출처 아님",
-      "next_step": "보류: 농장 공식 출처로 지역·고도 재확인"
+      "verify_url": "https://allianceforcoffeeexcellence.org/thailand-2025/ ; https://allianceforcoffeeexcellence.org/thailand-2026/ ; https://coffeedehmong.com",
+      "verify_note": "2026-12-31 마스터 확정(최선안): 공식 사이트 주소로 Nan, Thung Chang(Ngop, Ban Mani Phruek) 확정, conflict_flag 해제. 공식 사이트(지역·품종 Geisha/Java/Yellow Bourbon/Typica)와 ACE CoE Thailand 2025·2026(랏 Gesha·Java, Honey, 점수) 독립 2출처 핵심 스펙 일치로 L2_CROSS_CHECKED 승격. 고도는 여전히 미확인이라 L3 보류.",
+      "candidate_note": "2026-12-31 마스터 확정(최선안): 공식 사이트 주소로 Nan, Thung Chang(Ngop, Ban Mani Phruek) 확정, conflict_flag 해제. 공식 사이트(지역·품종 Geisha/Java/Yellow Bourbon/Typica)와 ACE CoE Thailand 2025·2026(랏 Gesha·Java, Honey, 점수) 독립 2출처 핵심 스펙 일치로 L2_CROSS_CHECKED 승격. 고도는 여전히 미확인이라 L3 보류.",
+      "next_step": "L2 유지: next_check_at 재확인, 고도 공식 확인 시 L3 검토"
     },
     {
       "id": "th-discovery-coffee-farm",
@@ -24702,7 +24845,7 @@
       "source_tier": "생두상+로스터리",
       "source_urls": "[1차|구매처(에센티아 팩토리) 상품정보·공지] https://essentiafactory.com/product/%EC%97%90%ED%8B%B0%EC%98%A4%ED%94%BC%EC%95%84-%EC%95%84%EB%B0%94%EC%95%BC-%EA%B2%8C%EC%9D%B4%EC%83%A4-g1-%EC%9B%90%EB%91%90-%EC%BB%A4%ED%94%BC/61/category/63/display/1/\n[1차|생두 수입·유통(WNM Beans) 상품정보] https://www.wnmbeans.com/goods/goods_view.php?goodsNo=1000000065\n[2차|생두·수입(Funt Coffee · Gelan Abaya)] https://funt.coffee/en/product/253\n[2차|로스터리(Madheads · Gelan Abaya)] https://madheadscoffee.com/en/p/fVCPzPJwNqw-6545ed97\n[2차|로스터리(베아트리체 커피)] https://beatrice-coffee.com/beans/ethiopia-abaya-geisha-g1/\n[2차|로스터리(후일리커피)] https://hulili.co.kr/product/EthiopiaAbayaN-616-826\n[2차|지역·계약 분류(Roast to Cup)] https://roasttocup.coffee/dictionary/ethiopia-guji-region/\n[2차|수출·현장(Gobez Coffee · Abaya Gelana)] https://www.gobezcoffee.com/",
       "field_sources": "사실(국가·지역·고도·품종·가공·배전도·향미)=구매처 에센티아 팩토리 상품정보 + 생두 수입·유통(WNM Beans)·로스터리(베아트리체·후일리·Madheads)·Funt Coffee 교차 / 등급=G1(에센티아·WNM 표기). 유통명 Abaya Gesha(실제 품종 Heirloom) — 에센티아 팩토리 공지.",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "next_check_at": "2027-01-29",
       "content_hash": "3fc1f15d56bb13b2",
       "conflict_flag": "CONFLICT",
@@ -24713,7 +24856,7 @@
       "verify_source": "생두 수입·유통(WNM Beans·Funt Coffee) + 로스터리(베아트리체·후일리·Madheads) 교차",
       "verify_url": "https://www.wnmbeans.com/goods/goods_view.php?goodsNo=1000000065 ; https://funt.coffee/en/product/253 ; https://beatrice-coffee.com/beans/ethiopia-abaya-geisha-g1/ ; https://hulili.co.kr/product/EthiopiaAbayaN-616-826 ; https://madheadscoffee.com/en/p/fVCPzPJwNqw-6545ed97",
       "verify_note": "유통명 Abaya Gesha(실제 품종 Heirloom) — 에센티아 팩토리 공지: 관세청 통관 수입신고필증 명칭이 ABAYA GESHA·ABAYA GEISHA 이나 실제 식물학적 품종은 에티오피아 고유 \"에어룸(Heirloom, 토착종)\"임. 교차: WNM Beans(Gelana Abaya · 1,800~2,100m · Heirloom · Natural · G1) · 후일리(1,900~2,100m · Ethiopia Heirloom · Natural · G1) · 베아트리체(1,900~2,150m · Natural) · Funt/Madheads(겔란 아바야 워싱스테이션 2,095~2,122m · Washed) · Gobez(Abaya·Gelana 워레다 · Washed/Natural) · Roast to Cup(Abaya·Gelana 는 현재 West Guji Zone, GELENA ABAYA 계약).\n2026-12-30 마스터 확정 집행: 공식 출처(농장·협력체 연합·직영 운영 주체·공공/공인 기관) 미확인, 기존 L2 근거 전부 생두상·로스터리라 L1_UNVERIFIED 강등+conflict_flag. 실체는 Abaya·Gelana 워레다 지역·수출 계약명 아래 Bukissa/Shara/Wachu Lalicha/Abay Germi 등 복수 워싱스테이션 혼재. 품종 충돌: Abaya Geisha/Gesha(유통명) vs Heirloom/Indigenous cultivars(Royal 등 카탈로그) vs 74112(ACE CoE 2021 Gelana Abay Germi 랏, 별도 랏 기록). 품종 미확인으로 본다. 개별 스테이션은 분리 등록(et-gelana-abaya-bukissa 발굴 층 신규).",
-      "candidate_note": "마스터 구매 원두 — 에센티아 팩토리 #01 에티오피아 아바야 게이샤 G1(내추럴 · 시티 · HEIRLOOM · 산미 4/7 · 바디감 4/7 · \"딸기를 베어문 듯한 상큼함과 뒤에서 오는 달콤함\"). 유통명 Abaya Gesha(실제 품종 Heirloom). 출처별 고도: WNM 1,800~2,100m · 후일리 1,900~2,100m · 베아트리체 1,900~2,150m · 겔란 아바야 워싱스테이션 2,095~2,122m. 구지/서구지 표기 혼용(West Guji Zone) — 에센티아 원두 표기는 \"에티오피아 아바야 게이샤 G1\".",
+      "candidate_note": "마스터 구매 원두 — 에센티아 팩토리 #01 에티오피아 아바야 게이샤 G1(내추럴 · 시티 · HEIRLOOM · 산미 4/7 · 바디감 4/7 · \"딸기를 베어문 듯한 상큼함과 뒤에서 오는 달콤함\"). 유통명 Abaya Gesha(실제 품종 Heirloom). 출처별 고도: WNM 1,800~2,100m · 후일리 1,900~2,100m · 베아트리체 1,900~2,150m · 겔란 아바야 워싱스테이션 2,095~2,122m. 구지/서구지 표기 혼용(West Guji Zone) — 에센티아 원두 표기는 \"에티오피아 아바야 게이샤 G1\".\n네이버버드 연결 2026-12-31: 커즐커피 아바야 게이샤 G1 1kg 39,200원(상품명 게이샤는 판매자 표기, 품종 Heirloom 표기) — 기존 L1+CONFLICT 유지, 신규 추가 없음. https://smartstore.naver.com/main/products/9622398916",
       "next_step": "공식 출처 확보 시 실체 분리·등급 재검토",
       "harvest_months": [
         10,
@@ -28581,6 +28724,1241 @@
         7
       ],
       "harvest_label": "4~7월 (AFCA 3~6월)"
+    },
+    {
+      "id": "id-ating-hermawan",
+      "major": "🇮🇩 인도네시아",
+      "country": "인도네시아",
+      "flag": "🇮🇩",
+      "medium": "서자바",
+      "minor": "Ating Hermawan",
+      "minor_kind": "farm",
+      "region_farm": "West Java · Kab. Bandung Barat · Kec. Sindangkerta",
+      "farm_station": "Ating Hermawan (Edward Ken Tirtadarma)",
+      "altitude_m": "미확인",
+      "varieties": "Ateng 50%, Bourbon Red/Yellow 20%, P88 20%, Typica 10%",
+      "processes": "Experimental – Washed/Honey",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇮🇩 인도네시아 인도네시아 🇮🇩 서자바 ating hermawan farm west java · kab. bandung barat · kec. sindangkerta ating hermawan (edward ken tirtadarma) 미확인 ateng 50%, bourbon red/yellow 20%, p88 20%, typica 10% experimental – washed/honey 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "id|west-java-bandung-barat-sindangkerta|ating-hermawan",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Indonesia 2026] https://allianceforcoffeeexcellence.org/indonesia-2026/",
+      "field_sources": "품종·가공·점수=ACE CoE 2026 1A/1B/1C 90.25",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "bff80c1331b0cc1c",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "CoE 출품 농장. 랏 1A/1B/1C는 동일 커피 분할이라 농장 행 1건. 쪼잉 검색 교차확인(ACE 공식 표). 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
+    },
+    {
+      "id": "id-haditya-pamungkas",
+      "major": "🇮🇩 인도네시아",
+      "country": "인도네시아",
+      "flag": "🇮🇩",
+      "medium": "서자바",
+      "minor": "Haditya Pamungkas",
+      "minor_kind": "farm",
+      "region_farm": "West Java · Kab. Bandung · Kec. Pangalengan",
+      "farm_station": "Haditya Pamungkas",
+      "altitude_m": "미확인",
+      "varieties": "S 795 50%, P88 50%",
+      "processes": "Experimental Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇮🇩 인도네시아 인도네시아 🇮🇩 서자바 haditya pamungkas farm west java · kab. bandung · kec. pangalengan 미확인 s 795 50%, p88 50% experimental natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "id|west-java-bandung-pangalengan|haditya-pamungkas",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Indonesia 2026] https://allianceforcoffeeexcellence.org/indonesia-2026/",
+      "field_sources": "품종·가공·점수=ACE CoE 2026 3위 89.70",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "5a9352c85c0de0fb",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "CoE 출품 농장. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
+    },
+    {
+      "id": "id-diki-wahyudin",
+      "major": "🇮🇩 인도네시아",
+      "country": "인도네시아",
+      "flag": "🇮🇩",
+      "medium": "서자바",
+      "minor": "Diki Wahyudin",
+      "minor_kind": "farm",
+      "region_farm": "West Java · Kab. Bandung · Kec. Pangalengan",
+      "farm_station": "Diki Wahyudin",
+      "altitude_m": "미확인",
+      "varieties": "S 795 30%, Ateng 40%, P88 30%",
+      "processes": "Experimental Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇮🇩 인도네시아 인도네시아 🇮🇩 서자바 diki wahyudin farm west java · kab. bandung · kec. pangalengan 미확인 s 795 30%, ateng 40%, p88 30% experimental natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "id|west-java-bandung-pangalengan|diki-wahyudin",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Indonesia 2026] https://allianceforcoffeeexcellence.org/indonesia-2026/",
+      "field_sources": "품종·가공·점수=ACE CoE 2026 4위 89.70",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "931dd6076cb22899",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "CoE 출품 농장. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
+    },
+    {
+      "id": "th-saenchai-estate",
+      "major": "🇹🇭 태국",
+      "country": "태국",
+      "flag": "🇹🇭",
+      "medium": "치앙마이",
+      "minor": "Saenchai Estate",
+      "minor_kind": "farm",
+      "region_farm": "Chiang Mai · Galyani Vadhana",
+      "farm_station": "Saenchai Estate (Saenchai Jupo)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha, Bourbon, Catuai (연도별 랏 병기)",
+      "processes": "Honey, Dry/Natural (연도별 랏 병기)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇭 태국 태국 🇹🇭 치앙마이 saenchai estate farm chiang mai · galyani vadhana saenchai estate (saenchai jupo) 미확인 gesha, bourbon, catuai (연도별 랏 병기) honey, dry/natural (연도별 랏 병기) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "th|chiang-mai-galyani-vadhana|saenchai-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Thailand 2025] https://allianceforcoffeeexcellence.org/thailand-2025/ ; [1차|공인기관 ACE CoE Thailand 2026] https://allianceforcoffeeexcellence.org/thailand-2026/",
+      "field_sources": "품종·가공·점수=ACE 2026 #6 Gesha Honey 89.04, 2025 #3 Bourbon Dry 89.90",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "47d4346bbf2bc84e",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "농장 전체 품종·가공 공식 미확인, 랏 값 병기. 동일 기관 복수 연도는 독립 1곳 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "th-natee-coffee-estate",
+      "major": "🇹🇭 태국",
+      "country": "태국",
+      "flag": "🇹🇭",
+      "medium": "치앙라이",
+      "minor": "Natee Coffee Estate",
+      "minor_kind": "farm",
+      "region_farm": "Chiang Rai · Doi Pang Khon",
+      "farm_station": "Natee Coffee Estate (Natee Santiphoomsawan / Wanpen Piang-lae)",
+      "altitude_m": "미확인",
+      "varieties": "Bourbon, Catimor",
+      "processes": "Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇭 태국 태국 🇹🇭 치앙라이 natee coffee estate farm chiang rai · doi pang khon natee coffee estate (natee santiphoomsawan / wanpen piang-lae) 미확인 bourbon, catimor natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "th|chiang-rai-doi-pang-khon|natee-coffee-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Thailand 2026] https://allianceforcoffeeexcellence.org/thailand-2026/ ; [1차|공인기관 ACE CoE Thailand 2025] https://allianceforcoffeeexcellence.org/thailand-2025/",
+      "field_sources": "품종·가공·점수=ACE 2026 #2 89.77, #10 87.92",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "6a77da81795624fc",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "단일 기관 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "th-sopa-estate",
+      "major": "🇹🇭 태국",
+      "country": "태국",
+      "flag": "🇹🇭",
+      "medium": "치앙마이",
+      "minor": "Sopa's Estate",
+      "minor_kind": "farm",
+      "region_farm": "Chiang Mai",
+      "farm_station": "Sopa's Estate (Bongkotsasada Chaiprom)",
+      "altitude_m": "미확인",
+      "varieties": "Catimor",
+      "processes": "Natural, Honey (랏 병기)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇭 태국 태국 🇹🇭 치앙마이 sopa's estate farm chiang mai sopa's estate (bongkotsasada chaiprom) 미확인 catimor natural, honey (랏 병기) 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "th|chiang-mai|sopa-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Thailand 2026] https://allianceforcoffeeexcellence.org/thailand-2026/",
+      "field_sources": "품종·가공·점수=ACE 2026 #5 Natural 89.15, #15 Honey 87.62",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "01d23d9acb71fd20",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Sopa Estate",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "단일 기관 출처 L1. cd-sopacdi와 무관.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "tw-chi-tsai-liu-li",
+      "major": "🇹🇼 대만",
+      "country": "대만",
+      "flag": "🇹🇼",
+      "medium": "알리산",
+      "minor": "Chi Tsai Liu Li Mountain Fresh Café",
+      "minor_kind": "farm",
+      "region_farm": "Chiayi County · Alishan Township · Dabang Village",
+      "farm_station": "Chi Tsai Liu Li Mountain Fresh Café (七彩琉璃咖啡莊園, Chuang Chia-Jung 莊家榮)",
+      "altitude_m": "미확인",
+      "varieties": "Gesha",
+      "processes": "Honey",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇹🇼 대만 대만 🇹🇼 알리산 chi tsai liu li mountain fresh café farm chiayi county · alishan township · dabang village chi tsai liu li mountain fresh café (七彩琉璃咖啡莊園, chuang chia-jung 莊家榮) 미확인 gesha honey 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "tw|chiayi-alishan-dabang|chi-tsai-liu-li",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관",
+      "source_urls": "[1차|공인기관 ACE CoE Taiwan 2025] https://allianceforcoffeeexcellence.org/taiwan-2025/",
+      "field_sources": "품종·가공·점수=ACE CoE Taiwan 2025 1위 91.08",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "f09ba6ae03c0c199",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Fantasy Colorful Coffee Estate · Chi Tsai Liu Li Ecological Farm",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "기존 tw-dabang-tafpang(농장군)과 별개 개별 수상 농장. 보도자료 고도 1,200m는 정본 미계상. 단일 기관 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "11~2월 (알리산)"
+    },
+    {
+      "id": "in-kerehaklu-estate",
+      "major": "🇮🇳 인도",
+      "country": "인도",
+      "flag": "🇮🇳",
+      "medium": "카르나타카",
+      "minor": "Kerehaklu Estate",
+      "minor_kind": "farm",
+      "region_farm": "Karnataka · Chikmagalur (Aldur 인근)",
+      "farm_station": "Kerehaklu Estate (Thipaiah family, 1953)",
+      "altitude_m": "약 1,143 (공식 평균 3,750 ft)",
+      "varieties": "Selection 5B, 6, 795, Chandragiri, 9, 10, Yellow Bourbon, Obata, SL14, SL28, Robusta, Liberica, Excelsa",
+      "processes": "Washed, Natural, Honey, Anaerobic Natural, Anoxic, Culture-washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇮🇳 인도 인도 🇮🇳 카르나타카 kerehaklu estate farm karnataka · chikmagalur (aldur 인근) kerehaklu estate (thipaiah family, 1953) 약 1,143 (공식 평균 3,750 ft) selection 5b, 6, 795, chandragiri, 9, 10, yellow bourbon, obata, sl14, sl28, robusta, liberica, excelsa washed, natural, honey, anaerobic natural, anoxic, culture-washed 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "in|karnataka-chikmagalur-aldur|kerehaklu-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장 공식",
+      "source_urls": "[1차|농장 공식 Kerehaklu Estate] https://www.kerehaklu.com/coffee",
+      "field_sources": "고도·품종=농장 공식 커피 페이지",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "a792998ac3e310c0",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "쪼잉 검색 교차확인(공식 페이지 3,750 ft·품종 목록 일치). 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
+    },
+    {
+      "id": "in-baarbara-estate",
+      "major": "🇮🇳 인도",
+      "country": "인도",
+      "flag": "🇮🇳",
+      "medium": "카르나타카",
+      "minor": "Baarbara Estate",
+      "minor_kind": "farm",
+      "region_farm": "Karnataka · Chikkamagaluru · Bababudangiri Range",
+      "farm_station": "Baarbara Estate (1896)",
+      "altitude_m": "3,850~5,350 ft (공식 미터 표기 미확인)",
+      "varieties": "Selection 795 (SLN 795)",
+      "processes": "Natural, Intenso Fermentation",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇮🇳 인도 인도 🇮🇳 카르나타카 baarbara estate farm karnataka · chikkamagaluru · bababudangiri range baarbara estate (1896) 3,850~5,350 ft (공식 미터 표기 미확인) selection 795 (sln 795) natural, intenso fermentation 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "in|karnataka-chikkamagaluru-bababudangiri|baarbara-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장 공식",
+      "source_urls": "[1차|농장 공식 Baarbara Coffee] https://www.baarbaracoffee.com/pages/about",
+      "field_sources": "설립·고도=농장 공식 About 페이지",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "7e3ca91dd904f3e1",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Baarbara Coffee",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "쪼잉 검색 교차확인(1896·3,850–5,350 ft 일치). 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
+    },
+    {
+      "id": "pg-bunum-wo-estate",
+      "major": "🇵🇬 파푸아뉴기니",
+      "country": "파푸아뉴기니",
+      "flag": "🇵🇬",
+      "medium": "와기 밸리",
+      "minor": "Bunum Wo Estate",
+      "minor_kind": "farm",
+      "region_farm": "Jiwaka Province · Wahgi Valley (Banz 인근)",
+      "farm_station": "Bunum Wo Estate (W.R. Carpenter Estates)",
+      "altitude_m": "약 1,500~1,600 (운영사 5,000 ft 표기)",
+      "varieties": "Typica, Arusha, Bourbon, Mundonovo, Catimor, Maragogype(실험)",
+      "processes": "Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇬 파푸아뉴기니 파푸아뉴기니 🇵🇬 와기 밸리 bunum wo estate farm jiwaka province · wahgi valley (banz 인근) bunum wo estate (w.r. carpenter estates) 약 1,500~1,600 (운영사 5,000 ft 표기) typica, arusha, bourbon, mundonovo, catimor, maragogype(실험) washed 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "pg|jiwaka-wahgi-valley|bunum-wo-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "운영주체",
+      "source_urls": "[1차|운영 주체 W.R. Carpenter Estates] https://www.wrcestates.com/products/coffee/",
+      "field_sources": "단위·규모=운영 주체 공식 페이지(457 ha)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "af995b2153f1e27b",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bunum-Wo",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "pg-sigri·pg-kindeng-estate와 같은 모그룹이나 별개 농장. 쪼잉 검색 교차확인. 단일 1차 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "au-skybury",
+      "major": "🇦🇺 호주",
+      "country": "호주",
+      "flag": "🇦🇺",
+      "medium": "퀸즐랜드",
+      "minor": "Skybury Coffee",
+      "minor_kind": "farm",
+      "region_farm": "Queensland · Atherton Tablelands · Mareeba",
+      "farm_station": "Skybury Coffee",
+      "altitude_m": "약 520 (공식 미디어 페이지 520m)",
+      "varieties": "Bourbon, Catuai (100% Arabica)",
+      "processes": "Washed",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇦🇺 호주 호주 🇦🇺 퀸즐랜드 skybury coffee farm queensland · atherton tablelands · mareeba 약 520 (공식 미디어 페이지 520m) bourbon, catuai (100% arabica) washed 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "au|queensland-atherton-tablelands-mareeba|skybury",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장 공식",
+      "source_urls": "[1차|농장 공식 Skybury Coffee] https://skybury.com.au/pages/media ; https://skybury.com.au/pages/faqs",
+      "field_sources": "고도·단위=농장 공식 페이지",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "17cc468eba41119f",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Skybury Farms",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "호주 최초 상업 커피 플랜테이션(1987). 쪼잉 검색 교차확인. 단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "au-mountain-top-coffee",
+      "major": "🇦🇺 호주",
+      "country": "호주",
+      "flag": "🇦🇺",
+      "medium": "뉴사우스웨일스",
+      "minor": "Mountain Top Coffee",
+      "minor_kind": "farm",
+      "region_farm": "New South Wales · Northern Rivers · Nimbin 인근",
+      "farm_station": "Mountain Top Coffee (Mountain Top Estate)",
+      "altitude_m": "미확인",
+      "varieties": "Kenyan K7 Arabica",
+      "processes": "Washed, Natural",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇦🇺 호주 호주 🇦🇺 뉴사우스웨일스 mountain top coffee farm new south wales · northern rivers · nimbin 인근 mountain top coffee (mountain top estate) 미확인 kenyan k7 arabica washed, natural 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "au|nsw-northern-rivers-nimbin|mountain-top-coffee",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "농장 공식",
+      "source_urls": "[1차|농장 공식 Mountain Top Coffee] https://www.mountaintopcoffee.com.au/",
+      "field_sources": "품종·가공=농장 공식 사이트",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "34e94cbf7fa5191d",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Mountain Top Estate",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 단일 1차 공식 출처 L1.",
+      "candidate_note": "단일 공식 출처 L1.",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "pg-timuza-coop",
+      "major": "🇵🇬 파푸아뉴기니",
+      "country": "파푸아뉴기니",
+      "flag": "🇵🇬",
+      "medium": "이스턴 하일랜드",
+      "minor": "Timuza Coffee Cooperative",
+      "minor_kind": "farm",
+      "region_farm": "Eastern Highlands · Kainantu (Namura 인근)",
+      "farm_station": "Timuza Coffee Cooperative",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇬 파푸아뉴기니 파푸아뉴기니 🇵🇬 이스턴 하일랜드 timuza coffee cooperative farm eastern highlands · kainantu (namura 인근) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "cooperative",
+      "canonical_key": "pg|eastern-highlands-kainantu|timuza-coop",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Royal Coffee] https://royalcoffee.com",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "f78de7865c30340d",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Timuza · Namura",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보. 카탈로그 하위 URL 슬러그 미노출 건은 도메인만 표기.",
+      "candidate_note": "소농 협동조합(200~260명 규모 주장) | 발굴: Royal Coffee(https://royalcoffee.com, 2026-12-31, 연도 미기재) | Timuza · Namura | 카탈로그 주장: Eastern Highlands, Kainantu, Kamano tribal smallholders, Typica·Arusha·Mundo Novo·Bourbon, Fully Washed, Organic, 1,400–1,900m",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "id-ara-cahayani-gayo",
+      "major": "🇮🇩 인도네시아",
+      "country": "인도네시아",
+      "flag": "🇮🇩",
+      "medium": "아체",
+      "minor": "Ara Cahayani Gayo Cooperative",
+      "minor_kind": "farm",
+      "region_farm": "Aceh · Bener Meriah (Gayo Highlands)",
+      "farm_station": "Ara Cahayani Gayo Cooperative",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇮🇩 인도네시아 인도네시아 🇮🇩 아체 ara cahayani gayo cooperative farm aceh · bener meriah (gayo highlands) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "cooperative",
+      "canonical_key": "id|aceh-bener-meriah|ara-cahayani-gayo",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Covoya Specialty Coffee] https://www.covoyacoffee.com",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "a7b8a083215536bd",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "FTO Ara Cahayani Gayo",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보. 카탈로그 하위 URL 슬러그 미노출 건은 도메인만 표기.",
+      "candidate_note": "소농 협동조합 | 발굴: Covoya Specialty Coffee(https://www.covoyacoffee.com, 2026-12-31, 연도 미기재) | FTO Ara Cahayani Gayo | 카탈로그 주장: \"Indonesia FTO Ara Cahayani Gayo\", Bener Meriah, Aceh, Fairtrade Organic, Wet-hulled (Giling Basah)",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
+    },
+    {
+      "id": "in-bagneheddal-estate",
+      "major": "🇮🇳 인도",
+      "country": "인도",
+      "flag": "🇮🇳",
+      "medium": "카르나타카",
+      "minor": "Bagneheddal Estate",
+      "minor_kind": "farm",
+      "region_farm": "Karnataka · Western Ghats · Bababudangiri",
+      "farm_station": "Bagneheddal Estate",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇮🇳 인도 인도 🇮🇳 카르나타카 bagneheddal estate farm karnataka · western ghats · bababudangiri 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "in|karnataka-bababudangiri|bagneheddal-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Covoya Specialty Coffee] https://www.covoyacoffee.com",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "34b38c120b817862",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Bagneheddal",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보. 카탈로그 하위 URL 슬러그 미노출 건은 도메인만 표기.",
+      "candidate_note": "농장(에스테이트) | 발굴: Covoya Specialty Coffee(https://www.covoyacoffee.com, 2026-12-31, 연도 미기재) | Bagneheddal | 카탈로그 주장: \"India Bagneheddal Estate Washed\", Higher Baba Budan Giri, Shola forests, Washed/Natural",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "harvest_label": "아라비카 11~1월 · 로부스타 12~2월"
+    },
+    {
+      "id": "mm-moe-htete-estate",
+      "major": "🇲🇲 미얀마",
+      "country": "미얀마",
+      "flag": "🇲🇲",
+      "medium": "샨",
+      "minor": "Moe Htete Estate",
+      "minor_kind": "farm",
+      "region_farm": "Northern Shan · Naung Cho Township",
+      "farm_station": "Moe Htete Estate",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇲🇲 미얀마 미얀마 🇲🇲 샨 moe htete estate farm northern shan · naung cho township 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "mm|northern-shan-naung-cho|moe-htete-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Covoya Specialty Coffee] https://www.covoyacoffee.com",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "e13ffccc7e6511d7",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Moe Htete",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보. 카탈로그 하위 URL 슬러그 미노출 건은 도메인만 표기.",
+      "candidate_note": "농장(에스테이트, 200에이커 주장) | 발굴: Covoya Specialty Coffee(https://www.covoyacoffee.com, 2026-12-31, 연도 미기재) | Moe Htete | 카탈로그 주장: \"Myanmar - Moe Htete Estate\", Naung Cho, Northern Shan, ~1,000m, Catimor, Washed, Pyin Oo Lwin wet mill",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "pg-korofeigu-coop",
+      "major": "🇵🇬 파푸아뉴기니",
+      "country": "파푸아뉴기니",
+      "flag": "🇵🇬",
+      "medium": "이스턴 하일랜드",
+      "minor": "Korofeigu Farmer's Cooperative Society",
+      "minor_kind": "farm",
+      "region_farm": "Eastern Highlands · Bena Bena Valley",
+      "farm_station": "Korofeigu Farmer's Cooperative Society",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇬 파푸아뉴기니 파푸아뉴기니 🇵🇬 이스턴 하일랜드 korofeigu farmer's cooperative society farm eastern highlands · bena bena valley 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "cooperative",
+      "canonical_key": "pg|eastern-highlands-bena-bena|korofeigu-coop",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|InterAmerican Coffee Europe] https://interamericancoffee.de",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "67a1935c7ba628c8",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Korofeigu",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보. 카탈로그 하위 URL 슬러그 미노출 건은 도메인만 표기.",
+      "candidate_note": "소농 협동조합 | 발굴: InterAmerican Coffee Europe(https://interamericancoffee.de, 2026-12-31, 연도 미기재) | Korofeigu | 카탈로그 주장: Bena Bena Valley, Eastern Highlands, Korofeigu Farmer's Cooperative Society, Washed",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "pg-kimel-estate",
+      "major": "🇵🇬 파푸아뉴기니",
+      "country": "파푸아뉴기니",
+      "flag": "🇵🇬",
+      "medium": "와기 밸리",
+      "minor": "Kimel Estate",
+      "minor_kind": "farm",
+      "region_farm": "Western Highlands · Banz · Waghi Valley",
+      "farm_station": "Kimel Estate",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇵🇬 파푸아뉴기니 파푸아뉴기니 🇵🇬 와기 밸리 kimel estate farm western highlands · banz · waghi valley 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "pg|western-highlands-banz-waghi|kimel-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|InterAmerican Coffee Europe] https://interamericancoffee.de",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "a6da629c4103aa8a",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Kimel",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보. 카탈로그 하위 URL 슬러그 미노출 건은 도메인만 표기.",
+      "candidate_note": "농장(에스테이트) | 발굴: InterAmerican Coffee Europe(https://interamericancoffee.de, 2026-12-31, 연도 미기재) | Kimel | 카탈로그 주장: Waghi Valley, Banz, Western Highlands, 1974 established, Opais tribe, Washed",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토"
+    },
+    {
+      "id": "id-ketiara-coop",
+      "major": "🇮🇩 인도네시아",
+      "country": "인도네시아",
+      "flag": "🇮🇩",
+      "medium": "아체",
+      "minor": "Ketiara Co-operative",
+      "minor_kind": "farm",
+      "region_farm": "Sumatra · Central Aceh (Gayo Highlands)",
+      "farm_station": "Ketiara Co-operative",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇮🇩 인도네시아 인도네시아 🇮🇩 아체 ketiara co-operative farm sumatra · central aceh (gayo highlands) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "cooperative",
+      "canonical_key": "id|sumatra-central-aceh|ketiara-coop",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|Trabocca] https://www.trabocca.com/origins/indonesia/aceh-sumatra/",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "928c73d6a4bfc1d3",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Ketiara",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보. 카탈로그 하위 URL 슬러그 미노출 건은 도메인만 표기.",
+      "candidate_note": "소농 협동조합(여성 주도) | 발굴: Trabocca(https://www.trabocca.com/origins/indonesia/aceh-sumatra/, 2026-12-31, 연도 미기재) | Ketiara | 카탈로그 주장: Central Aceh, Gayo Highlands, women-led cooperative, Semi-washed/Wet-hulled",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
+    },
+    {
+      "id": "id-jampit-estate",
+      "major": "🇮🇩 인도네시아",
+      "country": "인도네시아",
+      "flag": "🇮🇩",
+      "medium": "동자바",
+      "minor": "Jampit Estate",
+      "minor_kind": "farm",
+      "region_farm": "East Java · Ijen Plateau",
+      "farm_station": "Jampit Estate",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇮🇩 인도네시아 인도네시아 🇮🇩 동자바 jampit estate farm east java · ijen plateau 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "id|east-java-ijen|jampit-estate",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그)",
+      "source_urls": "[발굴단서|InterAmerican Coffee Europe] https://interamericancoffee.de",
+      "field_sources": "카탈로그 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙 3)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "693d49363cdf9250",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "Java Jampit",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "제미나이 서치 + 쪼잉 교차검증(클로드 agy 모델 목록 부재로 불참)",
+      "verify_url": "",
+      "verify_note": "2026-12-31 아시아·오세아니아 순환 신규. 발굴 단서 층 L1, 공식 출처 미확보. 카탈로그 하위 URL 슬러그 미노출 건은 도메인만 표기.",
+      "candidate_note": "농장(국영 에스테이트, 약 3,000ha 주장) | 발굴: InterAmerican Coffee Europe(https://interamericancoffee.de, 2026-12-31, 연도 미기재) | Java Jampit | 카탈로그 주장: Ijen Plateau, East Java, Grade A/WP-1X, Washed/Wet-Polished",
+      "next_step": "독립 2차 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "주 5~9월 · 2차 11~1월"
+    },
+    {
+      "id": "co-el-tabor-inza",
+      "major": "🇨🇴 콜롬비아",
+      "country": "콜롬비아",
+      "flag": "🇨🇴",
+      "medium": "카우카",
+      "minor": "El Tabor",
+      "minor_kind": "farm",
+      "region_farm": "Cauca · Inzá · Vereda El Tabor",
+      "farm_station": "El Tabor (Inzá village community)",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇨🇴 콜롬비아 콜롬비아 🇨🇴 카우카 el tabor farm cauca · inzá · vereda el tabor el tabor (inzá village community) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "village_community",
+      "canonical_key": "co|cauca-inza|el-tabor",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그·로스터리)",
+      "source_urls": "[발굴단서|Sweet Maria's] https://www.sweetmarias.com/collections/south-america/products/colombia-inza-el-tabor-8601\n[로스터리|일디오] https://1do.co.kr/product/%EC%BD%9C%EB%A1%AC%EB%B9%84%EC%95%84-%EC%97%98-%ED%83%80%EB%B3%B4%EB%A5%B4-%EC%B9%B4%ED%88%AC%EB%9D%84-%EC%9B%8C%EC%8B%9C%EB%93%9C-%EC%9B%90%EB%91%90%EC%BB%A4%ED%94%BC-200g500g/801/category/1/display/18/",
+      "field_sources": "카탈로그·로스터리 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "c9be0a53c4cb8748",
+      "conflict_flag": "CONFLICT: 동명 Finca El Tabor(Huila)와 실체 혼동 가능, 입력 산지 Cauca 기준 마을공동체로 분리",
+      "image_source": "fallback",
+      "alias": "엘 타보르 · El Tabor · 콜롬비아 엘 타보르 카투라 워시드(일디오 상품명)",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "네이버버드 입력 14건 교차검증 신규. 공식 출처 미확보 L1.",
+      "candidate_note": "마을 공동체 | 발굴: 일디오 상품(2026-12-31) + Sweet Maria's 카탈로그 대조 | 카탈로그 주장: Vereda El Tabor, Inzá, Cauca, Caturra·Variedad Colombia, Washed / 로스터리 주장: 카투라 워시드, 라이트 미디엄, 15,000원(적용 중량 미확인)",
+      "next_step": "공식 출처 확보 시 실체·등급 재검토, Huila 동명 농장과 분리 유지",
+      "harvest_months": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "harvest_label": "메인 9~1월 · 미타카 4~6월"
+    },
+    {
+      "id": "gt-san-isidro-chacaya",
+      "major": "🇬🇹 과테말라",
+      "country": "과테말라",
+      "flag": "🇬🇹",
+      "medium": "솔롤라",
+      "minor": "Finca San Isidro Chacaya",
+      "minor_kind": "farm",
+      "region_farm": "Sololá · Santiago Atitlán · San Isidro Chacaya",
+      "farm_station": "Finca San Isidro Chacaya",
+      "altitude_m": "1555~2100",
+      "varieties": "Typica, Caturra, Catuai, Ethiopia, Geisha, Java, Pacamara (ACE 농장 디렉터리)",
+      "processes": "Washed (전통식, ACE 디렉터리)",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇬🇹 과테말라 과테말라 🇬🇹 솔롤라 finca san isidro chacaya farm sololá · santiago atitlán · san isidro chacaya 1555~2100 typica, caturra, catuai, ethiopia, geisha, java, pacamara (ace 농장 디렉터리) washed (전통식, ace 디렉터리) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "farm",
+      "canonical_key": "gt|solola-atitlan|san-isidro-chacaya",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "기관 공식(ACE CoE Farm Directory)",
+      "source_urls": "[1차|기관 공식(ACE)] https://farmdirectory.cupofexcellence.org/listing/2020-guatemala-88-46-4/\n[로스터리|일디오 게이샤] https://1do.co.kr/product/%EC%9D%B4%EB%8B%AC%EC%9D%98-%EC%BB%A4%ED%94%BC-%EA%B2%BC%ED%85%8C%EB%A7%90%EB%9D%BC-%EC%82%B0%EC%9D%B4%EC%8B%9C%EB%93%9C%EB%A1%9C-%EC%B0%A8%EC%B9%B4%EC%95%BC-%EA%B2%8C%EC%9D%B4%EC%83%A4-%EC%9B%8C%EC%8B%9C%EB%93%9C-120g/798/category/1/display/18/\n[로스터리|일디오 카투아이] https://1do.co.kr/product/%EA%B3%BC%ED%85%8C%EB%A7%90%EB%9D%BC-%EC%82%B0%EC%9D%B4%EC%8B%9C%EB%93%9C%EB%A1%9C-%EC%B0%A8%EC%B9%B4%EC%95%BC-%EC%B9%B4%ED%88%AC%EC%95%84%EC%9D%B4-%EB%82%B4%EC%B6%94%EB%9F%B4-%EC%9B%90%EB%91%90%EC%BB%A4%ED%94%BC-200g500g1kg/769/category/1/display/16/",
+      "field_sources": "지역·고도·품종·전통 워시드=ACE CoE Farm Directory 2020 / 내추럴 가공은 로스터리 주장으로 candidate_note 병기",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "6bd5c0c3f4ba9897",
+      "conflict_flag": "",
+      "image_source": "fallback",
+      "alias": "산이시드로 차카야 · San Isidro Chacayá",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "네이버버드 2상품(게이샤 워시드·카투아이 내추럴) 1실체 통합 신규. ACE 단일 기관 출처라 L1.",
+      "candidate_note": "로스터리 주장: 게이샤 워시드 120g 22,000원 / 카투아이 내추럴 15,000원(적용 중량 미확인), 둘 다 라이트 미디엄. 내추럴은 ACE 전통 워시드 표기와 달라 랏 가공으로만 병기, 본 필드 미반영.",
+      "next_step": "농장 공식 출처 확보 시 L2/L3 검토",
+      "harvest_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "harvest_label": "11~4월"
+    },
+    {
+      "id": "et-chelchele",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "게데브",
+      "minor": "Chelchele",
+      "minor_kind": "farm",
+      "region_farm": "Gedeo · Gedeb · Worka Chelchele (Yirgacheffe)",
+      "farm_station": "Chelchele (Gedeb, station unspecified)",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 게데브 chelchele farm gedeo · gedeb · worka chelchele (yirgacheffe) chelchele (gedeb, station unspecified) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "et|gedeb|chelchele",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그·로스터리)",
+      "source_urls": "[발굴단서|Sucafina] https://sucafina.com/na/offerings/yirgacheffe-gedeb-chelichele-gr-1-fully-washed\n[발굴단서|Trabocca] https://www.trabocca.com/our-coffees/ethiopia/yirgacheffe/chelchele/\n[로스터리|일디오] https://1do.co.kr/product/%EC%97%90%ED%8B%B0%EC%98%A4%ED%94%BC%EC%95%84-%EC%98%88%EA%B0%80%EC%B2%B4%ED%94%84-g1-%EC%B2%BC%EC%B2%BC%EB%A0%88-%EC%9B%8C%EC%8B%9C%EB%93%9C-%EC%9B%90%EB%91%90%EC%BB%A4%ED%94%BC-200g500g1kg/795/category/1/display/16/",
+      "field_sources": "카탈로그·로스터리 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "69d630eb1c13f867",
+      "conflict_flag": "CONFLICT: Chelchele 지역 복수 스테이션 혼재(Worka Chelichele/Banko Chelchele 등), 상품에서 스테이션 특정 불가",
+      "image_source": "fallback",
+      "alias": "첼첼레 · Chelchele · Chelichele · Banko Chelchele",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "네이버버드 신규. 제미나이 검토 반영: Worka로 과특정하지 않고 Chelchele 포괄 L1+CONFLICT. 복수 카탈로그는 독립 확인으로 계상하지 않음.",
+      "candidate_note": "워싱스테이션 | 발굴: 일디오 상품(2026-12-31) | 카탈로그 주장: Gedeb, 고도 1,945~1,970m(Sucafina)/1,900~2,200m(Trabocca), JARC·토착종, Fully Washed / 로스터리 주장: Heirloom 워시드 G1, 라이트 미디엄, 13,000원(적용 중량 미확인)",
+      "next_step": "운영 주체·공인 기관 공식 출처 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
+    },
+    {
+      "id": "et-gara-agena",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "시다마",
+      "minor": "Gara Agena Washing Station",
+      "minor_kind": "farm",
+      "region_farm": "Sidama · Bura · Karamo/Keramo · Hayissa Olocho",
+      "farm_station": "Gara Agena Washing Station (Testi)",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 시다마 gara agena washing station farm sidama · bura · karamo/keramo · hayissa olocho gara agena washing station (testi) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "washing_station",
+      "canonical_key": "et|sidama-bura|gara-agena",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(생두사 카탈로그·로스터리)",
+      "source_urls": "[발굴단서|Hacea] https://haceacoffee.com/pages/traceability/gara-agena-washing-station\n[로스터리|KGML] https://kgml.kr/shop-coffeebean/?idx=50",
+      "field_sources": "카탈로그·로스터리 주장은 본 필드에 넣지 않음(발굴 단서 층 규칙)",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "b4903f2d30e2080c",
+      "conflict_flag": "CONFLICT: 기존 et-sidama-bura-haisia(마을 단위)와의 상하위 관계 미정리",
+      "image_source": "fallback",
+      "alias": "부라 아게나 · Agena · Gera Agena",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "네이버버드 신규. 카탈로그로 실체 특정, 운영 주체 공식 프로필 미확보 L1. 기존 et-sidama-bura-haisia와 별개 스테이션.",
+      "candidate_note": "워싱스테이션(Testi 운영 주장) | 발굴: KGML 상품(2026-12-31) | 카탈로그 주장: Bura Karamo, 고도 1,900~2,300m, 74110·74158, 무산소 내추럴 포함 / 로스터리 주장: 시다마 부라 아게나 무산소 내추럴 100g 15,000원, 라이트로스팅",
+      "next_step": "Testi 운영 주체 공식 프로필 확보 시 승격 검토",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
+    },
+    {
+      "id": "et-aricha",
+      "major": "🇪🇹 에티오피아",
+      "country": "에티오피아",
+      "flag": "🇪🇹",
+      "medium": "예가체프",
+      "minor": "Aricha",
+      "minor_kind": "farm",
+      "region_farm": "Gedeo · Yirgacheffe · Aricha",
+      "farm_station": "Aricha (station unspecified)",
+      "altitude_m": "미확인",
+      "varieties": "미확인",
+      "processes": "미확인",
+      "roast_level_default": "미확인",
+      "roast_notes": {
+        "light": "미확인",
+        "medium": "미확인",
+        "medium_dark": "미확인",
+        "dark": "미확인"
+      },
+      "degassing_days_recommended": "미확인",
+      "roast_date_slot": "roast_date",
+      "purpose": "미확인",
+      "search_text": "🇪🇹 에티오피아 에티오피아 🇪🇹 예가체프 aricha farm gedeo · yirgacheffe · aricha aricha (station unspecified) 미확인 미확인 미확인 미확인 미확인 roast_date",
+      "entity_type": "region_community",
+      "canonical_key": "et|gedeo-yirgacheffe|aricha",
+      "verification_status": "L1_UNVERIFIED",
+      "source_tier": "발굴 단서(로스터리)",
+      "source_urls": "[로스터리|오클락커피] https://smartstore.naver.com/main/products/9901223646\n[로스터리|커피창고] https://smartstore.naver.com/main/products/2031248452",
+      "field_sources": "로스터리 주장은 본 필드에 넣지 않음",
+      "last_checked_at": "2026-12-31",
+      "next_check_at": "2027-01-30",
+      "content_hash": "e005df033fc64653",
+      "conflict_flag": "CONFLICT: Aricha 지역 복수 스테이션 혼재, 상품에서 운영 주체 특정 불가. 기존 et-aricha-cherab-na-betesebu와 분리",
+      "image_source": "fallback",
+      "alias": "아리차 · Aricha",
+      "grade_score": "",
+      "source_grade": "",
+      "verify_source": "",
+      "verify_url": "",
+      "verify_note": "네이버버드 신규 포괄 행. 제미나이 검토: 특정 스테이션 연결은 과특정이라 분리 신설 L1+CONFLICT.",
+      "candidate_note": "지역 포괄 | 발굴: 오클락 아리차 워시드 1kg 32,800원 중배전 + 커피창고 아리차 내추럴 400g 19,900원 Heirloom 주장(2026-12-31)",
+      "next_step": "스테이션 특정 근거 확보 시 개별 행 연결·분리",
+      "harvest_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "harvest_label": "10~1월 (고지대 11~1월)"
     }
   ]
 }

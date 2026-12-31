@@ -1,4 +1,8 @@
-/* POUR ARCHIVE 서비스워커 v96 (2026-12-30)
+/* POUR ARCHIVE 서비스워커 v97 (2026-12-31)
+ *  v97 — 2026-12-31 버그 신고 / 문의 (l_bug_report) — 설정 '도움말' 블록 [버그 신고 / 문의] → 인라인 시트 #bugReportModal(내용 · 답장 받을 이메일(선택) · 진단 정보 미리보기) ·
+ *        진단 정보(앱 버전·OS·기기/화면 크기·연결 저울·언어)를 체크박스 없이 항상 본문에 함께 첨부 · BUG_REPORT_WEBHOOK_URL 이 비어 있으면 mailto:oeedd1242@gmail.com fallback,
+ *        URL(Apps Script 웹 앱 /exec)을 넣으면 fetch POST 바로 전송(스크립트 work/v97-prep/bug-report-apps-script.gs · 설치 work/v97-prep/bug-report-setup.md) · 4개 국어 i18n +
+ *        설정 맨 하단 `POUR ARCHIVE · v97`(4개 국어) · 앱 셸 변경 → 캐시 v97-2026-12-31
  *  v96 — 2026-12-30 저울 진단 로그 날짜(MM-DD) 표기 · 샘플 기종(proto) 기록·표시 · 다른 저울 연결 시 이전 기기 로그 초기화(deviceName/protocol 스냅샷) ·
  *        에스프레소 채널링 오판 방어(추출 전 1회성 급등 뒤 유량 0 복귀·무게 수평이면 제외 · 실제 추출 중 6 g/s 이상은 그대로 감지) ·
  *        기록 상세 그래프 우상단 g/s 단위 라벨과 최상단 눈금 숫자 겹침 해소(별도 위쪽 줄) ·
@@ -132,8 +136,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v96-2026-12-30';
-var CACHE_NAME = CACHE_PREFIX + 'v96-2026-12-30';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v97-2026-12-31';
+var CACHE_NAME = CACHE_PREFIX + 'v97-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 8종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

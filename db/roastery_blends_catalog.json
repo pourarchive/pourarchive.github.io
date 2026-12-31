@@ -13,7 +13,7 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 96,
+      "total": 98,
       "by_major": {
         "커피리브레 (Coffee Libre)": 6,
         "나무사이로 (Namusairo)": 5,
@@ -49,19 +49,21 @@
         "Market Lane Coffee (마켓 레인 · 멜버른)": 1,
         "Maruyama Coffee (마루야마 커피 · 나가노 가루이자와)": 1,
         "Tasty Coffee (러시아)": 1,
-        "다운트커피 (DAUNT Coffee · 부산 광안동)": 1
+        "다운트커피 (DAUNT Coffee · 부산 광안동)": 1,
+        "먼스커피 (Months Coffee)": 1,
+        "빈오너스 (Bin Owners)": 1
       },
       "by_roast_group": {
         "라이트": 4,
         "미디엄라이트": 6,
         "미디엄": 21,
-        "미디엄다크": 18,
+        "미디엄다크": 20,
         "다크": 17,
         "미확인": 30
       },
-      "composition_disclosed": 82,
+      "composition_disclosed": 84,
       "by_disclosure_level": {
-        "full_ratio": 40,
+        "full_ratio": 42,
         "undisclosed": 14,
         "partial_other": 3,
         "components_only": 39
@@ -1078,6 +1080,38 @@
           ]
         }
       ]
+    },
+    {
+      "major": "먼스커피 (Months Coffee)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미디엄다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "너티초코 (Nutty Choco)",
+              "id": "months-nutty-choco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "빈오너스 (Bin Owners)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미디엄다크",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "쟐로 (Jalo)",
+              "id": "binowners-jalo"
+            }
+          ]
+        }
+      ]
     }
   ],
   "items": [
@@ -1238,8 +1272,8 @@
       "recommended_use": "에스프레소·라떼 중심",
       "body_acidity_balance": "바디 강 · 산미 낮음 · 단맛 중강",
       "official_url": "https://momos.co.kr/best/?idx=2486",
-      "notes": "모모스커피 공식 판매 페이지의 노트 문장 그대로. 구성(산지·비율)과 배전도는 현재 공식 페이지에 표기가 없어 미확인. 판매 연도별 표기가 크게 달라 참고로만 기록하면 2020년 코스타리카 40·브라질 40·콜롬비아 20 / 2022년 코스타리카 50·브라질 35·과테말라 15 / 2023년 브라질 25·콜롬비아 25·코스타리카 20·엘살바도르 20 외 — 로트·연도별 배합 변동이 큼. 200g/500g/1kg, 200g 15,000원. 리뷰 5,690건(2026-12).",
-      "search_text": "모모스커피 (momos coffee) 미확인 에스 쇼콜라 (s chocolat) false 다크 초콜릿, 묵직함, 깨끗한 단맛, 크림 같은 부드러운 질감 에스프레소·라떼 중심 바디 강 · 산미 낮음 · 단맛 중강 모모스커피 공식 판매 페이지의 노트 문장 그대로. 구성(산지·비율)과 배전도는 현재 공식 페이지에 표기가 없어 미확인. 판매 연도별 표기가 크게 달라 참고로만 기록하면 2020년 코스타리카 40·브라질 40·콜롬비아 20 / 2022년 코스타리카 50·브라질 35·과테말라 15 / 2023년 브라질 25·콜롬비아 25·코스타리카 20·엘살바도르 20 외 — 로트·연도별 배합 변동이 큼. 200g/500g/1kg, 200g 15,000원. 리뷰 5,690건(2026-12)."
+      "notes": "모모스커피 공식 판매 페이지의 노트 문장 그대로. 구성(산지·비율)과 배전도는 현재 공식 페이지에 표기가 없어 미확인. 판매 연도별 표기가 크게 달라 참고로만 기록하면 2020년 코스타리카 40·브라질 40·콜롬비아 20 / 2022년 코스타리카 50·브라질 35·과테말라 15 / 2023년 브라질 25·콜롬비아 25·코스타리카 20·엘살바도르 20 외 — 로트·연도별 배합 변동이 큼. 200g/500g/1kg, 200g 15,000원. 리뷰 5,690건(2026-12). 네이버버드 2026-12-31 주장 병기: 미디엄 다크, 콜롬비아·코스타리카, 200g 15,000원 — 기존 미확인 값 유지.",
+      "search_text": "모모스커피 (momos coffee) 미확인 에스 쇼콜라 (s chocolat) false 다크 초콜릿, 묵직함, 깨끗한 단맛, 크림 같은 부드러운 질감 에스프레소·라떼 중심 바디 강 · 산미 낮음 · 단맛 중강 모모스커피 공식 판매 페이지의 노트 문장 그대로. 구성(산지·비율)과 배전도는 현재 공식 페이지에 표기가 없어 미확인. 판매 연도별 표기가 크게 달라 참고로만 기록하면 2020년 코스타리카 40·브라질 40·콜롬비아 20 / 2022년 코스타리카 50·브라질 35·과테말라 15 / 2023년 브라질 25·콜롬비아 25·코스타리카 20·엘살바도르 20 외 — 로트·연도별 배합 변동이 큼. 200g/500g/1kg, 200g 15,000원. 리뷰 5,690건(2026-12). 네이버버드 2026-12-31 주장 병기: 미디엄 다크, 콜롬비아·코스타리카, 200g 15,000원 — 기존 미확인 값 유지."
     },
     {
       "id": "momos-fruity-bonbon",
@@ -1436,8 +1470,8 @@
       "recommended_use": "에스프레소·라떼",
       "body_acidity_balance": "바디 강 · 산미 약 · 단맛 중강",
       "official_url": "https://terarosa.com/product/detail/?ItemCode=100017",
-      "notes": "자사몰 1kg 48,000원. 공식 상세 페이지는 '다크초콜릿과 부드러운 질감'만 제공하고 구성·배전도를 적지 않아 미확인. 브리프에 있던 '클래식 에스프레소 블렌드'는 2026-12 자사몰 라인업에 없음(에스프레소 블렌드로 대체된 것으로 보이나 공지 미확인).",
-      "search_text": "테라로사 (terarosa) 미확인 에스프레소 블렌드 (espresso blend) false 다크 초콜릿, 부드러운 질감 에스프레소·라떼 바디 강 · 산미 약 · 단맛 중강 자사몰 1kg 48,000원. 공식 상세 페이지는 '다크초콜릿과 부드러운 질감'만 제공하고 구성·배전도를 적지 않아 미확인. 브리프에 있던 '클래식 에스프레소 블렌드'는 2026-12 자사몰 라인업에 없음(에스프레소 블렌드로 대체된 것으로 보이나 공지 미확인)."
+      "notes": "자사몰 1kg 48,000원. 공식 상세 페이지는 '다크초콜릿과 부드러운 질감'만 제공하고 구성·배전도를 적지 않아 미확인. 브리프에 있던 '클래식 에스프레소 블렌드'는 2026-12 자사몰 라인업에 없음(에스프레소 블렌드로 대체된 것으로 보이나 공지 미확인). 네이버버드 2026-12-31 주장 병기: 미디엄 다크, 브라질30·온두라스25·그외45, 1kg 48,000원 — 기존 미확인 값 유지.",
+      "search_text": "테라로사 (terarosa) 미확인 에스프레소 블렌드 (espresso blend) false 다크 초콜릿, 부드러운 질감 에스프레소·라떼 바디 강 · 산미 약 · 단맛 중강 자사몰 1kg 48,000원. 공식 상세 페이지는 '다크초콜릿과 부드러운 질감'만 제공하고 구성·배전도를 적지 않아 미확인. 브리프에 있던 '클래식 에스프레소 블렌드'는 2026-12 자사몰 라인업에 없음(에스프레소 블렌드로 대체된 것으로 보이나 공지 미확인). 네이버버드 2026-12-31 주장 병기: 미디엄 다크, 브라질30·온두라스25·그외45, 1kg 48,000원 — 기존 미확인 값 유지."
     },
     {
       "id": "terarosa-new-year",
@@ -3966,8 +4000,8 @@
       "recommended_use": "미확인",
       "body_acidity_balance": "산미 ●◐○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식)",
       "official_url": "https://www.coffeelibre.kr/product/%EB%B2%84%ED%8B%B0%EA%B3%A0/793/category/1/display/4/",
-      "notes": "13,000원(200g·500g) · 제조일 2026.12.28 표기 · 공식몰 Blend Coffee에 있으나 DB 미등재 블렌드. 1kg 45,000원. 출처: coffeelibre.kr (2026-12-28 확인).",
-      "search_text": "커피리브레 (coffee libre) 미디엄다크 버티고 (vertigo) 중강배전 인도 60% · 콜롬비아 25% · 온두라스 15% (공식) true 초콜릿 · 너트 (chocolate & nuts) — 묵직한 초콜릿과 고소한 너트 (공식) 미확인 산미 ●◐○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식) 13,000원(200g·500g) · 제조일 2026.12.28 표기 · 공식몰 blend coffee에 있으나 db 미등재 블렌드. 1kg 45,000원. 출처: coffeelibre.kr (2026-12-28 확인)."
+      "notes": "13,000원(200g·500g) · 제조일 2026.12.28 표기 · 공식몰 Blend Coffee에 있으나 DB 미등재 블렌드. 1kg 45,000원. 출처: coffeelibre.kr (2026-12-28 확인). 네이버버드 2026-12-31 확인: 200g 13,000원 판매 중, 구성·배전도 기존 값과 일치.",
+      "search_text": "커피리브레 (coffee libre) 미디엄다크 버티고 (vertigo) 중강배전 인도 60% · 콜롬비아 25% · 온두라스 15% (공식) true 초콜릿 · 너트 (chocolate & nuts) — 묵직한 초콜릿과 고소한 너트 (공식) 미확인 산미 ●◐○○○ (1/5) · 단맛 ●●●●○ (4/5) (공식) 13,000원(200g·500g) · 제조일 2026.12.28 표기 · 공식몰 blend coffee에 있으나 db 미등재 블렌드. 1kg 45,000원. 출처: coffeelibre.kr (2026-12-28 확인). 네이버버드 2026-12-31 확인: 200g 13,000원 판매 중, 구성·배전도 기존 값과 일치."
     },
     {
       "id": "libre-dark-libre",
@@ -4840,6 +4874,109 @@
       "official_url": "https://www.stumptowncoffee.com/products/holler-mountain",
       "notes": "유기농 · 12oz/5lb · '홈타운 즐겨찾기'. 출처: stumptowncoffee.com (2026-12-29 확인).",
       "search_text": "stumptown coffee roasters (스텀프타운 · 미국 포틀랜드) 미디엄 holler mountain 미디엄 (2차 featured: medium roasted) 라틴아메리카 + 인도네시아 (유기농 · 2차 percasso) true 시트러스 · 캐러멜 · 베리 잼 (공식) 에스프레소·드립·프렌치프레스 (공식) 미확인 유기농 · 12oz/5lb · '홈타운 즐겨찾기'. 출처: stumptowncoffee.com (2026-12-29 확인)."
+    },
+    {
+      "id": "binowners-jalo",
+      "major": "빈오너스 (Bin Owners)",
+      "medium": "미디엄다크",
+      "minor": "쟐로 (Jalo)",
+      "roastery": "빈오너스 (Bin Owners)",
+      "blend_name": "쟐로 (Jalo)",
+      "roast_level": "미디엄 다크 (로스터리 표기)",
+      "composition": "브라질 다테라 20% · 브라질 옐로우버번 20% · 과테말라 안티구아 30% · 에티오피아 예가체프 아리차 30% (로스터리 표기)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "다테라",
+          "process": "",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "버번",
+          "process": "옐로우",
+          "ratioPct": 20.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "안티구아",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "에티오피아",
+          "region": "",
+          "farm": "예가체프 아리차",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "미확인",
+      "recommended_use": "미확인",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://smartstore.naver.com/main/products/4531364261",
+      "notes": "네이버버드 수집 2026-12-31: 200g 즉시할인가 11,500원(판매가 13,500원), 판매 중. 구성·배전도는 로스터리 상품 표기 기준, 공식 자사몰 대조 미실시.",
+      "search_text": "빈오너스 (bin owners) 미디엄다크 쟐로 (jalo) 미디엄 다크 (로스터리 표기) 브라질 다테라 20% · 브라질 옐로우버번 20% · 과테말라 안티구아 30% · 에티오피아 예가체프 아리차 30% (로스터리 표기) true 미확인 네이버버드 수집 2026-12-31: 200g 즉시할인가 11,500원(판매가 13,500원), 판매 중. 구성·배전도는 로스터리 상품 표기 기준, 공식 자사몰 대조 미실시."
+    },
+    {
+      "id": "months-nutty-choco",
+      "major": "먼스커피 (Months Coffee)",
+      "medium": "미디엄다크",
+      "minor": "너티초코 (Nutty Choco)",
+      "roastery": "먼스커피 (Months Coffee)",
+      "blend_name": "너티초코 (Nutty Choco)",
+      "roast_level": "미디엄 다크 (로스터리 표기)",
+      "composition": "브라질 40% · 과테말라 30% · 콜롬비아 30% (로스터리 표기, 브라질 펄프드 내추럴·과테말라/콜롬비아 워시드)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "브라질",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 40.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "과테말라",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 30.0,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        }
+      ],
+      "disclosure_level": "full_ratio",
+      "tasting_notes": "미확인",
+      "recommended_use": "미확인",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://smartstore.naver.com/main/products/5352554023",
+      "notes": "네이버버드 수집 2026-12-31: 1kg 41,000원, 판매 중. 구성·배전도는 로스터리 상품 표기 기준, 공식 자사몰 대조 미실시.",
+      "search_text": "먼스커피 (months coffee) 미디엄다크 너티초코 (nutty choco) 미디엄 다크 (로스터리 표기) 브라질 40% · 과테말라 30% · 콜롬비아 30% (로스터리 표기, 브라질 펄프드 내추럴·과테말라/콜롬비아 워시드) true 미확인 네이버버드 수집 2026-12-31: 1kg 41,000원, 판매 중. 구성·배전도는 로스터리 상품 표기 기준, 공식 자사몰 대조 미실시."
     }
   ]
 }
