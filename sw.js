@@ -1,4 +1,7 @@
-/* POUR ARCHIVE 서비스워커 v101 (2026-12-31)
+/* POUR ARCHIVE 서비스워커 v102 (2026-12-31)
+ *  v102 — 2026-12-31 개인 블렌딩 카드 평가 노트(.bean-est) 접기/펼치기(기본 접힘 — 헤더 + 1줄 요약, 누르면 5개 섹션 펼침 · openBeanEst 기억) ·
+ *        원두 편집 DB 안내 문구 정본화 `산지 515종 (출처 URL 454)`(검증 218 · 후보 297 제거 · 카탈로그 source_urls 집계) ·
+ *        설정 맨 하단 `POUR ARCHIVE · v102`(4개 국어) · 앱 셸 변경 → 캐시 v102-2026-12-31
  *  v101 — 2026-12-31 디개싱 네이티브 푸시 2회 예약(D-1 하루 전 + D-Day 완료일 당일 · 기기 로컬 시각) ·
  *        설정에 `디게싱 알람 시각`(DB.prefs.degasAlarmTime · HH:MM 24시간 · 기본 09:00 · 4개 국어) 추가 — 변경하면 알람 켠 원두 전체를 새 시각으로 재예약 +
  *        안내 토스트 · 원두 시트 안내 문구도 설정 시각 표시 · 예약 id = 810000 + slot*2 (+1 = D-1) · 지난 시각은 예약 안 함 ·
@@ -151,8 +154,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v101-2026-12-31';
-var CACHE_NAME = CACHE_PREFIX + 'v101-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v102-2026-12-31';
+var CACHE_NAME = CACHE_PREFIX + 'v102-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 8종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
