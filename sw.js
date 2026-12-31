@@ -1,4 +1,8 @@
-/* POUR ARCHIVE 서비스워커 v98 (2026-12-31)
+/* POUR ARCHIVE 서비스워커 v99 (2026-12-31)
+ *  v99 — 2026-12-31 디개싱 네이티브 푸시 알림(@capacitor/local-notifications 9.0.1 · POST_NOTIFICATIONS · channel degas-alerts · 완료일 오전 9시 로컬 알림, 웹 Notification fallback 유지) ·
+ *        추출 기록 상세(.log-body) 하단 버튼 여백(safe-area + 24px 최소) · 원두 카드 `· 20g` 표기 제거(기본 도징 20g 로직은 유지) ·
+ *        버그 신고 웹훅 URL 연결(BUG_REPORT_APP_VERSION v99) · 계산식 5영역(RATIO·FLOW_RATE·PREINFUSION_TIME·ICE_CHILLING_BALL·ROUNDING_CONVERSION) 가드 스모크 회귀 ·
+ *        설정 맨 하단 `POUR ARCHIVE · v99`(4개 국어) · 앱 셸 변경 → 캐시 v99-2026-12-31
  *  v98 — 2026-12-31 무손실 WebP 전환 — 런타임 PNG 231장(측면 카툰 181 · 항공뷰 25 · 홈 18 · 브랜드/아이콘 7) → lossless WebP(exact=True, 픽셀 동일 · 알파 유지) ·
  *        아카(arca 196장)·드리퍼(drippers 18파일) 제외 · 경로 참조 .webp 갱신(GEAR_IMAGES·GEAR_TOP_DIR·DRIPPER_ART·manifest·CORE_ASSETS·head 아이콘) ·
  *        설정 맨 하단 `POUR ARCHIVE · v98`(4개 국어) · 앱 셸 변경 → 캐시 v98-2026-12-31
@@ -139,8 +143,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v98-2026-12-31';
-var CACHE_NAME = CACHE_PREFIX + 'v98-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v99-2026-12-31';
+var CACHE_NAME = CACHE_PREFIX + 'v99-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 8종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
