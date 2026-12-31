@@ -1,4 +1,7 @@
-/* POUR ARCHIVE 서비스워커 v97 (2026-12-31)
+/* POUR ARCHIVE 서비스워커 v98 (2026-12-31)
+ *  v98 — 2026-12-31 무손실 WebP 전환 — 런타임 PNG 231장(측면 카툰 181 · 항공뷰 25 · 홈 18 · 브랜드/아이콘 7) → lossless WebP(exact=True, 픽셀 동일 · 알파 유지) ·
+ *        아카(arca 196장)·드리퍼(drippers 18파일) 제외 · 경로 참조 .webp 갱신(GEAR_IMAGES·GEAR_TOP_DIR·DRIPPER_ART·manifest·CORE_ASSETS·head 아이콘) ·
+ *        설정 맨 하단 `POUR ARCHIVE · v98`(4개 국어) · 앱 셸 변경 → 캐시 v98-2026-12-31
  *  v97 — 2026-12-31 버그 신고 / 문의 (l_bug_report) — 설정 '도움말' 블록 [버그 신고 / 문의] → 인라인 시트 #bugReportModal(내용 · 답장 받을 이메일(선택) · 진단 정보 미리보기) ·
  *        진단 정보(앱 버전·OS·기기/화면 크기·연결 저울·언어)를 체크박스 없이 항상 본문에 함께 첨부 · BUG_REPORT_WEBHOOK_URL 이 비어 있으면 mailto:oeedd1242@gmail.com fallback,
  *        URL(Apps Script 웹 앱 /exec)을 넣으면 fetch POST 바로 전송(스크립트 work/v97-prep/bug-report-apps-script.gs · 설치 work/v97-prep/bug-report-setup.md) · 4개 국어 i18n +
@@ -80,7 +83,7 @@
  *        db/recommended_profiles.json 만 변경(index.html·기능·화면 변동 없음) · 실기기가 새 DB JSON 을 받아오도록 캐시 버전 갱신(v79-2026-12-28)
  *  v78 — 2026-12-28 월요일 새벽 4시 대청소(2회차) — 미사용 JS 함수 3개·상수 1개·미사용 지역변수 3개 + 죽은 CSS 규칙 21줄·혼합 셀렉터 죽은 조항 4개 정리
  *        화면·문구·동작·데이터 변경 없음(DB 카탈로그·localStorage·마이그레이션 그대로) · 실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v78-2026-12-28)
- *  v77 — 2026-12-27 P 로고 보정 — `assets/brand/pour-mask.png` 교체(확정 보정본 pour-mask-clean-fix.png · 482×126 · sha256 872b937a…),
+ *  v77 — 2026-12-27 P 로고 보정 — `assets/brand/pour-mask.webp` 교체(확정 보정본 pour-mask-clean-fix.png · 482×126 · sha256 872b937a…),
  *        인앱 스플래시·헤더 로고가 새 P 자 마스크를 쓰도록 캐시 버전 갱신(v77-2026-12-27) · 안드로이드 스플래시도 같은 마스크로 재생성 · 기능·DB 변동 없음
  *  v76 — 2026-12-27 원두 DB 409종 — 2026-12-27 클레어 공유 엑셀 (3) 승인분 반영: 신규 `br-fazenda-agua-limpa-campos-altos`(L2 · 브라질 세하도 · 고도 1200m · Arara · CoE Brazil 2025 Wet 1위 91.37) 1종,
  *        기존 7건 L2→L1 환원(에티오피아 3 · 브라질 4) · 에티오피아 3종 고도·품종·ACE Farm Directory 출처 보완(et-basha-bekele 2360m · et-mate-matiwos 2225m · et-mitiku-kawiso 1950m)
@@ -99,7 +102,7 @@
  *        에스프레소 PI 초 ↔ 압력 프로파일링 연동 — #rPiSec 입력 시 PI 구간·PI 압력(3 bar)·lateSec 보정·요약 즉시 갱신, 아래 #rPpPiSec 수정 시 위 PI 초 동기화(양방향), 저장 시 r.piSec = pressureProfile.piSec, 추출 화면 압력 곡선 반영
  *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v73-2026-12-26)
  *  v72 — 2026-12-26 일반 칼리타 웨이브 스틸 155 S(kalita-wave-155-s) · 185 S(kalita-wave-185-s) 추가 — 장비 641종(드리퍼 194)
- *        전용 측면 카툰 assets/gear/kalita-wave-s.png 신규(GEAR_SIDE_GROUPS 'kalita-wave-s' — 츠바메/동의 'kalita-wave-metal' 과 분리) · 항공뷰 'kalita-wave' 그룹에 2종 추가
+ *        전용 측면 카툰 assets/gear/kalita-wave-s.webp 신규(GEAR_SIDE_GROUPS 'kalita-wave-s' — 츠바메/동의 'kalita-wave-metal' 과 분리) · 항공뷰 'kalita-wave' 그룹에 2종 추가
  *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v72-2026-12-26)
  *  v71 — 2026-12-26 무기명 간편 회원가입·약관(전문 보기 포함)·설정「내 정보」·계정코드 발행/재발행·복구 카드 PNG 내보내기(오프라인 QR)·로그인/계정코드 복구
  *        실기기가 새 앱 셸을 받도록 캐시 버전 갱신(v71-2026-12-26)
@@ -136,8 +139,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v97-2026-12-31';
-var CACHE_NAME = CACHE_PREFIX + 'v97-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v98-2026-12-31';
+var CACHE_NAME = CACHE_PREFIX + 'v98-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 8종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
@@ -154,7 +157,7 @@ var DB_ASSETS = [
   './db/seasonality_calendar.json'
 ];
 var STATIC_ASSETS = [
-  './assets/brand/icon-192.png', './assets/brand/icon-512.png', './assets/brand/symbol-mask.png', './assets/brand/pour-mask.png', './assets/brand/archive-mask.png', './assets/home/brewing-icon.png',
+  './assets/brand/icon-192.webp', './assets/brand/icon-512.webp', './assets/brand/symbol-mask.webp', './assets/brand/pour-mask.webp', './assets/brand/archive-mask.webp', './assets/home/brewing-icon.webp',
   './assets/skins/paper-grain.svg', './assets/skins/velvet-bg.webp', './assets/skins/velvet-bg-landscape.webp', './assets/skins/neon-bg.webp', './assets/skins/neon-bg-landscape.webp',
   './assets/skins/xmas-knit-bg.webp', './assets/skins/xmas-knit-bg-landscape.webp',
   './assets/skins/xmas-snow-tl.webp', './assets/skins/xmas-snow-tr.webp', './assets/skins/xmas-frost-bl.webp', './assets/skins/xmas-frost-br.webp',
@@ -167,7 +170,7 @@ var STATIC_ASSETS = [
   './assets/skins/sheep-corner-tl.webp', './assets/skins/sheep-corner-tr.webp', './assets/skins/sheep-corner-bl.webp', './assets/skins/sheep-corner-br.webp',
   './assets/skins/sheep-lamb.webp', './assets/skins/sheep-cluster.webp', './assets/skins/sheep-brew.webp', './assets/skins/sheep-splash.webp', './assets/skins/sheep-meihua.webp', './assets/skins/sheep-cloud-gold.webp', './assets/skins/sheep-cloud-red.webp', './assets/skins/sheep-flower.webp',
   /* v59 — 항공뷰 신규 3종(칼리타 웨이브 · 하리오 V60 알파 · UFO 세라믹). 나머지 항공뷰는 cacheFirst 런타임 캐시 */
-  './assets/gear-top/kalita-wave.png', './assets/gear-top/hario-alpha.png', './assets/gear-top/ufo-ceramic.png',
+  './assets/gear-top/kalita-wave.webp', './assets/gear-top/hario-alpha.webp', './assets/gear-top/ufo-ceramic.webp',
   /* v91 — 아카(ARCA) 시메지 49종 PNG 196장(128×128 · P01~P49 × 4단계) · 오프라인 캐시 */
   './assets/arca/P01/P01_01_ready.png', './assets/arca/P01/P01_02_prep.png', './assets/arca/P01/P01_03_move.png', './assets/arca/P01/P01_04_target.png',
   './assets/arca/P02/P02_01_ready.png', './assets/arca/P02/P02_02_prep.png', './assets/arca/P02/P02_03_move.png', './assets/arca/P02/P02_04_target.png',
