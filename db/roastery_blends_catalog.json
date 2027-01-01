@@ -13,7 +13,7 @@
       "minor": "소분류 — blend_name(블렌딩명)"
     },
     "counts": {
-      "total": 98,
+      "total": 99,
       "by_major": {
         "커피리브레 (Coffee Libre)": 6,
         "나무사이로 (Namusairo)": 5,
@@ -51,7 +51,8 @@
         "Tasty Coffee (러시아)": 1,
         "다운트커피 (DAUNT Coffee · 부산 광안동)": 1,
         "먼스커피 (Months Coffee)": 1,
-        "빈오너스 (Bin Owners)": 1
+        "빈오너스 (Bin Owners)": 1,
+        "시그니쳐 로스터스 (Signature Roasters)": 1
       },
       "by_roast_group": {
         "라이트": 4,
@@ -59,13 +60,13 @@
         "미디엄": 21,
         "미디엄다크": 20,
         "다크": 17,
-        "미확인": 30
+        "미확인": 31
       },
-      "composition_disclosed": 84,
+      "composition_disclosed": 85,
       "by_disclosure_level": {
         "full_ratio": 42,
         "undisclosed": 14,
-        "partial_other": 3,
+        "partial_other": 4,
         "components_only": 39
       }
     },
@@ -1108,6 +1109,22 @@
             {
               "minor": "쟐로 (Jalo)",
               "id": "binowners-jalo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "major": "시그니쳐 로스터스 (Signature Roasters)",
+      "count": 1,
+      "mediums": [
+        {
+          "medium": "미확인",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "디카페인 시그니쳐 셀렉션 (Decaf Signature Selection)",
+              "id": "signature-decaf-selection"
             }
           ]
         }
@@ -4977,6 +4994,53 @@
       "official_url": "https://smartstore.naver.com/main/products/5352554023",
       "notes": "네이버버드 수집 2026-12-31: 1kg 41,000원, 판매 중. 구성·배전도는 로스터리 상품 표기 기준, 공식 자사몰 대조 미실시.",
       "search_text": "먼스커피 (months coffee) 미디엄다크 너티초코 (nutty choco) 미디엄 다크 (로스터리 표기) 브라질 40% · 과테말라 30% · 콜롬비아 30% (로스터리 표기, 브라질 펄프드 내추럴·과테말라/콜롬비아 워시드) true 미확인 네이버버드 수집 2026-12-31: 1kg 41,000원, 판매 중. 구성·배전도는 로스터리 상품 표기 기준, 공식 자사몰 대조 미실시."
+    },
+    {
+      "id": "signature-decaf-selection",
+      "major": "시그니쳐 로스터스 (Signature Roasters)",
+      "medium": "미확인",
+      "minor": "디카페인 시그니쳐 셀렉션 (Decaf Signature Selection)",
+      "roastery": "시그니쳐 로스터스 (Signature Roasters)",
+      "blend_name": "디카페인 시그니쳐 셀렉션 (Decaf Signature Selection)",
+      "roast_level": "미확인 (로스터리 표기: 텍스쳐와 비슷한 로스팅 포인트, 라이트하게 로스팅)",
+      "composition": "콜롬비아 카스티요·콜롬비아·카투라 100% (로스터리 공식 표기, 천연 EA 디카페인)",
+      "composition_disclosed": true,
+      "components": [
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "카스티요",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "farm_text"
+        },
+        {
+          "country": "콜롬비아",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": null,
+          "labelRaw": "",
+          "matchLevel": "country_only"
+        },
+        {
+          "country": "",
+          "region": "",
+          "farm": "",
+          "process": "",
+          "ratioPct": 100.0,
+          "labelRaw": "카투라",
+          "matchLevel": "other"
+        }
+      ],
+      "disclosure_level": "partial_other",
+      "tasting_notes": "바닐라빈, 시럽 질감, 캐러멜, 브라운 슈가 (로스터리 표기)",
+      "recommended_use": "에스프레소·필터 (로스터리 추출가이드 표기)",
+      "body_acidity_balance": "미확인",
+      "official_url": "https://signatureroasters.com/singleorigin/?idx=124",
+      "notes": "2027-01-01 네이버 추가분: 입력 상품명 \"브라질 디카페인 시그니쳐 셀렉션\" 표시가 18,000원(옵션 필요, 판매 중). 그러나 로스터리 공식 상품은 콜롬비아 구성 디카페인으로 표기돼 산지 표기 충돌. 입력의 브라질 표기는 alias성 주장으로만 기록하고 구성은 로스터리 공식 표기 기준. 공식 대조: https://signatureroasters.imweb.me/shop_view/?idx=4",
+      "search_text": "시그니쳐 로스터스 (signature roasters) 미확인 디카페인 시그니쳐 셀렉션 (decaf signature selection) 미확인 (로스터리 표기: 텍스쳐와 비슷한 로스팅 포인트, 라이트하게 로스팅) 콜롬비아 카스티요·콜롬비아·카투라 100% (로스터리 공식 표기, 천연 ea 디카페인) true 바닐라빈, 시럽 질감, 캐러멜, 브라운 슈가 (로스터리 표기) 에스프레소·필터 (로스터리 추출가이드 표기) 2027-01-01 네이버 추가분: 입력 상품명 \"브라질 디카페인 시그니쳐 셀렉션\" 표시가 18,000원(옵션 필요, 판매 중). 그러나 로스터리 공식 상품은 콜롬비아 구성 디카페인으로 표기돼 산지 표기 충돌. 입력의 브라질 표기는 alias성 주장으로만 기록하고 구성은 로스터리 공식 표기 기준. 공식 대조: https://signatureroasters.imweb.me/shop_view/?idx=4"
     }
   ]
 }

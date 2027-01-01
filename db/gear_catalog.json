@@ -17,19 +17,19 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 739,
+      "total": 747,
       "by_major": {
         "드리퍼": 204,
-        "침출장비": 48,
-        "그라인더": 178,
-        "수동머신": 67,
+        "침출장비": 50,
+        "그라인더": 181,
+        "수동머신": 68,
         "바스켓": 48,
         "저울": 23,
         "탬퍼": 38,
-        "분배기/WDT": 36,
+        "분배기/WDT": 37,
         "도징/퍽스크린": 32,
         "포터필터": 10,
-        "케틀": 17,
+        "케틀": 18,
         "기타도구": 38
       }
     },
@@ -1425,7 +1425,7 @@
     },
     {
       "major": "침출장비",
-      "count": 48,
+      "count": 50,
       "mediums": [
         {
           "medium": "AeroPress",
@@ -1518,6 +1518,24 @@
           ]
         },
         {
+          "medium": "MHW-3BOMBER",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "쓰리바머 커피 바로 아이스 드리퍼 600ml (MHW-3BOMBER Coffee Baro Ice Dripper Cold Drip Coffee Maker)",
+              "id": "mhw-3bomber-coffee-baro-ice-dripper"
+            },
+            {
+              "minor": "쓰리바머 프레시 아이스 드리퍼 (MHW-3BOMBER Fresh Ice Dripper Cold Drip Coffee Maker)",
+              "id": "mhw-3bomber-fresh-ice-dripper"
+            },
+            {
+              "minor": "MHW-3BOMBER 트와일라잇 사이폰 (MHW-3BOMBER Twilight Siphon Coffee Maker)",
+              "id": "mhw-3bomber-twilight-siphon-coffee-maker"
+            }
+          ]
+        },
+        {
           "medium": "NextLevel",
           "count": 3,
           "minors": [
@@ -1568,6 +1586,20 @@
           ]
         },
         {
+          "medium": "Fellow",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "펠로우 에이든 프리시전 커피 메이커 (Fellow Aiden Precision Coffee Maker)",
+              "id": "fellow-aiden"
+            },
+            {
+              "minor": "펠로우 클라라 프렌치프레스 (Fellow Clara French Press)",
+              "id": "fellow-clara-french-press"
+            }
+          ]
+        },
+        {
           "medium": "GOAT STORY",
           "count": 2,
           "minors": [
@@ -1578,20 +1610,6 @@
             {
               "minor": "고트 스토리 GINA Smart",
               "id": "goat-story-gina-smart"
-            }
-          ]
-        },
-        {
-          "medium": "MHW-3BOMBER",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "쓰리바머 커피 바로 아이스 드리퍼 600ml (MHW-3BOMBER Coffee Baro Ice Dripper Cold Drip Coffee Maker)",
-              "id": "mhw-3bomber-coffee-baro-ice-dripper"
-            },
-            {
-              "minor": "쓰리바머 프레시 아이스 드리퍼 (MHW-3BOMBER Fresh Ice Dripper Cold Drip Coffee Maker)",
-              "id": "mhw-3bomber-fresh-ice-dripper"
             }
           ]
         },
@@ -1680,16 +1698,6 @@
           ]
         },
         {
-          "medium": "Fellow",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "펠로우 에이든 프리시전 커피 메이커 (Fellow Aiden Precision Coffee Maker)",
-              "id": "fellow-aiden"
-            }
-          ]
-        },
-        {
           "medium": "Mazelab",
           "count": 1,
           "minors": [
@@ -1773,11 +1781,11 @@
     },
     {
       "major": "그라인더",
-      "count": 178,
+      "count": 181,
       "mediums": [
         {
           "medium": "TIMEMORE",
-          "count": 17,
+          "count": 18,
           "minors": [
             {
               "minor": "타임모어 휘리 01S (Timemore Whirly 01S)",
@@ -1846,6 +1854,10 @@
             {
               "minor": "타임모어 체스트넛 C6 (TIMEMORE Chestnut C6)",
               "id": "timemore-chestnut-c6"
+            },
+            {
+              "minor": "타임모어 브릭스 01s (TIMEMORE Bricks 01s)",
+              "id": "timemore-bricks-01s"
             }
           ]
         },
@@ -2068,6 +2080,40 @@
           ]
         },
         {
+          "medium": "Ceado",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "체아도 E37S (Ceado E37S)",
+              "id": "ceado-e37s"
+            },
+            {
+              "minor": "체아도 라이프 X 터치 (Ceado Life X Touch)",
+              "id": "ceado-life-x-touch"
+            },
+            {
+              "minor": "체아도 E6C 카멜레온 (Ceado E6C Chameleon)",
+              "id": "ceado-e6c-chameleon"
+            },
+            {
+              "minor": "체아도 E37SD 싱글도즈 (Ceado E37SD Single Dose)",
+              "id": "ceado-e37sd"
+            },
+            {
+              "minor": "체아도 라이프 WAM (Ceado Life WAM — 체중 계량)",
+              "id": "ceado-life-wam"
+            },
+            {
+              "minor": "체아도 E37Z-Hero (Ceado E37Z-Hero)",
+              "id": "ceado-e37z-hero"
+            },
+            {
+              "minor": "체아도 E5SD (Ceado E5SD)",
+              "id": "ceado-e5sd"
+            }
+          ]
+        },
+        {
           "medium": "KINGrinder",
           "count": 7,
           "minors": [
@@ -2102,6 +2148,40 @@
           ]
         },
         {
+          "medium": "Option-O",
+          "count": 7,
+          "minors": [
+            {
+              "minor": "옵션오 라곰 P64 (Option-O LAGOM P64)",
+              "id": "option-o-lagom-p64"
+            },
+            {
+              "minor": "옵션오 라곰 P100 (Option-O LAGOM P100)",
+              "id": "option-o-lagom-p100"
+            },
+            {
+              "minor": "옵션오 라곰 미니 2 (Option-O LAGOM mini 2)",
+              "id": "option-o-lagom-mini-2"
+            },
+            {
+              "minor": "옵션오 라곰 카사 (Option-O LAGOM Casa)",
+              "id": "option-o-lagom-casa"
+            },
+            {
+              "minor": "옵션오 라곰 P80 (Option-O LAGOM P80)",
+              "id": "option-o-lagom-p80"
+            },
+            {
+              "minor": "옵션오 라곰 01 (Option-O LAGOM 01)",
+              "id": "option-o-lagom-01"
+            },
+            {
+              "minor": "옵션오 라곰 GDS (Option-O LAGOM GDS)",
+              "id": "option-o-lagom-gds"
+            }
+          ]
+        },
+        {
           "medium": "Baratza",
           "count": 6,
           "minors": [
@@ -2128,36 +2208,6 @@
             {
               "minor": "바라짜 앙코르 ESP 프로 (Baratza Encore ESP Pro)",
               "id": "baratza-encore-esp-pro"
-            }
-          ]
-        },
-        {
-          "medium": "Ceado",
-          "count": 6,
-          "minors": [
-            {
-              "minor": "체아도 E37S (Ceado E37S)",
-              "id": "ceado-e37s"
-            },
-            {
-              "minor": "체아도 라이프 X 터치 (Ceado Life X Touch)",
-              "id": "ceado-life-x-touch"
-            },
-            {
-              "minor": "체아도 E6C 카멜레온 (Ceado E6C Chameleon)",
-              "id": "ceado-e6c-chameleon"
-            },
-            {
-              "minor": "체아도 E37SD 싱글도즈 (Ceado E37SD Single Dose)",
-              "id": "ceado-e37sd"
-            },
-            {
-              "minor": "체아도 라이프 WAM (Ceado Life WAM — 체중 계량)",
-              "id": "ceado-life-wam"
-            },
-            {
-              "minor": "체아도 E37Z-Hero (Ceado E37Z-Hero)",
-              "id": "ceado-e37z-hero"
             }
           ]
         },
@@ -2218,36 +2268,6 @@
             {
               "minor": "하리오 일렉트릭 커피 그라인더 시즈카 (HARIO Electric Coffee Grinder SHIZUKA)",
               "id": "hario-electric-grinder-shizuka"
-            }
-          ]
-        },
-        {
-          "medium": "Option-O",
-          "count": 6,
-          "minors": [
-            {
-              "minor": "옵션오 라곰 P64 (Option-O LAGOM P64)",
-              "id": "option-o-lagom-p64"
-            },
-            {
-              "minor": "옵션오 라곰 P100 (Option-O LAGOM P100)",
-              "id": "option-o-lagom-p100"
-            },
-            {
-              "minor": "옵션오 라곰 미니 2 (Option-O LAGOM mini 2)",
-              "id": "option-o-lagom-mini-2"
-            },
-            {
-              "minor": "옵션오 라곰 카사 (Option-O LAGOM Casa)",
-              "id": "option-o-lagom-casa"
-            },
-            {
-              "minor": "옵션오 라곰 P80 (Option-O LAGOM P80)",
-              "id": "option-o-lagom-p80"
-            },
-            {
-              "minor": "옵션오 라곰 01 (Option-O LAGOM 01)",
-              "id": "option-o-lagom-01"
             }
           ]
         },
@@ -2791,7 +2811,7 @@
     },
     {
       "major": "수동머신",
-      "count": 67,
+      "count": 68,
       "mediums": [
         {
           "medium": "Flair Espresso",
@@ -3130,6 +3150,16 @@
             {
               "minor": "키스 반 더 베스텐 스피리텔로 (Kees van der Westen Spiritello)",
               "id": "kees-van-der-westen-spiritello"
+            }
+          ]
+        },
+        {
+          "medium": "MHW-3BOMBER",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "MHW-3BOMBER X-press58 (MHW-3BOMBER X-press58)",
+              "id": "mhw-3bomber-x-press58"
             }
           ]
         },
@@ -3921,7 +3951,7 @@
     },
     {
       "major": "분배기/WDT",
-      "count": 36,
+      "count": 37,
       "mediums": [
         {
           "medium": "IKAPE",
@@ -3959,7 +3989,7 @@
         },
         {
           "medium": "MHW-3BOMBER",
-          "count": 6,
+          "count": 7,
           "minors": [
             {
               "minor": "쓰리바머 CD 시리즈 디스트리뷰터 58.35mm (CD Series Coffee Distributor)",
@@ -3984,6 +4014,10 @@
             {
               "minor": "쓰리바머 라이트닝 니들 디스트리뷰터 WDT 2.0 (Lightning Needle Distributor)",
               "id": "mhw-lightning-wdt-2"
+            },
+            {
+              "minor": "MHW-3BOMBER 팔콘 그래비티 디스트리뷰터 (MHW-3BOMBER Falcon Gravity Distributor)",
+              "id": "mhw-3bomber-falcon-gravity-distributor"
             }
           ]
         },
@@ -4401,8 +4435,30 @@
     },
     {
       "major": "케틀",
-      "count": 17,
+      "count": 18,
       "mediums": [
+        {
+          "medium": "Fellow",
+          "count": 4,
+          "minors": [
+            {
+              "minor": "펠로우 스태그 EKG 전기 케틀 0.9L (Fellow Stagg EKG)",
+              "id": "fellow-stagg-ekg"
+            },
+            {
+              "minor": "펠로우 스태그 EKG 프로 전기 케틀 0.9L (Fellow Stagg EKG Pro)",
+              "id": "fellow-stagg-ekg-pro"
+            },
+            {
+              "minor": "펠로우 코르보 EKG Pro (Fellow Corvo EKG Pro)",
+              "id": "fellow-corvo-ekg-pro"
+            },
+            {
+              "minor": "펠로우 클라이드 전기케틀 (Fellow Clyde Electric Kettle)",
+              "id": "fellow-clyde-electric-kettle"
+            }
+          ]
+        },
         {
           "medium": "Bincoo",
           "count": 3,
@@ -4418,24 +4474,6 @@
             {
               "minor": "빙쿠 E1K 스마트 온도조절 구즈넥 케틀 1L (Bincoo E1K)",
               "id": "bincoo-e1k-kettle"
-            }
-          ]
-        },
-        {
-          "medium": "Fellow",
-          "count": 3,
-          "minors": [
-            {
-              "minor": "펠로우 스태그 EKG 전기 케틀 0.9L (Fellow Stagg EKG)",
-              "id": "fellow-stagg-ekg"
-            },
-            {
-              "minor": "펠로우 스태그 EKG 프로 전기 케틀 0.9L (Fellow Stagg EKG Pro)",
-              "id": "fellow-stagg-ekg-pro"
-            },
-            {
-              "minor": "펠로우 코르보 EKG Pro (Fellow Corvo EKG Pro)",
-              "id": "fellow-corvo-ekg-pro"
             }
           ]
         },
@@ -13275,6 +13313,68 @@
       "owned": false,
       "app_default": false,
       "search_text": "침출장비 oxo 옥소 래피드 브루어 (oxo rapid brewer) rapid brewer (수동 가압 농축 · rainmaker 샤워헤드 · 스테인리스 내장 필터·탬퍼 · tritan renew 챔버·카라페) rapid brewer (sku 8722500) 미확인 8.7 × 3.4 × 3.3 in · 1.27 lbs · 약 5 oz 물로 농축 1~3잔 tritan renew(50% 재활용) 챔버·카라페 · 스테인리스 필터·탬퍼 스테인리스 내장 필터 (종이 필터 불필요) 수동 펌프 가압 농축 추출 (핫 약 2분 / 콜드 약 5분) · rainmaker 샤워헤드 균등 급수 가압·포터블 침출 브루어 oxo 공식 2026-12-31 확인: us$44.99 · 5분 이내 농축 커피 1~3잔 · 스테인리스 내장 필터·탬퍼·rainmaker 샤워헤드 · tritan renew(50% 재활용) · 핫 2분/콜드 5분 · 1.27 lbs · 8.7×3.4×3.3in · 펌프 외 식세기 가능 · 실사용 크로스체크 미확인. 출처: oxo.com/rapid-brewer.html."
+    },
+    {
+      "id": "fellow-clara-french-press",
+      "major": "침출장비",
+      "medium": "Fellow",
+      "minor": "펠로우 클라라 프렌치프레스 (Fellow Clara French Press)",
+      "name": "펠로우 클라라 프렌치프레스 (Fellow Clara French Press)",
+      "category": "침출장비",
+      "brand": "Fellow",
+      "generation_variant": "Clara French Press (이중벽 진공 단열 · 강화 메시 필터 · 24 oz · 스테인리스 바디·필터 · 논스틱 PTFE 내부 코팅)",
+      "model_code": "Clara French Press",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "24 oz (약 710mL)",
+      "material": "스테인리스 바디·필터 · BPA-free 플라스틱 뚜껑·핸들 · PFOA-free PTFE 논스틱 내부 코팅 (월넛 우드 옵션)",
+      "compatible_filters": "강화 메시 필터 내장 (메시 필터만 식세기 가능)",
+      "flow_profile": "침출식(프렌치프레스) — 비율선까지 채우고 교반 스틱으로 젓고 플런지 · 전 방향 푸어",
+      "shape": "프렌치프레스",
+      "angle_deg": "미확인",
+      "compatibility": "미확인",
+      "notes": "Fellow 공식 2027-01-01 확인: Clara French Press · US$99.95 · 24 oz · 이중벽 진공 단열 · 강화 메시 필터 · 스테인리스 바디·필터, BPA-free 플라스틱 뚜껑·핸들, PFOA-free PTFE 논스틱 내부 코팅 · 교반 스틱 포함 · 전 방향 푸어 · 월넛 우드 옵션 · 메시 필터만 식세기 가능 · 실사용 크로스체크 미확인. ⚠ 엑셀 대분류 \"드리퍼/침출기\" → 앱 대분류 침출장비 · 출처: fellowproducts.com/collections/pairs-well-with-clyde-electric-kettle/products/clara-french-press.",
+      "img_side_slot": "assets/db/drippers/fellow-clara-french-press_side.png",
+      "img_top_slot": "assets/db/drippers/fellow-clara-french-press_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/fellow-clara-french-press_side.png",
+        "top": "assets/db/drippers/fellow-clara-french-press_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 fellow 펠로우 클라라 프렌치프레스 (fellow clara french press) clara french press (이중벽 진공 단열 · 강화 메시 필터 · 24 oz · 스테인리스 바디·필터 · 논스틱 ptfe 내부 코팅) clara french press 미확인 24 oz (약 710ml) 스테인리스 바디·필터 · bpa-free 플라스틱 뚜껑·핸들 · pfoa-free ptfe 논스틱 내부 코팅 (월넛 우드 옵션) 강화 메시 필터 내장 (메시 필터만 식세기 가능) 침출식(프렌치프레스) — 비율선까지 채우고 교반 스틱으로 젓고 플런지 · 전 방향 푸어 프렌치프레스 fellow 공식 2027-01-01 확인: clara french press · us$99.95 · 24 oz · 이중벽 진공 단열 · 강화 메시 필터 · 스테인리스 바디·필터, bpa-free 플라스틱 뚜껑·핸들, pfoa-free ptfe 논스틱 내부 코팅 · 교반 스틱 포함 · 전 방향 푸어 · 월넛 우드 옵션 · 메시 필터만 식세기 가능 · 실사용 크로스체크 미확인. ⚠ 엑셀 대분류 \"드리퍼/침출기\" → 앱 대분류 침출장비 · 출처: fellowproducts.com/collections/pairs-well-with-clyde-electric-kettle/products/clara-french-press."
+    },
+    {
+      "id": "mhw-3bomber-twilight-siphon-coffee-maker",
+      "major": "침출장비",
+      "medium": "MHW-3BOMBER",
+      "minor": "MHW-3BOMBER 트와일라잇 사이폰 (MHW-3BOMBER Twilight Siphon Coffee Maker)",
+      "name": "MHW-3BOMBER 트와일라잇 사이폰 (MHW-3BOMBER Twilight Siphon Coffee Maker)",
+      "category": "침출장비",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "Twilight Siphon Coffee Maker (Yu’en Zhang 협업 · 130° 외향 곡선 핸들 · 분리형 메탈 필터 + 전용 필터지 · 필터 클로드/페이퍼 겸용)",
+      "model_code": "Twilight Siphon Coffee Maker",
+      "colors": [],
+      "colors_text": "미확인",
+      "spec_size": "미확인",
+      "material": "미확인",
+      "compatible_filters": "분리형 메탈 필터 + 전용 필터지 (필터 클로드식·페이퍼 모드 겸용)",
+      "flow_profile": "사이폰(진공 침출) — 스프링 클로로 유리 상단에 필터 고정 · 나사형 노브로 필터 분해 세척",
+      "shape": "사이폰",
+      "angle_deg": "미확인",
+      "compatibility": "미확인",
+      "notes": "MHW-3BOMBER 공식 2027-01-01 확인(블로그): Twilight Siphon Coffee Maker(Yu’en Zhang 협업) · 130° 외향 곡선 핸들(직각 90° 대비 그립 공간 확대·화상 위험 완화) · 분리형 메탈 필터 + 전용 필터지(클로드/페이퍼 모드 선택) · 스프링 클로로 유리관 입구에 필터 고정 · 나사형 노브 필터 분해 세척 · 용량·가격 공식 페이지 텍스트 미표기(\"출시 예정\" 표기도 미확인) · 실사용 크로스체크 미확인. ⚠ 엑셀 대분류 \"드리퍼/침출기\" → 앱 대분류 침출장비 · 출처: mhw3bomber.com/blogs/blog/twilight-siphon-coffee-maker-by-mhw-3bomber-yu-en-zhang (bomb3rglobal.com 리다이렉트).",
+      "img_side_slot": "assets/db/drippers/mhw-3bomber-twilight-siphon-coffee-maker_side.png",
+      "img_top_slot": "assets/db/drippers/mhw-3bomber-twilight-siphon-coffee-maker_top.png",
+      "switch_compat": {"status":"미확인"},
+      "images": {
+        "side": "assets/db/drippers/mhw-3bomber-twilight-siphon-coffee-maker_side.png",
+        "top": "assets/db/drippers/mhw-3bomber-twilight-siphon-coffee-maker_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "침출장비 mhw-3bomber mhw-3bomber 트와일라잇 사이폰 (mhw-3bomber twilight siphon coffee maker) twilight siphon coffee maker (yu’en zhang 협업 · 130° 외향 곡선 핸들 · 분리형 메탈 필터 + 전용 필터지 · 필터 클로드/페이퍼 겸용) twilight siphon coffee maker 미확인 분리형 메탈 필터 + 전용 필터지 (필터 클로드식·페이퍼 모드 겸용) 사이폰(진공 침출) — 스프링 클로로 유리 상단에 필터 고정 · 나사형 노브로 필터 분해 세척 사이폰 mhw-3bomber 공식 2027-01-01 확인(블로그): twilight siphon coffee maker(yu’en zhang 협업) · 130° 외향 곡선 핸들(직각 90° 대비 그립 공간 확대·화상 위험 완화) · 분리형 메탈 필터 + 전용 필터지(클로드/페이퍼 모드 선택) · 스프링 클로로 유리관 입구에 필터 고정 · 나사형 노브 필터 분해 세척 · 용량·가격 공식 페이지 텍스트 미표기(\"출시 예정\" 표기도 미확인) · 실사용 크로스체크 미확인. ⚠ 엑셀 대분류 \"드리퍼/침출기\" → 앱 대분류 침출장비 · 출처: mhw3bomber.com/blogs/blog/twilight-siphon-coffee-maker-by-mhw-3bomber-yu-en-zhang (bomb3rglobal.com 리다이렉트)."
     },
     {
       "id": "mahlkonig-x64-sd",
@@ -24193,6 +24293,183 @@
       "search_text": "그라인더 ceado 체아도 e37z-hero (ceado e37z-hero) e37z-hero (83mm dlc 블라인드 플랫 버 · 45° 경사 챔버 · quick set gear unlock 무단계 · z-hero station 가변 rpm) e37z-hero 미확인 전동 플랫 83mm dlc 코팅 블라인드 (무나사) dlc 코팅 강철 버 · dlc 코팅 챔버 무단계 (quick set gear unlock 웜기어 · infinitesimal stepless) 외부 다이얼 미확인(무단계 · 공식 μm·총 회전수 미확인) 미확인 (공식: 에스프레소~필터 대응만 명시 · 방식별 수치표 없음) 없음 ceado 공식 2026-12-31 확인: 83mm dlc 블라인드 플랫 버(무나사) · 45° 경사 dlc 코팅 챔버 · quick set gear unlock 무단계 · z-hero station rpm 600~1,500(50/60hz) · 740w · 220~240v · 22.0kg · 215×355×400mm · 가격 공식 페이지 미표기 · 실사용 크로스체크 미확인. ⚠ 엑셀 url 404 → 공식 현재 페이지로 교체 · 엑셀 19.5kg → 공식 22.0kg. 출처: ceado.com/en/products/professional-single-dose-coffee-grinder-e37z-hero/. 0 1 미검증 공식 페이지 확인(83mm dlc 블라인드 버 · 45° 챔버 · 무단계 · rpm 600~1,500 · 740w · 22.0kg). 방식별 수치표 없음 → 7단계 미확인. 엑셀 url 404 → 공식 url 교체, 엑셀 19.5kg → 공식 22.0kg. 2026-12-31 false"
     },
     {
+      "id": "ceado-e5sd",
+      "major": "그라인더",
+      "medium": "Ceado",
+      "minor": "체아도 E5SD (Ceado E5SD)",
+      "name": "체아도 E5SD (Ceado E5SD)",
+      "category": "그라인더",
+      "brand": "Ceado",
+      "generation_variant": "E5SD (싱글도징 · 64mm 플랫 Opalglide SD 버 · 300W · 1380/1650rpm · 제로 리텐션 벨로우즈 · 마이크로메트릭 무단계 조절)",
+      "model_code": "E5SD",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 64mm Opalglide SD",
+      "material": "미확인",
+      "step_unit": "무단계 (마이크로메트릭 Steady Lock · 클릭 없음)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(무단계 · 클릭당 μm 해당 없음)",
+      "espresso_range": "미확인 (공식 권장 분쇄도 표 미확인 · 무단계)",
+      "brew_range": "미확인 (공식 권장 분쇄도 표 미확인 · 무단계)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Ceado 공식 비교표 PDF(2025-09 게시) — 64mm 플랫 Opalglide SD 버 · 300W · 1380/1650rpm · 싱글도징 제로 리텐션 벨로우즈 · 마이크로메트릭 무단계(Steady Lock)만 명시, 방식별 권장 분쇄도 표 없음.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/ceado-e5sd_side.png",
+      "notes": "Ceado 공식 2027-01-01 확인(공식 비교표 PDF, 2025-09 게시): E5SD 싱글도징 · 64mm 플랫 Opalglide SD 버 · 300W · 1380/1650rpm · 제로 리텐션 벨로우즈 · 마이크로메트릭 무단계(Steady Lock) · 가격 공식 페이지 미표기 · 실사용 크로스체크: Whole Latte Love(ceado-e5sd-single-dose-coffee-grinder) · 출처: ceado.com/wp-content/uploads/2025/09/comparativa-coffee-grinfers-e37z-barista.pdf.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 비교표 PDF 확인(64mm 플랫 Opalglide SD 버 · 300W · 1380/1650rpm · 싱글도징 · 무단계). 방식별 권장 분쇄도 표 없음 → 7단계 미확인. 공식 URL이 제품 페이지가 아닌 비교표 PDF.",
+      "modified_date": "2027-01-01",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (공식 권장 분쇄도 표 미확인 · 무단계)","brew_range":"미확인 (공식 권장 분쇄도 표 미확인 · 무단계)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 마이크로메트릭 무단계(Steady Lock)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.ceado.com/wp-content/uploads/2025/09/comparativa-coffee-grinfers-e37z-barista.pdf","domain":"www.ceado.com","kind":"제조사 공식","source":"Ceado E5SD"},{"url":"https://www.wholelattelove.com/products/ceado-e5sd-single-dose-coffee-grinder","domain":"www.wholelattelove.com","kind":"실사용 크로스체크","source":"Whole Latte Love"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/ceado-e5sd_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 ceado 체아도 e5sd (ceado e5sd) e5sd (싱글도징 · 64mm 플랫 opalglide sd 버 · 300w · 1380/1650rpm · 제로 리텐션 벨로우즈 · 마이크로메트릭 무단계 조절) e5sd 미확인 전동 플랫 64mm opalglide sd 무단계 (마이크로메트릭 steady lock · 클릭 없음) 외부 다이얼 미확인(무단계 · 클릭당 μm 해당 없음) 미확인 (공식 권장 분쇄도 표 미확인 · 무단계) 없음 ceado 공식 2027-01-01 확인(공식 비교표 pdf, 2025-09 게시): e5sd 싱글도징 · 64mm 플랫 opalglide sd 버 · 300w · 1380/1650rpm · 제로 리텐션 벨로우즈 · 마이크로메트릭 무단계(steady lock) · 가격 공식 페이지 미표기 · 실사용 크로스체크: whole latte love(ceado-e5sd-single-dose-coffee-grinder) · 출처: ceado.com/wp-content/uploads/2025/09/comparativa-coffee-grinfers-e37z-barista.pdf. 0 2 미검증 공식 비교표 pdf 확인(64mm 플랫 opalglide sd 버 · 300w · 1380/1650rpm · 싱글도징 · 무단계). 방식별 권장 분쇄도 표 없음 → 7단계 미확인. 공식 url이 제품 페이지가 아닌 비교표 pdf. 2027-01-01 false"
+    },
+    {
+      "id": "option-o-lagom-gds",
+      "major": "그라인더",
+      "medium": "Option-O",
+      "minor": "옵션오 라곰 GDS (Option-O LAGOM GDS)",
+      "name": "옵션오 라곰 GDS (Option-O LAGOM GDS)",
+      "category": "그라인더",
+      "brand": "Option-O",
+      "generation_variant": "LAGOM GDS Dual-Geometry Grinding System (100mm 코니컬 Mizen HC100TX + 102mm 플랫 Mizen 102OM 또는 플랫+플랫 · 벨트 구동 브러시리스 모터)",
+      "model_code": "LAGOM GDS",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "코니컬 100mm(Mizen HC100TX) + 플랫 102mm(Mizen 102OM) 또는 플랫+플랫",
+      "material": "미확인",
+      "step_unit": "무단계 (아날로그 다이얼 · 마이크론 단위)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(무단계 · 아날로그 마이크론 단위 다이얼)",
+      "espresso_range": "미확인 (공식: 듀얼 지오메트리로 에스프레소~브루 대응 표기 · 방식별 수치표 미확인)",
+      "brew_range": "미확인 (공식: 듀얼 지오메트리로 에스프레소~브루 대응 표기 · 방식별 수치표 미확인)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Option-O 공식 — 두 버 지오메트리(플랫+코니컬 또는 플랫+플랫) · 100mm 코니컬 Mizen HC100TX(PCS) + 102mm 플랫 Mizen 102OM · 벨트 구동 브러시리스 모터 · USD 3,450.00. 방식별 권장 분쇄도 표 미확인.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/option-o-lagom-gds_side.png",
+      "notes": "Option-O 공식 2027-01-01 확인: LAGOM GDS Dual-Geometry Grinding System · USD 3,450.00 · 100mm 코니컬(Mizen HC100TX, PCS) + 102mm 플랫(Mizen 102OM) 또는 플랫+플랫 선택 · 벨트 구동 브러시리스 모터(열 전달·진동 감소) · 버 없이 주문 시 버 세트당 USD 350 차감 · SSP 102Brew/102LU 옵션(버 세트당 +USD 50) · 1년 보증 · 소량 배치 개별 조립·검수 · ⚠ 엑셀 1650W BLDC · 코니컬 100-500rpm/플랫 200-2000rpm은 공식 페이지 텍스트 미확인 · 실사용 크로스체크: Daily Coffee News(2026-06-18). 출처: option-o.com/shop/p/lagom-gds.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 2,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(LAGOM GDS · USD 3,450.00 · 100mm 코니컬 Mizen HC100TX + 102mm 플랫 Mizen 102OM · 플랫+플랫 선택 · 벨트 구동 브러시리스). 방식별 수치표 없음 → 7단계 미확인. 1650W·rpm 범위는 공식 텍스트 미표기.",
+      "modified_date": "2027-01-01",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (공식: 듀얼 지오메트리로 에스프레소~브루 대응 표기 · 방식별 수치표 미확인)","brew_range":"미확인 (공식: 듀얼 지오메트리로 에스프레소~브루 대응 표기 · 방식별 수치표 미확인)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 아날로그 마이크론 단위 무단계 다이얼."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.option-o.com/shop/p/lagom-gds","domain":"www.option-o.com","kind":"제조사 공식","source":"Option-O LAGOM GDS"},{"url":"https://dailycoffeenews.com/2026/06/18/option-o-launches-the-two-headed-lagom-gds-grinder/","domain":"dailycoffeenews.com","kind":"실사용 크로스체크","source":"Daily Coffee News"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/option-o-lagom-gds_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 option-o 옵션오 라곰 gds (option-o lagom gds) lagom gds dual-geometry grinding system (100mm 코니컬 mizen hc100tx + 102mm 플랫 mizen 102om 또는 플랫+플랫 · 벨트 구동 브러시리스 모터) lagom gds 미확인 전동 코니컬 100mm(mizen hc100tx) + 플랫 102mm(mizen 102om) 또는 플랫+플랫 무단계 (아날로그 다이얼 · 마이크론 단위) 외부 다이얼 미확인(무단계 · 아날로그 마이크론 단위 다이얼) 미확인 (공식: 듀얼 지오메트리로 에스프레소~브루 대응 표기 · 방식별 수치표 미확인) 없음 option-o 공식 2027-01-01 확인: lagom gds dual-geometry grinding system · usd 3,450.00 · 100mm 코니컬(mizen hc100tx, pcs) + 102mm 플랫(mizen 102om) 또는 플랫+플랫 선택 · 벨트 구동 브러시리스 모터(열 전달·진동 감소) · 버 없이 주문 시 버 세트당 usd 350 차감 · ssp 102brew/102lu 옵션(버 세트당 +usd 50) · 1년 보증 · 소량 배치 개별 조립·검수 · ⚠ 엑셀 1650w bldc · 코니컬 100-500rpm/플랫 200-2000rpm은 공식 페이지 텍스트 미확인 · 실사용 크로스체크: daily coffee news(2026-06-18). 출처: option-o.com/shop/p/lagom-gds. 0 2 미검증 공식 페이지 확인(lagom gds · usd 3,450.00 · 100mm 코니컬 mizen hc100tx + 102mm 플랫 mizen 102om · 플랫+플랫 선택 · 벨트 구동 브러시리스). 방식별 수치표 없음 → 7단계 미확인. 1650w·rpm 범위는 공식 텍스트 미표기. 2027-01-01 false"
+    },
+    {
+      "id": "timemore-bricks-01s",
+      "major": "그라인더",
+      "medium": "TIMEMORE",
+      "minor": "타임모어 브릭스 01s (TIMEMORE Bricks 01s)",
+      "name": "타임모어 브릭스 01s (TIMEMORE Bricks 01s)",
+      "category": "그라인더",
+      "brand": "TIMEMORE",
+      "generation_variant": "Bricks 01s (S2C-040-EI 버 · 150단계 10µm 스텝 · 호퍼 40g/캐치컵 35g · 2.6kg · 스컬프터 계열 Rotary Knocker)",
+      "model_code": "Bricks 01s",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "S2C-040-EI (구경 공식 표기 미확인)",
+      "material": "전 메탈 바디",
+      "step_unit": "150단계 스텝 · 10µm/스텝",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "10 (스텝당 10µm · 공식)",
+      "espresso_range": "미확인 (공식: 에스프레소~푸어오버 겸용 표기 · 방식별 수치 미확인)",
+      "brew_range": "미확인 (공식: 에스프레소~푸어오버 겸용 표기 · 방식별 수치 미확인)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "10 (공식 — 스텝당 10µm)",
+      "grind_source_note": "TIMEMORE 공식 — S2C-040-EI 버 · 150단계 10µm 스텝 · 에스프레소~푸어오버 겸용 · 듀얼 호퍼(분쇄 조절 다이얼 겸 탈착 상단) · 호퍼 40g/캐치컵 35g · 2.6kg · USD 279.00 · 방식별 수치표 미확인.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/timemore-bricks-01s_side.png",
+      "notes": "TIMEMORE 공식 2027-01-01 확인: Bricks 01s · S2C-040-EI 버 · 150단계 10µm/스텝 · 스마트 듀얼 호퍼(분쇄 조절 다이얼 겸 탈착 상단) · 호퍼 40g/캐치컵 35g · 2.6kg · USD 279.00 · 스컬프터 계열 Rotary Knocker · GOOD DESIGN AWARD Best 100 · 바닥 10.2×15cm · 화이트 · ⚠ 실사용 크로스체크 미확인. 출처: timemore.com/products/timemore-bricks-01s-electric-coffee-grinder.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(S2C-040-EI 버 · 150단계 10µm · 호퍼 40g/캐치컵 35g · 2.6kg · USD 279.00 · 듀얼 호퍼 다이얼). 방식별 수치표 없음 → 7단계 미확인. 공식 10µm/스텝이라 micron_per_step 공식값 기재(기존 rnn 재환산 체계에는 자동 편입하지 않음).",
+      "modified_date": "2027-01-01",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (공식: 에스프레소~푸어오버 겸용 표기 · 방식별 수치 미확인)","brew_range":"미확인 (공식: 에스프레소~푸어오버 겸용 표기 · 방식별 수치 미확인)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. 150단계 10µm 스텝(공식)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://www.timemore.com/products/timemore-bricks-01s-electric-coffee-grinder","domain":"www.timemore.com","kind":"제조사 공식","source":"TIMEMORE Bricks 01s"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/timemore-bricks-01s_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 timemore 타임모어 브릭스 01s (timemore bricks 01s) bricks 01s (s2c-040-ei 버 · 150단계 10µm 스텝 · 호퍼 40g/캐치컵 35g · 2.6kg · 스컬프터 계열 rotary knocker) bricks 01s 미확인 전동 s2c-040-ei (구경 공식 표기 미확인) 전 메탈 바디 150단계 스텝 · 10µm/스텝 외부 다이얼 10 (스텝당 10µm · 공식) 미확인 (공식: 에스프레소~푸어오버 겸용 표기 · 방식별 수치 미확인) 없음 timemore 공식 2027-01-01 확인: bricks 01s · s2c-040-ei 버 · 150단계 10µm/스텝 · 스마트 듀얼 호퍼(분쇄 조절 다이얼 겸 탈착 상단) · 호퍼 40g/캐치컵 35g · 2.6kg · usd 279.00 · 스컬프터 계열 rotary knocker · good design award best 100 · 바닥 10.2×15cm · 화이트 · ⚠ 실사용 크로스체크 미확인. 출처: timemore.com/products/timemore-bricks-01s-electric-coffee-grinder. 0 1 미검증 공식 페이지 확인(s2c-040-ei 버 · 150단계 10µm · 호퍼 40g/캐치컵 35g · 2.6kg · usd 279.00 · 듀얼 호퍼 다이얼). 방식별 수치표 없음 → 7단계 미확인. 공식 10µm/스텝이라 micron_per_step 공식값 기재(기존 rnn 재환산 체계에는 자동 편입하지 않음). 2027-01-01 false"
+    },
+    {
       "id": "ikape-alkaid-i9",
       "major": "수동머신",
       "medium": "IKAPE",
@@ -25954,6 +26231,31 @@
       "search_text": "수동머신 bellman 벨만 cx-25p (bellman cx-25p) cx-25p (스토브탑 가압 에스프레소·스팀 · 3~9컵 · 압력계 · 상업형 스팀 완드) cx-25p 미확인 해당 없음 15 / 30 / 50 (바스켓 리듀서 3단) 304 스테인리스 · 베이클라이트 직화/전기/세라믹/인덕션(303 스테인리스 호환) 스토브탑 가압 추출 · 압력계 장착 · 스팀 완드 · 3~9컵(약 150~450ml) bellman 공식 2026-12-31 확인: cx-25p · 3~9컵 · 압력계 · 스팀 완드 · 15/30/50g 바스켓 리듀서 · 가스·전기·세라믹·인덕션(303 스테인리스) 겸용 · us$289.00(정가) → us$123.95(현재 세일가) · 실사용 크로스체크 미확인. ⚠ 엑셀 url 도메인만 → 공식 제품 페이지 확인. 출처: bellmanespresso.com/products/bellman-cx25p-espresso-and-milk-steamer."
     },
     {
+      "id": "mhw-3bomber-x-press58",
+      "major": "수동머신",
+      "medium": "MHW-3BOMBER",
+      "minor": "MHW-3BOMBER X-press58 (MHW-3BOMBER X-press58)",
+      "name": "MHW-3BOMBER X-press58 (MHW-3BOMBER X-press58)",
+      "category": "수동머신",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "X-press58 Portable Espresso Machine (무선 포터블 · 표준 58mm 바스켓 · 표준 9bar/최대 20bar · 13,500mAh 배터리 · 1-터치 온도 조절)",
+      "model_code": "X-press58 (SKU CM6954)",
+      "colors": [],
+      "colors_text": "미확인",
+      "portafilter_mm": "58",
+      "dose_range_g": "미확인",
+      "material": "미확인",
+      "pressure_preheat_spec": "표준 9bar 추출·최대 20bar 피크 · 표준 58mm 바스켓 호환 · 1-터치 조작(직접/가열 추출·온도 설정 조절) · 13,500mAh 배터리(충전당 온수 약 500잔 또는 콜드브루 4~7회) · 무선 포터블",
+      "notes": "MHW-3BOMBER 공식 2027-01-01 확인(제품 페이지): X-press58 Espresso Machine(SKU CM6954) · 표준 58mm 바스켓(표준 58mm 액세서리 호환) · 표준 9bar·최대 20bar 피크 · 1-터치 조작(직접/가열 추출 선택·온도 설정 조절) · 13,500mAh 배터리(온수 약 500회 또는 콜드브루 4~7회/충전) · US$350.00 · ⚠ 엑셀 공식 URL(컬렉션 페이지 camping-coffee-gear) → 공식 제품 페이지로 교체 · 실사용 크로스체크 미확인(공식 페이지 리뷰에 추출 품질 불만 1건 포함) · 출처: bomb3rglobal.com/products/x-press58-espresso-machine.",
+      "img_45_slot": "assets/db/espresso/mhw-3bomber-x-press58_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/mhw-3bomber-x-press58_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 mhw-3bomber mhw-3bomber x-press58 (mhw-3bomber x-press58) x-press58 portable espresso machine (무선 포터블 · 표준 58mm 바스켓 · 표준 9bar/최대 20bar · 13,500mah 배터리 · 1-터치 온도 조절) x-press58 (sku cm6954) 미확인 58 표준 9bar 추출·최대 20bar 피크 · 표준 58mm 바스켓 호환 · 1-터치 조작(직접/가열 추출·온도 설정 조절) · 13,500mah 배터리(충전당 온수 약 500잔 또는 콜드브루 4~7회) · 무선 포터블 mhw-3bomber 공식 2027-01-01 확인(제품 페이지): x-press58 espresso machine(sku cm6954) · 표준 58mm 바스켓(표준 58mm 액세서리 호환) · 표준 9bar·최대 20bar 피크 · 1-터치 조작(직접/가열 추출 선택·온도 설정 조절) · 13,500mah 배터리(온수 약 500회 또는 콜드브루 4~7회/충전) · us$350.00 · ⚠ 엑셀 공식 url(컬렉션 페이지 camping-coffee-gear) → 공식 제품 페이지로 교체 · 실사용 크로스체크 미확인(공식 페이지 리뷰에 추출 품질 불만 1건 포함) · 출처: bomb3rglobal.com/products/x-press58-espresso-machine."
+    },
+    {
       "id": "ims-big-bang-21-5",
       "major": "바스켓",
       "medium": "IMS Filtri",
@@ -27310,7 +27612,7 @@
       "battery_charge": "300mAh 리튬이온 · USB-C · 약 15시간(5분 추출 약 180회) · 충전 약 2.5시간",
       "waterproof_rating": "IPX3",
       "dimensions_mm": "80×80×14",
-      "notes": "★ 마스터 보유. 앱 기본 등록(index.html DEFAULT_GEAR gear_scale1, '타임모어 블랙 미러 닷 (TES017)'). 자체 화면이 없어 TIMEMORE 앱(또는 POUR ARCHIVE 같은 BLE 앱)으로만 무게·시간·유량을 본다. 0.2~1200g, 최대 용량 정확도 ±2g, 본체 50g(실리콘 매트 포함 77g). Bluetooth 5.2, 케이스 동봉. 타임모어 공식 오픈 프로토콜 지원 모델.",
+      "notes": "★ 마스터 보유. 앱 기본 등록(index.html DEFAULT_GEAR gear_scale1, '타임모어 블랙 미러 닷 (TES017)'). 자체 화면이 없어 TIMEMORE 앱(또는 POUR ARCHIVE 같은 BLE 앱)으로만 무게·시간·유량을 본다. 0.2~1200g, 최대 용량 정확도 ±2g, 본체 50g(실리콘 매트 포함 77g). Bluetooth 5.2, 케이스 동봉. 타임모어 공식 오픈 프로토콜 지원 모델. 공식 오픈 프로토콜 저장소: https://github.com/TIMEMORE-COFFEE/open-scale-protocol (CC-BY-4.0 · DOT TES017·Basic3 Link TES016 지원).",
       "img_top_slot": "assets/db/scales/timemore-black-mirror-dot_top.png",
       "img_side_slot": "assets/db/scales/timemore-black-mirror-dot_side.png",
       "images": {
@@ -27319,7 +27621,7 @@
       },
       "owned": true,
       "app_default": false,
-      "search_text": "저울 timemore 타임모어 블랙 미러 닷 (black mirror dot, ble) dot (화면 없는 ble 전용) tes017 블랙 화이트 그린 핑크 블루 옐로 블랙, 화이트, 그린, 핑크, 블루, 옐로 ble연동 1200 0.1 지원중 timemore ble v1.0.3 (a5 5a 프레임·crc16) · 서비스 0xfff0 · notify 0xfff1 · write 0xfff2 300mah 리튬이온 · usb-c · 약 15시간(5분 추출 약 180회) · 충전 약 2.5시간 ipx3 80×80×14 ★ 마스터 보유. 앱 기본 등록(index.html default_gear gear_scale1, '타임모어 블랙 미러 닷 (tes017)'). 자체 화면이 없어 timemore 앱(또는 pour archive 같은 ble 앱)으로만 무게·시간·유량을 본다. 0.2~1200g, 최대 용량 정확도 ±2g, 본체 50g(실리콘 매트 포함 77g). bluetooth 5.2, 케이스 동봉. 타임모어 공식 오픈 프로토콜 지원 모델."
+      "search_text": "저울 timemore 타임모어 블랙 미러 닷 (black mirror dot, ble) dot (화면 없는 ble 전용) tes017 블랙 화이트 그린 핑크 블루 옐로 블랙, 화이트, 그린, 핑크, 블루, 옐로 ble연동 1200 0.1 지원중 timemore ble v1.0.3 (a5 5a 프레임·crc16) · 서비스 0xfff0 · notify 0xfff1 · write 0xfff2 300mah 리튬이온 · usb-c · 약 15시간(5분 추출 약 180회) · 충전 약 2.5시간 ipx3 80×80×14 ★ 마스터 보유. 앱 기본 등록(index.html default_gear gear_scale1, '타임모어 블랙 미러 닷 (tes017)'). 자체 화면이 없어 timemore 앱(또는 pour archive 같은 ble 앱)으로만 무게·시간·유량을 본다. 0.2~1200g, 최대 용량 정확도 ±2g, 본체 50g(실리콘 매트 포함 77g). bluetooth 5.2, 케이스 동봉. 타임모어 공식 오픈 프로토콜 지원 모델. 공식 오픈 프로토콜 저장소: https://github.com/timemore-coffee/open-scale-protocol (cc-by-4.0 · dot tes017·basic3 link tes016 지원)."
     },
     {
       "id": "bookoo-themis-mini",
@@ -30087,6 +30389,32 @@
       "search_text": "분배기/wdt barista hustle tools 바리스타 허슬 오토콤브 블랙 (barista hustle autocomb — black) autocomb — black (fast/smooth 베어링 · 2026-03-04 런칭) autocomb black 올블랙 autocomb 미확인 fast/smooth 베어링 장착 · 베어링 슬라이드 분리 교체 · 개선된 피트 · 예비 베어링 2개 동봉 · 바늘 개수·깊이 등 세부 수치·구동 방식 공식 페이지에서 확인 안 돼 미확인 barista hustle tools 공식 2026-12-29 확인: 올블랙 버전 · fast/smooth 베어링 장착 · 베어링 슬라이드 분리 교체 · 개선된 피트 · 예비 베어링 2개 동봉 · 공식 뉴스레터 2026-03-04 런칭 공지 · us$220.00(공식 스토어 표기, 출시가인지 미확인). 출처: baristahustletools.com/products/autocomb-black · thebasicbarista.com/blogs/reviews/bh-autocomb-vs-subminimal-flick-wdt-tool-battle."
     },
     {
+      "id": "mhw-3bomber-falcon-gravity-distributor",
+      "major": "분배기/WDT",
+      "medium": "MHW-3BOMBER",
+      "minor": "MHW-3BOMBER 팔콘 그래비티 디스트리뷰터 (MHW-3BOMBER Falcon Gravity Distributor)",
+      "name": "MHW-3BOMBER 팔콘 그래비티 디스트리뷰터 (MHW-3BOMBER Falcon Gravity Distributor)",
+      "category": "분배기/WDT",
+      "brand": "MHW-3BOMBER",
+      "generation_variant": "Falcon Gravity Coffee Distributor (중력식 자동 높이 조절 · SUS304 사이클론 베이스·수평 리미팅 링 · ABS 셸 · 51/53.35/58.35mm)",
+      "model_code": "Falcon Gravity Distributor",
+      "colors": [],
+      "colors_text": "미확인",
+      "series": "Falcon",
+      "spec_size": "51mm / 53.35mm / 58.35mm 3종",
+      "material": "ABS 셸 · SUS304 내부 탱크·사이클론 베이스·수평 리미팅 링",
+      "fit_mm": "51 / 53.35 / 58.35",
+      "weight_g": "미확인",
+      "spec_detail": "중앙 축으로 베이스·상부 연결 → 중력으로 높이 자동 맞춤(수동 높이 조절 불필요) · SUS304 사이클론 베이스가 시계 방향 회전하며 원두를 중심→외곽으로 균일 분포 · SUS304 내열·방청 · ABS 셸 내마모·내충격 · 가격 공식 페이지 미표기",
+      "notes": "MHW-3BOMBER 공식 2027-01-01 확인(블로그): Falcon Gravity Coffee Distributor · 51/53.35/58.35mm 3종 · ABS 셸 · SUS304 내부 탱크·사이클론 베이스·수평 리미팅 링 · 중력 자동 높이 조절(수동 조절 불필요) · 시계 방향 회전으로 균일 분포 · 가격 공식 페이지 미표기 · 실사용 크로스체크 미확인. ⚠ 엑셀 대분류 \"브루잉 도구\" → 앱 대분류 분배기/WDT · 출처: mhw3bomber.com/blogs/blog/falcon-gravity-coffee-distributor-elevate-your-espresso-experience (bomb3rglobal.com 리다이렉트).",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "분배기/wdt mhw-3bomber mhw-3bomber 팔콘 그래비티 디스트리뷰터 (mhw-3bomber falcon gravity distributor) falcon gravity coffee distributor (중력식 자동 높이 조절 · sus304 사이클론 베이스·수평 리미팅 링 · abs 셸 · 51/53.35/58.35mm) falcon gravity distributor 미확인 falcon 51mm / 53.35mm / 58.35mm 3종 abs 셸 · sus304 내부 탱크·사이클론 베이스·수평 리미팅 링 51 / 53.35 / 58.35 중앙 축으로 베이스·상부 연결 → 중력으로 높이 자동 맞춤(수동 높이 조절 불필요) · sus304 사이클론 베이스가 시계 방향 회전하며 원두를 중심→외곽으로 균일 분포 · sus304 내열·방청 · abs 셸 내마모·내충격 · 가격 공식 페이지 미표기 mhw-3bomber 공식 2027-01-01 확인(블로그): falcon gravity coffee distributor · 51/53.35/58.35mm 3종 · abs 셸 · sus304 내부 탱크·사이클론 베이스·수평 리미팅 링 · 중력 자동 높이 조절(수동 조절 불필요) · 시계 방향 회전으로 균일 분포 · 가격 공식 페이지 미표기 · 실사용 크로스체크 미확인. ⚠ 엑셀 대분류 \"브루잉 도구\" → 앱 대분류 분배기/wdt · 출처: mhw3bomber.com/blogs/blog/falcon-gravity-coffee-distributor-elevate-your-espresso-experience (bomb3rglobal.com 리다이렉트)."
+    },
+    {
       "id": "mhw-puck-screen-08",
       "major": "도징/퍽스크린",
       "medium": "MHW-3BOMBER",
@@ -31760,6 +32088,32 @@
       "owned": false,
       "app_default": false,
       "search_text": "케틀 hario 하리오 v60 드립 케틀 에어 (hario v60 drip kettle air, vka-35-tb) v60 drip kettle air (vka-35-tb · 실용 350ml · pct 수지 투명 블랙 · 비가열 수동 케틀) vka-35-tb 투명 블랙 v60 w177 × d78 × h128mm (입경 φ78mm) · 실용 용량 350ml · 200g(개별박스 포함) pct 수지 — 200 내부 눈금 표시(스케일 없이 물량 계량) · 2020 굿디자인상 · 직접 가열 불가(전자레인지·오븐·직화·ih 금지) · 일본 제조 hario 공식 2026-12-31 확인: vka-35-tb · 실용 350ml · w177×d78×h128mm · pct 수지 · 일본 제조 · 200g(박스 포함) · jpy 1,980 · 내부 눈금 · 가열 불가 · 실사용 크로스체크 미확인. ⚠ 엑셀 url 404 → 공식 제품 페이지로 교체. 출처: hario.com/pickup_vka-35-tb.html · shop.hariocorp.co.jp/products/vka-35-tb."
+    },
+    {
+      "id": "fellow-clyde-electric-kettle",
+      "major": "케틀",
+      "medium": "Fellow",
+      "minor": "펠로우 클라이드 전기케틀 (Fellow Clyde Electric Kettle)",
+      "name": "펠로우 클라이드 전기케틀 (Fellow Clyde Electric Kettle)",
+      "category": "케틀",
+      "brand": "Fellow",
+      "generation_variant": "Clyde Electric Kettle (1.5L · 원터치 끓임 전용 · 온도 조절 없음 · 자동 차단·빈 그릇 방지 · 1500W)",
+      "model_code": "Clyde Electric Kettle",
+      "colors": [],
+      "colors_text": "미확인",
+      "series": "Clyde",
+      "spec_size": "1.5L (최대 채움선) · 1500W 120V~ 50/60Hz",
+      "material": "미확인",
+      "fit_mm": "—",
+      "weight_g": "미확인",
+      "spec_detail": "원터치 LED 스위치 끓임 전용(온도 조절 없음 · boil only) · 자동 전원 차단·빈 그릇 방지 · 드립 없는 스파웃 · 열차단 핸들 · US$99.95 · EKG·EKG Pro 베이스와 비호환",
+      "notes": "Fellow 공식 2027-01-01 확인: Clyde Electric Kettle · US$99.95 · 1.5L · 1500W 120V~ 50/60Hz · 원터치 LED 스위치로 끓는점까지 가열 · 자동 전원 차단·빈 그릇(boil-dry) 방지 · 온도 조절 없음(공식 페이지에 온도 제어 문구 없음) · 드립 없는 스파웃·열차단 핸들 · EKG·EKG Pro 베이스와 비호환 · 실사용 크로스체크 미확인. ⚠ 엑셀 대분류 \"브루잉 도구\" → 앱 대분류 케틀 · 출처: fellowproducts.com/products/clyde-electric-kettle.",
+      "img_side_slot": "",
+      "img_top_slot": "",
+      "images": {},
+      "owned": false,
+      "app_default": false,
+      "search_text": "케틀 fellow 펠로우 클라이드 전기케틀 (fellow clyde electric kettle) clyde electric kettle (1.5l · 원터치 끓임 전용 · 온도 조절 없음 · 자동 차단·빈 그릇 방지 · 1500w) clyde electric kettle 미확인 clyde 1.5l (최대 채움선) · 1500w 120v~ 50/60hz — 원터치 led 스위치 끓임 전용(온도 조절 없음 · boil only) · 자동 전원 차단·빈 그릇 방지 · 드립 없는 스파웃 · 열차단 핸들 · us$99.95 · ekg·ekg pro 베이스와 비호환 fellow 공식 2027-01-01 확인: clyde electric kettle · us$99.95 · 1.5l · 1500w 120v~ 50/60hz · 원터치 led 스위치로 끓는점까지 가열 · 자동 전원 차단·빈 그릇(boil-dry) 방지 · 온도 조절 없음(공식 페이지에 온도 제어 문구 없음) · 드립 없는 스파웃·열차단 핸들 · ekg·ekg pro 베이스와 비호환 · 실사용 크로스체크 미확인. ⚠ 엑셀 대분류 \"브루잉 도구\" → 앱 대분류 케틀 · 출처: fellowproducts.com/products/clyde-electric-kettle."
     },
     {
       "id": "mhw-espresso-chilling-ball",

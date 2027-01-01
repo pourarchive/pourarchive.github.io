@@ -1,4 +1,9 @@
-/* POUR ARCHIVE 서비스워커 v102 (2026-12-31)
+/* POUR ARCHIVE 서비스워커 v103 (2027-01-01)
+ *  v103 — 2027-01-01 유량·채널링 판정 보정(기종 무관 — 안정 추출 시작 전 고립 단일 스파이크는 채널링 제외 + peak·CV 계산에서 배제 · CV 는 ±0.75초 이동평균) ·
+ *        #view-note(방금 추출 직후 화면) 하단 Android 내비게이션 바 여백(v99 상세와 같은 계열) · 추출 분석 라벨 `.ana-row .k` 줄바꿈 방지(nowrap) ·
+ *        2027-01-01 토탈DB(원두 544 · 장비 747 · 블렌딩 99 + REGION_EN 3개) ·
+ *        설정 맨 하단 `POUR ARCHIVE · v103`(4개 국어) · 앱 셸 변경 → 캐시 v103-2026-12-31
+ *  v102 — 2026-12-31 개인 블렌딩 카드 평가 노트(.bean-est) 접기/펼치기(기본 접힘 — 헤더 + 1줄 요약, 누르면 5개 섹션 펼침 · openBeanEst 기억) ·
  *  v102 — 2026-12-31 개인 블렌딩 카드 평가 노트(.bean-est) 접기/펼치기(기본 접힘 — 헤더 + 1줄 요약, 누르면 5개 섹션 펼침 · openBeanEst 기억) ·
  *        원두 편집 DB 안내 문구 정본화 `산지 515종 (출처 URL 454)`(검증 218 · 후보 297 제거 · 카탈로그 source_urls 집계) ·
  *        설정 맨 하단 `POUR ARCHIVE · v102`(4개 국어) · 앱 셸 변경 → 캐시 v102-2026-12-31
@@ -154,8 +159,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v102-2026-12-31';
-var CACHE_NAME = CACHE_PREFIX + 'v102-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v103-2026-12-31';
+var CACHE_NAME = CACHE_PREFIX + 'v103-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 8종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;
