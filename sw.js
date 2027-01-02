@@ -1,4 +1,8 @@
-/* POUR ARCHIVE 서비스워커 v103 (2027-01-01)
+/* POUR ARCHIVE 서비스워커 v104 (2027-01-02)
+ *  v104 — 2027-01-02 토탈DB(원두 572 · 장비 753 · 블렌딩 99 + REGION_EN 4개: 브룬카·페리하·마우이·카우) ·
+ *        신규 원두 28(L1 · 농장 20 + 네이버 8 · conflict_flag 6) · 연결 19 · 신규 장비 6(그라인더 2 · 수동머신 2 · 바스켓 1 · 저울 1 Decent Open Scale 프로토콜공개) ·
+ *        설정 맨 하단 `POUR ARCHIVE · v104`(4개 국어) · 앱 셸 변경 → 캐시 v104-2027-01-02
+ *  v103 — 2027-01-01 유량·채널링 판정 보정(기종 무관 — 안정 추출 시작 전 고립 단일 스파이크는 채널링 제외 + peak·CV 계산에서 배제 · CV 는 ±0.75초 이동평균) ·
  *  v103 — 2027-01-01 유량·채널링 판정 보정(기종 무관 — 안정 추출 시작 전 고립 단일 스파이크는 채널링 제외 + peak·CV 계산에서 배제 · CV 는 ±0.75초 이동평균) ·
  *        #view-note(방금 추출 직후 화면) 하단 Android 내비게이션 바 여백(v99 상세와 같은 계열) · 추출 분석 라벨 `.ana-row .k` 줄바꿈 방지(nowrap) ·
  *        2027-01-01 토탈DB(원두 544 · 장비 747 · 블렌딩 99 + REGION_EN 3개) ·
@@ -159,8 +163,8 @@
 
 var CACHE_PREFIX = 'pour-archive-';
 var LEGACY_CACHE_PREFIXES = ['brew-studio-'];   /* 브랜드 변경 전 캐시도 activate 에서 정리한다 */
-var APP_VERSION = 'v103-2026-12-31';
-var CACHE_NAME = CACHE_PREFIX + 'v103-2026-12-31';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
+var APP_VERSION = 'v104-2027-01-02';
+var CACHE_NAME = CACHE_PREFIX + 'v104-2027-01-02';       /* 앱 캐시: 버전마다 새로 받음(HTML·매니페스트) */
 var ASSET_CACHE = CACHE_PREFIX + 'assets-v1';           /* 자산 캐시: 버전 독립(아이콘·스킨·DB JSON 8종) */
 var NETWORK_TIMEOUT_MS = 4000;                           /* Network-First 타임아웃 — 넘기면 캐시로 폴백 */
 var DATA_TIMEOUT_MS = 4000;

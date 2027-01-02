@@ -17,14 +17,14 @@
       "minor": "소분류 — 모델·세대·재질·규격 구분명(제품명)"
     },
     "counts": {
-      "total": 747,
+      "total": 753,
       "by_major": {
         "드리퍼": 204,
         "침출장비": 50,
-        "그라인더": 181,
-        "수동머신": 68,
-        "바스켓": 48,
-        "저울": 23,
+        "그라인더": 183,
+        "수동머신": 70,
+        "바스켓": 49,
+        "저울": 24,
         "탬퍼": 38,
         "분배기/WDT": 37,
         "도징/퍽스크린": 32,
@@ -1781,7 +1781,7 @@
     },
     {
       "major": "그라인더",
-      "count": 181,
+      "count": 183,
       "mediums": [
         {
           "medium": "TIMEMORE",
@@ -1959,7 +1959,7 @@
         },
         {
           "medium": "Eureka",
-          "count": 9,
+          "count": 10,
           "minors": [
             {
               "minor": "유레카 미뇽 스페치알리타 (Eureka Mignon Specialita)",
@@ -1996,6 +1996,10 @@
             {
               "minor": "유레카 미뇽 리브라 65 올퍼포즈 (Eureka Mignon Libra 65 All Purpose)",
               "id": "eureka-mignon-libra-65-all-purpose"
+            },
+            {
+              "minor": "유레카 미뇽 스타크 W (Eureka Mignon Stark W)",
+              "id": "eureka-mignon-stark-w"
             }
           ]
         },
@@ -2628,6 +2632,16 @@
           ]
         },
         {
+          "medium": "AeroPress",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "에어로프레스 매뉴얼 커피 그라인더 (AeroPress Manual Coffee Grinder)",
+              "id": "aeropress-manual-coffee-grinder"
+            }
+          ]
+        },
+        {
           "medium": "BOOKOO",
           "count": 1,
           "minors": [
@@ -2811,7 +2825,7 @@
     },
     {
       "major": "수동머신",
-      "count": 68,
+      "count": 70,
       "mediums": [
         {
           "medium": "Flair Espresso",
@@ -3074,6 +3088,20 @@
           ]
         },
         {
+          "medium": "ROK Coffee",
+          "count": 2,
+          "minors": [
+            {
+              "minor": "로크 에스프레소 GC (ROK EspressoGC)",
+              "id": "rok-espresso-gc"
+            },
+            {
+              "minor": "로크 프레소 스마트샷 (ROK Presso Smartshot)",
+              "id": "rok-presso-smartshot"
+            }
+          ]
+        },
+        {
           "medium": "Aram",
           "count": 1,
           "minors": [
@@ -3140,6 +3168,16 @@
             {
               "minor": "핸드프레소 와일드 하이브리드 (Handpresso Wild Hybrid)",
               "id": "handpresso-wild-hybrid"
+            }
+          ]
+        },
+        {
+          "medium": "JLever Espresso",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "제이레버엑스 수동 레버 에스프레소 메이커 키트 (JLeverX Manual Lever Espresso Maker Kit)",
+              "id": "jlever-jleverx"
             }
           ]
         },
@@ -3244,16 +3282,6 @@
           ]
         },
         {
-          "medium": "ROK Coffee",
-          "count": 1,
-          "minors": [
-            {
-              "minor": "로크 에스프레소 GC (ROK EspressoGC)",
-              "id": "rok-espresso-gc"
-            }
-          ]
-        },
-        {
           "medium": "Strietman",
           "count": 1,
           "minors": [
@@ -3287,7 +3315,7 @@
     },
     {
       "major": "바스켓",
-      "count": 48,
+      "count": 49,
       "mediums": [
         {
           "medium": "Pesado",
@@ -3550,6 +3578,16 @@
           ]
         },
         {
+          "medium": "JLever Espresso",
+          "count": 1,
+          "minors": [
+            {
+              "minor": "제이레버 VFiPP 58mm 퍽스크린·바스켓 키트 (JLever Espresso VFiPP Intelligent Flow Control Puck Screen and Basket Kit 58mm)",
+              "id": "jlever-vfipp-basket-kit-58"
+            }
+          ]
+        },
+        {
           "medium": "Mischief Workshop",
           "count": 1,
           "minors": [
@@ -3563,7 +3601,7 @@
     },
     {
       "major": "저울",
-      "count": 23,
+      "count": 24,
       "mediums": [
         {
           "medium": "Acaia",
@@ -3612,6 +3650,24 @@
           ]
         },
         {
+          "medium": "Decent",
+          "count": 3,
+          "minors": [
+            {
+              "minor": "디센트 하프 디센트 스케일 (Half Decent Scale, HDS)",
+              "id": "decent-half-decent-scale"
+            },
+            {
+              "minor": "디센트 스케일 (Decent Scale — 오리지널)",
+              "id": "decent-scale-original"
+            },
+            {
+              "minor": "디센트 오픈 스케일 (Decent Open Scale)",
+              "id": "decent-openscale"
+            }
+          ]
+        },
+        {
           "medium": "Felicita",
           "count": 3,
           "minors": [
@@ -3640,20 +3696,6 @@
             {
               "minor": "부쿠 테미스 울트라 (BOOKOO Themis Ultra)",
               "id": "bookoo-themis-ultra"
-            }
-          ]
-        },
-        {
-          "medium": "Decent",
-          "count": 2,
-          "minors": [
-            {
-              "minor": "디센트 하프 디센트 스케일 (Half Decent Scale, HDS)",
-              "id": "decent-half-decent-scale"
-            },
-            {
-              "minor": "디센트 스케일 (Decent Scale — 오리지널)",
-              "id": "decent-scale-original"
             }
           ]
         },
@@ -24470,6 +24512,124 @@
       "search_text": "그라인더 timemore 타임모어 브릭스 01s (timemore bricks 01s) bricks 01s (s2c-040-ei 버 · 150단계 10µm 스텝 · 호퍼 40g/캐치컵 35g · 2.6kg · 스컬프터 계열 rotary knocker) bricks 01s 미확인 전동 s2c-040-ei (구경 공식 표기 미확인) 전 메탈 바디 150단계 스텝 · 10µm/스텝 외부 다이얼 10 (스텝당 10µm · 공식) 미확인 (공식: 에스프레소~푸어오버 겸용 표기 · 방식별 수치 미확인) 없음 timemore 공식 2027-01-01 확인: bricks 01s · s2c-040-ei 버 · 150단계 10µm/스텝 · 스마트 듀얼 호퍼(분쇄 조절 다이얼 겸 탈착 상단) · 호퍼 40g/캐치컵 35g · 2.6kg · usd 279.00 · 스컬프터 계열 rotary knocker · good design award best 100 · 바닥 10.2×15cm · 화이트 · ⚠ 실사용 크로스체크 미확인. 출처: timemore.com/products/timemore-bricks-01s-electric-coffee-grinder. 0 1 미검증 공식 페이지 확인(s2c-040-ei 버 · 150단계 10µm · 호퍼 40g/캐치컵 35g · 2.6kg · usd 279.00 · 듀얼 호퍼 다이얼). 방식별 수치표 없음 → 7단계 미확인. 공식 10µm/스텝이라 micron_per_step 공식값 기재(기존 rnn 재환산 체계에는 자동 편입하지 않음). 2027-01-01 false"
     },
     {
+      "id": "aeropress-manual-coffee-grinder",
+      "major": "그라인더",
+      "medium": "AeroPress",
+      "minor": "에어로프레스 매뉴얼 커피 그라인더 (AeroPress Manual Coffee Grinder)",
+      "name": "에어로프레스 매뉴얼 커피 그라인더 (AeroPress Manual Coffee Grinder)",
+      "category": "그라인더",
+      "brand": "AeroPress",
+      "generation_variant": "Manual Coffee Grinder (38mm 이탈리아제 티타늄 코팅 스테인리스 코니컬 버 · 60+ 클릭 다이얼 · 25g 캐치 · 올메탈 알루미늄 · 플런저 수납)",
+      "model_code": "Manual Coffee Grinder",
+      "colors": [],
+      "colors_text": "미확인 (월넛 변형 USD 249.95 별도 모델 — 별도 행 미등록)",
+      "type": "수동",
+      "burr_type_mm": "코니컬 38mm (이탈리아제 티타늄 코팅 스테인리스)",
+      "material": "알루미늄(호퍼·캐치) · 스테인리스 스틸",
+      "step_unit": "클릭식 60+ 설정 (1회전 12클릭)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인 (클릭당 μm 공식 미표기)",
+      "espresso_range": "미확인 (제조사: 에스프레소~코스 60클릭 다이얼 · 방식별 클릭 표는 공식 페이지 링크 참조 · μm 미확인)",
+      "brew_range": "에어로프레스 미디엄-파인 공장 설정 Rotation 3 Click 6 (제조사 · 클릭 표 링크 참조 · μm 미확인)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "AeroPress 공식 — 38mm 이탈리아제 티타늄 코팅 스테인리스 코니컬 버 · 60+ 클릭 다이얼(1회전 12클릭 · 공장 설정 Rotation 3 Click 6 = 에어로프레스 미디엄-파인) · 에스프레소~코스. 방식별 μm 수치표 없음.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/aeropress-manual-coffee-grinder_side.png",
+      "notes": "AeroPress 공식 2027-01-02 확인: Manual Coffee Grinder · USD 199.95 · 38mm 이탈리아제 티타늄 코팅 스테인리스 코니컬 버 · 60+ 클릭 다이얼(1회전 12클릭 · 공장 설정 Rotation 3 Click 6) · 25g 캐치 · 알루미늄 호퍼·캐치 · 올메탈 · 핸들 자석 수납 · 에어로프레스 플런저 수납 · 월넛 변형(USD 249.95)은 별도 행 미등록 · 실사용 크로스체크 미확인 · 출처: aeropress.com/products/aeropress-manual-coffee-grinder.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(38mm 이탈리아제 티타늄 코팅 스테인리스 코니컬 버 · 60+ 클릭 · 1회전 12클릭 · 25g 캐치 · USD 199.95 · 올메탈). 방식별 μm 표 없음 → 7단계 미확인.",
+      "modified_date": "2027-01-02",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (제조사: 에스프레소~코스 60클릭 다이얼 · 방식별 클릭 표는 공식 페이지 링크 참조 · μm 미확인)","brew_range":"에어로프레스 미디엄-파인 공장 설정 Rotation 3 Click 6 (제조사 · 클릭 표 링크 참조 · μm 미확인)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음(클릭 다이얼 60+ · 1회전 12클릭)."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://aeropress.com/products/aeropress-manual-coffee-grinder","domain":"aeropress.com","kind":"제조사 공식","source":"AeroPress Manual Coffee Grinder"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/aeropress-manual-coffee-grinder_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 aeropress 에어로프레스 매뉴얼 커피 그라인더 (aeropress manual coffee grinder) manual coffee grinder (38mm 이탈리아제 티타늄 코팅 스테인리스 코니컬 버 · 60+ 클릭 다이얼 · 25g 캐치 · 올메탈 알루미늄 · 플런저 수납) manual coffee grinder 미확인 (월넛 변형 usd 249.95 별도 모델 — 별도 행 미등록) 수동 코니컬 38mm (이탈리아제 티타늄 코팅 스테인리스) 알루미늄(호퍼·캐치) · 스테인리스 스틸 클릭식 60+ 설정 (1회전 12클릭) 외부 다이얼 미확인 (클릭당 μm 공식 미표기) 미확인 (제조사: 에스프레소~코스 60클릭 다이얼 · 방식별 클릭 표는 공식 페이지 링크 참조 · μm 미확인) 에어로프레스 미디엄-파인 공장 설정 rotation 3 click 6 (제조사 · 클릭 표 링크 참조 · μm 미확인) 없음 aeropress 공식 2027-01-02 확인: manual coffee grinder · usd 199.95 · 38mm 이탈리아제 티타늄 코팅 스테인리스 코니컬 버 · 60+ 클릭 다이얼(1회전 12클릭 · 공장 설정 rotation 3 click 6) · 25g 캐치 · 알루미늄 호퍼·캐치 · 올메탈 · 핸들 자석 수납 · 에어로프레스 플런저 수납 · 월넛 변형(usd 249.95)은 별도 행 미등록 · 실사용 크로스체크 미확인 · 출처: aeropress.com/products/aeropress-manual-coffee-grinder. 미확인 0 1 미검증 공식 페이지 확인(38mm 이탈리아제 티타늄 코팅 스테인리스 코니컬 버 · 60+ 클릭 · 1회전 12클릭 · 25g 캐치 · usd 199.95 · 올메탈). 방식별 μm 표 없음 → 7단계 미확인. 2027-01-02 false"
+    },
+    {
+      "id": "eureka-mignon-stark-w",
+      "major": "그라인더",
+      "medium": "Eureka",
+      "minor": "유레카 미뇽 스타크 W (Eureka Mignon Stark W)",
+      "name": "유레카 미뇽 스타크 W (Eureka Mignon Stark W)",
+      "category": "그라인더",
+      "brand": "Eureka",
+      "generation_variant": "Mignon Stark W (Eureka Oro · 65mm 상부 블라인드 버 Diamond Inside · Grind by Weight ±0.2g · 2.8인치 터치 디스플레이 · 호퍼 300g · 8kg)",
+      "model_code": "Mignon Stark W",
+      "colors": [],
+      "colors_text": "미확인",
+      "type": "전동",
+      "burr_type_mm": "플랫 65mm 상부 블라인드 버 (Diamond Inside)",
+      "material": "미확인",
+      "step_unit": "스텝리스 마이크로메트릭 (King Size 다이얼 · 클릭 없음)",
+      "adjust_style": "외부 다이얼",
+      "micron_per_step": "미확인(스텝리스 · 클릭당 μm 해당 없음)",
+      "espresso_range": "미확인 (제조사 권장 분쇄도 범위 미표기 · 생산성 2~3.5g/s 에스프레소)",
+      "brew_range": "미확인 (제조사 권장 분쇄도 범위 미표기)",
+      "grind_turkish": "미확인",
+      "grind_espresso": "미확인",
+      "grind_moka": "미확인",
+      "grind_aeropress": "미확인",
+      "grind_pourover": "미확인",
+      "grind_french_press": "미확인",
+      "grind_cold_brew": "미확인",
+      "grind_micron_range": "미확인",
+      "grind_step_um": "미확인",
+      "grind_source_note": "Eureka 공식 — 65mm 상부 블라인드 버(Diamond Inside) · Grind by Weight ±0.2g · King Size 스텝리스 마이크로메트릭 · 2.8인치 터치 디스플레이 · 호퍼 300g · 410×125×195mm · 8kg · 생산성 2~3.5g/s(에스프레소). 방식별 권장 분쇄도 표 없음.",
+      "ble_support": "없음",
+      "ble_protocol": "",
+      "img_side_slot": "assets/db/grinders/eureka-mignon-stark-w_side.png",
+      "notes": "Eureka 공식 2027-01-02 확인: Mignon Stark W(Eureka Oro) · 65mm 상부 블라인드 버(Diamond Inside) · Grind by Weight(편차 ±0.2g · 18g 더블 9초) · 2.8인치 멀티컬러 터치 디스플레이 · King Size 스텝리스 마이크로메트릭 · 호퍼 300g · 410×125×195mm · 8kg · 생산성 2~3.5g/s(에스프레소) · 가격 공식 페이지 미표기 · 실사용 크로스체크 미확인 · 출처: eureka.co.it/en/products/eureka+oro/prosumer+grinders/gbw+range/136.",
+      "correction_confidence": "미확인",
+      "sample_count": 0,
+      "source_url_count": 1,
+      "rejected_sources": "",
+      "is_composite_range": "미확인",
+      "verification_status": "미검증",
+      "verification_note": "공식 페이지 확인(Mignon Stark W · 65mm 상부 블라인드 버 · Grind by Weight ±0.2g · 2.8인치 터치 디스플레이 · 호퍼 300g · 410×125×195mm · 8kg · 생산성 2~3.5g/s). 방식별 권장 분쇄도 표 없음 → 7단계 미확인.",
+      "modified_date": "2027-01-02",
+      "manufacturer_range": {"legacy_columns":{"espresso_range":"미확인 (제조사 권장 분쇄도 범위 미표기 · 생산성 2~3.5g/s 에스프레소)","brew_range":"미확인 (제조사 권장 분쇄도 범위 미표기)"},"methods":{"turkish":null,"espresso":null,"moka":null,"aeropress":null,"pourover":null,"french_press":null,"cold_brew":null,"v60":null},"confirmed_methods":0,"url_confirmed_methods":0,"note":"제조사 수치 도표 없음. King Size 스텝리스 마이크로메트릭."},
+      "community_correction": null,
+      "recommended_range": {},
+      "roast_modifier": {"rule":{"light":-0.25,"medium":0.0,"dark":0.2,"espresso_scale":0.4,"meaning":"추천 범위 중심에서 범위 폭 대비 이동 비율. 라이트=고운 쪽 25%, 미디엄=중앙, 다크=거친 쪽 20%. 에스프레소는 이동 폭을 40%로 제한."},"applied_to":"recommended_range","methods":{}},
+      "personal_offset": null,
+      "grind_normalization": {"internal_unit":"unknown","method_units":{},"display_notation":"","display_unit":"","clicks_per_turn":null,"clicks_per_dial":null,"step_um":null,"rule":"내부 표준 숫자 = 총 클릭 수(클릭·회전 표기), 다이얼 실수값(다이얼 표기), μm(마이크론 표기). 휘리 01S는 다이얼 1회전 30클릭이라 클릭 수 = 다이얼 × 30."},
+      "source_urls": [{"url":"https://eureka.co.it/en/products/eureka+oro/prosumer+grinders/gbw+range/136","domain":"eureka.co.it","kind":"제조사 공식","source":"Eureka Mignon Stark W"}],
+      "aggregator_paths": [],
+      "independent_sources": [],
+      "manufacturer_claim_no_url": false,
+      "images": {
+        "side": "assets/db/grinders/eureka-mignon-stark-w_side.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "그라인더 eureka 유레카 미뇽 스타크 w (eureka mignon stark w) mignon stark w (eureka oro · 65mm 상부 블라인드 버 diamond inside · grind by weight ±0.2g · 2.8인치 터치 디스플레이 · 호퍼 300g · 8kg) mignon stark w 미확인 전동 플랫 65mm 상부 블라인드 버 (diamond inside) 스텝리스 마이크로메트릭 (king size 다이얼 · 클릭 없음) 외부 다이얼 미확인(스텝리스 · 클릭당 μm 해당 없음) 미확인 (제조사 권장 분쇄도 범위 미표기 · 생산성 2~3.5g/s 에스프레소) 미확인 (제조사 권장 분쇄도 범위 미표기) 없음 eureka 공식 2027-01-02 확인: mignon stark w(eureka oro) · 65mm 상부 블라인드 버(diamond inside) · grind by weight(편차 ±0.2g · 18g 더블 9초) · 2.8인치 멀티컬러 터치 디스플레이 · king size 스텝리스 마이크로메트릭 · 호퍼 300g · 410×125×195mm · 8kg · 생산성 2~3.5g/s(에스프레소) · 가격 공식 페이지 미표기 · 실사용 크로스체크 미확인 · 출처: eureka.co.it/en/products/eureka+oro/prosumer+grinders/gbw+range/136. 0 1 미검증 공식 페이지 확인(mignon stark w · 65mm 상부 블라인드 버 · grind by weight ±0.2g · 2.8인치 터치 디스플레이 · 호퍼 300g · 410×125×195mm · 8kg · 생산성 2~3.5g/s). 방식별 권장 분쇄도 표 없음 → 7단계 미확인. 2027-01-02 false"
+    },
+    {
       "id": "ikape-alkaid-i9",
       "major": "수동머신",
       "medium": "IKAPE",
@@ -26256,6 +26416,60 @@
       "search_text": "수동머신 mhw-3bomber mhw-3bomber x-press58 (mhw-3bomber x-press58) x-press58 portable espresso machine (무선 포터블 · 표준 58mm 바스켓 · 표준 9bar/최대 20bar · 13,500mah 배터리 · 1-터치 온도 조절) x-press58 (sku cm6954) 미확인 58 표준 9bar 추출·최대 20bar 피크 · 표준 58mm 바스켓 호환 · 1-터치 조작(직접/가열 추출·온도 설정 조절) · 13,500mah 배터리(충전당 온수 약 500잔 또는 콜드브루 4~7회) · 무선 포터블 mhw-3bomber 공식 2027-01-01 확인(제품 페이지): x-press58 espresso machine(sku cm6954) · 표준 58mm 바스켓(표준 58mm 액세서리 호환) · 표준 9bar·최대 20bar 피크 · 1-터치 조작(직접/가열 추출 선택·온도 설정 조절) · 13,500mah 배터리(온수 약 500회 또는 콜드브루 4~7회/충전) · us$350.00 · ⚠ 엑셀 공식 url(컬렉션 페이지 camping-coffee-gear) → 공식 제품 페이지로 교체 · 실사용 크로스체크 미확인(공식 페이지 리뷰에 추출 품질 불만 1건 포함) · 출처: bomb3rglobal.com/products/x-press58-espresso-machine."
     },
     {
+      "id": "rok-presso-smartshot",
+      "major": "수동머신",
+      "medium": "ROK Coffee",
+      "minor": "로크 프레소 스마트샷 (ROK Presso Smartshot)",
+      "name": "로크 프레소 스마트샷 (ROK Presso Smartshot)",
+      "category": "수동머신",
+      "brand": "ROK Coffee",
+      "generation_variant": "Presso Smartshot (수동 스프링 레버 · 가압 바스켓 · 물 최대 70ml · 1.15kg · 다이캐스트 알루미늄·스테인리스)",
+      "model_code": "Presso Smartshot",
+      "colors": [
+        "블랙",
+        "소프트 틸",
+        "웜 그레이"
+      ],
+      "colors_text": "블랙, 소프트 틸, 웜 그레이",
+      "portafilter_mm": "미확인 (가압 바스켓 · 지름 공식 표기 미확인)",
+      "dose_range_g": "미확인 (가압 바스켓 · 물 최대 70ml 더블 에스프레소)",
+      "material": "다이캐스트 알루미늄, 스테인리스 스틸, BPA-free GC 폴리머",
+      "pressure_preheat_spec": "수동 스프링 레버(양팔) · 전기 없음 · 압력 6~10bar(커피 양·분쇄도에 따라) · 물 최대 70ml · 뜨거운 물로 예열",
+      "notes": "ROK 공식 2027-01-02 확인(한국 공식 페이지): Presso Smartshot · 수동 레버 스프링 · 가압 바스켓으로 분쇄도·탬핑 관용도 높음 · 물 최대 70ml(2.4 fl oz · 더블 에스프레소) · H32×W20×D12cm(암 펼침 약 61cm) · 1.15kg · 다이캐스트 알루미늄·스테인리스 · BPA-free · KRW 274,000(한국 공식 페이지, 품절 표기) / USD 179 비교 문구 · 기존 ROK EspressoGC(USD 259)와 별개 모델 · 실사용 크로스체크 미확인 · 출처: rok.coffee/en-kr/products/presso-smartshot-manual-espresso-machine.",
+      "img_45_slot": "assets/db/espresso/rok-presso-smartshot_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/rok-presso-smartshot_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 rok coffee 로크 프레소 스마트샷 (rok presso smartshot) presso smartshot (수동 스프링 레버 · 가압 바스켓 · 물 최대 70ml · 1.15kg · 다이캐스트 알루미늄·스테인리스) presso smartshot 블랙 소프트 틸 웜 그레이 블랙, 소프트 틸, 웜 그레이 미확인 (가압 바스켓 · 지름 공식 표기 미확인) 미확인 (가압 바스켓 · 물 최대 70ml 더블 에스프레소) 다이캐스트 알루미늄, 스테인리스 스틸, bpa-free gc 폴리머 수동 스프링 레버(양팔) · 전기 없음 · 압력 6~10bar(커피 양·분쇄도에 따라) · 물 최대 70ml · 뜨거운 물로 예열 rok 공식 2027-01-02 확인(한국 공식 페이지): presso smartshot · 수동 레버 스프링 · 가압 바스켓으로 분쇄도·탬핑 관용도 높음 · 물 최대 70ml(2.4 fl oz · 더블 에스프레소) · h32×w20×d12cm(암 펼침 약 61cm) · 1.15kg · 다이캐스트 알루미늄·스테인리스 · bpa-free · krw 274,000(한국 공식 페이지, 품절 표기) / usd 179 비교 문구 · 기존 rok espressogc(usd 259)와 별개 모델 · 실사용 크로스체크 미확인 · 출처: rok.coffee/en-kr/products/presso-smartshot-manual-espresso-machine."
+    },
+    {
+      "id": "jlever-jleverx",
+      "major": "수동머신",
+      "medium": "JLever Espresso",
+      "minor": "제이레버엑스 수동 레버 에스프레소 메이커 키트 (JLeverX Manual Lever Espresso Maker Kit)",
+      "name": "제이레버엑스 수동 레버 에스프레소 메이커 키트 (JLeverX Manual Lever Espresso Maker Kit)",
+      "category": "수동머신",
+      "brand": "JLever Espresso",
+      "generation_variant": "JLeverX Manual Lever Espresso Maker Kit (58mm 바스켓 · 최대 수율 60g · 최대 도즈 24g · 작동압 6-9bar · 안전 릴리스 13bar · 약 1.9kg · 높이 50.5cm)",
+      "model_code": "JLeverX 58mm",
+      "colors": [],
+      "colors_text": "미확인",
+      "portafilter_mm": "58",
+      "dose_range_g": "최대 24g (제조사 · 최대 수율 60g)",
+      "material": "스테인리스 스틸·식품용 실리콘(물 접촉부) · 경화 스테인리스 암 · 알루미늄 베이스",
+      "pressure_preheat_spec": "수동 레버 압력 프로파일링(프리인퓨전·9bar·디클라이닝) · 작동압 6~9bar · 안전 릴리스 13bar · 물 온도 최대 96℃(예열 후 최대 95℃ 추출) · 전기 없음",
+      "notes": "JLever Espresso 공식 2027-01-02 확인: JLeverX Manual Lever Espresso Maker Kit · 58mm 바스켓 · 최대 수율 60g · 최대 도즈 24g · 작동압 6~9bar · 안전 릴리스 13bar · 빈 무게 약 1.9kg · 14×8cm·높이 50.5cm · 물 온도 최대 96℃ · 보증 5년(베이스·실린더·피스톤·바스켓) · AUD 495 프리오더(예정 정가 AUD 695) · 호주 100대 파일럿·프리오더 상태, 국제 킥스타터 2026 말~2027 초 예정 표기 · 실사용 크로스체크 미확인 · 출처: jleverespresso.com/products/jleverx-manual-lever-espresso-maker-kit/.",
+      "img_45_slot": "assets/db/espresso/jlever-jleverx_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/jlever-jleverx_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "수동머신 jlever espresso 제이레버엑스 수동 레버 에스프레소 메이커 키트 (jleverx manual lever espresso maker kit) jleverx manual lever espresso maker kit (58mm 바스켓 · 최대 수율 60g · 최대 도즈 24g · 작동압 6-9bar · 안전 릴리스 13bar · 약 1.9kg · 높이 50.5cm) jleverx 58mm 미확인 58 최대 24g (제조사 · 최대 수율 60g) 스테인리스 스틸·식품용 실리콘(물 접촉부) · 경화 스테인리스 암 · 알루미늄 베이스 수동 레버 압력 프로파일링(프리인퓨전·9bar·디클라이닝) · 작동압 6~9bar · 안전 릴리스 13bar · 물 온도 최대 96℃(예열 후 최대 95℃ 추출) · 전기 없음 jlever espresso 공식 2027-01-02 확인: jleverx manual lever espresso maker kit · 58mm 바스켓 · 최대 수율 60g · 최대 도즈 24g · 작동압 6~9bar · 안전 릴리스 13bar · 빈 무게 약 1.9kg · 14×8cm·높이 50.5cm · 물 온도 최대 96℃ · 보증 5년(베이스·실린더·피스톤·바스켓) · aud 495 프리오더(예정 정가 aud 695) · 호주 100대 파일럿·프리오더 상태, 국제 킥스타터 2026 말~2027 초 예정 표기 · 실사용 크로스체크 미확인 · 출처: jleverespresso.com/products/jleverx-manual-lever-espresso-maker-kit/."
+    },
+    {
       "id": "ims-big-bang-21-5",
       "major": "바스켓",
       "medium": "IMS Filtri",
@@ -27552,6 +27766,31 @@
       "search_text": "바스켓 ims filtri ims e&b 랩 슈퍼파인 b702th28sf (ims e&b lab superfine b702th28sf) e&b lab superfine b702th28sf (170μm 마이크로 멤브레인 · 릿지리스 · h28 고용량) b702th28sf 미확인 58 (탬퍼 ø58/58.4mm · 림 ø70mm · 바디 ø60mm) 다크 17.5~19.5 / 미디엄 18~20 / 라이트 18.5~20.5 (공식 표) 스테인리스 (170μm 포토에칭 마이크로 멤브레인 일체형) 170μm 초미세 여과(미분 차단·고추출) · 높이 28mm · 릿지리스 · 탬퍼 ø58/58.4mm · 바텀리스 권장 ims filtri 공식 2026-12-30 확인: e&b lab superfine · 170μm 여과 · 림 ø70mm·바디 ø60mm·높이 28mm · 탬퍼 ø58/58.4mm · 릿지리스 · 용량(공식 표): 다크 17.5~19.5g·미디엄 18~20g·라이트 18.5~20.5g · 가격 공식 페이지 미표기(미확인) · 실사용 크로스체크 미확인. 출처: imsfiltri.com/filters/b702th28sf.html."
     },
     {
+      "id": "jlever-vfipp-basket-kit-58",
+      "major": "바스켓",
+      "medium": "JLever Espresso",
+      "minor": "제이레버 VFiPP 58mm 퍽스크린·바스켓 키트 (JLever Espresso VFiPP Intelligent Flow Control Puck Screen and Basket Kit 58mm)",
+      "name": "제이레버 VFiPP 58mm 퍽스크린·바스켓 키트 (JLever Espresso VFiPP Intelligent Flow Control Puck Screen and Basket Kit 58mm)",
+      "category": "바스켓",
+      "brand": "JLever Espresso",
+      "generation_variant": "VFiPP 58mm 키트 (실리콘 플레이트 + 플로우 버튼 5종 0.5/0.6/0.7/0.8/0.9mm + 바스켓 VF-58-H35mm-3K)",
+      "model_code": "VFiPP-Bundle-58mm",
+      "colors": [],
+      "colors_text": "미확인",
+      "portafilter_mm": "58",
+      "dose_range_g": "미확인 (제조사 도징 범위 미표기)",
+      "material": "식품용 실리콘 플레이트 · 바스켓 VF-58-H35mm-3K(높이 35mm · 3,000홀급)",
+      "pressure_preheat_spec": "없음(퍽스크린·바스켓 부속) — 플로우 버튼 교체로 유량 제한 · 약 6bar 권장(제조사) · 9bar 머신은 압력 조절 필요",
+      "notes": "JLever Espresso 공식 2027-01-02 확인: Intelligent Flow Control Espresso Puck Screen and Basket Kit 58mm · SKU VFiPP-Bundle-58mm · AUD 69.00 · 구성: 58mm VFiPP 플레이트(식품용 실리콘) 1 + 플로우 버튼 5종(0.5/0.6/0.7/0.8/0.9mm) + VFiPP 바스켓 VF-58-H35mm-3K(높이 35mm · 3,000홀급) · 제조사 유량·압축 조절 주장(약 6bar 권장, 9bar 머신은 압력 조절 필요) · 실사용 크로스체크 미확인 · 출처: jleverespresso.com/products/intelligent-flow-control-espresso-puck-screen-and-basket-kit-58mm-reduces-channeling/.",
+      "img_45_slot": "assets/db/espresso/jlever-vfipp-basket-kit-58_45.png",
+      "images": {
+        "angle45": "assets/db/espresso/jlever-vfipp-basket-kit-58_45.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "바스켓 jlever espresso 제이레버 vfipp 58mm 퍽스크린·바스켓 키트 (jlever espresso vfipp intelligent flow control puck screen and basket kit 58mm) vfipp 58mm 키트 (실리콘 플레이트 + 플로우 버튼 5종 0.5/0.6/0.7/0.8/0.9mm + 바스켓 vf-58-h35mm-3k) vfipp-bundle-58mm 미확인 58 미확인 (제조사 도징 범위 미표기) 식품용 실리콘 플레이트 · 바스켓 vf-58-h35mm-3k(높이 35mm · 3,000홀급) 없음(퍽스크린·바스켓 부속) — 플로우 버튼 교체로 유량 제한 · 약 6bar 권장(제조사) · 9bar 머신은 압력 조절 필요 jlever espresso 공식 2027-01-02 확인: intelligent flow control espresso puck screen and basket kit 58mm · sku vfipp-bundle-58mm · aud 69.00 · 구성: 58mm vfipp 플레이트(식품용 실리콘) 1 + 플로우 버튼 5종(0.5/0.6/0.7/0.8/0.9mm) + vfipp 바스켓 vf-58-h35mm-3k(높이 35mm · 3,000홀급) · 제조사 유량·압축 조절 주장(약 6bar 권장, 9bar 머신은 압력 조절 필요) · 실사용 크로스체크 미확인 · 출처: jleverespresso.com/products/intelligent-flow-control-espresso-puck-screen-and-basket-kit-58mm-reduces-channeling/."
+    },
+    {
       "id": "timemore-black-mirror-basic-3-link",
       "major": "저울",
       "medium": "TIMEMORE",
@@ -28306,6 +28545,37 @@
       "owned": false,
       "app_default": false,
       "search_text": "저울 atomax 아토맥스 스케일 2 (atomax skale ii) skale ii (2,000g · 0.1g · led 디스플레이 · ble 오픈 sdk) skale ii 미확인 ble연동 2000 0.1 프로토콜공개 atomax 공식 오픈 sdk(skalekit ios/android/macos mit · flutter skale_kit · 공식 페이지 \"open source sdk\") — ble notify 0xef81(무게) · 0xef82(버튼) · write 0xef80(명령) · 배터리 0x180f. 앱 파서 없음(미구현) atomax skale ii · 최대 2.0kg · 0.1g · led 디스플레이 · 테어 · 자동 수면 · 버튼(원·사각) 이벤트. 오픈 ble 근거: skale.cc/en/skale_open_sdk.html(sdk 공개) · github.com/atomaxinc/skalekit(mit) · pub.dev/packages/skale_kit · decentespresso.com/docs/scale_api(skale i/ii ble uuid 0xef80/0xef81/0xef82). 2026-12-29 수집에서 근거 미확인으로 제외됐다가 근거 확보로 채택. 출처: skale.cc · github.com/atomaxinc · pub.dev/packages/skale_kit · decentespresso.com/docs/scale_api."
+    },
+    {
+      "id": "decent-openscale",
+      "major": "저울",
+      "medium": "Decent",
+      "minor": "디센트 오픈 스케일 (Decent Open Scale)",
+      "name": "디센트 오픈 스케일 (Decent Open Scale)",
+      "category": "저울",
+      "brand": "Decent",
+      "generation_variant": "Decent Open Scale (완전 오픈소스 BLE 저울 · ESP32-S3 · 2kg 로드셀 · 소프트웨어·하드웨어·CAD 공개)",
+      "model_code": "Open Scale (openscale)",
+      "colors": [],
+      "colors_text": "미확인",
+      "scale_type": "BLE연동",
+      "max_weight_g": "2000",
+      "resolution_g": "미확인",
+      "ble_support": "프로토콜공개",
+      "ble_protocol": "Decent Open Scale 오픈소스 펌웨어·하드웨어(GPLv3 · github.com/decentespresso/openscale) — Decent Scale API·BLE 프로토콜 공개. 앱 파서 없음(미구현)",
+      "battery_charge": "3.7V 배터리(옵션, 무선 사용 시) · USB 충전(TP4056) — 용량 미확인",
+      "waterproof_rating": "미확인",
+      "dimensions_mm": "미확인",
+      "notes": "제조사 GitHub(decentespresso/openscale · GPL-3.0) 2027-01-02 확인: 소프트웨어·하드웨어·CAD 전부 오픈소스 BLE 저울 · ESP32 기반(현행 PCB ESP32S3N16 · i2000 2kg 로드셀 · ADS1232 · SH1106/SH1116 OLED · BMA400) · de1app·Decent 에스프레소 머신 연동, Decent Scale API로 임의 활용 가능 · Wi-Fi 웹앱·BLE·USB 명령 지원 · 완제품 가격 미확인(오픈소스 자작·키트 형태) · 기존 decent-scale-original(Decent Scale 오리지널)과 별개 · 실사용 크로스체크 미확인 · 출처: github.com/decentespresso/openscale.",
+      "img_top_slot": "assets/db/scales/decent-openscale_top.png",
+      "img_side_slot": "assets/db/scales/decent-openscale_side.png",
+      "images": {
+        "side": "assets/db/scales/decent-openscale_side.png",
+        "top": "assets/db/scales/decent-openscale_top.png"
+      },
+      "owned": false,
+      "app_default": false,
+      "search_text": "저울 decent 디센트 오픈 스케일 (decent open scale) decent open scale (완전 오픈소스 ble 저울 · esp32-s3 · 2kg 로드셀 · 소프트웨어·하드웨어·cad 공개) open scale (openscale) 미확인 ble연동 2000 프로토콜공개 decent open scale 오픈소스 펌웨어·하드웨어(gplv3 · github.com/decentespresso/openscale) — decent scale api·ble 프로토콜 공개. 앱 파서 없음(미구현) 3.7v 배터리(옵션, 무선 사용 시) · usb 충전(tp4056) — 용량 미확인 제조사 github(decentespresso/openscale · gpl-3.0) 2027-01-02 확인: 소프트웨어·하드웨어·cad 전부 오픈소스 ble 저울 · esp32 기반(현행 pcb esp32s3n16 · i2000 2kg 로드셀 · ads1232 · sh1106/sh1116 oled · bma400) · de1app·decent 에스프레소 머신 연동, decent scale api로 임의 활용 가능 · wi-fi 웹앱·ble·usb 명령 지원 · 완제품 가격 미확인(오픈소스 자작·키트 형태) · 기존 decent-scale-original(decent scale 오리지널)과 별개 · 실사용 크로스체크 미확인 · 출처: github.com/decentespresso/openscale."
     },
     {
       "id": "mhw-yu-force-impact-tamper",
